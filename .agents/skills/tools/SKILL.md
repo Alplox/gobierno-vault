@@ -459,6 +459,15 @@ puede obtener por otros medios.
   ```- **Uso típico:** Cuando un artículo contiene información en imagen (tabla, gráfico, screenshot
   de red social) que no se puede obtener por los mirrors de texto.
 
+**OCR de PDFs con texto en imagen:** `pnpm run pdf-ocr -- <archivo.pdf> [--out salida.md]`
+(renderiza cada página con PyMuPDF y aplica el motor de OCR de Windows, el mismo enfoque de
+ShareX; útil cuando `pdf-extract` devuelve poco texto porque el contenido son imágenes).
+`pnpm run pdf-ocr --check` lista los idiomas disponibles. Requisito:
+`python -m pip install --user pymupdf winsdk` y un Windows con paquete de idioma instalado
+(se detectaron `es-ES` y `es-MX`). Para PDFs escaneados con capa de texto nula, probar primero
+`pdf-extract --json` y, si avisa `Scanned`, usar `pdf-ocr`. Firecrawl `parse` también acepta
+PDF locales pero consume créditos y no siempre recupera texto dentro de imágenes.
+
 ## Transcripción de videos
 
 `pnpm run video-transcript -- <URL>` extrae transcripciones de videos. Para YouTube usa
