@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 351
+**Total tareas:** 352
 
-**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 280 · 2027: 1 · TRANS: 20
+**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 281 · 2027: 1 · TRANS: 20
 
-**Por tipo:** A: 17 · S: 321 · V: 13 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 321 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -362,5 +362,6 @@
 | V-2026-255 | ⬜ | 2026-10-01 | Agresión contraprotesta UC 01-oct (evento `20261001-2`) | Financiamiento de poleras y banderas de la contraprotesta de Solidaridad UC y Movimiento Gremial en el frontis UC — de dónde salió el dinero, acusación en X sin respaldo en prensa | `20261001-2` | Origen: <https://x.com/Curvaspoliticas/status/2105705355082862726> |
 | V-2026-256 | ⬜ | 2026-09-19 | Verificación Chadwick decano USS | Afirmación X (@milenaeldan) de sueldo de US$26 millones como decano USS — sin corroborar; esperar resolución SES / formalización Guerra-Chadwick / prensa con liquidaciones | `20240923-1` `20260319-2` | Origen: <https://x.com/Oliva32V/status/2101236492676874634> |
 | V-2026-275 | ⬜ | 2026-10-29 | Caso Cerimedo — seguimiento judicial | Identificar a la mujer rubia del registro del foro CAF en Panamá (29-ene-2026) que circuló atribuida a Ximena Rincón | `20260124-1` | Origen: <https://x.com/ElHiloCL/status/2093913010880278632> |
+| V-2026-276 | 🟡 | 2026-11-26 | Rebajas de condena 2026 | Cifra de 276 rebajas "ordenadas por la Corte" en el gobierno de Boric (Moreno, 26-oct): sin respaldo oficial con ese desglose; el informe del Ministerio de Justicia del 11-nov contabiliza 308 decretos 2022-2026 (291 con orden judicial) sin separar por administración, y CIPER cuenta 126 fallos de la Suprema (111 favorables) | `20261023-5` `20261111-4` `20261021-1` | Origen: <https://www.t13.cl/noticia/politica/diputado-moreno-acusa-ministros-boric-rechazar-beneficios-agresores-sexuales-26-10-2026> ; <https://www.ciperchile.cl/2026/11/05/rabat-rechazo-al-menos-nueve-rebajas-de-penas-y-las-disputo-en-tribunales-en-seis-los-jueces-le-dieron-la-razon-y-no-otorgaron-el-beneficio/> |
 
 *Estados: ⬜ pendiente, 🟡 parcial. Al cerrar, la fila se elimina del YYYY.md (como PENDIENTES) y el hecho queda en EVENTS_INDEX.md + git log.*

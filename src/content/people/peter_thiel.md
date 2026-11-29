@@ -23,5 +23,15 @@ notas: Cofundador de PayPal y Palantir Technologies. Inversionista en IA, datos
   aunque precisó que "es mejor ser bueno que malvado" y que el problema
   central es la incompetencia generalizada; explicó además que su ensayo de
   2009 lo escribió de prisa y que publicó una corrección dos semanas después
-  [[sources/snopes-2026-09-30-thiel-evil-contexto]].
+  [[sources/snopes-2026-09-30-thiel-evil-contexto]] [[sources/brusselssignal-2026-09-25-axel-springer-thiel]].
+
+  En junio de 2026, WIRED publicó una filtración de Dialog, la red invitacional
+  que Thiel cofundó en 2006 con Auren Hoffman. La lista de registro del retiro
+  de 2026 nombraba a 222 personas y el programa incluía sesiones como
+  "Build-a-Cult", "Navigating WWIII" y "Battlefield Technologies". El retiro,
+  previsto en el Powerscourt Hotel (Irlanda) del 12 al 16 de agosto, fue
+  cancelado el 3 de julio tras las críticas de partidos opositores y una
+  protesta anunciada por el papel de Palantir con las IDF
+  [[sources/wired-2026-06-16-dialog-leak]]
+  [[sources/breakingnews-2026-07-03-powerscourt-retiro-cancelado]].
 ---
