@@ -150,6 +150,8 @@ const WHITELIST_MEDIOS_LIST = [
   'Google Drive (compilación ciudadana)',
   'Dropbox (compilación ciudadana)',
   'Imgur',
+  // Espejo de posts de X: conserva el texto de posts eliminados cuando el original ya no existe
+  'Collector (espejo de posts de X)',
   // Subreddits distintos de r/chile: el org `reddit` es específico de r/chile;
   // los demás subreddits quedan como plataforma complementaria en la lista blanca.
   'Reddit (r/DataHoarder)',

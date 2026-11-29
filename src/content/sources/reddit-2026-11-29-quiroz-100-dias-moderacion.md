@@ -14,4 +14,9 @@ notas: >-
   recordó las amenazas de campaña. Declaraciones de usuarios, no hechos
   verificados. Texto y fecha del clipping entregado por el usuario; la cita
   fue contrastada con BioBioChile, ADN Radio y La Tercera.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261129185752/https://www.reddit.com/r/chile/comments/1y8ghoq/quiroz_modera_la_promesa_de_kast_de_un_cambio
+    fecha: "2026-11-29"
+    snapshot: "20261129185752"
 ---

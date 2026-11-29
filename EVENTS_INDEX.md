@@ -2184,7 +2184,7 @@
 - [2026/11/20261125-7 - Marcha feminista del 25N en Santiago exige la renuncia de Rabat por las rebajas de condena](src/content/events/2026/11/20261125-7.md) — 7 fuentes
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
-- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 87 fuentes
+- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 90 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 12 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 14 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
@@ -2194,8 +2194,11 @@
 - [2026/11/20261128-1 - RN propone prohibir grabaciones para redes y transmisiones en vivo desde la Sala de la Cámara](src/content/events/2026/11/20261128-1.md) — 7 fuentes
 - [2026/11/20261129-1 - Frei evita evaluar al Gobierno de Kast desde Puerto Montt y califica los últimos diez años como «muy flojos»](src/content/events/2026/11/20261129-1.md) — 6 fuentes
 - [2026/11/20261129-2 - Violento portonazo frente a la futura casa de Gabriel Boric en San Miguel: vecinos denuncian robos diarios](src/content/events/2026/11/20261129-2.md) — 9 fuentes
-- [2026/11/20261129-3 - Quiroz matiza el plazo de 100 días y pone la judicialización del despido en la agenda laboral; Rau descarta reformar la indemnización](src/content/events/2026/11/20261129-3.md) — 7 fuentes
+- [2026/11/20261129-3 - Quiroz matiza el plazo de 100 días y pone la judicialización del despido en la agenda laboral; Rau descarta reformar la indemnización](src/content/events/2026/11/20261129-3.md) — 20 fuentes
 - [2026/11/20261129-4 - The Clinic documenta la pérdida de habilidades que chilenos atribuyen al uso excesivo de IA y reabre el debate sobre dependencia cognitiva](src/content/events/2026/11/20261129-4.md) — 5 fuentes
+- [2026/11/20261129-5 - Kast critica en Osorno la burocracia al agro y reitera que bajará los impuestos a las pymes](src/content/events/2026/11/20261129-5.md) — 5 fuentes
+- [2026/11/20261129-6 - 25 empresas en liquidación en La Araucanía y la CChC advierte menor inversión pública y privada](src/content/events/2026/11/20261129-6.md) — 6 fuentes
+- [2026/11/20261129-7 - Investigación UC sobre colegios desbordados: economías ilegales en el aula, contención emocional y docentes sobrepasados desplazan al reclutamiento narco como eje](src/content/events/2026/11/20261129-7.md) — 6 fuentes
 
 ## 2025
 

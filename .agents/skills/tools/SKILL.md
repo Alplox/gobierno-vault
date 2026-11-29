@@ -450,6 +450,7 @@ puede obtener por otros medios.
 - **Uso:** `pnpm run ocr-extract -- imagen.png` imprime el texto a stdout
   (o `--out <ruta>` para guardarlo). `--lang spa+eng` para idioma (default: español + inglés).
 - **Verificar disponibilidad:** `pnpm run ocr-extract --check`
+- **Archivo temporal:** el helper Python se escribe en `tmp/ocr-extract-<pid>.py`, nunca en la raíz del repo, y se elimina al terminar incluso si falla por falta de dependencias.
 - **Requisito:** Python 3 + pytesseract + Tesseract OCR instalado:
   ```bash
   pip install --user pytesseract Pillow

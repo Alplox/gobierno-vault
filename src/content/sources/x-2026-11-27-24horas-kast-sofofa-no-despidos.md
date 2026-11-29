@@ -9,5 +9,6 @@ notas: >-
   Post original (01:53 UTC) que enlaza la nota de 24 Horas sobre la intervención
   del Presidente en la Sofofa. Métricas verificadas con FxTwitter v2 el
   29-nov-2026: 229 respuestas, 56 retweets, 158 likes y 81.058 visualizaciones.
-  Réplicas citadas como reacción ciudadana, no como dato.
+  Réplicas citadas como reacción ciudadana, no como dato. Sin respaldo en
+  Wayback: Save Page Now no soporta x.com.
 ---

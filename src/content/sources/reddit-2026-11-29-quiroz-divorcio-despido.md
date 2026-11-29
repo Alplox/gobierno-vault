@@ -15,4 +15,9 @@ notas: >-
   Declaraciones de usuarios, no hechos verificados. Texto y fecha del clipping
   entregado por el usuario; la declaración fue contrastada con El Mostrador,
   CNN Chile y El Dínamo.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261129185829/https://www.reddit.com/r/chile/comments/1y8is4v/ministro_quiroz_por_agenda_laboral_despedir_a_un
+    fecha: "2026-11-29"
+    snapshot: "20261129185829"
 ---
