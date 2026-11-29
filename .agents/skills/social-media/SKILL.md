@@ -87,8 +87,8 @@ La regla depende del **estado editorial del hecho**, no de que el lead haya apar
 
 - **X:** oEmbed oficial para texto/autor + FxTwitter v2 para métricas, hilo y respuestas; `markdown.new` como muestra secundaria. `nitter.cf`/`xitter.cf` solo para buscar, timeline o RSS.
 - **Reddit:** `embed.reddit.com` + Defuddle para post/comentarios; Redlib para búsqueda y, solo si hace falta, puntajes vía Jina.
-- **Instagram:** `markdown.new` para caption y comentarios visibles; Defuddle para caption/metadatos; navegador o Browsertrix para cargar más comentarios.
-- **Facebook:** navegador público sin cookies, expandiendo `Ver más` en cada comentario citado; Jina/Defuddle solo como pistas y para el cuerpo del post.
+- **Instagram:** `markdown.new` para caption y comentarios visibles; Defuddle para caption/metadatos; navegador o Browsertrix para cargar más comentarios. Con el shortcode del post, `r.jina.ai/<URL del post>` entrega título, pie y fecha de la imagen aunque el perfil exija login (verificado con @cdentistaschile); Pixnoy e Imginn quedaron detrás de CAPTCHA.
+- **Facebook:** navegador público sin cookies, expandiendo `Ver más` en cada comentario citado; Jina/Defuddle solo como pistas y para el cuerpo del post. Si la URL directa cae en `/login`, el embed público `https://www.facebook.com/plugins/post.php?href=<URL codificada>` entrega el autor, el pie y el `data-utime` de la entrada (verificado en un post de @cdentistaschile); la URL citada sigue siendo la original. Wayback captura solo una página de error para ese post, así que no se registra `respaldos[]` útil.
 - **TikTok:** `yt-dlp` para metadatos + wrapper público de TikWM para comentarios/respuestas; oEmbed oficial para una comprobación mínima.
 - **YouTube:** `yt-dlp` con comentarios; usar la API oficial solo si ya hay credenciales y cuota.
 
