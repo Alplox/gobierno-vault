@@ -31,6 +31,7 @@
     "browser-stealth": "python scripts/extract/browser-stealth.py",
     "browser-check": "node scripts/extract/browser-extract.mjs --check",
     "ocr-extract": "node scripts/extract/ocr-extract.mjs",
+    "pdf-ocr": "python scripts/extract/pdf-ocr.py",
     "video-transcript": "node scripts/extract/video-transcript.mjs",
     "backup": "node scripts/backup/backup.mjs",
     "restore": "node scripts/backup/restore.mjs",

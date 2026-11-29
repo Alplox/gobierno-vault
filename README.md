@@ -135,12 +135,12 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 
 > Generado por `pnpm run generate-index` (no editar a mano). Para el índice por evento ver `EVENTS_INDEX.md`.
 
-**Total de eventos:** 2136
+**Total de eventos:** 2175
 
-**Cobertura de fuentes:** 1670 de 2136 eventos con 3+ fuentes (466 requieren más fuentes para reducir sesgo)
+**Cobertura de fuentes:** 1709 de 2175 eventos con 3+ fuentes (466 requieren más fuentes para reducir sesgo)
 
 **Eventos por año:**
-- 2026: 1684
+- 2026: 1722
 - 2025: 100
 - 2024: 47
 - 2023: 36
@@ -150,7 +150,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - 2019: 52
 - 2018: 5
 - 2017: 2
-- 2016: 5
+- 2016: 6
 - 2015: 11
 - 2014: 7
 - 2013: 2
@@ -181,34 +181,34 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - 1969: 2
 
 **Temas más frecuentes (Top 10):**
-- Politica (780)
-- Justicia (616)
-- Economia (465)
-- Defensa y seguridad (373)
-- Derechos humanos (288)
-- Administración pública (266)
-- Gobierno y gestion presidencial (264)
-- Proceso legislativo (214)
-- Relaciones internacionales (200)
-- Finanzas publicas (189)
+- Politica (800)
+- Justicia (621)
+- Economia (477)
+- Defensa y seguridad (375)
+- Derechos humanos (292)
+- Gobierno y gestion presidencial (277)
+- Administración pública (269)
+- Proceso legislativo (219)
+- Relaciones internacionales (203)
+- Finanzas publicas (192)
 
 **Tipos de eventos más frecuentes (Top 10):**
-- accion (474)
-- declaracion (302)
-- investigacion (279)
-- reaccion (194)
-- resultado (191)
-- publicacion (181)
-- anuncio (153)
+- accion (477)
+- declaracion (311)
+- investigacion (282)
+- reaccion (201)
+- resultado (194)
+- publicacion (185)
+- anuncio (157)
 - fallo_judicial (141)
 - entrevista (61)
 - votacion (48)
 
 **Entidades registradas:**
-- Personas: 3026
-- Organizaciones: 1811
+- Personas: 3037
+- Organizaciones: 1840
 - Cifras: 46
-- Fuentes: 13486
+- Fuentes: 13840
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 

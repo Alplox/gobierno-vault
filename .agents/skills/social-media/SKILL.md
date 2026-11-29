@@ -25,6 +25,7 @@ Si la tarea trae clippings de redes (ej. hilos de r/chile/r/RepublicadeChile con
 - **Evalúa el rol (c) en primer lugar**: ¿los comentarios aportan voces variadas con puntajes que documentan la reacción ciudadana / polarización / framing que la prensa no cubre con ese detalle? Si sí —aunque el dato factual ya esté en prensa—, **sí cumple rol (c)** y debe documentarse con sección `## Reacciones comunitarias` (variadas, distinto signo, con usuario y puntaje) y fuentes `tipo: redes` en `src/content/sources/*.md`. Es el caso típico de hilos con 100+ comentarios que viralizan una nota: la reacción misma es el dato complementario.
 - Solo si el hilo no aporta voces distintas, ni framing, ni dato adicional —repite literal el titular sin comentarios sustantivos— se puede omitir, **sin dejar rastro en el body**. Registra la decisión en el resumen entregado al usuario para su commit (`"Reddit X omitido: repite titular sin reacción sustantiva"`).
 - Nunca usar el body para explicar por qué se omitió una red social.
+- Verificar texto y fecha contra la URL real antes de citar (FxTwitter en X, yt-dlp en YouTube): un clipping puede pegar el texto o el autor de otro post en la URL equivocada (incluidas transcripciones de video) o adelantar la fecha de subida. Citar el texto y la fecha verificados y anotar el desajuste en `notas` de la fuente. Las leyendas sueltas al final de un clipping también pueden pertenecer a otro post del lote: verificar el medio y atribuirlas a su URL real antes de registrar un lead.
 
 ### Backend opcional de búsqueda ampliada: `last30days`
 
@@ -86,8 +87,8 @@ La regla depende del **estado editorial del hecho**, no de que el lead haya apar
 
 - **X:** oEmbed oficial para texto/autor + FxTwitter v2 para métricas, hilo y respuestas; `markdown.new` como muestra secundaria. `nitter.cf`/`xitter.cf` solo para buscar, timeline o RSS.
 - **Reddit:** `embed.reddit.com` + Defuddle para post/comentarios; Redlib para búsqueda y, solo si hace falta, puntajes vía Jina.
-- **Instagram:** `markdown.new` para caption y comentarios visibles; Defuddle para caption/metadatos; navegador o Browsertrix para cargar más comentarios.
-- **Facebook:** navegador público sin cookies, expandiendo `Ver más` en cada comentario citado; Jina/Defuddle solo como pistas y para el cuerpo del post.
+- **Instagram:** `markdown.new` para caption y comentarios visibles; Defuddle para caption/metadatos; navegador o Browsertrix para cargar más comentarios. Con el shortcode del post, `r.jina.ai/<URL del post>` entrega título, pie y fecha de la imagen aunque el perfil exija login (verificado con @cdentistaschile); Pixnoy e Imginn quedaron detrás de CAPTCHA.
+- **Facebook:** navegador público sin cookies, expandiendo `Ver más` en cada comentario citado; Jina/Defuddle solo como pistas y para el cuerpo del post. Si la URL directa cae en `/login`, el embed público `https://www.facebook.com/plugins/post.php?href=<URL codificada>` entrega el autor, el pie y el `data-utime` de la entrada (verificado en un post de @cdentistaschile); la URL citada sigue siendo la original. Wayback captura solo una página de error para ese post, así que no se registra `respaldos[]` útil.
 - **TikTok:** `yt-dlp` para metadatos + wrapper público de TikWM para comentarios/respuestas; oEmbed oficial para una comprobación mínima.
 - **YouTube:** `yt-dlp` con comentarios; usar la API oficial solo si ya hay credenciales y cuota.
 

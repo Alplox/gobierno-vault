@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 349
+**Total tareas:** 352
 
-**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 278 · 2027: 1 · TRANS: 20
+**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 281 · 2027: 1 · TRANS: 20
 
-**Por tipo:** A: 17 · S: 319 · V: 13 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 321 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -328,6 +328,8 @@
 | S-2026-281 | ⬜ | 2026-11-17 | Mesa Permanente de Data Centers — seguimiento | Resultado de la primera sesión del comité técnico del 16-nov-2026 (sin acta ni comunicado público al 17-nov) y de la presentación de avances al Comité Económico de Ministros prevista para el 26-nov-2026 | `20261109-2` | Origen: <https://www.cnnchile.com/pais/ministra-lincolao-y-jorge-alessandri-anuncian-creacion-de-mesa-permanente-para-impulsar-los-data-centers-en-chile/> |
 | S-2026-282 | ⬜ | 2026-11-18 | SICH — respuesta a oficio | Oficio de Manouchehri a MinCiencia/ANID por la lista de socios de la SICH: verificado al 18-nov que la organización lo pidió y seguía sin respuesta, sin rastro de oficio enviado ni de respuesta formal sobre autoría del documento y base legal | `20261118-1` | Origen: <https://www.biobiochile.cl/noticias/nacional/chile/2026/11/18/temor-a-represalias-y-presunta-vulneracion-de-datos-la-denuncia-de-investigadores-contra-lincolao.shtml> |
 | S-2026-284 | ⬜ | 2026-11-27 | Trauma ocular | Las siete condenas oculares sin ficha: la Fiscalía reportó 11 condenas por 230 víctimas con compromiso visual y solo cuatro están identificadas con nombre y pena | — | Origen: <https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/08/20/11-condenas-por-230-victimas-oculares-las-cifras-de-fiscalia-por-violencia-institucional-en-estallido.shtml> |
+| S-2026-285 | ⬜ | 2026-11-26 | Caso Junaeb/SOSER — desenlace judicial (seguimiento) | Ampliación de la querella de SOSER contra el director de [[organizations/junaeb]] Fernando Peña por denuncia calumniosa y prevaricación administrativa: escrito del 19-nov ingresado en el 4º Juzgado de Garantía, dado por presentado el 25-nov y remitido al Ministerio Público; sin rol ni resolución de admisibilidad | `20260820-7` `20261104-7` | Origen: <https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/11/26/se-beneficiaron-otros-proveedores-soser-redobla-la-apuesta-y-amplia-querella-a-director-de-junaeb.shtml> |
+| S-2026-286 | ⬜ | 2026-11-28 | Desvinculaciones sector público — seguimiento | Resultados de la comisión Subsecretaría de Hacienda-Servicio Civil-Dipres creada por la circular del 27-nov: presentaciones desde el 1-dic, informe al 11-dic, casos revisados y eventuales reversiones; pronunciamiento posterior de Fedeprus, Fenats Nacional y Fenafuch | `20261127-2` `20261127-7` | Origen: <https://www.biobiochile.cl/static/documentos/2026/11/of-reg-dipres-707il.pdf> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Indulto de Maturana — seguimiento: la respuesta oficial del Ejecutivo (Ministerio de Justicia) a la resolución de la ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
@@ -360,5 +362,6 @@
 | V-2026-255 | ⬜ | 2026-10-01 | Agresión contraprotesta UC 01-oct (evento `20261001-2`) | Financiamiento de poleras y banderas de la contraprotesta de Solidaridad UC y Movimiento Gremial en el frontis UC — de dónde salió el dinero, acusación en X sin respaldo en prensa | `20261001-2` | Origen: <https://x.com/Curvaspoliticas/status/2105705355082862726> |
 | V-2026-256 | ⬜ | 2026-09-19 | Verificación Chadwick decano USS | Afirmación X (@milenaeldan) de sueldo de US$26 millones como decano USS — sin corroborar; esperar resolución SES / formalización Guerra-Chadwick / prensa con liquidaciones | `20240923-1` `20260319-2` | Origen: <https://x.com/Oliva32V/status/2101236492676874634> |
 | V-2026-275 | ⬜ | 2026-10-29 | Caso Cerimedo — seguimiento judicial | Identificar a la mujer rubia del registro del foro CAF en Panamá (29-ene-2026) que circuló atribuida a Ximena Rincón | `20260124-1` | Origen: <https://x.com/ElHiloCL/status/2093913010880278632> |
+| V-2026-276 | 🟡 | 2026-11-26 | Rebajas de condena 2026 | Cifra de 276 rebajas "ordenadas por la Corte" en el gobierno de Boric (Moreno, 26-oct): sin respaldo oficial con ese desglose; el informe del Ministerio de Justicia del 11-nov contabiliza 308 decretos 2022-2026 (291 con orden judicial) sin separar por administración, y CIPER cuenta 126 fallos de la Suprema (111 favorables) | `20261023-5` `20261111-4` `20261021-1` | Origen: <https://www.t13.cl/noticia/politica/diputado-moreno-acusa-ministros-boric-rechazar-beneficios-agresores-sexuales-26-10-2026> ; <https://www.ciperchile.cl/2026/11/05/rabat-rechazo-al-menos-nueve-rebajas-de-penas-y-las-disputo-en-tribunales-en-seis-los-jueces-le-dieron-la-razon-y-no-otorgaron-el-beneficio/> |
 
 *Estados: ⬜ pendiente, 🟡 parcial. Al cerrar, la fila se elimina del YYYY.md (como PENDIENTES) y el hecho queda en EVENTS_INDEX.md + git log.*

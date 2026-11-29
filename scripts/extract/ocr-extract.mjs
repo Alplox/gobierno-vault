@@ -24,8 +24,7 @@
  */
 
 import { execFileSync } from 'node:child_process';
-import { writeFileSync } from 'node:fs';
-import { existsSync } from 'node:fs';
+import { writeFileSync, existsSync, mkdirSync, unlinkSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const args = process.argv.slice(2);
@@ -127,19 +126,18 @@ if (!existsSync(absPath)) {
 
 console.error(`\n═══ OCR: ${inputPath} (idioma: ${lang}) ═══\n`);
 
+const tmpDir = resolve(process.cwd(), 'tmp');
+mkdirSync(tmpDir, { recursive: true });
+const tmpFile = resolve(tmpDir, `ocr-extract-${process.pid}.py`);
+
 try {
-  // Write python snippet to temp file
-  const tmpFile = resolve(process.cwd(), '_tmp_ocr.py');
-  writeFileSync(tmpFile, PYTHON_SNIPPET);
+  writeFileSync(tmpFile, PYTHON_SNIPPET, 'utf8');
 
   const output = execFileSync('python', [tmpFile, absPath, lang], {
     encoding: 'utf-8',
     timeout: 60000,
     maxBuffer: 10 * 1024 * 1024,
   });
-
-  // Clean up temp file
-  try { require('fs').unlinkSync(tmpFile); } catch {}
 
   if (outFile) {
     writeFileSync(outFile, output);
@@ -153,5 +151,7 @@ try {
     console.error('\nInstalar dependencias:');
     console.error('  pip install --user pytesseract Pillow');
   }
-  process.exit(1);
+  process.exitCode = 1;
+} finally {
+  try { unlinkSync(tmpFile); } catch {}
 }

@@ -150,6 +150,8 @@ const WHITELIST_MEDIOS_LIST = [
   'Google Drive (compilación ciudadana)',
   'Dropbox (compilación ciudadana)',
   'Imgur',
+  // Espejo de posts de X: conserva el texto de posts eliminados cuando el original ya no existe
+  'Collector (espejo de posts de X)',
   // Subreddits distintos de r/chile: el org `reddit` es específico de r/chile;
   // los demás subreddits quedan como plataforma complementaria en la lista blanca.
   'Reddit (r/DataHoarder)',
@@ -165,6 +167,8 @@ const WHITELIST_MEDIOS_LIST = [
   'Perfiles Económicos',
   // Fuente primaria institucional (programas y listas de expositores de foros regionales)
   'CAF (Banco de Desarrollo de América Latina y el Caribe)',
+  // Medio regional sin ficha propia; citado solo en el evento 20261029-12
+  'RedHoy',
 ];
 const WHITELIST_MEDIOS = new Set(WHITELIST_MEDIOS_LIST);
 
