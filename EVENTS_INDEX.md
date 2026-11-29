@@ -1890,7 +1890,7 @@
 - [2026/10/20261001-5 - Núñez pide sumario en el Senado por su fallido viaje a la UIP y responde al embajador Judd por la negativa de visa a EE.UU.](src/content/events/2026/10/20261001-5.md) — 15 fuentes
 - [2026/10/20261001-6 - Detienen a cuatro carabineros de Rancagua por red de receptación y blanqueo de vehículos robados: quedan desvinculados y la Fiscalía pide ampliar la detención](src/content/events/2026/10/20261001-6.md) — 6 fuentes
 - [2026/10/20261001-7 - Repercusiones por la frase de Quiroz sobre la parafina: La Moneda lo respalda, el ministro se defiende con el IPC estacional y parlamentarios del oficialismo y la oposición lo cuestionan](src/content/events/2026/10/20261001-7.md) — 11 fuentes
-- [2026/10/20261001-8 - Presupuesto 2027 sin Becas TIC: Junaeb deja de financiar "Yo elijo mi PC" por primera vez en 17 años](src/content/events/2026/10/20261001-8.md) — 35 fuentes
+- [2026/10/20261001-8 - Presupuesto 2027 sin Becas TIC: Junaeb deja de financiar "Yo elijo mi PC" por primera vez en 17 años](src/content/events/2026/10/20261001-8.md) — 36 fuentes
 - [2026/10/20261001-9 - Escalada global del diesel: Trump mantiene en pie la prohibicion de exportaciones, Washington pide a Europa liberar 120 millones de barriles, China suspende sus envios y Rusia alarga su veto](src/content/events/2026/10/20261001-9.md) — 8 fuentes
 - [2026/10/20261002-1 - Presupuesto 2027 ingresa al Congreso y se conocen recortes en Educación: 83 mil horas SLEP, Liceos Bicentenario a la mitad y fin de Becas TIC](src/content/events/2026/10/20261002-1.md) — 30 fuentes
 - [2026/10/20261002-10 - Bancada UDI propone recortar el INDH y el gasto por licencias médicas para reponer "Yo elijo mi PC" y los Liceos Bicentenario](src/content/events/2026/10/20261002-10.md) — 7 fuentes
@@ -2084,10 +2084,11 @@
 - [2026/11/20261104-4 - Minuta del Banco Central: los cinco consejeros evaluaron subir la TPM a 4,75% en octubre, pero primó mantenerla en 4,5%](src/content/events/2026/11/20261104-4.md) — 8 fuentes
 - [2026/11/20261104-5 - Monitor de Confianza 3E: la economía desplaza a la delincuencia como preocupación y 61% prevé un país peor en un año](src/content/events/2026/11/20261104-5.md) — 5 fuentes
 - [2026/11/20261104-6 - Villena: el empleo formal perdió 95.966 puestos en doce meses y se estrecha la salida informal del desempleo](src/content/events/2026/11/20261104-6.md) — 9 fuentes
+- [2026/11/20261104-7 - Contraloría expone 35 pagos del PAE por $209 mil millones sin ajustes definitivos ante la comisión investigadora de JUNAEB](src/content/events/2026/11/20261104-7.md) — 9 fuentes
 - [2026/11/20261105-1 - Bill Gates recorre Chuquicamata en una visita privada y pide a Codelco mantenerla bajo 'estricta reserva'](src/content/events/2026/11/20261105-1.md) — 5 fuentes
 - [2026/11/20261105-2 - Kast descarta un cambio de gabinete desde Madrid y lo reitera en Cerro Castillo y Vietnam](src/content/events/2026/11/20261105-2.md) — 17 fuentes
 - [2026/11/20261105-3 - Encuesta UCEN-Qualiz: 92,7% cree que políticos y autoridades entienden poco o nada sus problemas](src/content/events/2026/11/20261105-3.md) — 7 fuentes
-- [2026/11/20261105-4 - Rau anuncia un paquete laboral de 10 u 11 medidas con nuevos contratos, bandas horarias y teletrabajo](src/content/events/2026/11/20261105-4.md) — 9 fuentes
+- [2026/11/20261105-4 - Rau anuncia un paquete laboral de 10 u 11 medidas con nuevos contratos, bandas horarias y teletrabajo](src/content/events/2026/11/20261105-4.md) — 15 fuentes
 - [2026/11/20261106-1 - El canal entre Meta y la PDI queda bajo escrutinio: Cibercrimen confirma ciberpatrullaje 24/7 y lectura de estados de WhatsApp, y dos organizaciones piden transparencia](src/content/events/2026/11/20261106-1.md) — 6 fuentes
 - [2026/11/20261106-2 - Chile y Bélgica unen candidaturas para la secretaría del Tratado de Alta Mar en Valparaíso y China cuestiona el acuerdo](src/content/events/2026/11/20261106-2.md) — 8 fuentes
 - [2026/11/20261106-3 - La Comisión Especial Mixta despacha el Presupuesto 2027 con Educación y Ciencia rechazadas](src/content/events/2026/11/20261106-3.md) — 14 fuentes
@@ -2135,6 +2136,7 @@
 - [2026/11/20261116-9 - El Congreso despacha en un día la ley que topa las alzas de combustibles hasta abril de 2027 y rebaja el diésel en $100 adicionales](src/content/events/2026/11/20261116-9.md) — 9 fuentes
 - [2026/11/20261117-1 - Lincolao firma con OpenAI en San Francisco y Montalva cuestiona su segunda ausencia a la comisión Cerimedo](src/content/events/2026/11/20261117-1.md) — 38 fuentes
 - [2026/11/20261117-10 - La Suprema ordena a Rabat resolver una rebaja a un violador de niña y desarma su defensa ante la acusación constitucional](src/content/events/2026/11/20261117-10.md) — 7 fuentes
+- [2026/11/20261117-11 - Junaeb evalúa focalizar o prestar los computadores de Yo Elijo Mi PC mientras se negocia el Presupuesto 2027](src/content/events/2026/11/20261117-11.md) — 6 fuentes
 - [2026/11/20261117-2 - Araya e Ibáñez piden a Contraloría revisar el acuerdo con OpenAI, Yeomans oficia a la Cámara y MinCiencia se niega a publicar el texto](src/content/events/2026/11/20261117-2.md) — 67 fuentes
 - [2026/11/20261117-3 - Congreso despacha a ley la postergación de la Ley 21.719 de Datos Personales hasta el 15 de octubre de 2027](src/content/events/2026/11/20261117-3.md) — 8 fuentes
 - [2026/11/20261117-4 - Arenas pide disculpas al PDG tras el 'cúmulo de deseos' y la bancada las rechaza en plena ofensiva por Rabat](src/content/events/2026/11/20261117-4.md) — 8 fuentes
@@ -2177,14 +2179,17 @@
 - [2026/11/20261125-3 - La comisión revisora envía a Kast 20 preguntas sobre las rebajas, las víctimas y su respaldo a Rabat](src/content/events/2026/11/20261125-3.md) — 6 fuentes
 - [2026/11/20261125-4 - Kast celebra en cadena nacional el despacho de la Sala Cuna Universal y del Presupuesto 2027 y fija el mandato «difundir y acelerar»](src/content/events/2026/11/20261125-4.md) — 5 fuentes
 - [2026/11/20261125-5 - Jara califica de "nefasto" el Gobierno y responde al plazo de 100 días de Kast: "mi gobierno habría sido mejor"](src/content/events/2026/11/20261125-5.md) — 6 fuentes
+- [2026/11/20261125-6 - La comisión investigadora del PAE aprueba su informe final por 7 votos a favor y 5 en contra sin consenso](src/content/events/2026/11/20261125-6.md) — 7 fuentes
+- [2026/11/20261125-7 - Marcha feminista del 25N en Santiago exige la renuncia de Rabat por las rebajas de condena](src/content/events/2026/11/20261125-7.md) — 7 fuentes
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
-- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 82 fuentes
+- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 83 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 11 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 14 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
 - [2026/11/20261127-5 - Fiscalía Oriente abre investigación de oficio por la licencia médica de Zandra Parisi](src/content/events/2026/11/20261127-5.md) — 14 fuentes
 - [2026/11/20261127-6 - CMF: colocaciones bancarias aceleran a 2,03% pero utilidades caen 0,81% a octubre, con mora a la baja](src/content/events/2026/11/20261127-6.md) — 6 fuentes
+- [2026/11/20261127-7 - Hacienda emite la circular complementaria con criterios para las desvinculaciones y constituye la comisión de monitoreo](src/content/events/2026/11/20261127-7.md) — 7 fuentes
 
 ## 2025
 
