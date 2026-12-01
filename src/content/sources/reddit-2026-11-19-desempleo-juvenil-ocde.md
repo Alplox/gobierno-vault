@@ -12,4 +12,9 @@ notas: >-
   o en quienes contratan. La ubicación de Chile en la OCDE no fue verificada en
   fuente oficial; el IPoM de septiembre solo consigna mayor exposición a la
   automatización. No es fuente del dato del INE.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261201181430/https://www.reddit.com/r/chile/comments/1y08vpk/cuando_chile_ocupa_el_segundo_lugar_de_desempleo
+    fecha: "2026-12-01"
+    snapshot: "20261201181430"
 ---

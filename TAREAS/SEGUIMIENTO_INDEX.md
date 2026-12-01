@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 352
+**Total tareas:** 355
 
-**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 281 · 2027: 1 · TRANS: 20
+**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 284 · 2027: 1 · TRANS: 20
 
-**Por tipo:** A: 17 · S: 321 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 324 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -330,6 +330,9 @@
 | S-2026-284 | ⬜ | 2026-11-27 | Trauma ocular | Las siete condenas oculares sin ficha: la Fiscalía reportó 11 condenas por 230 víctimas con compromiso visual y solo cuatro están identificadas con nombre y pena | — | Origen: <https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/08/20/11-condenas-por-230-victimas-oculares-las-cifras-de-fiscalia-por-violencia-institucional-en-estallido.shtml> |
 | S-2026-285 | ⬜ | 2026-11-26 | Caso Junaeb/SOSER — desenlace judicial (seguimiento) | Ampliación de la querella de SOSER contra el director de [[organizations/junaeb]] Fernando Peña por denuncia calumniosa y prevaricación administrativa: escrito del 19-nov ingresado en el 4º Juzgado de Garantía, dado por presentado el 25-nov y remitido al Ministerio Público; sin rol ni resolución de admisibilidad | `20260820-7` `20261104-7` | Origen: <https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/11/26/se-beneficiaron-otros-proveedores-soser-redobla-la-apuesta-y-amplia-querella-a-director-de-junaeb.shtml> |
 | S-2026-286 | ⬜ | 2026-11-28 | Desvinculaciones sector público — seguimiento | Resultados de la comisión Subsecretaría de Hacienda-Servicio Civil-Dipres creada por la circular del 27-nov: presentaciones desde el 1-dic, informe al 11-dic, casos revisados y eventuales reversiones; pronunciamiento posterior de Fedeprus, Fenats Nacional y Fenafuch | `20261127-2` `20261127-7` | Origen: <https://www.biobiochile.cl/static/documentos/2026/11/of-reg-dipres-707il.pdf> |
+| S-2026-287 | ⬜ | 2026-11-30 | Macroferia de Talca — seguimiento | Demolición efectiva del Patio 3 tras el desalojo del 8-sep-2026, mesa de trabajo del GORE y el municipio, eventual reclamo judicial de los comerciantes y efecto en calle 6 Norte | `20260908-19` | Origen: <https://www.maulenews.com/2026/09/desalojo-del-patio-3-de-la-macroferia.html> ; <https://maulehoy.cl/2026/09/09/en-talca-abogado-camilo-bahamondes-cuestiona-procedimiento-de-desalojo-del-patio-3-de-la-macroferia/> |
+| S-2026-288 | 🟡 | 2026-11-30 | Mundial de Rally Biobío — seguimiento | Acta del CORE y monto exacto del programa trianual 2027-2029 ($11.127 vs $10.500 millones) y ratificación FIA de las fechas 2028 y 2029, tras la aprobación del 9-sep-2026 | `20260909-16` | Origen: <https://www.cooperativa.cl/noticias/deportes/automovilismo/mundial-de-rally/fia-ratifico-a-chile-en-el-calendario-del-mundial-de-rally-2027/2026-10-08/124509.html> ; <https://www.diarioconcepcion.cl/politica/2026/09/09/consejo-regional-biobio-aprueba-fondos-mundial-rally.html> |
+| S-2026-289 | 🟡 | 2026-11-30 | Faena Zulema (Taltal) — seguimiento | Respuesta de Sernageomin al Oficio N° 24281 por la muerte de un trabajador de 56 años en la faena Zulema el 15-sep-2026 y desenlace de la fiscalización | `20260915-7` | Origen: <https://www.camara.cl/verdoc.aspx?DESTINOID=295690&prmID=338762&prmTIPO=OFICIO> ; <https://www.reporteminero.cl/noticia/noticias/2026/09/accidente-fatal-mina-zulema-taltal-sernageomin-investigacion> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Indulto de Maturana — seguimiento: la respuesta oficial del Ejecutivo (Ministerio de Justicia) a la resolución de la ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
