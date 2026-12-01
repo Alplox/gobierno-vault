@@ -1867,6 +1867,7 @@
 - [2026/09/20260930-1 - INE: desocupación sube a 9,6% en junio-agosto, nuevo máximo en más de cinco años; Rau habla de situación muy difícil y Mas de urgencia social](src/content/events/2026/09/20260930-1.md) — 28 fuentes
 - [2026/09/20260930-10 - Kast presenta en cadena nacional el Presupuesto 2027 con alza de 1,5% y cuatro prioridades, crecimiento, seguridad, niñez y beneficios sociales](src/content/events/2026/09/20260930-10.md) — 20 fuentes
 - [2026/09/20260930-11 - Bacheletazo en La Pintana, homenaje a Bachelet con Boric, Vallejo y Jara, no me iré para la casa y trampa tras trampa contra el Gobierno](src/content/events/2026/09/20260930-11.md) — 16 fuentes
+- [2026/09/20260930-12 - Horizontal y Pivotes presentan en la FEN un diagnóstico de la crisis del empleo con siete reformas estructurales](src/content/events/2026/09/20260930-12.md) — 8 fuentes
 - [2026/09/20260930-13 - Cámara despacha a ley la reforma al sistema político con condena a los totalitarismos: 125 a favor, 12 en contra y reserva de Mulet](src/content/events/2026/09/20260930-13.md) — 16 fuentes
 - [2026/09/20260930-14 - Atacan el vehículo del diputado Daniel Valenzuela a la salida de Sin Filtros en Providencia y sustraen documentos parlamentarios: el OS9 y el Labocar investigan](src/content/events/2026/09/20260930-14.md) — 9 fuentes
 - [2026/09/20260930-15 - Cadem lleva la desaprobación de Kast a 57% en la última semana de septiembre con el desempleo como segunda preocupación económica](src/content/events/2026/09/20260930-15.md) — 5 fuentes
@@ -1982,6 +1983,7 @@
 - [2026/10/20261016-1 - Kast realiza la primera visita de Estado de un presidente chileno a Bolivia en 71 años y firma cinco instrumentos con Paz](src/content/events/2026/10/20261016-1.md) — 10 fuentes
 - [2026/10/20261017-1 - BBCL Investiga reconstruye la fuga de Héctor Godoy Cortez, condenado a diez años por abusar de dos niñas y prófugo desde abril](src/content/events/2026/10/20261017-1.md) — 6 fuentes
 - [2026/10/20261017-2 - La Ley 21.850 de Reconstrucción Nacional se publica en el Diario Oficial y sus primeras medidas rigen desde el 1 de noviembre](src/content/events/2026/10/20261017-2.md) — 7 fuentes
+- [2026/10/20261017-3 - La Corte de Apelaciones de Iquique confirma las condenas contra seis integrantes de «Los Piratas» y deja firme una sentencia de más de 93 años en conjunto](src/content/events/2026/10/20261017-3.md) — 7 fuentes
 - [2026/10/20261018-1 - Kaiser emplaza a Kast a patrocinar el indulto general a carabineros en el séptimo aniversario del 18-O](src/content/events/2026/10/20261018-1.md) — 11 fuentes
 - [2026/10/20261018-2 - Cadem Plaza Pública N°698: aprobación de Kast cae a 30%, su mínimo desde marzo, y 60% pide eliminar el indulto presidencial](src/content/events/2026/10/20261018-2.md) — 7 fuentes
 - [2026/10/20261019-1 - SEA resuelve que el data center de Google en Cerrillos no debe ingresar al SEIA y OLCA y MOSACAT anuncian impugnación](src/content/events/2026/10/20261019-1.md) — 8 fuentes
@@ -2134,7 +2136,7 @@
 - [2026/11/20261116-1 - Alvarado interviene en la crisis del Ministerio de Ciencia y cita a Lincolao tras el nuevo round por despidos](src/content/events/2026/11/20261116-1.md) — 12 fuentes
 - [2026/11/20261116-10 - Reportaje de CHV Noticias: parlamentarios rindieron $262 millones en combustible en tres meses](src/content/events/2026/11/20261116-10.md) — 8 fuentes
 - [2026/11/20261116-11 - Kast rinde homenaje a Ho Chi Minh en Hanói y responde que 'quien habló en ese momento era el candidato'](src/content/events/2026/11/20261116-11.md) — 11 fuentes
-- [2026/11/20261116-12 - Encuesta CCS: el 75% de los desempleados recorta compras y la mitad pidió dinero prestado, con solo 17% que siente esperanza](src/content/events/2026/11/20261116-12.md) — 5 fuentes
+- [2026/11/20261116-12 - Encuesta CCS: el 75% de los desempleados recorta compras y la mitad pidió dinero prestado, con solo 17% que siente esperanza](src/content/events/2026/11/20261116-12.md) — 7 fuentes
 - [2026/11/20261116-2 - Arenas en Tolerancia Cero: 'el octubrismo fracasó, pero no desapareció', defiende el acuerdo con camioneros y niega conocer la ley antibarricadas 2.0](src/content/events/2026/11/20261116-2.md) — 15 fuentes
 - [2026/11/20261116-3 - Jiles anuncia el voto del PDG a favor de la AC contra Rabat y la comisión revisora queda con mayoría opositora](src/content/events/2026/11/20261116-3.md) — 6 fuentes
 - [2026/11/20261116-4 - Elección del fiscal regional de Valparaíso se suspende tras recurso de candidata excluida, en medio del cuestionamiento a Silvana Donoso](src/content/events/2026/11/20261116-4.md) — 8 fuentes
@@ -2194,7 +2196,7 @@
 - [2026/11/20261125-7 - Marcha feminista del 25N en Santiago exige la renuncia de Rabat por las rebajas de condena](src/content/events/2026/11/20261125-7.md) — 7 fuentes
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
-- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 90 fuentes
+- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 95 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 12 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 14 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
@@ -2204,7 +2206,7 @@
 - [2026/11/20261128-1 - RN propone prohibir grabaciones para redes y transmisiones en vivo desde la Sala de la Cámara](src/content/events/2026/11/20261128-1.md) — 7 fuentes
 - [2026/11/20261129-1 - Frei evita evaluar al Gobierno de Kast desde Puerto Montt y califica los últimos diez años como «muy flojos»](src/content/events/2026/11/20261129-1.md) — 6 fuentes
 - [2026/11/20261129-2 - Violento portonazo frente a la futura casa de Gabriel Boric en San Miguel: vecinos denuncian robos diarios](src/content/events/2026/11/20261129-2.md) — 9 fuentes
-- [2026/11/20261129-3 - Quiroz matiza el plazo de 100 días y pone la judicialización del despido en la agenda laboral; Rau descarta reformar la indemnización](src/content/events/2026/11/20261129-3.md) — 20 fuentes
+- [2026/11/20261129-3 - Quiroz matiza el plazo de 100 días y pone la judicialización del despido en la agenda laboral; Rau descarta reformar la indemnización](src/content/events/2026/11/20261129-3.md) — 23 fuentes
 - [2026/11/20261129-4 - The Clinic documenta la pérdida de habilidades que chilenos atribuyen al uso excesivo de IA y reabre el debate sobre dependencia cognitiva](src/content/events/2026/11/20261129-4.md) — 5 fuentes
 - [2026/11/20261129-5 - Kast critica en Osorno la burocracia al agro y reitera que bajará los impuestos a las pymes](src/content/events/2026/11/20261129-5.md) — 5 fuentes
 - [2026/11/20261129-6 - 25 empresas en liquidación en La Araucanía y la CChC advierte menor inversión pública y privada](src/content/events/2026/11/20261129-6.md) — 6 fuentes

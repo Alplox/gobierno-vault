@@ -135,12 +135,12 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 
 > Generado por `pnpm run generate-index` (no editar a mano). Para el índice por evento ver `EVENTS_INDEX.md`.
 
-**Total de eventos:** 2183
+**Total de eventos:** 2185
 
-**Cobertura de fuentes:** 1717 de 2183 eventos con 3+ fuentes (466 requieren más fuentes para reducir sesgo)
+**Cobertura de fuentes:** 1719 de 2185 eventos con 3+ fuentes (466 requieren más fuentes para reducir sesgo)
 
 **Eventos por año:**
-- 2026: 1730
+- 2026: 1732
 - 2025: 100
 - 2024: 47
 - 2023: 36
@@ -182,8 +182,8 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 
 **Temas más frecuentes (Top 10):**
 - Politica (800)
-- Justicia (621)
-- Economia (482)
+- Justicia (622)
+- Economia (483)
 - Defensa y seguridad (375)
 - Derechos humanos (292)
 - Gobierno y gestion presidencial (277)
@@ -198,17 +198,17 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - investigacion (282)
 - reaccion (201)
 - resultado (196)
-- publicacion (188)
+- publicacion (189)
 - anuncio (157)
-- fallo_judicial (141)
+- fallo_judicial (142)
 - entrevista (61)
 - votacion (49)
 
 **Entidades registradas:**
-- Personas: 3042
+- Personas: 3044
 - Organizaciones: 1850
 - Cifras: 46
-- Fuentes: 13901
+- Fuentes: 13920
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 

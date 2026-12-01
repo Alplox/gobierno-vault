@@ -13,4 +13,9 @@ notas: >-
   responsabilidad. También cita el Barómetro Laboral y Previsional de la UDD:
   32,5% de trabajo a tiempo parcial involuntario en 50-59 años y 29,8% en 60-65.
   El cuerpo se leyó con r.jina.ai porque defuddle devolvió 403.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261113045744/https://www.theclinic.cl/2026/11/12/no-abren-nuestros-cv-la-angustiante-busqueda-de-trabajo-de-nancy-reflejo-de-adultos-mayores-que-acumulan-meses-de-desempleo/
+    fecha: "2026-12-01"
+    snapshot: "20261113045744"
 ---

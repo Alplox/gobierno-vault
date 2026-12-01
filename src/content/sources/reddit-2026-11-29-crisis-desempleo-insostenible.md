@@ -11,4 +11,9 @@ notas: >-
   texto no pudo cotejarse contra la fuente original. Aporta la reacción ciudadana
   ante la crisis del empleo, con propuestas como reactivar un IFE focalizado en
   cesantes y fiscalizar los procesos de selección. No es fuente del dato del INE.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261201181515/https://www.reddit.com/r/chile/comments/1y8uqbb/la_crisis_del_desempleo_ya_es_insostenible_y_en
+    fecha: "2026-12-01"
+    snapshot: "20261201181515"
 ---
