@@ -2215,7 +2215,11 @@
 - [2026/11/20261129-6 - 25 empresas en liquidación en La Araucanía y la CChC advierte menor inversión pública y privada](src/content/events/2026/11/20261129-6.md) — 6 fuentes
 - [2026/11/20261129-7 - Investigación UC sobre colegios desbordados: economías ilegales en el aula, contención emocional y docentes sobrepasados desplazan al reclutamiento narco como eje](src/content/events/2026/11/20261129-7.md) — 6 fuentes
 - [2026/11/20261130-1 - Gobierno lanza la Bolsa Nacional de Empleo 2.0 con inteligencia artificial y firma electrónica de contratos](src/content/events/2026/11/20261130-1.md) — 11 fuentes
-- [2026/12/20261201-1 - Imacec de octubre cae 1,7% y encadena la cuarta contracción anual consecutiva](src/content/events/2026/12/20261201-1.md) — 8 fuentes
+- [2026/11/20261130-2 - Hombre de 32 años se prende fuego frente a La Moneda tras cinco meses desempleado](src/content/events/2026/11/20261130-2.md) — 10 fuentes
+- [2026/12/20261201-1 - Imacec de octubre cae 1,7% y encadena la cuarta contracción anual consecutiva](src/content/events/2026/12/20261201-1.md) — 12 fuentes
+- [2026/12/20261201-2 - Rosanna Costa presenta su renuncia al Banco Central y deja el cargo en febrero de 2027](src/content/events/2026/12/20261201-2.md) — 9 fuentes
+- [2026/12/20261201-3 - Encuesta CEP de diciembre: aprobación de Kast cae a 21% y desaprobación sube a 69%](src/content/events/2026/12/20261201-3.md) — 6 fuentes
+- [2026/12/20261201-4 - Entra en vigencia la exención transitoria del IVA a la venta de viviendas nuevas](src/content/events/2026/12/20261201-4.md) — 5 fuentes
 
 ## 2025
 
