@@ -2098,12 +2098,13 @@
 - [2026/11/20261105-1 - Bill Gates recorre Chuquicamata en una visita privada y pide a Codelco mantenerla bajo 'estricta reserva'](src/content/events/2026/11/20261105-1.md) — 5 fuentes
 - [2026/11/20261105-2 - Kast descarta un cambio de gabinete desde Madrid y lo reitera en Cerro Castillo y Vietnam](src/content/events/2026/11/20261105-2.md) — 17 fuentes
 - [2026/11/20261105-3 - Encuesta UCEN-Qualiz: 92,7% cree que políticos y autoridades entienden poco o nada sus problemas](src/content/events/2026/11/20261105-3.md) — 7 fuentes
-- [2026/11/20261105-4 - Rau anuncia un paquete laboral de 10 u 11 medidas con nuevos contratos, bandas horarias y teletrabajo](src/content/events/2026/11/20261105-4.md) — 15 fuentes
+- [2026/11/20261105-4 - Rau anuncia un paquete laboral de 10 u 11 medidas con nuevos contratos, bandas horarias y teletrabajo](src/content/events/2026/11/20261105-4.md) — 18 fuentes
 - [2026/11/20261106-1 - El canal entre Meta y la PDI queda bajo escrutinio: Cibercrimen confirma ciberpatrullaje 24/7 y lectura de estados de WhatsApp, y dos organizaciones piden transparencia](src/content/events/2026/11/20261106-1.md) — 6 fuentes
 - [2026/11/20261106-2 - Chile y Bélgica unen candidaturas para la secretaría del Tratado de Alta Mar en Valparaíso y China cuestiona el acuerdo](src/content/events/2026/11/20261106-2.md) — 8 fuentes
 - [2026/11/20261106-3 - La Comisión Especial Mixta despacha el Presupuesto 2027 con Educación y Ciencia rechazadas](src/content/events/2026/11/20261106-3.md) — 14 fuentes
 - [2026/11/20261106-4 - IPC de octubre sube 0,5% y eleva la inflación anual a 4,5%, con los combustibles como principal motor](src/content/events/2026/11/20261106-4.md) — 6 fuentes
 - [2026/11/20261106-5 - El Gobierno lanza Empleo 360, coordinación de servicios de capacitación, certificación e intermediación en 16 regiones](src/content/events/2026/11/20261106-5.md) — 11 fuentes
+- [2026/11/20261106-6 - Kast cierra su gira por Europa con un balance centrado en la inversión: «Están todos buscando cómo invertir en Chile»](src/content/events/2026/11/20261106-6.md) — 5 fuentes
 - [2026/11/20261107-1 - Gobierno decreta dos días de duelo oficial por la muerte de Sebastián Lelio y el cine chileno lo despide](src/content/events/2026/11/20261107-1.md) — 7 fuentes
 - [2026/11/20261108-1 - Criteria: Kast baja a 24% de aprobación y 67% lo desaprueba, con 74% que descarta que sea el líder que Chile necesita](src/content/events/2026/11/20261108-1.md) — 8 fuentes
 - [2026/11/20261108-2 - Cadem: aprobación de Kast sube tres puntos a 29% y desaprobación baja a 68% en la edición 703](src/content/events/2026/11/20261108-2.md) — 9 fuentes
@@ -2116,6 +2117,7 @@
 - [2026/11/20261110-4 - SERMIG actualiza cinco reglamentos de la Ley de Migraciones y refuerza controles en reunificación familiar de menores](src/content/events/2026/11/20261110-4.md) — 5 fuentes
 - [2026/11/20261111-1 - Tercer día del paro nacional: el Gobierno retira el proyecto de tope a las alzas y los camioneros vuelven a La Moneda](src/content/events/2026/11/20261111-1.md) — 17 fuentes
 - [2026/11/20261111-10 - Operación Renta 2026: las mipymes son el 77,6% de las empresas pero solo el 12,3% de las ventas y el 41,5% del empleo](src/content/events/2026/11/20261111-10.md) — 6 fuentes
+- [2026/11/20261111-11 - Pizarro y la «Capitana» Rodríguez protagonizan un altercado en la Cámara por derechos humanos y la sesión se suspende](src/content/events/2026/11/20261111-11.md) — 7 fuentes
 - [2026/11/20261111-2 - El Gobierno revierte el alza de combustibles y congela los precios hasta febrero de 2027; los gremios mantienen el paro](src/content/events/2026/11/20261111-2.md) — 12 fuentes
 - [2026/11/20261111-3 - La Confech se concentra frente al Mineduc por el Presupuesto 2027 y la Cámara rechaza la partida de Educación 72-72](src/content/events/2026/11/20261111-3.md) — 9 fuentes
 - [2026/11/20261111-4 - Rabat entrega al Senado 308 decretos de rebaja: 291 con orden judicial y 17 firmados sin fallo de la Suprema](src/content/events/2026/11/20261111-4.md) — 9 fuentes
@@ -2175,9 +2177,9 @@
 - [2026/11/20261120-4 - Desde Asia, Kast defiende a sus ministros y minimiza las ofensivas parlamentarias; en X se polariza el debate por la 'crisis' de su Gobierno](src/content/events/2026/11/20261120-4.md) — 5 fuentes
 - [2026/11/20261120-5 - Contraloría oficia a MinCiencia y da 10 días hábiles para explicar el acuerdo con OpenAI y los gastos del viaje de Lincolao](src/content/events/2026/11/20261120-5.md) — 14 fuentes
 - [2026/11/20261122-1 - Lincolao publica una columna en El Mercurio para defender el acuerdo con OpenAI y su diplomacia científico-tecnológica](src/content/events/2026/11/20261122-1.md) — 19 fuentes
-- [2026/11/20261122-2 - Criteria: aprobación de Kast sube cinco puntos al 23% y Rabat queda como el ministro peor evaluado](src/content/events/2026/11/20261122-2.md) — 5 fuentes
+- [2026/11/20261122-2 - Criteria: aprobación de Kast sube cinco puntos al 23% y Rabat queda como el ministro peor evaluado](src/content/events/2026/11/20261122-2.md) — 6 fuentes
 - [2026/11/20261123-1 - La comisión revisora recibe 1.886 decretos de rebaja y Rabat envía a su defensa en lugar de comparecer](src/content/events/2026/11/20261123-1.md) — 16 fuentes
-- [2026/11/20261123-2 - Kast fija 100 días contra el desempleo en el décimo Consejo de Gabinete y Arenas detalla el plan en vocería](src/content/events/2026/11/20261123-2.md) — 13 fuentes
+- [2026/11/20261123-2 - Kast fija 100 días contra el desempleo en el décimo Consejo de Gabinete y Arenas detalla el plan en vocería](src/content/events/2026/11/20261123-2.md) — 18 fuentes
 - [2026/11/20261123-3 - Jiles afirma en Tolerancia Cero que los votos del PDG para la AC retrocedieron y que la decisión se define a último momento](src/content/events/2026/11/20261123-3.md) — 5 fuentes
 - [2026/11/20261123-4 - Estudio Nacional de Encuentro y Polarizaciones 2026: brecha política se mantiene y crece la disposición al diálogo](src/content/events/2026/11/20261123-4.md) — 5 fuentes
 - [2026/11/20261123-5 - Arenas se retracta del permiso a Argentina para el Danstar y traspasa las vocerías del tema a Cancillería](src/content/events/2026/11/20261123-5.md) — 6 fuentes
@@ -2191,26 +2193,29 @@
 - [2026/11/20261125-2 - Reportea denuncia que Justicia declaró reservados los decretos de rebaja y entregó versiones anonimizadas al Congreso](src/content/events/2026/11/20261125-2.md) — 6 fuentes
 - [2026/11/20261125-3 - La comisión revisora envía a Kast 20 preguntas sobre las rebajas, las víctimas y su respaldo a Rabat](src/content/events/2026/11/20261125-3.md) — 6 fuentes
 - [2026/11/20261125-4 - Kast celebra en cadena nacional el despacho de la Sala Cuna Universal y del Presupuesto 2027 y fija el mandato «difundir y acelerar»](src/content/events/2026/11/20261125-4.md) — 5 fuentes
-- [2026/11/20261125-5 - Jara califica de "nefasto" el Gobierno y responde al plazo de 100 días de Kast: "mi gobierno habría sido mejor"](src/content/events/2026/11/20261125-5.md) — 6 fuentes
+- [2026/11/20261125-5 - Jara califica de "nefasto" el Gobierno y responde al plazo de 100 días de Kast: "mi gobierno habría sido mejor"](src/content/events/2026/11/20261125-5.md) — 7 fuentes
 - [2026/11/20261125-6 - La comisión investigadora del PAE aprueba su informe final por 7 votos a favor y 5 en contra sin consenso](src/content/events/2026/11/20261125-6.md) — 7 fuentes
 - [2026/11/20261125-7 - Marcha feminista del 25N en Santiago exige la renuncia de Rabat por las rebajas de condena](src/content/events/2026/11/20261125-7.md) — 7 fuentes
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
-- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 95 fuentes
+- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 114 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 12 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 14 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
 - [2026/11/20261127-5 - Fiscalía Oriente abre investigación de oficio por la licencia médica de Zandra Parisi](src/content/events/2026/11/20261127-5.md) — 14 fuentes
 - [2026/11/20261127-6 - CMF: colocaciones bancarias aceleran a 2,03% pero utilidades caen 0,81% a octubre, con mora a la baja](src/content/events/2026/11/20261127-6.md) — 6 fuentes
 - [2026/11/20261127-7 - Hacienda emite la circular complementaria con criterios para las desvinculaciones y constituye la comisión de monitoreo](src/content/events/2026/11/20261127-7.md) — 7 fuentes
+- [2026/11/20261127-8 - Diputado Kast Adriasola compara el desempleo con un asado y desata críticas y burlas en redes](src/content/events/2026/11/20261127-8.md) — 11 fuentes
 - [2026/11/20261128-1 - RN propone prohibir grabaciones para redes y transmisiones en vivo desde la Sala de la Cámara](src/content/events/2026/11/20261128-1.md) — 7 fuentes
 - [2026/11/20261129-1 - Frei evita evaluar al Gobierno de Kast desde Puerto Montt y califica los últimos diez años como «muy flojos»](src/content/events/2026/11/20261129-1.md) — 6 fuentes
 - [2026/11/20261129-2 - Violento portonazo frente a la futura casa de Gabriel Boric en San Miguel: vecinos denuncian robos diarios](src/content/events/2026/11/20261129-2.md) — 9 fuentes
 - [2026/11/20261129-3 - Quiroz matiza el plazo de 100 días y pone la judicialización del despido en la agenda laboral; Rau descarta reformar la indemnización](src/content/events/2026/11/20261129-3.md) — 23 fuentes
 - [2026/11/20261129-4 - The Clinic documenta la pérdida de habilidades que chilenos atribuyen al uso excesivo de IA y reabre el debate sobre dependencia cognitiva](src/content/events/2026/11/20261129-4.md) — 5 fuentes
-- [2026/11/20261129-5 - Kast critica en Osorno la burocracia al agro y reitera que bajará los impuestos a las pymes](src/content/events/2026/11/20261129-5.md) — 5 fuentes
+- [2026/11/20261129-5 - Kast critica en Osorno la burocracia al agro y reitera que bajará los impuestos a las pymes](src/content/events/2026/11/20261129-5.md) — 9 fuentes
 - [2026/11/20261129-6 - 25 empresas en liquidación en La Araucanía y la CChC advierte menor inversión pública y privada](src/content/events/2026/11/20261129-6.md) — 6 fuentes
 - [2026/11/20261129-7 - Investigación UC sobre colegios desbordados: economías ilegales en el aula, contención emocional y docentes sobrepasados desplazan al reclutamiento narco como eje](src/content/events/2026/11/20261129-7.md) — 6 fuentes
+- [2026/11/20261130-1 - Gobierno lanza la Bolsa Nacional de Empleo 2.0 con inteligencia artificial y firma electrónica de contratos](src/content/events/2026/11/20261130-1.md) — 11 fuentes
+- [2026/12/20261201-1 - Imacec de octubre cae 1,7% y encadena la cuarta contracción anual consecutiva](src/content/events/2026/12/20261201-1.md) — 8 fuentes
 
 ## 2025
 
