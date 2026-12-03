@@ -1880,7 +1880,7 @@
 - [2026/09/20260930-8 - Quiroz justifica el alza de la parafina con un consumo mínimo por temperaturas altas y defiende la suspensión del Mepco con una cifra de US$2.900 millones](src/content/events/2026/09/20260930-8.md) — 15 fuentes
 - [2026/09/20260930-9 - El tercer seremi que renuncia en el día: Juan Carlos Meléndez deja Economía en O'Higgins con efecto inmediato y Sebastián Vargas Ibaceta asumirá el 1 de octubre](src/content/events/2026/09/20260930-9.md) — 11 fuentes
 - [2026/10/20261001-1 - Paro nacional y marcha de la Confech por la Alameda con 12 detenidos: Carabineros usa carros lanzaagua y lanzagases y el Colegio de Profesoras y Profesores denuncia gases y desmayos](src/content/events/2026/10/20261001-1.md) — 110 fuentes
-- [2026/10/20261001-10 - Comisión de Hacienda aprueba en general la reforma al mercado de capitales por 11 votos a 2 y abre la pelea por la norma de fraudes bancarios](src/content/events/2026/10/20261001-10.md) — 13 fuentes
+- [2026/10/20261001-10 - Comisión de Hacienda aprueba en general la reforma al mercado de capitales por 11 votos a 2 y abre la pelea por la norma de fraudes bancarios](src/content/events/2026/10/20261001-10.md) — 14 fuentes
 - [2026/10/20261001-11 - Paro docente en Antofagasta por al menos 19 desvinculaciones de la CMDS tras la evaluación docente, con manifestación y adhesión a la marcha estudiantil](src/content/events/2026/10/20261001-11.md) — 6 fuentes
 - [2026/10/20261001-12 - Presidencia adjudica suministro de abarrotes y perecibles a tres proveedores por $355 millones estimados](src/content/events/2026/10/20261001-12.md) — 3 fuentes
 - [2026/10/20261001-13 - Radiopatrulla de Carabineros atropella a cuatro peatones en La Florida durante un procedimiento: víctimas quedan fuera de riesgo vital y el SIAT investiga](src/content/events/2026/10/20261001-13.md) — 11 fuentes
@@ -2115,7 +2115,7 @@
 - [2026/11/20261110-2 - Steinert es nombrada agregada de seguridad en Paraguay y reabre el debate por los 'premios de consuelo' que Kast criticó](src/content/events/2026/11/20261110-2.md) — 9 fuentes
 - [2026/11/20261110-3 - EEE de noviembre: el mercado recorta a 0% su proyección de PIB para 2026 y mantiene en 3% la de 2027](src/content/events/2026/11/20261110-3.md) — 9 fuentes
 - [2026/11/20261110-4 - SERMIG actualiza cinco reglamentos de la Ley de Migraciones y refuerza controles en reunificación familiar de menores](src/content/events/2026/11/20261110-4.md) — 5 fuentes
-- [2026/11/20261110-5 - Diputados presentan una reforma constitucional para eliminar el impuesto específico a los combustibles](src/content/events/2026/11/20261110-5.md) — 6 fuentes
+- [2026/11/20261110-5 - Diputados presentan una reforma constitucional para eliminar el impuesto específico a los combustibles](src/content/events/2026/11/20261110-5.md) — 10 fuentes
 - [2026/11/20261110-6 - La Feria Laboral INACAP-CPC 2026 abre sus jornadas presenciales en 16 regiones con más de 25 mil vacantes](src/content/events/2026/11/20261110-6.md) — 6 fuentes
 - [2026/11/20261111-1 - Tercer día del paro nacional: el Gobierno retira el proyecto de tope a las alzas y los camioneros vuelven a La Moneda](src/content/events/2026/11/20261111-1.md) — 17 fuentes
 - [2026/11/20261111-10 - Operación Renta 2026: las mipymes son el 77,6% de las empresas pero solo el 12,3% de las ventas y el 41,5% del empleo](src/content/events/2026/11/20261111-10.md) — 6 fuentes
@@ -2125,7 +2125,7 @@
 - [2026/11/20261111-4 - Rabat entrega al Senado 308 decretos de rebaja: 291 con orden judicial y 17 firmados sin fallo de la Suprema](src/content/events/2026/11/20261111-4.md) — 9 fuentes
 - [2026/11/20261111-5 - AWS pone en marcha su región en Chile con inversión de US$4.000 millones y Kast afirma que el país entra a las grandes ligas](src/content/events/2026/11/20261111-5.md) — 8 fuentes
 - [2026/11/20261111-6 - MinCiencia y ElevenLabs firman un memorando para entregar hasta 44 millones de créditos de IA de voz a startups chilenas](src/content/events/2026/11/20261111-6.md) — 12 fuentes
-- [2026/11/20261111-7 - Quiroz reconoce por primera vez la recesión técnica ante Bloomberg y abre la puerta a más capital privado en Codelco](src/content/events/2026/11/20261111-7.md) — 107 fuentes
+- [2026/11/20261111-7 - Quiroz reconoce por primera vez la recesión técnica ante Bloomberg y abre la puerta a más capital privado en Codelco](src/content/events/2026/11/20261111-7.md) — 109 fuentes
 - [2026/11/20261111-8 - Reportajes Teletrece reconstruye el chat de ministros por el 18-O: Arrau pide prudencia, Barros se opone a callar y Rincón advierte de 'autogoles'](src/content/events/2026/11/20261111-8.md) — 7 fuentes
 - [2026/11/20261111-9 - Contraloría fija en 2027 el primer aporte al Fondo Autónomo de Protección Previsional y Hacienda insiste en 2028](src/content/events/2026/11/20261111-9.md) — 15 fuentes
 - [2026/11/20261112-1 - Kast mantiene su gira a Asia en pleno paro de camioneros: La Moneda evaluó suspenderla y la oposición exige que se quede en Chile](src/content/events/2026/11/20261112-1.md) — 6 fuentes
@@ -2198,9 +2198,10 @@
 - [2026/11/20261125-5 - Jara califica de "nefasto" el Gobierno y responde al plazo de 100 días de Kast: "mi gobierno habría sido mejor"](src/content/events/2026/11/20261125-5.md) — 7 fuentes
 - [2026/11/20261125-6 - La comisión investigadora del PAE aprueba su informe final por 7 votos a favor y 5 en contra sin consenso](src/content/events/2026/11/20261125-6.md) — 7 fuentes
 - [2026/11/20261125-7 - Marcha feminista del 25N en Santiago exige la renuncia de Rabat por las rebajas de condena](src/content/events/2026/11/20261125-7.md) — 7 fuentes
+- [2026/11/20261125-8 - Sernageomin reordena la Subdirección Nacional de Geología por resolución exenta y genera rechazo de geólogos](src/content/events/2026/11/20261125-8.md) — 6 fuentes
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
-- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 116 fuentes
+- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 123 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 12 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 14 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
@@ -2216,6 +2217,7 @@
 - [2026/11/20261129-5 - Kast critica en Osorno la burocracia al agro y reitera que bajará los impuestos a las pymes](src/content/events/2026/11/20261129-5.md) — 9 fuentes
 - [2026/11/20261129-6 - 25 empresas en liquidación en La Araucanía y la CChC advierte menor inversión pública y privada](src/content/events/2026/11/20261129-6.md) — 6 fuentes
 - [2026/11/20261129-7 - Investigación UC sobre colegios desbordados: economías ilegales en el aula, contención emocional y docentes sobrepasados desplazan al reclutamiento narco como eje](src/content/events/2026/11/20261129-7.md) — 6 fuentes
+- [2026/11/20261129-8 - Pulso Ciudadano de noviembre: aprobación de Kast baja a 21,4% y la delincuencia desplaza al desempleo como principal problema](src/content/events/2026/11/20261129-8.md) — 10 fuentes
 - [2026/11/20261130-1 - Gobierno lanza la Bolsa Nacional de Empleo 2.0 con inteligencia artificial y firma electrónica de contratos](src/content/events/2026/11/20261130-1.md) — 11 fuentes
 - [2026/11/20261130-2 - Hombre de 32 años se prende fuego frente a La Moneda tras cinco meses desempleado](src/content/events/2026/11/20261130-2.md) — 10 fuentes
 - [2026/11/20261130-3 - Neme cuestiona la falta de agenda del Gobierno y de la oposición en Mucho Gusto y defiende a los matinales](src/content/events/2026/11/20261130-3.md) — 9 fuentes
@@ -2223,7 +2225,7 @@
 - [2026/12/20261201-2 - Rosanna Costa presenta su renuncia al Banco Central y deja el cargo en febrero de 2027](src/content/events/2026/12/20261201-2.md) — 9 fuentes
 - [2026/12/20261201-3 - Encuesta CEP de diciembre: aprobación de Kast cae a 21% y desaprobación sube a 69%](src/content/events/2026/12/20261201-3.md) — 6 fuentes
 - [2026/12/20261201-4 - Entra en vigencia la exención transitoria del IVA a la venta de viviendas nuevas](src/content/events/2026/12/20261201-4.md) — 5 fuentes
-- [2026/12/20261201-5 - ANEF eleva a cerca de mil las no renovaciones de contratas y Hacienda instala la mesa revisora](src/content/events/2026/12/20261201-5.md) — 8 fuentes
+- [2026/12/20261201-5 - ANEF eleva a cerca de mil las no renovaciones de contratas y Hacienda instala la mesa revisora](src/content/events/2026/12/20261201-5.md) — 12 fuentes
 
 ## 2025
 
