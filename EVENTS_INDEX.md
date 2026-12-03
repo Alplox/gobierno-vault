@@ -2115,15 +2115,17 @@
 - [2026/11/20261110-2 - Steinert es nombrada agregada de seguridad en Paraguay y reabre el debate por los 'premios de consuelo' que Kast criticó](src/content/events/2026/11/20261110-2.md) — 9 fuentes
 - [2026/11/20261110-3 - EEE de noviembre: el mercado recorta a 0% su proyección de PIB para 2026 y mantiene en 3% la de 2027](src/content/events/2026/11/20261110-3.md) — 9 fuentes
 - [2026/11/20261110-4 - SERMIG actualiza cinco reglamentos de la Ley de Migraciones y refuerza controles en reunificación familiar de menores](src/content/events/2026/11/20261110-4.md) — 5 fuentes
+- [2026/11/20261110-5 - Diputados presentan una reforma constitucional para eliminar el impuesto específico a los combustibles](src/content/events/2026/11/20261110-5.md) — 6 fuentes
+- [2026/11/20261110-6 - La Feria Laboral INACAP-CPC 2026 abre sus jornadas presenciales en 16 regiones con más de 25 mil vacantes](src/content/events/2026/11/20261110-6.md) — 6 fuentes
 - [2026/11/20261111-1 - Tercer día del paro nacional: el Gobierno retira el proyecto de tope a las alzas y los camioneros vuelven a La Moneda](src/content/events/2026/11/20261111-1.md) — 17 fuentes
 - [2026/11/20261111-10 - Operación Renta 2026: las mipymes son el 77,6% de las empresas pero solo el 12,3% de las ventas y el 41,5% del empleo](src/content/events/2026/11/20261111-10.md) — 6 fuentes
 - [2026/11/20261111-11 - Pizarro y la «Capitana» Rodríguez protagonizan un altercado en la Cámara por derechos humanos y la sesión se suspende](src/content/events/2026/11/20261111-11.md) — 7 fuentes
 - [2026/11/20261111-2 - El Gobierno revierte el alza de combustibles y congela los precios hasta febrero de 2027; los gremios mantienen el paro](src/content/events/2026/11/20261111-2.md) — 12 fuentes
-- [2026/11/20261111-3 - La Confech se concentra frente al Mineduc por el Presupuesto 2027 y la Cámara rechaza la partida de Educación 72-72](src/content/events/2026/11/20261111-3.md) — 9 fuentes
+- [2026/11/20261111-3 - La Confech se concentra frente al Mineduc por el Presupuesto 2027 y la Cámara rechaza la partida de Educación 72-72](src/content/events/2026/11/20261111-3.md) — 10 fuentes
 - [2026/11/20261111-4 - Rabat entrega al Senado 308 decretos de rebaja: 291 con orden judicial y 17 firmados sin fallo de la Suprema](src/content/events/2026/11/20261111-4.md) — 9 fuentes
 - [2026/11/20261111-5 - AWS pone en marcha su región en Chile con inversión de US$4.000 millones y Kast afirma que el país entra a las grandes ligas](src/content/events/2026/11/20261111-5.md) — 8 fuentes
 - [2026/11/20261111-6 - MinCiencia y ElevenLabs firman un memorando para entregar hasta 44 millones de créditos de IA de voz a startups chilenas](src/content/events/2026/11/20261111-6.md) — 12 fuentes
-- [2026/11/20261111-7 - Quiroz reconoce por primera vez la recesión técnica ante Bloomberg y abre la puerta a más capital privado en Codelco](src/content/events/2026/11/20261111-7.md) — 105 fuentes
+- [2026/11/20261111-7 - Quiroz reconoce por primera vez la recesión técnica ante Bloomberg y abre la puerta a más capital privado en Codelco](src/content/events/2026/11/20261111-7.md) — 107 fuentes
 - [2026/11/20261111-8 - Reportajes Teletrece reconstruye el chat de ministros por el 18-O: Arrau pide prudencia, Barros se opone a callar y Rincón advierte de 'autogoles'](src/content/events/2026/11/20261111-8.md) — 7 fuentes
 - [2026/11/20261111-9 - Contraloría fija en 2027 el primer aporte al Fondo Autónomo de Protección Previsional y Hacienda insiste en 2028](src/content/events/2026/11/20261111-9.md) — 15 fuentes
 - [2026/11/20261112-1 - Kast mantiene su gira a Asia en pleno paro de camioneros: La Moneda evaluó suspenderla y la oposición exige que se quede en Chile](src/content/events/2026/11/20261112-1.md) — 6 fuentes
