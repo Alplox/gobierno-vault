@@ -17,11 +17,11 @@
 
 ## Resumen
 
-- **Total de sitios de prensa listados:** 1115
-- ✅ En catálogo local: **459**
-- 🟡 Ya usados en el vault (`src/content/sources/*.md` / `organizations/*.md`) sin sitemap: **104**
+- **Total de sitios de prensa listados:** 1165
+- ✅ En catálogo local: **460**
+- 🟡 Ya usados en el vault (`src/content/sources/*.md` / `organizations/*.md`) sin sitemap: **145**
 - 🔒 Verificados sin sitemap: **322**
-- ⬜ Pendientes de sincronizar: **230**
+- ⬜ Pendientes de sincronizar: **238**
 
 Categorías consideradas (prensa y afines): Noticias nacionales, Noticias internacionales, Regional, Gobierno / instituciones, Radio, Partidos políticos, Negocios / economía, Comunidad / sociedad civil, Medio ambiente, Educación, Salud, Cultura.
 Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
@@ -49,6 +49,8 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **ABIF** | `abif.cl` | — | database | sitemap en catálogo (abif) |
 | 🟡 | **Acero y Roca** | `aceroyroca.com` | — | database | referenciado en src/content/sources/*.md |
 | ⬜ | **Adipa** | `adipa.cl` | — | watchlist | sin feed RSS detectado |
+| 🟡 | **AIM Chile** | `aimchile.cl` | — | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Alerta Prevención (AGRICET)** | `alertaprevencion.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **AmCham Chile** | `amchamchile.cl` | — | watchlist | sitemap en catálogo (amchamchile) |
 | ⬜ | **América Economía** | `americaeconomia.com` | — | watchlist | HTTP error (526) |
 | 🔒 | **Análisis.com** | `analisis.com` | — | database | urlset plano de 1.400 URLs de las que solo 586 son /articulo/YYYY-MM-DD-…, todas de 2026 ( |
@@ -62,6 +64,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ⬜ | **Biblias y Libros** | `sbch.cl` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Biblias.cl** | `biblias.cl` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Booz** | `booz.cl` | — | watchlist | sin feed RSS detectado |
+| 🟡 | **Cadem** | `cadem.cl` | — | database | referenciado en src/content/sources/*.md |
 | ⬜ | **CALA** | `cala.shop` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Calzado de Seguridad** | `calzadodeseguridad.cl` | — | watchlist | sin feed RSS detectado |
 | ✅ | **Cámara Chilena de la Construcción** | `cchc.cl` | — | watchlist | sitemap en catálogo (cchc) |
@@ -73,6 +76,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **Chile País Minero** | `chilepaisminero.com` | — | database | sitemap en catálogo (chilepaisminero) |
 | ✅ | **Chocale** | `chocale.cl` | — | database | sitemap en catálogo (chocale) |
 | 🔒 | **CPC** | `cpc.cl` | — | database | robots.txt declara sitemap.xml y sitemap.rss, pero ambos responden 0 locs |
+| 🟡 | **Criteria** | `criteria.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🟡 | **Diario Agrícola** | `diarioagricola.com` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **Diario Estrategia** | `diarioestrategia.cl` | — | database | sitemap en catálogo (diarioestrategia) |
 | ✅ | **Diario Financiero** | `df.cl` | — | database | sitemap en catálogo (df) |
@@ -125,6 +129,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ⬜ | **MyCocos** | `mycocos.cl` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Nickelodeon Punta Caribe** | `puntacaribe.com` | — | watchlist | sin feed RSS detectado |
 | 🔒 | **NSS** | `nss.cl` | — | watchlist | urlset plano de 754 locs, casi todas páginas corporativas replicadas en 4 idiomas (en/zh/p |
+| ⬜ | **OCEC-UDP** | `ocec.udp.cl` | — | database | Observatorio de economía y contexto económico de la Universidad Diego Portales |
 | ⬜ | **Paris.cl** | `paris.cl` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Pasarelas Antillanca** | `pasarelasdeantillanca.cl` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Petco** | `petco.cl` | — | watchlist | sin feed RSS detectado |
@@ -174,6 +179,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | Estado | Sitio | Web | Región | Fuente | Notas |
 | --- | --- | --- | --- | --- | --- |
 | 🔒 | **Aldeas Infantiles SOS Chile** | `aldeasinfantiles.cl` | — | watchlist | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 0 locs |
+| ⬜ | **Amnistía Internacional Chile** | `amnistia.cl` | — | database | Sección chilena de la organización de derechos humanos Amnistía Internacional |
 | ✅ | **Anda** | `anda.cl` | — | database | sitemap en catálogo (anda) |
 | ✅ | **ANEF** | `anef.cl` | — | database | sitemap en catálogo (anef) |
 | 🔒 | **Atención Chilena** | `atencionchilena.cl` | — | watchlist | su sitemap_index.xml declara una sola entrada: page-sitemap.xml |
@@ -195,12 +201,14 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **Diario Mapuche** | `mapuchediario.cl` | Araucania | database | sitemap en catálogo (mapuchediario) |
 | ⬜ | **FASIC** | `fasic.cl` | — | database | Fundación de Ayuda Social de las Iglesias Cristianas, defensa de derechos humanos |
 | 🟡 | **Federación CCU** | `federacionccu.cl` | — | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Federación de Trabajadores del Cobre (FTC)** | `ftc.cl` | — | database | referenciado en src/content/sources/*.md |
 | ⬜ | **Fonotel** | `fonotel.cl` | — | database | Guía telefónica y directorio de servicios de Chile |
 | ⬜ | **Fundación Chile** | `fch.cl` | — | watchlist | feed stale (último item: 2026-03-13, 232 días) |
 | ✅ | **Fundación Iguales** | `iguales.cl` | — | database | sitemap en catálogo (iguales) |
 | ⬜ | **Fundación Las Rosas** | `lasrosas.cl` | — | watchlist | feed stale (último item: 2020-01-22, 2475 días) |
 | ⬜ | **Fundación Paréntesis** | `fundacionparentesis.cl` | — | watchlist | sitio no responde |
 | 🔒 | **Fundación Superación de la Pobreza** | `fundacionpobreza.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt tampoco responde) |
+| 🟡 | **Geógrafas Chile** | `geografaschile.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | ✅ | **Guía Turismo Chile** | `guiaturismo.cl` | — | watchlist | sitemap en catálogo (guiaturismo) |
 | ✅ | **Hogar de Cristo** | `hogardecristo.cl` | — | database | sitemap en catálogo (hogardecristo) |
 | 🔒 | **Iglesia.cl** | `iglesia.cl` | — | watchlist | urlset plano de 6 locs (home + noticias.php), sin artículos |
@@ -211,6 +219,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ⬜ | **Mascotas Braloy** | `braloy.cl` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Mastodon Chile** | `mastodon.cl` | — | database | Instancia(s) chilena(s) de Mastodon (red social descentralizada) |
 | ⬜ | **Mi Voz** | `comercial.mivoz.cl` | — | watchlist | sin feed RSS detectado |
+| ⬜ | **Movilh** | `movilh.cl` | — | database | Movimiento chileno de integración y derechos de la diversidad sexual |
 | ⬜ | **MUMS** | `mums.cl` | — | database | Movimiento por la Diversidad Sexual en Chile |
 | ⬜ | **Observatorio Ciudadano** | `observatorio.cl` | — | database | Organización de derechos humanos y medio ambiente |
 | ✅ | **Observatorio de Gobernanza Migratoria y DDHH** | `ogmdh-chile.org` | — | database | sitemap en catálogo (ogmdh) |
@@ -237,6 +246,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | Estado | Sitio | Web | Región | Fuente | Notas |
 | --- | --- | --- | --- | --- | --- |
 | ⬜ | **50 años del Golpe de Estado** | `50.cultura.gob.cl` | — | watchlist | feed stale (último item: 2024-09-10, 781 días) |
+| 🟡 | **Archivo Andrés Aylwin** | `archivoandresaylwin.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | ⬜ | **Balmaceda Arte Joven** | `balmacedartejoven.cl` | — | database | Fundación de formación artística juvenil con sedes en varias regiones |
 | 🔒 | **Biblioteca Nacional de Chile** | `bibliotecanacional.gob.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | ⬜ | **CaballoyRodeo** | `caballoyrodeo.cl` | — | watchlist | sin feed RSS detectado |
@@ -255,9 +265,11 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **La Tendencia** | `latendencia.cl` | — | database | sitemap en catálogo (latendencia) |
 | ⬜ | **Londres 38** | `londres38.cl` | — | watchlist | sin feed RSS detectado |
 | 🟡 | **Memoria Chilena** | `memoriachilena.gob.cl` | — | watchlist | referenciado en src/content/sources/*.md |
+| 🟡 | **Memoria y Vida (Corporación Pilmaiquén)** | `memoriayvida.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **Mestizos Magazine** | `mestizos.cl` | — | database | sitemap en catálogo (mestizos) |
 | ⬜ | **Museo de Arte Contemporáneo** | `mac.uchile.cl` | — | database | Museo de Arte Contemporáneo de la Universidad de Chile |
 | 🔒 | **Museo de la Memoria** | `museodelamemoria.cl` | — | watchlist | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 404 |
+| 🟡 | **Museo de la Solidaridad Salvador Allende** | `mssa.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Museo Nacional de Bellas Artes** | `mnba.gob.cl` | — | watchlist | /sitemap.xml es un urlset de 1 loc (google-news-xml); los otros endpoints dan 404 |
 | ✅ | **Museo Violeta Parra** | `museovioletaparra.cl` | — | database | sitemap en catálogo (museovioletaparra) |
 | 🔒 | **MusicaPopular.cl** | `musicapopular.cl` | — | watchlist | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 404 |
@@ -275,8 +287,10 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | --- | --- | --- | --- | --- | --- |
 | ✅ | **Actualidad UDLA** | `actualidad.udla.cl` | — | database | sitemap en catálogo (actualidadudla) |
 | 🔒 | **ANID** | `anid.cl` | — | database | urlset plano de 388 locs, casi todas páginas institucionales (conoce-anid, etc.), sin artí |
+| ✅ | **ANIP Chile** | `anip.cl` | — | watchlist | sitemap en catálogo (anip) |
 | ⬜ | **Ayuda Mineduc** | `ayudamineduc.cl` | — | watchlist | feed stale (último item: 2021-10-25, 1832 días) |
 | ⬜ | **CEDIDH** | `cedidh.cl` | — | database | Círculo de Estudios de Derecho Internacional de los Derechos Humanos: publicaciones de act |
+| ⬜ | **CEILER** | `ceiler.cl` | — | watchlist | feed stale (último item: 2021-02-26, 2096 días) |
 | ✅ | **CEP Chile** | `cepchile.cl` | — | database | sitemap en catálogo (cepchile) |
 | 🟡 | **CLAPES UC** | `clapesuc.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | ✅ | **Colegio Alemán de Santiago** | `dsstgo.cl` | — | database | sitemap en catálogo (dsstgo) |
@@ -291,6 +305,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ⬜ | **DaemsPP** | `daemspp.cl` | — | database | Feed principal de DaemsPP |
 | ✅ | **Diario UACh** | `diario.uach.cl` | — | database | sitemap en catálogo (diario_uach) |
 | ✅ | **Dirección de Educación Pública** | `dep.gob.cl` | — | database | sitemap en catálogo (dep) |
+| ⬜ | **Doble Espacio** | `doble-espacio.uchile.cl` | — | database | Revista de periodismo de la Universidad de Chile |
 | ✅ | **Espacio Público** | `espaciopublico.cl` | — | database | sitemap en catálogo (espaciopublico) |
 | ✅ | **Explora** | `explora.cl` | — | database | sitemap en catálogo (explora) |
 | ⬜ | **FLACSO Chile** | `flacsochile.org` | — | database | Institución académica dedicada a la investigación, formación y análisis de temas sociales, |
@@ -333,6 +348,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **Universidad de Los Lagos** | `ulagos.cl` | — | database | sitemap en catálogo (ulagos) |
 | 🔒 | **Universidad de Talca** | `utalca.cl` | — | database | sitemap_index plano sin sub-sitemaps (flat urlset) |
 | ⬜ | **Universidad de Valparaíso** | `uv.cl` | — | watchlist | sin feed RSS detectado |
+| ⬜ | **Universidad del Desarrollo - Ingeniería** | `ingenieria.udd.cl` | — | database | Sitio de la Facultad de Ingeniería de la Universidad del Desarrollo |
 | 🔒 | **Universidad Diego Portales** | `udp.cl` | — | database | sitemap_index plano sin sub-sitemaps (flat urlset) |
 | ✅ | **Universidad Mayor** | `umayor.cl` | — | watchlist | sitemap en catálogo (umayor) |
 | ⬜ | **Universidad San Sebastián** | `uss.cl` | — | watchlist | feed stale (último item: 2023-05-10, 1270 días) |
@@ -377,6 +393,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Patagonia.cl** | `patagonia.cl` | — | watchlist | es la tienda de ecommerce patagonia.com: su /sitemap.xml es un índice de sitemap_agentic_d |
 | ⬜ | **Resiliencia Chile** | `resilienciachile.cl` | — | database | Consultora chilena en gestión del riesgo de desastres, con blog sobre prevención, emergenc |
 | ✅ | **Revista Ecociencias** | `revistaecociencias.cl` | — | database | sitemap en catálogo (revistaecociencias) |
+| 🟡 | **Revista Tierra Bella** | `revistatierrabella.cl` | — | database | referenciado en src/content/sources/*.md |
 | ⬜ | **Semillas de Agua** | `semillasdeagua.cl` | — | watchlist | feed stale (último item: 2015-10-18, 4031 días) |
 | ⬜ | **Smartcherry** | `smartcherry.cl` | — | watchlist | sin feed RSS detectado |
 | ⬜ | **Sostenibilidad UNAB** | `sostenibilidad.unab.cl` | — | database | Portal institucional de la UNAB sobre sostenibilidad, gestión ambiental y carbono neutrali |
@@ -440,6 +457,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **Ministerio de Obras Públicas** | `mop.gob.cl` | — | database | sitemap en catálogo (mop) |
 | ✅ | **Ministerio de Relaciones Exteriores** | `minrel.gob.cl` | — | watchlist | sitemap en catálogo (minrel) |
 | 🟡 | **Ministerio de Salud** | `minsal.cl` | — | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Ministerio de Seguridad Pública** | `minsegpublica.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | ✅ | **Ministerio de Transportes y Telecomunicaciones** | `mtt.gob.cl` | — | database | sitemap en catálogo (mtt) |
 | ✅ | **Ministerio de Vivienda y Urbanismo** | `minvu.gob.cl` | — | watchlist | sitemap en catálogo (minvu) |
 | ⬜ | **Ministerio del Deporte** | `mindep.cl` | — | watchlist | sin feed RSS detectado |
@@ -452,6 +470,9 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Municipalidad de Arica** | `muniarica.cl` | Arica Y Parinacota | watchlist | su robots declara /sitemap.xml, que responde HTTP 500; sitemap_index.xml y wp-sitemap.xml |
 | 🔒 | **Municipalidad de Providencia** | `providencia.cl` | — | watchlist | robots.txt 404 y los 3 endpoints estándar devuelven 404 |
 | 🟡 | **Municipalidad de Puerto Montt** | `puertomontt.cl` | Los Lagos | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Municipalidad de Rinconada** | `munirinconada.cl` | Valparaiso | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Municipalidad de San Bernardo** | `sanbernardo.cl` | Metropolitana | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Municipalidad de Temuco** | `temuco.cl` | Araucania | database | referenciado en src/content/sources/*.md |
 | ✅ | **Municipalidad de Traiguén** | `mtraiguen.cl` | Araucania | watchlist | sitemap en catálogo (mtraiguen) |
 | 🔒 | **Municipalidad de Viña del Mar** | `munivina.cl` | — | database | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🔒 | **Poder Judicial** | `pjud.cl` | — | watchlist | verificado sin sitemap (robots.txt 404) |
@@ -470,11 +491,14 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **SERNATUR (Servicio Nacional de Turismo)** | `sernatur.cl` | — | database | sitemap en catálogo (sernatur) |
 | 🔒 | **Servicio Agrícola y Ganadero** | `sag.gob.cl` | — | database | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 404 |
 | 🔒 | **Servicio de Impuestos Internos** | `sii.cl` | — | watchlist | robots.txt 404 y los 3 endpoints estándar devuelven 404 |
+| ⬜ | **Servicio Electoral (Servel)** | `servel.cl` | — | database | Sitio oficial del Servicio Electoral de Chile |
 | 🔒 | **Servicio Hidrográfico y Oceanográfico de la Armada (SHOA)** | `shoa.cl` | — | watchlist | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 404 |
 | 🔒 | **Servicio Hidrográfico y Oceanográfico de la Armada de Chile** | `snamchile.cl` | — | watchlist | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 404 |
 | 🔒 | **Servicio Nacional de Aduanas** | `aduana.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🟡 | **Servicio Nacional de Migraciones** | `serviciomigraciones.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | 🔒 | **SP (Superintendencia de Pensiones)** | `spensiones.cl` | — | watchlist | alias: el sitio real es pensiones.cl (su sitemap declara post-sitemap1.xml), con solo 4 lo |
+| 🟡 | **Subsecretaría de Prevención del Delito** | `prevenciondehomicidios.cl` | — | watchlist | referenciado en src/content/sources/*.md |
+| 🟡 | **Subsecretaría de Previsión Social** | `previsionsocial.gob.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Subsecretaría de Turismo** | `subturismo.gob.cl` | — | database | sitemap_index plano sin sub-sitemaps (flat urlset) |
 | ✅ | **Subsecretaría del Trabajo** | `subtrab.gob.cl` | — | database | sitemap en catálogo (subtrab) |
 | ✅ | **SUBTEL (Subsecretaría de Telecomunicaciones)** | `subtel.gob.cl` | — | database | sitemap en catálogo (subtel) |
@@ -482,6 +506,8 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🟡 | **SUSESO (Superintendencia de Seguridad Social)** | `suseso.gob.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🟡 | **Tesorería General de la República** | `tgr.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Transparencia Activa Presidencia** | `transparenciaactiva.presidencia.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
+| ⬜ | **Tribunal Constitucional de Chile** | `www1.tribunalconstitucional.cl` | — | database | Sitio oficial del Tribunal Constitucional de Chile |
+| 🟡 | **Tribunal de Defensa de la Libre Competencia** | `tdlc.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🟡 | **Veredictum** | `veredictum.cl` | — | database | referenciado en src/content/sources/*.md |
 
 ### Salud (health)
@@ -545,6 +571,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ⬜ | **abc.cl** | `abc.cl` | — | watchlist | sin feed RSS detectado |
 | ✅ | **aDiarioCR** | `adiariocr.com` | — | database | sitemap en catálogo (adiariocr) |
 | ✅ | **ADN Radio** | `adnradio.cl` | — | database | sitemap en catálogo (adnradio) |
+| 🟡 | **ADPrensa** | `adprensa.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **Agencia de Noticias** | `agenciadenoticias.org` | — | watchlist | sitemap en catálogo (agenciadenoticias) |
 | 🔒 | **Amarillos por Chile** | `amarillosxchile.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | ✅ | **Aurora Noticias** | `auroranoticias.cl` | — | database | sitemap en catálogo (auroranoticias) |
@@ -574,6 +601,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **Desenfoque** | `desenfoque.cl` | — | database | sitemap en catálogo (desenfoque) |
 | ✅ | **Diario Chile** | `diariochile.cl` | — | database | sitemap en catálogo (diariochile) |
 | ⬜ | **Diario El Ágora** | `elagora.cl` | — | database | Diario digital chileno con noticias de actualidad, política, deportes y cultura |
+| 🟡 | **Diario El Latino** | `ellatino.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Diario El Observador** | `diarioelobservador.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🔒 | **Diario El Progreso** | `diarioelprogreso.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🔒 | **Diario Informativo** | `diarioinformativo.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt tampoco responde) |
@@ -599,6 +627,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **El Libertario** | `ellibertario.cl` | — | watchlist | sitemap en catálogo (ellibertario) |
 | ✅ | **El Mercurio (Edición Impresa)** | `impresa.elmercurio.com` | — | watchlist | sitemap en catálogo (elmegacl) |
 | ✅ | **El Minuto** | `elminuto.cl` | — | database | sitemap en catálogo (elminuto) |
+| 🟡 | **El Orador Ilustrado** | `eloradorilustrado.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **El País - Chile** | `elpais.com` | — | database | sitemap en catálogo (elpais) |
 | ✅ | **El Periscopio** | `elperiscopio.cl` | — | database | sitemap en catálogo (elperiscopio) |
 | ✅ | **El Quinto Poder** | `elquintopoder.cl` | — | database | sitemap en catálogo (elquintopoder) |
@@ -622,6 +651,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🟡 | **G5 Noticias** | `g5noticias.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **G80** | `g80.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🟡 | **Gamba.cl** | `gamba.cl` | — | watchlist | referenciado en src/content/sources/*.md |
+| 🟡 | **Giro Visual** | `girovisual.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Google News** | `news.google.com` | — | database | robots.txt 200 sin línea Sitemap y los 3 endpoints devuelven 200 con 0 locs; además es un |
 | 🔒 | **Hoy** | `hoy.cl` | — | watchlist | los 3 endpoints estándar devuelven 404 (robots.txt no declara sitemap) |
 | ✅ | **Infogate** | `infogate.cl` | — | watchlist | sitemap en catálogo (infogate) |
@@ -629,6 +659,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **INoticias.CL** | `inoticias.cl` | — | database | verificado sin artículos en el catálogo |
 | 🟡 | **Interferencia** | `interferencia.cl` | — | database | referenciado en src/content/sources/*.md |
 | ⬜ | **Internet21.cl** | `internet21.cl` | — | database | Portal digital de noticias con secciones de reportajes, negocios, tecnología y entretenció |
+| 🟡 | **La Chispa Sur** | `lachispasur.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🟡 | **La Cuarta** | `lacuarta.cl` | — | watchlist | referenciado en src/content/sources/*.md [medio en catálogo como lacuarta] |
 | 🔒 | **La Estrella de Chiloé** | `laestrellachiloe.cl` | Los Lagos | database | conglomerado Estrella/Mercurio: 450 (verificado) |
 | 🔒 | **La Estrella de Concepción** | `estrellaconcepcion.cl` | — | watchlist | su /sitemap.xml no es suyo: devuelve el índice compartido de Prontus con los sitemaps de e |
@@ -646,6 +677,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Mapuche Nation** | `mapuche-nation.org` | — | database | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 200 con 0 locs |
 | 🔒 | **Mapuexpress** | `mapuexpress.org` | — | watchlist | sin sitemap (los 4 endpoints no devuelven locs) |
 | ✅ | **Mediabanco** | `mediabanco.com` | — | database | sitemap en catálogo (mediabanco) |
+| 🟡 | **MediaInfo** | `mediainfo.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🟡 | **Mega** | `mega.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | ✅ | **Meganoticias** | `meganoticias.cl` | — | watchlist | sitemap en catálogo (meganoticias) |
 | 🔒 | **Megatiempo** | `megatiempo.cl` | — | watchlist | mismo CMS y shards content-noticias/sitemap-YYYY-MM.xml que meganoticias (ya catalogado): |
@@ -666,6 +698,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Periodismo Sanador** | `periodismosanador.blogspot.com` | — | watchlist | blog en Blogger sin sitemap: fetch failed en los 3 endpoints y robots.txt no responde |
 | 🔒 | **Periodismo2** | `periodismo2.cl` | — | database | agregador: urlset plano topado en 5.000 locs que solo cubre 2026-06-17→2026-09-26 (66% en |
 | ✅ | **Piensa Chile** | `piensachile.com` | — | database | sitemap en catálogo (piensachile) |
+| 🟡 | **Poder y Liderazgo** | `poderyliderazgo.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **Portal Metropolitano** | `portalmetropolitano.cl` | — | database | sitemap en catálogo (portalmetropolitano) |
 | 🔒 | **Portal Nacional** | `portalnacional.cl` | — | database | Yoast con 8.157 artículos, pero el `<lastmod>` es el dateModified: una oleada de retoques (2 |
 | ✅ | **Prime Digital** | `primedigital.cl` | — | watchlist | sitemap en catálogo (primedigital) |
@@ -697,10 +730,12 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Radio San Bartolomé** | `radiosanbartolome.cl` | Coquimbo | database | robots.txt 500 y los 3 endpoints estándar devuelven 500 |
 | ✅ | **Radio UdeC** | `radioudec.cl` | Biobio | database | sitemap en catálogo (radioudec) |
 | ✅ | **Radio Valparaíso** | `radiovalparaiso.cl` | Valparaiso | watchlist | sitemap en catálogo (radiovalparaiso) |
+| 🟡 | **RDN** | `rdn.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🟡 | **Red Digital** | `reddigital.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | ✅ | **Redacción** | `redaccion.cl` | — | database | sitemap en catálogo (redaccion) |
 | ✅ | **Renovación Nacional** | `rn.cl` | — | watchlist | sitemap en catálogo (rn) |
 | ✅ | **Reportea** | `reportea.cl` | — | database | sitemap en catálogo (reportea) |
+| 🟡 | **Revista de Frente** | `revistadefrente.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Revista Enfoque** | `revistaenfoque.cl` | — | database | wp-sitemap con 786 artículos, pero todos de moda y turismo de Argentina (slugs en inglés): |
 | 🟡 | **Revista Seguridad** | `revistaseguridad.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **RLN (Radio Las Nieves)** | `rln.cl` | Aysen | database | sitemap en catálogo (rln) |
@@ -767,6 +802,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | Estado | Sitio | Web | Región | Fuente | Notas |
 | --- | --- | --- | --- | --- | --- |
 | ✅ | **Duna** | `duna.cl` | — | watchlist | sitemap en catálogo (duna) |
+| 🟡 | **El Conquistador Concepción** | `elconquistadorconcepcion.cl` | Biobio | database | referenciado en src/content/sources/*.md |
 | 🔒 | **FM Joven** | `fmjoven.com` | — | watchlist | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 200 con 0 locs |
 | 🟡 | **FM Plus** | `fmplus.cl` | — | watchlist | referenciado en src/content/sources/*.md |
 | 🔒 | **FM Stylo** | `fmstylo.cl` | — | watchlist | es una estación de la red Patagonia Radio: su robots declara el sitemap de patagoniaradio. |
@@ -774,11 +810,13 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Mirador FM** | `miradorfm.cl` | — | watchlist | el sitio real es mirador.fm y su wp-sitemap no declara ningún shard de posts: los 16 CPTs |
 | 🔒 | **Ojo Subterráneo** | `ojosubterraneo.caster.fm` | — | watchlist | el sitemap que declara es el de la plataforma (www.caster.fm) y sus 34 locs son noticias d |
 | 🟡 | **Orolonco FM** | `oroloncofm.cl` | Valparaiso | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Preludio Radio** | `preludioradio.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Radio 1° de Mayo** | `radio1demayo.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🟡 | **Radio 45 Sur** | `radio45sur.cl` | Los Rios | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Radio 80** | `radio80.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🔒 | **Radio 920** | `radionueveveinte.com` | — | watchlist | dominio estacionado: su /sitemap.xml devuelve 2 locs de otro sitio (www.foriamking.nl) y l |
 | ✅ | **Radio Acogida** | `radioacogida.cl` | Los Lagos | database | sitemap en catálogo (radioacogida) |
+| 🟡 | **Radio Aconcagua** | `radioaconcagua.cl` | Valparaiso | database | referenciado en src/content/sources/*.md |
 | ✅ | **Radio Activa** | `radioactiva.cl` | — | database | sitemap en catálogo (radioactiva) |
 | 🔒 | **Radio Alborada** | `radioalborada.cl` | — | watchlist | robots.txt 403 y los 3 endpoints estándar devuelven 403 |
 | 🔒 | **Radio Alternativa** | `radioalternativa.cl` | — | watchlist | los 3 endpoints estándar dan timeout (fetch aborted) |
@@ -794,16 +832,20 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Radio Colo-Colo** | `radiocolocolo.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap: el sitio no responde desde esta red |
 | ✅ | **Radio Comunicativa de Ovalle** | `radiocomunicativa.cl` | Coquimbo | database | sitemap en catálogo (radiocomunicativa) |
 | 🟡 | **Radio Contacto** | `radiocontacto.cl` | Nuble | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Radio Contigo** | `radiocontigo.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Radio Cristalina** | `radiocristalina.cl` | — | database | wp-sitemap con un solo shard wp-sitemap-posts-post-1.xml |
 | 🔒 | **Radio del Mar** | `radiodelmar.cl` | — | watchlist | 1.001 locs con slugs en inglés traducidos y temas genéricos globales (`take-precautions-wh |
 | 🔒 | **Radio Disney Chile** | `radiodisney.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | 🔒 | **Radio El Conquistador** | `elconquistador.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | ✅ | **Radio FM Centro** | `fmcentro.cl` | Araucania | database | sitemap en catálogo (fmcentro) |
+| 🟡 | **Radio FM+** | `radiofmmas.cl` | Maule | database | referenciado en src/content/sources/*.md |
 | 🟡 | **Radio Futuro** | `futuro.cl` | — | database | referenciado en src/content/sources/*.md |
+| 🟡 | **Radio Galáctica** | `radiogalactika.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **Radio Galactika** | `galactika.wordpress.com` | — | watchlist | sitemap en catálogo (galactika) |
 | 🔒 | **Radio Guayacán** | `radioguayacan.cl` | Coquimbo | database | robots.txt vacío (0 bytes), sin sitemap |
 | 🔒 | **Radio Horizonte** | `horizonte.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | ✅ | **Radio HVA** | `hvaradio.cl` | Atacama | database | sitemap en catálogo (hvaradio) |
+| 🟡 | **Radio Indómita** | `radioindomita.cl` | — | database | referenciado en src/content/sources/*.md |
 | ✅ | **Radio Interamericana** | `radiointeramericana.cl` | Biobio | database | sitemap en catálogo (radiointeramericana) |
 | 🟡 | **Radio JGM** | `radiojgm.uchile.cl` | — | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Radio Konciencia** | `radiokonciencia.org` | — | watchlist | 48 locs, todas de 2023, sobre cultura japonesa (sección kyouteijou) y sin cobertura de gob |
@@ -841,6 +883,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 
 | Estado | Sitio | Web | Región | Fuente | Notas |
 | --- | --- | --- | --- | --- | --- |
+| 🟡 | **Aconcagua al Día** | `aconcaguaaldia.cl` | Valparaiso | database | referenciado en src/content/sources/*.md |
 | ✅ | **Aconcagua Digital** | `aconcaguadigital.cl` | Valparaiso | database | sitemap en catálogo (aconcaguadigital) |
 | ✅ | **Alerta Noticias** | `alertanoticias.cl` | Valparaiso | database | sitemap en catálogo (alertanoticias) |
 | ✅ | **Alerta Noticias Temuco** | `alertanoticiastemuco.cl` | Araucania | database | sitemap en catálogo (alertanoticiastemuco) |
@@ -868,6 +911,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🟡 | **Atentos** | `atentos.cl` | Maule | database | referenciado en src/content/sources/*.md |
 | ✅ | **Aysén Ahora** | `aysenahora.cl` | Aysen | database | sitemap en catálogo (aysenahora) |
 | ✅ | **Aysén TV** | `aysentv.cl` | Aysen | database | sitemap en catálogo (aysentv) |
+| 🟡 | **BioNoticias** | `bionoticias.cl` | Biobio | database | referenciado en src/content/sources/*.md |
 | ✅ | **Cabrero en Línea** | `wp.cabreroenlinea.cl` | Biobio | database | sitemap en catálogo (cabreroenlinea) |
 | ✅ | **Calama en Línea** | `noticias.calamaenlinea.cl` | Antofagasta | database | sitemap en catálogo (calamaenlinea) |
 | ✅ | **Canal 9 Biobío** | `canal9.cl` | — | watchlist | sitemap en catálogo (canal9) |
@@ -884,6 +928,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Chinchorro** | `periodicochinchorro.cl` | Arica Y Parinacota | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
 | ✅ | **Clave 9** | `clave9.cl` | Araucania | database | sitemap en catálogo (clave9) |
 | ✅ | **CLG Medios** | `clgmedios.cl` | Los Lagos | database | sitemap en catálogo (clgmedios) |
+| 🟡 | **ConceAhora** | `conceahora.cl` | Biobio | database | referenciado en src/content/sources/*.md |
 | ✅ | **Coquimbo Noticias** | `coquimbonoticias.cl` | Coquimbo | database | sitemap en catálogo (coquimbonoticias) |
 | 🔒 | **Crónica Chillán** | `cronicachillan.cl` | — | watchlist | su /sitemap.xml no le pertenece: devuelve los sitemaps de estrellaarica.cl y estrellaiquiq |
 | 🟡 | **Crónica Digital** | `cronicadigital.cl` | Metropolitana | database | referenciado en src/content/sources/*.md |
@@ -957,6 +1002,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **El Cachapoal** | `elcachapoal.cl` | Ohiggins | database | sitemap en catálogo (elcachapoal) |
 | ✅ | **El Calbucano** | `elcalbucano.cl` | Los Lagos | database | sitemap en catálogo (elcalbucano) |
 | ✅ | **El Capo de Provincia** | `capodeprovincia.cl` | Valparaiso | database | sitemap en catálogo (capodeprovincia) |
+| 🟡 | **El Carrerino** | `elcarrerino.cl` | Metropolitana | database | referenciado en src/content/sources/*.md |
 | 🔒 | **El Chelenko** | `elchelenko.cl` | Aysen | watchlist | robots.txt 200 sin línea Sitemap y los 3 endpoints estándar devuelven 0 locs |
 | ✅ | **El Comunicador** | `elcomunicador.cl` | Metropolitana | database | sitemap en catálogo (elcomunicador) |
 | 🔒 | **El Concecuente** | `elconcecuente.cl` | — | watchlist | fetch failed en sitemap/sitemap_index/wp-sitemap (robots.txt no responde) |
@@ -969,6 +1015,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **El Diario de Curacaví** | `eldiariodecuracavi.cl` | Metropolitana | database | wp-sitemap con un único post-sitemap residual |
 | ✅ | **El Diario de La Araucanía** | `eldiariodelaaraucania.cl` | Araucania | database | sitemap en catálogo (eldiariodelaaraucania) |
 | 🔒 | **El Diario de Maule** | `eldiariodemaule.com` | Maule | watchlist | su sitemap_index declara solo 2 CPTs (page-sitemap y blocks-sitemap), ningún shard de post |
+| 🟡 | **El Diario de Salamanca** | `salamancachile.cl` | Coquimbo | database | referenciado en src/content/sources/*.md |
 | 🔒 | **El Diario Panguipulli** | `eldiariopanguipulli.cl` | — | watchlist | los 4 endpoints WP devuelven 0 locs |
 | 🔒 | **El Divisadero** | `eldivisadero.cl` | — | watchlist | robots.txt no responde (fetch failed) y los 3 endpoints estándar dan 0 locs |
 | ✅ | **El Gong** | `elgong.cl` | Araucania | database | sitemap en catálogo (elgong) |
@@ -1115,9 +1162,11 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | 🔒 | **Parral Actual** | `parralactual.com` | Maule | watchlist | urlset plano de 686 locs sin ningún `<lastmod>` y solo 47 con fecha en el path; casi todos s |
 | 🔒 | **Pauta Los Ríos** | `pautalosrios.cl` | Los Rios | database | sitemap_index plano sin sub-sitemaps (flat urlset) |
 | 🔒 | **Periódico Contraplano** | `contraplano.cl` | Valparaiso | database | robots.txt declara sitemap_index.xml, pero ese y sitemap.xml dan 404 |
+| 🟡 | **Periódico de la Costa** | `periodicodelacosta.cl` | Valparaiso | database | referenciado en src/content/sources/*.md |
 | 🔒 | **Periódico Los Ríos** | `periodicolosrios.cl` | Los Rios | database | sin sitemap (los 4 endpoints no devuelven locs) |
 | ✅ | **Pichilemu News** | `pichilemunews.cl` | Ohiggins | database | sitemap en catálogo (pichilemunews) |
 | ✅ | **Portal Informativo** | `portalinformativo.cl` | Los Lagos | database | sitemap en catálogo (portalinformativo) |
+| 🟡 | **Portal Puente Alto** | `portalpuentealto.cl` | Metropolitana | database | referenciado en src/content/sources/*.md |
 | ✅ | **Prensa Ciudadana** | `prensaciudadana.cl` | Araucania | database | sitemap en catálogo (prensaciudadana) |
 | 🔒 | **Prensa Curicó** | `prensacurico.cl` | Maule | watchlist | los 4 endpoints WP (wp-sitemap/sitemap_index/sitemap) devuelven 0 locs |
 | ✅ | **Primera Fuente** | `primerafuente.cl` | Maule | database | sitemap en catálogo (primerafuente) |
@@ -1131,6 +1180,7 @@ Se excluyen: deportes, gaming, empleos, entretenimiento y tecnología.
 | ✅ | **Queilen** | `queilen.cl` | Los Lagos | watchlist | sitemap en catálogo (queilen) |
 | ✅ | **Quilpué Online** | `quilpueonline.cl` | Valparaiso | database | sitemap en catálogo (quilpueonline) |
 | 🔒 | **Quinta Interior** | `quintainterior.cl` | Valparaiso | watchlist | los 4 endpoints WP devuelven 0 locs |
+| 🟡 | **Quinta Visión Ahora** | `quintavisionahora.cl` | Valparaiso | database | referenciado en src/content/sources/*.md |
 | ✅ | **Quintero** | `quintero.cl` | Valparaiso | database | sitemap en catálogo (quintero) |
 | ✅ | **Quirihue Noticias** | `quirihuenoticias.cl` | Nuble | database | sitemap en catálogo (quirihue_noticias) |
 | ✅ | **Radio Magallanes** | `radiomagallanes.cl` | Magallanes | database | sitemap en catálogo (radiomagallanes) |
