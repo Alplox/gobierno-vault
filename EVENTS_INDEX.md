@@ -2066,6 +2066,7 @@
 - [2026/10/20261030-1 - Kast acepta la renuncia de Julio Anativia a la Delegación Presidencial del Bío Bío y Juan Pablo Mellado asume como subrogante](src/content/events/2026/10/20261030-1.md) — 8 fuentes
 - [2026/10/20261030-10 - Bancada republicana pide reparaciones económicas y pensiones de gracia para 332 víctimas de agresores sexuales beneficiados con rebajas](src/content/events/2026/10/20261030-10.md) — 8 fuentes
 - [2026/10/20261030-11 - Rabat y Silva piden al Senado acelerar los proyectos contra las rebajas y Núñez compromete despacho en diez días](src/content/events/2026/10/20261030-11.md) — 7 fuentes
+- [2026/10/20261030-12 - PNL y Republicanos plantean acusar a ministros de la Corte Suprema si la oposición insiste con el libelo contra Rabat](src/content/events/2026/10/20261030-12.md) — 7 fuentes
 - [2026/10/20261030-2 - Kast remueve al subsecretario de Justicia Luis Silva por el video que publicó sin avisar y nombra a Josefina Soto](src/content/events/2026/10/20261030-2.md) — 35 fuentes
 - [2026/10/20261030-3 - Hallan muerto en Colina a Martín Pérez Burgos, el joven de 19 años secuestrado en Estación Central, y detienen a cinco personas por el crimen](src/content/events/2026/10/20261030-3.md) — 8 fuentes
 - [2026/10/20261030-4 - Fiscalía Centro Norte abre investigación contra Rabat y Silva por presunta prevaricación administrativa en las rebajas de condena](src/content/events/2026/10/20261030-4.md) — 12 fuentes
@@ -2234,6 +2235,7 @@
 - [2026/12/20261201-3 - Encuesta CEP de diciembre: aprobación de Kast cae a 21% y desaprobación sube a 69%](src/content/events/2026/12/20261201-3.md) — 6 fuentes
 - [2026/12/20261201-4 - Entra en vigencia la exención transitoria del IVA a la venta de viviendas nuevas](src/content/events/2026/12/20261201-4.md) — 5 fuentes
 - [2026/12/20261201-5 - ANEF eleva a cerca de mil las no renovaciones de contratas y Hacienda instala la mesa revisora](src/content/events/2026/12/20261201-5.md) — 12 fuentes
+- [2026/12/20261204-1 - Corte de Valparaíso reitera plazo de 24 horas a Justicia por rebaja de condena y advierte multa y eventual desacato](src/content/events/2026/12/20261204-1.md) — 6 fuentes
 
 ## 2025
 
