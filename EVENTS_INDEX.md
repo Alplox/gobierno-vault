@@ -2408,6 +2408,7 @@
 - [2023/04/20230411-1 - Congreso aprueba la ley de 40 horas: la jornada laboral se reducirá gradualmente a 40 horas semanales](src/content/events/2023/04/20230411-1.md) — 2 fuentes
 - [2023/04/20230419-1 - Crisis migratoria en el norte: gobierno mantiene expulsiones y activa Ley de Infraestructura Crítica](src/content/events/2023/04/20230419-1.md) — 2 fuentes
 - [2023/05/20230507-1 - Elección de consejeros constitucionales: Republicanos arrasa y controlará el Consejo junto a Chile Vamos](src/content/events/2023/05/20230507-1.md) — 2 fuentes
+- [2023/05/20230508-1 - Luis Silva explica su relación con el Opus Dei tras ser la primera mayoría nacional y su hermano Sebastián lo califica de «Peligro Nacional»](src/content/events/2023/05/20230508-1.md) — 14 fuentes
 - [2023/05/20230524-1 - Condenan a 3 años a la subteniente de Carabineros Javiera Navarrete por obligar a detenidos a cantar el himno nacional](src/content/events/2023/05/20230524-1.md) — 3 fuentes
 - [2023/05/20230525-1 - Condenan al exalcalde de Ñuñoa Pedro Sabat por dos delitos de negociación incompatible](src/content/events/2023/05/20230525-1.md) — 2 fuentes
 - [2023/05/20230529-1 - SERMIG Reporte 1: estadísticas 2021-2022 inauguran serie de registros administrativos](src/content/events/2023/05/20230529-1.md) — 2 fuentes
