@@ -1,9 +1,9 @@
 {
-  "archivo": "gob-vault-backup-2026-11-29.light.gvault",
-  "url": "/backup/gob-vault-backup-2026-11-29.light.gvault",
-  "tamanoBytes": 8464598,
-  "tamano": "8.07 MB",
-  "sha256": "a64efb8547cdbeee6fed673d3450100ca1d168a15cdace9b53fd267a9e645464",
-  "creado": "2026-11-29T20:35:57.234Z",
+  "archivo": "gob-vault-backup-2026-12-05.light.gvault",
+  "url": "/backup/gob-vault-backup-2026-12-05.light.gvault",
+  "tamanoBytes": 8771142,
+  "tamano": "8.36 MB",
+  "sha256": "c4ada66c9b2ffae3a1322533d3e44efabdfce3200d0dc769751076e62ede66c1",
+  "creado": "2026-12-05T16:54:10.907Z",
   "tipo": "light"
 }

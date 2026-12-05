@@ -2078,6 +2078,7 @@
 - [2026/10/20261030-14 - PDI detiene a un médico del Cesfam de Cartagena por presunto abuso sexual a una adolescente: formalizado con arraigo y prohibición de acercarse](src/content/events/2026/10/20261030-14.md) — 8 fuentes
 - [2026/10/20261030-15 - Ministra Wulf alerta por explotación sexual infantil en residencias: hay 20 identificadas](src/content/events/2026/10/20261030-15.md) — 7 fuentes
 - [2026/10/20261030-16 - Moreno en 24 Horas: los 30 votos republicanos, el respaldo a Kast y el choque con Vial por el clip de las 56 rebajas](src/content/events/2026/10/20261030-16.md) — 13 fuentes
+- [2026/10/20261030-17 - Detienen en Lampa a un hombre por estafa de $500 millones a una joyería del centro de Santiago mediante suplantación de la dueña por WhatsApp](src/content/events/2026/10/20261030-17.md) — 9 fuentes
 - [2026/10/20261030-2 - Kast remueve al subsecretario de Justicia Luis Silva por el video que publicó sin avisar y nombra a Josefina Soto](src/content/events/2026/10/20261030-2.md) — 91 fuentes
 - [2026/10/20261030-3 - Hallan muerto en Colina a Martín Pérez Burgos, el joven de 19 años secuestrado en Estación Central, y detienen a cinco personas por el crimen](src/content/events/2026/10/20261030-3.md) — 8 fuentes
 - [2026/10/20261030-4 - Fiscalía Centro Norte abre investigación contra Rabat y Silva por presunta prevaricación administrativa en las rebajas de condena](src/content/events/2026/10/20261030-4.md) — 14 fuentes
