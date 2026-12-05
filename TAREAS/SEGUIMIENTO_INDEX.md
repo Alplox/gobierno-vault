@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 355
+**Total tareas:** 356
 
-**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 284 · 2027: 1 · TRANS: 20
+**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 285 · 2027: 1 · TRANS: 20
 
-**Por tipo:** A: 17 · S: 324 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 325 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -333,6 +333,7 @@
 | S-2026-287 | ⬜ | 2026-11-30 | Macroferia de Talca — seguimiento | Demolición efectiva del Patio 3 tras el desalojo del 8-sep-2026, mesa de trabajo del GORE y el municipio, eventual reclamo judicial de los comerciantes y efecto en calle 6 Norte | `20260908-19` | Origen: <https://www.maulenews.com/2026/09/desalojo-del-patio-3-de-la-macroferia.html> ; <https://maulehoy.cl/2026/09/09/en-talca-abogado-camilo-bahamondes-cuestiona-procedimiento-de-desalojo-del-patio-3-de-la-macroferia/> |
 | S-2026-288 | 🟡 | 2026-11-30 | Mundial de Rally Biobío — seguimiento | Acta del CORE y monto exacto del programa trianual 2027-2029 ($11.127 vs $10.500 millones) y ratificación FIA de las fechas 2028 y 2029, tras la aprobación del 9-sep-2026 | `20260909-16` | Origen: <https://www.cooperativa.cl/noticias/deportes/automovilismo/mundial-de-rally/fia-ratifico-a-chile-en-el-calendario-del-mundial-de-rally-2027/2026-10-08/124509.html> ; <https://www.diarioconcepcion.cl/politica/2026/09/09/consejo-regional-biobio-aprueba-fondos-mundial-rally.html> |
 | S-2026-289 | 🟡 | 2026-11-30 | Faena Zulema (Taltal) — seguimiento | Respuesta de Sernageomin al Oficio N° 24281 por la muerte de un trabajador de 56 años en la faena Zulema el 15-sep-2026 y desenlace de la fiscalización | `20260915-7` | Origen: <https://www.camara.cl/verdoc.aspx?DESTINOID=295690&prmID=338762&prmTIPO=OFICIO> ; <https://www.reporteminero.cl/noticia/noticias/2026/09/accidente-fatal-mina-zulema-taltal-sernageomin-investigacion> |
+| S-2026-290 | ⬜ | 2026-12-05 | Minvu — titularidad tras salida de Poduje | Nombramiento del titular del Ministerio de Vivienda tras la remoción de Iván Poduje (20261204-2): Natalia Aguilar Bravo subroga desde el 04-dic; verificar decreto de aceptación y nombramiento en Diario Oficial y acto de asunción; desenlace de la movilización de comités anunciada para el lunes 07-dic frente al Minvu (20261205-1) | `20261204-2` `20261205-1` | Origen: <https://www.chilevision.cl/noticias/nacional/natalia-aguilar-asume-la-subrogancia-del-minvu-tras-la-salida-de-ivan-poduje/> ; <https://www.biobiochile.cl/noticias/nacional/chile/2026/12/05/comites-habitacionales-salen-en-defensa-del-destituido-ivan-poduje-exigimos-una-explicacion.shtml> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Indulto de Maturana — seguimiento: la respuesta oficial del Ejecutivo (Ministerio de Justicia) a la resolución de la ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
