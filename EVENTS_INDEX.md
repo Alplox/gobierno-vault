@@ -3,10 +3,10 @@
 > Este archivo se genera automáticamente con `pnpm run generate-index`
 > Cada línea indica el número de **fuentes únicas** citadas en el evento (`N fuentes`), es decir, IDs `[[sources/...]]` distintos. Mínimo recomendado: 3 fuentes por evento para reducir sesgo.
 
-## ⚠️ Seguimiento: eventos con menos de 3 fuentes (466)
+## ⚠️ Seguimiento: eventos con menos de 3 fuentes (465)
 
 <details>
-<summary>Ver lista (466 eventos) — priorizar búsqueda de fuentes adicionales</summary>
+<summary>Ver lista (465 eventos) — priorizar búsqueda de fuentes adicionales</summary>
 
 - [2009/06/20090612-1 - Caso de asesores parlamentarios: Fiscalía formaliza a la diputada Claudia Nogueira por presunto fraude](src/content/events/2009/06/20090612-1.md) — **1 fuente**
 - [2010/01/20100108-1 - Municipio de Quillota entrega catastro de fondos concursables 2010 a organizaciones de la comuna](src/content/events/2010/01/20100108-1.md) — **1 fuente**
@@ -454,7 +454,6 @@
 - [2026/08/20260817-16 - OTJ cuestiona designación de Zegers en Reforma Procesal Civil: 'Una reforma de esta magnitud exige experiencia'](src/content/events/2026/08/20260817-16.md) — **2 fuentes**
 - [2026/08/20260817-18 - Poduje advierte que la meta de 400 mil viviendas debe 'evaluarse': pide +23,9% de presupuesto y se enfrenta con Quiroz](src/content/events/2026/08/20260817-18.md) — **2 fuentes**
 - [2026/08/20260817-19 - Chile evalúa restarse de la negociación de la Convención sobre Cooperación Fiscal Internacional en la ONU](src/content/events/2026/08/20260817-19.md) — **2 fuentes**
-- [2026/08/20260817-23 - José Piñera aclara en una carta a El Mostrador que no tiene relación empresarial con Peter Thiel: la reunión en Santiago fue para conversar sobre el sistema de capitalización chileno](src/content/events/2026/08/20260817-23.md) — **2 fuentes**
 - [2026/08/20260817-4 - Comienza en Angol el juicio oral contra el exjefe de gabinete del alcalde de Collipulli, Daniel Valencia Cifuentes, acusado de violar a una guardia municipal: la Fiscalía pide 11 años](src/content/events/2026/08/20260817-4.md) — **2 fuentes**
 - [2026/08/20260817-6 - Alcalde Concha (FA) pide al Gobierno incluir las barras bravas en el plan de seguridad: 'muchas son verdaderas bandas criminales'](src/content/events/2026/08/20260817-6.md) — **2 fuentes**
 - [2026/08/20260818-11 - Hackeo al Servicio Nacional de Migraciones envía correo masivo con imagen de Pinochet y bloquea trámites durante cuatro horas](src/content/events/2026/08/20260818-11.md) — **2 fuentes**
@@ -746,7 +745,7 @@
 - [2026/06/20260605-1 - Abogado de exconcejales renuncia a la remoción de Galdames ante el TER para asumir como subsecretario de Prevención del Delito](src/content/events/2026/06/20260605-1.md) — 2 fuentes
 - [2026/06/20260605-2 - Christian Pino renuncia como jefe de comunicaciones de la Subsecretaría de Seguridad Pública tras la reestructuración del Ministerio de Seguridad](src/content/events/2026/06/20260605-2.md) — 6 fuentes
 - [2026/06/20260607-1 - Operación Tokio: la Fiscalía Sur desarticula la red de lavado de dinero del Tren de Aragua; 17 formalizados y 14 en prisión preventiva](src/content/events/2026/06/20260607-1.md) — 7 fuentes
-- [2026/06/20260608-1 - Presidencia confirma reunión de Kast con Peter Thiel en La Moneda y se niega a transparentar el contenido](src/content/events/2026/06/20260608-1.md) — 11 fuentes
+- [2026/06/20260608-1 - Presidencia confirma reunión de Kast con Peter Thiel en La Moneda y se niega a transparentar el contenido](src/content/events/2026/06/20260608-1.md) — 18 fuentes
 - [2026/06/20260608-2 - Kast respalda embargos a deudores del CAE y afirma que tuvieron oportunidades de ponerse al día](src/content/events/2026/06/20260608-2.md) — 4 fuentes
 - [2026/06/20260608-3 - Consejo Fiscal Autónomo alerta que la megarreforma mantiene riesgos para las finanzas del Estado](src/content/events/2026/06/20260608-3.md) — 2 fuentes
 - [2026/06/20260608-4 - Republicanos y libertarios formalizan acusación constitucional contra el exministro Nicolás Grau por el IFP4T25](src/content/events/2026/06/20260608-4.md) — 4 fuentes
@@ -1391,7 +1390,7 @@
 - [2026/08/20260817-2 - Gobierno apura con urgencia de 'discusión inmediata' el proyecto que aumenta penas y permite detenciones por insultos a Carabineros y la PDI](src/content/events/2026/08/20260817-2.md) — 8 fuentes
 - [2026/08/20260817-20 - Registro oficial de Carabineros revela que 168 funcionarios fueron denunciados por abuso y acoso sexual desde enero 2025: solo uno fue sancionado](src/content/events/2026/08/20260817-20.md) — 3 fuentes
 - [2026/08/20260817-22 - Fiscalía aparta a persecutora que investigaba a senadora Camila Flores (RN) por fraude al fisco, en medio de denuncias por filtraciones](src/content/events/2026/08/20260817-22.md) — 1 fuente
-- [2026/08/20260817-23 - José Piñera aclara en una carta a El Mostrador que no tiene relación empresarial con Peter Thiel: la reunión en Santiago fue para conversar sobre el sistema de capitalización chileno](src/content/events/2026/08/20260817-23.md) — 2 fuentes
+- [2026/08/20260817-23 - José Piñera aclara en una carta a El Mostrador que no tiene relación empresarial con Peter Thiel: la reunión en Santiago fue para conversar sobre el sistema de capitalización chileno](src/content/events/2026/08/20260817-23.md) — 4 fuentes
 - [2026/08/20260817-24 - 24 Horas Reportajes revela que Incoludido, empresa que nació para combatir la colusión del papel higiénico, estafó a más de 600 inversionistas con retornos prometidos superiores al 16%](src/content/events/2026/08/20260817-24.md) — 5 fuentes
 - [2026/08/20260817-25 - COEVA del Maule rechaza 9-2 la interconexión Los Cóndores-Río Diamante de Enel; Rincón y Frei cuestionan el rol de la rana pehuenche y la Red Chilena de Herpetología responde](src/content/events/2026/08/20260817-25.md) — 7 fuentes
 - [2026/08/20260817-26 - Claves Ipsos N°53: 68% cree más difícil encontrar trabajo y 72% dice que los sueldos no cubren el costo de vida](src/content/events/2026/08/20260817-26.md) — 6 fuentes
@@ -2031,7 +2030,7 @@
 - [2026/10/20261027-4 - Organizaciones feministas y de sobrevivientes marchan al Ministerio de Justicia y exigen la renuncia de Rabat y de los subsecretarios](src/content/events/2026/10/20261027-4.md) — 11 fuentes
 - [2026/10/20261027-5 - El reproche de Alvarado a Pavez por su foto en un avión de la FACH abre un nuevo flanco en La Moneda](src/content/events/2026/10/20261027-5.md) — 10 fuentes
 - [2026/10/20261027-6 - Alerta roja en 10 comunas de la RM, aluviones en Las Condes y Lo Barnechea y alcaldes que acusan avisos tardíos de Senapred](src/content/events/2026/10/20261027-6.md) — 12 fuentes
-- [2026/10/20261027-7 - Bassa vincula las rebajas de condena con una "red de pedofilia internacional" y el oficialismo lo lleva a la Comisión de Ética](src/content/events/2026/10/20261027-7.md) — 18 fuentes
+- [2026/10/20261027-7 - Bassa vincula las rebajas de condena con una "red de pedofilia internacional" y el oficialismo lo lleva a la Comisión de Ética](src/content/events/2026/10/20261027-7.md) — 20 fuentes
 - [2026/10/20261027-8 - Exministros y académicos advierten que revertir los decretos ya ejecutados es inviable y Solís afirma que no le ve solución](src/content/events/2026/10/20261027-8.md) — 6 fuentes
 - [2026/10/20261027-9 - Marlene Pérez pide en CNN Prime el paso al costado de Rabat, defiende su proyecto para revertir las rebajas y dice que no aceptará cuestionamientos a su postura](src/content/events/2026/10/20261027-9.md) — 6 fuentes
 - [2026/10/20261028-1 - Kast debuta en Enade 2026 con un balance de siete meses: "El empleo no lo crea el Estado, lo crean ustedes"](src/content/events/2026/10/20261028-1.md) — 12 fuentes
@@ -2085,7 +2084,7 @@
 - [2026/11/20261101-3 - Pulso Ciudadano de octubre: Kast cae a 22,1% de aprobación y 67,5% de desaprobación, con 74,2% pidiendo la salida de Rabat](src/content/events/2026/11/20261101-3.md) — 9 fuentes
 - [2026/11/20261101-4 - Cadem: Kast cae a 26% y acumula siete puntos de retroceso, con 70% en contra de mantener a Rabat y 78% de desaprobación al ministro](src/content/events/2026/11/20261101-4.md) — 9 fuentes
 - [2026/11/20261101-5 - Interferencia revela que Justicia aprobó 11 rebajas pese a advertencias de sus seremis y dos bajo alerta escrita de la Seremi del Biobío](src/content/events/2026/11/20261101-5.md) — 5 fuentes
-- [2026/11/20261102-1 - Oposición entrega en La Moneda una carta a Kast para exigir la renuncia de Rabat y lo declara "no interlocutor válido"](src/content/events/2026/11/20261102-1.md) — 7 fuentes
+- [2026/11/20261102-1 - Oposición entrega en La Moneda una carta a Kast para exigir la renuncia de Rabat y lo declara "no interlocutor válido"](src/content/events/2026/11/20261102-1.md) — 12 fuentes
 - [2026/11/20261102-2 - Rabat descarta renunciar, anuncia una mesa de defensa a la víctima y Parisi alinea al PDG con la acusación constitucional](src/content/events/2026/11/20261102-2.md) — 11 fuentes
 - [2026/11/20261102-3 - Elizalde afirma que Rabat cometió infracciones legales y Gómez relata por qué rechazó decretos de rebaja en 2014](src/content/events/2026/11/20261102-3.md) — 7 fuentes
 - [2026/11/20261102-4 - Imacec de septiembre crece 0,2%: la minería cae 12,1% y el Gobierno habla de estabilización](src/content/events/2026/11/20261102-4.md) — 6 fuentes
@@ -2182,6 +2181,7 @@
 - [2026/11/20261119-1 - Carolina Rossi renuncia a la Subsecretaría de Ciencia tras semanas de tensión con Lincolao](src/content/events/2026/11/20261119-1.md) — 41 fuentes
 - [2026/11/20261119-2 - Tras la reunión con Alvarado, Lincolao defiende el MoU con OpenAI y Kast descarta problemas internos](src/content/events/2026/11/20261119-2.md) — 24 fuentes
 - [2026/11/20261119-3 - Presunta falsificación de firmas en el Senado por retiro de permisos de Órdenes y Espinoza abre investigación de la Fiscalía](src/content/events/2026/11/20261119-3.md) — 15 fuentes
+- [2026/11/20261119-4 - Corte de Apelaciones de Valparaíso declara inadmisible un recurso de protección presentado a nombre de Kast y Rabat contra Bassa](src/content/events/2026/11/20261119-4.md) — 7 fuentes
 - [2026/11/20261120-1 - Tras la renuncia, Lincolao niega conflictos y Rossi atribuye su salida a visiones "muy distintas"](src/content/events/2026/11/20261120-1.md) — 12 fuentes
 - [2026/11/20261120-2 - Renuncian la seremi de Salud y la directora del Senama del Biobío; Gobierno acumula 62 salidas](src/content/events/2026/11/20261120-2.md) — 11 fuentes
 - [2026/11/20261120-3 - Senado despacha el Presupuesto 2027 a la Cámara tras tres jornadas: rechaza la partida de Agricultura por doble empate y Campos se niega a disculparse](src/content/events/2026/11/20261120-3.md) — 8 fuentes

@@ -13,7 +13,8 @@ notas: Cofundador de PayPal y Palantir Technologies. Inversionista en IA, datos
   2021. En 2016 aportó 1,25 millones de dólares a Trump tras el caso Access
   Hollywood y desde una oficina en Trump Tower recomendó candidatos para la
   administración. En 2009 escribió en Cato Unbound que ya no creía compatible
-  la libertad con la democracia. En 2024 dijo que no donaría a ningún político
+  la libertad con la democracia [[sources/cato-unbound-2009-04-13-thiel-education-libertarian]]
+  [[sources/politico-2016-11-30-bannon-thiel-antidemocratic]]. En 2024 dijo que no donaría a ningún político
   y rechazó un pedido de 10 millones de Trump
   [[sources/cbsnews-2024-07-16-thiel-vance-benefactor]].
 
