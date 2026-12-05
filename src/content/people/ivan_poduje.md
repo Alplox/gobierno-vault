@@ -6,6 +6,7 @@ cargos:
   - cargo: Ministro de Vivienda y Urbanismo
     organizacion: ministerio_vivienda
     desde: 2026-03-11
+    hasta: 2026-12-04  # https://www.biobiochile.cl/noticias/nacional/chile/2026/12/04/presidente-kast-remueve-a-ivan-poduje-del-minvu-tras-nueva-polemica-con-la-dipres.shtml
 notas: "Arquitecto PUCV con máster en desarrollo urbanístico en la PUC. Director
   y socio fundador de Atisba; ex director de Espacio Público; columnista de La
   Tercera y ex panelista de Sin Filtro; autor de 'Siete Kabezas' (2020); Premio

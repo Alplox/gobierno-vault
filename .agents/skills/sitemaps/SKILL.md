@@ -359,6 +359,28 @@ Dos flags no negociables: **`-uu`** porque los JSONL están gitignoreados y rg l
 Medio real: `rg` ≈ 114 ms contra 37 s de `Get-ChildItem | Select-String` (~320×). Sin rg:
 `grep -ih 'término' sitemaps/websites/<medio>/*.jsonl`.
 
+**Trampas que dan falsos negativos** (caso estafa a joyería del 30-oct-2026, invisible para
+los tres métodos iniciales y recuperada con búsqueda de navegador/Firecrawl):
+
+- **Nunca truncar la salida del `rg`** (`| Select-Object -First N`, `| head`): `rg` emite por
+  archivo y el corte deja fuera medios completos que van al final de la lista de paths.
+  Para barridos por fecha, recorrer todos los `2026.jsonl` con un script que filtre por
+  ventana y no corte la salida.
+- **La fecha `d` del JSONL no siempre es la de publicación**: hay medios con fecha de shard
+  mensual (Meganoticias: `d` = día 01 del mes) y medios con URL sin fecha (24horas.cl,
+  latercera.com); filtrar solo por `d` o solo por fecha en la URL pierde notas. Cruzar
+  ambas fuentes y, ante un medio con slug opaco, buscar por término sin exigir fecha.
+- **Verificar que el directorio del slug exista** antes de buscar en él (`rg --files` o
+  leer el directorio): un slug guessed mal con `2>$null` devuelve 0 hits en silencio.
+- **`news-search` sin ventana solo ve ~2 días** (el RSS concentra ~84 de 100 ítems en los
+  últimos 2 días): para hechos de semanas atrás usar siempre `--since/--to` o `--window`,
+  y consultar por monto/modus/lugar, no por el nombre propio del imputado (los titulares
+  policiales casi nunca lo nombran; la query por nombre devuelve 0 aunque la nota exista).
+- **El websearch genérico no respeta `site:` ni `OR`** (devuelve ruido semántico, p. ej.
+  «Santiago» de República Dominicana): escalar a Firecrawl search con `includeDomains` o a
+  DuckDuckGo HTML/lite con `site:` antes de declarar «sin cobertura» y dejar un hecho en
+  `TAREAS/` por falta de fuentes.
+
 El catálogo da URL + fecha (+ título real en los news-sitemaps recientes), **no el cuerpo**:
 después del match hay que leer la URL. Si el término no aparece o el medio no está, recién
 ahí pasar a búsqueda online.
