@@ -2030,6 +2030,7 @@
 - [2026/10/20261027-1 - Rabat defiende las rebajas ante el Senado: cifra 375 casos entre ambos gobiernos y afirma que 36 de 54 decretos tenían amparo previo](src/content/events/2026/10/20261027-1.md) — 18 fuentes
 - [2026/10/20261027-10 - Kast envía al Congreso un mensaje presidencial para modificar las rebajas de condena e incorporar a las víctimas (Boletín 18.806-07)](src/content/events/2026/10/20261027-10.md) — 10 fuentes
 - [2026/10/20261027-11 - Silva y Faúndez exponen ante la Comisión de Desarrollo Social la coordinación e infraestructura de la reinserción juvenil](src/content/events/2026/10/20261027-11.md) — 5 fuentes
+- [2026/10/20261027-12 - Corte Suprema confirma la demolición de las construcciones sin permiso del humedal Delta del Trancura en Pucón y los propietarios anuncian su retiro en 45 días](src/content/events/2026/10/20261027-12.md) — 11 fuentes
 - [2026/10/20261027-2 - Interferencia revela que tres beneficiados por las rebajas eran extorsionadores de La Serena que se presentaban como Tren de Aragua](src/content/events/2026/10/20261027-2.md) — 15 fuentes
 - [2026/10/20261027-3 - Revelan planes argentinos para detener, escoltar o multar el Danstar y exalmirantes reivindican la libre navegación frente a Moreno y Van Klaveren](src/content/events/2026/10/20261027-3.md) — 13 fuentes
 - [2026/10/20261027-4 - Organizaciones feministas y de sobrevivientes marchan al Ministerio de Justicia y exigen la renuncia de Rabat y de los subsecretarios](src/content/events/2026/10/20261027-4.md) — 11 fuentes
@@ -2060,6 +2061,7 @@
 - [2026/10/20261029-12 - Chiara Barchiesi presenta proyecto contra la multirreincidencia en hurtos y estafas](src/content/events/2026/10/20261029-12.md) — 5 fuentes
 - [2026/10/20261029-13 - Amnistía Internacional califica de "aberrantes" las rebajas de condena y pide poner a las víctimas en el centro](src/content/events/2026/10/20261029-13.md) — 6 fuentes
 - [2026/10/20261029-14 - Flor Weisse responde a Republicanos: "confunden lealtad con ceguera política" y la UDI no se siente obligada a defender a Rabat](src/content/events/2026/10/20261029-14.md) — 6 fuentes
+- [2026/10/20261029-15 - Revelan que la ministra Rosa Aguirre Carvajal pagó durante 17 años a una abogada externa para redactar proyectos de sentencia y la Corte de Valparaíso le pide un informe](src/content/events/2026/10/20261029-15.md) — 20 fuentes
 - [2026/10/20261029-2 - PDI detiene en Chillán a una mujer de 22 años por amenazas a Kast y el Juzgado de Garantía la deja libre sin cautelares](src/content/events/2026/10/20261029-2.md) — 21 fuentes
 - [2026/10/20261029-3 - Codelco despide a ocho ejecutivos y profesionales por las irregularidades en los registros de producción de 2024 y 2025](src/content/events/2026/10/20261029-3.md) — 7 fuentes
 - [2026/10/20261029-4 - INE: desempleo sube a 9,8% en el trimestre julio-septiembre y Chile supera el millón de desocupados](src/content/events/2026/10/20261029-4.md) — 54 fuentes
