@@ -12,4 +12,9 @@ notas: "Fuente complementaria de opinión (no dato independiente): el hilo leyó
   crecimiento 4% (128 puntos), y comparó con la serie 'gobierno reconoce
   que...', 'gobierno aclara que...' (39 puntos). Validado con la cobertura de
   CNN Chile (11-ago-2026)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206200414/https://www.reddit.com/r/chile/comments/1vlfe4u/la_esperanza_cae_porque_se_empieza_a_hablar_con
+    fecha: "2026-12-06"
+    snapshot: "20261206200414"
 ---

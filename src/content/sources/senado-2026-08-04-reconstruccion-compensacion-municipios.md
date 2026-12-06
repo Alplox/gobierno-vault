@@ -15,4 +15,9 @@ notas: "Nota oficial del Senado (19:27 hrs) sobre la votación del informe de la
   municipios deberán remitir nómina de morosos por derechos de aseo con mérito
   ejecutivo. Reservas de constitucionalidad de Pascual y Huenchumilla;
   inhabilitación de Fidel Espinoza."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260812113928/https://www.senado.cl/comunicaciones/noticias/reconstruccion-nacional-respaldan-formula-de-compensacion-los-municipios
+    fecha: "2026-12-06"
+    snapshot: "20260812113928"
 ---

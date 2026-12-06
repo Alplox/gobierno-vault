@@ -14,4 +14,9 @@ notas: "Homicidio calificado de julio de 2021 en Atacama; víctima abordada en
   centro informó custodia de Gendarmería y la defensa logró cautela de garantías
   sin custodia ni esposas o grilletes por interés superior del niño y trato
   digno, limitada a salidas esporádicas."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206213022/https://www.atacamanoticias.cl/2026/09/06/quien-es-nestor-quinones-el-homicidio-que-lo-llevo-a-cumplir-10-anos-de-condena-y-su-fuga-durante-una-salida-autorizada-en-copiapo
+    fecha: "2026-12-06"
+    snapshot: "20261206213022"
 ---

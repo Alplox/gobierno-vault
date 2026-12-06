@@ -14,4 +14,9 @@ notas: "Cobertura completa de la polémica por los dichos de Kast sobre la Casen
   en la medición'; Elizalde: 'Cuestionar los resultados de la Casen es una
   irresponsabilidad') y la aclaración del biministro Claudio Alvarado en la
   vocería ('No, aquí no hay que malinterpretar las palabras del Presidente')."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260812074707/https://www.theclinic.cl/2026/08/10/la-defensa-de-la-moneda-por-los-dichos-de-kast-sobre-la-casen-aqui-no-hay-cuestionamientos-a-los-datos-o-a-las-cifras/
+    fecha: "2026-12-06"
+    snapshot: "20260812074707"
 ---

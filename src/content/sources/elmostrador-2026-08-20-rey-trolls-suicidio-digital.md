@@ -17,4 +17,9 @@ notas: Crónica que conecta el atentado contra Nadie Beller (lunes 17, ~20:30,
   'Patitto_verde' como Patricio Góngora, y señala que la identidad real de Dress
   no ha sido descubierta (se apunta en redes a un ingeniero de Osorno que lo
   niega). Verificada por lectura directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260826055212/https://www.elmostrador.cl/noticias/sin-editar/2026/08/20/la-detencion-del-rey-de-los-trolls-y-el-suicidio-digital-de-los-tuiteros-ultra-en-chile/
+    fecha: "2026-12-06"
+    snapshot: "20260826055212"
 ---

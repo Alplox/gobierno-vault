@@ -13,4 +13,9 @@ notas: "Validación cruzada. Confirma los cuatro ejes
   seguridad se va a tratar ahora de un debate constitucional, creo que estaremos
   perdiendo el tiempo'. Arrau precisó que la reforma 'va a ser ingresada en las
   próximas semanas' y puso ejemplo de los muertos en 2022."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261025004448/https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-presento-en-cadena-nacional-su-agenda-contra-el-crimen-organizado/2026-08-05/211447.html
+    fecha: "2026-12-06"
+    snapshot: "20261025004448"
 ---

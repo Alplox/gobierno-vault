@@ -18,4 +18,9 @@ notas: "Recoge el video del derrumbe de Cerimedo al ser confrontado por la
   Común, Irarrázaval y Dülger en el Segundo Piso) y la confirmación pública de
   Agustín Romo sobre el trabajo para Kast. Corrobora lo publicado por El
   Mostrador y Clarín. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206202252/https://desenfoque.cl/2026/08/21/video-se-derrumba-exasesor-de-milei-acusado-de-atacar-a-su-pareja-el-vinculo-de-cerimedo-con-chile
+    fecha: "2026-12-06"
+    snapshot: "20261206202252"
 ---

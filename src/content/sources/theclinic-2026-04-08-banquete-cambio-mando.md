@@ -11,4 +11,9 @@ notas: "Banquete en Cerro Castillo por $50.003.800 (Alimentos Izco, trato
   Inversiones Allende Spa por $65.414.300; gasto total del cambio de mando
   $474.970.359. La Ley de Presupuestos 2026 destinó $727.493.000 al traspaso,
   de los cuales la administración Boric ejecutó $200 millones."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260408221659/https://www.theclinic.cl/2026/04/08/duda-resuelta-banquete-jet-set-en-la-moneda-costo-50-millones-y-gobierno-de-kast-gasto-otros-475-millones-en-el-cambio-de-mando/
+    fecha: "2026-12-06"
+    snapshot: "20260408221659"
 ---

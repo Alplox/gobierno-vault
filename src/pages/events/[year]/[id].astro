@@ -538,6 +538,10 @@ Describe el error, la corrección, la sugerencia o la fuente adicional propuesta
     <aside class="gv-event-rail" aria-label="Línea de tiempo de eventos relacionados">
       {hasTimeline && (
         <div class="gv-event-rail-sticky not-prose">
+          {/* En escritorio (is-enhanced) el grafo de Conexiones se reubica aquí,
+              arriba de la línea de tiempo, y solo la lista de esta scrollea
+              (eventTocClient.js). Sin JS/móvil queda dentro de Conexiones. */}
+          <div data-gv-rail-graph class="gv-rail-graph"></div>
           <div id="linea-tiempo" data-toc-target="linea-tiempo" class="scroll-mt-20">
             <EventTimelineConnector connections={connections} eventFecha={event.data.fecha} />
           </div>

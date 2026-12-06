@@ -13,4 +13,9 @@ notas: |
   nombra (Casa Piedra) corresponde al Centro de Eventos Casa Piedra San Carlos
   de Apoquindo citado por El País/T13/La Tercera. Medio de izquierda; usar por
   hechos verificables, no por su marco interpretativo.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260905094426/https://kaosenlared.net/protestas-de-estudiantes-y-trabajadores-salen-al-paso-del-trump-foro-de-madrid-que-se-realiza-en-chile/
+    fecha: "2026-12-06"
+    snapshot: "20260905094426"
 ---

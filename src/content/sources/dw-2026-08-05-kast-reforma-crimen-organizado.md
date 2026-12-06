@@ -16,4 +16,9 @@ notas: "Cobertura internacional de la cadena nacional del 5 de agosto de 2026 en
   5,4 por cada 100.000 habitantes en 2025, el doble que hace una década.
   Menciona además la salida de la ministra Trinidad Steinert tras 69 días en el
   cargo."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261027173553/https://www.dw.com/es/chile-kast-impulsa-reforma-legislativa-contra-crimen-organizado/a-78258899
+    fecha: "2026-12-06"
+    snapshot: "20261027173553"
 ---

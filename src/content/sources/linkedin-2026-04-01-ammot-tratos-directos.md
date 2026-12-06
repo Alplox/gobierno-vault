@@ -14,4 +14,9 @@ notas: "Boletín diario de tratos directos (31-mar-2026) de la firma Ammot
   fraccionamiento de contrato y el uso cuestionable de la causal de
   emergencia para una ceremonia programada. Fuente complementaria de análisis
   jurídico; los montos se cruzan con The Clinic y Emol."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206195534/https://es.linkedin.com/posts/ammot-abogados_contratacionpublica-compraspublicas-chilecompra-activity-7444910537408303104-BWk2
+    fecha: "2026-12-06"
+    snapshot: "20261206195534"
 ---

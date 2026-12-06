@@ -13,4 +13,9 @@ notas: "Ficha espejo de Mercado Público consultada el 03-sep-2026; la página n
   actividades de la Presidencia; Línea A (Palacio de La Moneda) adjudicada a
   Comercial San Pablo Limitada y Línea B (residencia de Cerro Castillo) a la
   Sociedad Distribuidora y Comercial Xima."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20250421075401/https://www.todolicitaciones.cl/licitacion/776-16-LQ25/sumi-productos-carneos-y-derivados-presidencia
+    fecha: "2026-12-06"
+    snapshot: "20250421075401"
 ---

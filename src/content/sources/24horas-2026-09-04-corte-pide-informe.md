@@ -10,4 +10,9 @@ notas: "La Corte de Apelaciones de Copiapó solicitó informe al juez que autori
   sin audiencia e impidió comparecer al Ministerio Público; el Juzgado de
   Garantía despachó la tarde del jueves 3-sep la orden de detención para
   Carabineros y PDI."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261114074825/https://www.24horas.cl/regiones/zona-norte/atacama/reo-fugado-en-copiapo-corte-pide-informe-del-caso-a-juez-que-viso-su
+    fecha: "2026-12-06"
+    snapshot: "20261114074825"
 ---

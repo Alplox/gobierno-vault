@@ -16,4 +16,9 @@ notas: "Cobertura de La Cuarta (13-ago-2026, Diego Ramírez) de la protesta de
   se comprometió a volver el próximo año y a que las medidas de mitigación 'se
   cumplan en los períodos que corresponden', con lo que el dirigente cambió su
   parecer ('quedamos contentos')."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260815172929/https://www.lacuarta.com/chile/noticia/vecino-de-carcel-de-talca-destaco-gesto-de-boric-y-critico-al-actual-gobierno-lo-que-le-respondio-kast-cambio-su-parecer/
+    fecha: "2026-12-06"
+    snapshot: "20260815172929"
 ---

@@ -16,4 +16,9 @@ notas: "El Ciudadano (18-ago-2026): testimonio exclusivo de Nadia Beller desde
   violencia. Solicita protección de la CIDH. Afirma estar embarazada de 4 meses.
   Relata que los sicarios intentaron apoderarse de su celular con pruebas de
   corrupción. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260825094729/https://www.elciudadano.com/latinoamerica/abogada-nadia-beller-rompe-el-silencio-tras-ataque-de-sicarios-en-bolivia-fui-testigo-por-mi-relacion-con-fernando-cerimedo-de-los-negociados-que-hace-el-gobierno-de-rodrigo-paz-y-su-esposa/08/18/
+    fecha: "2026-12-06"
+    snapshot: "20260825094729"
 ---

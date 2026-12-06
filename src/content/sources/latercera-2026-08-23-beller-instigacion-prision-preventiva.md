@@ -23,4 +23,9 @@ notas: "El juez Wilson Espada decretó el viernes 21-ago 180 días de prisión
   luchando hasta que los responsables rindan cuentas'. La fiscal Yolanda
   Aguilera confirmó la detención de otra persona; medios bolivianos reportan dos
   detenidos con dos cascos. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260928210052/https://www.latercera.com/mundo/noticia/nadia-beller-acusa-a-cerimedo-de-instigar-ataque-en-su-contra-estoy-segura-que-el-movil-fue-porque-yo-sabia-muchas-cosas/
+    fecha: "2026-12-06"
+    snapshot: "20260928210052"
 ---

@@ -18,4 +18,9 @@ notas: "Verificada por lectura directa. El ministro de Hacienda Jorge Quiroz
   t13-2026-08-12-alvarado-no-sabia-requerimiento-tc) y de José García Ruminot,
   quien reconoció una 'dificultad de comunicación interna más formal'. Fuente
   del evento 20260812-1."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260815010530/https://www.t13.cl/noticia/politica/quiroz-tras-polemica-por-descoordinacion-alvarado-no-mi-responsabilidad-12-8-2026
+    fecha: "2026-12-06"
+    snapshot: "20260815010530"
 ---

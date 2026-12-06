@@ -16,4 +16,9 @@ notas: "Verificada por lectura directa. Fuente primaria oficial: el 5 de junio
   continuó durante el segundo de Bachelet. Usada como contrapunto al tuit de
   Agustín Romero que afirmaba que Chile 'no construía una cárcel así desde hace
   tres décadas' (evento 20260813-1)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20220119231023/https://www.minjusticia.gob.cl/ministerio-de-justicia-y-gendarmeria-inauguran-nueva-carcel-de-mujeres-de-arica-que-es-la-primera-sin-vigilancia-perimetral-humana/
+    fecha: "2026-12-06"
+    snapshot: "20220119231023"
 ---

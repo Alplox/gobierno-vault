@@ -14,4 +14,9 @@ notas: "Emol/La Nación (21-ago-2026): Acusación de 24 páginas de los fiscales
   conflicto por el embarazo (4 semanas) que Cerimedo no deseaba. Piden prisión
   preventiva sin límite o detención máxima de 180 días. Cerimedo comparecería el
   21-ago ante juez."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206202738/https://www.emol.com/noticias/Internacional/2026/08/21/1209184/acusacion-cerimedo-ataque-expareja-bolivia.html
+    fecha: "2026-12-06"
+    snapshot: "20261206202738"
 ---

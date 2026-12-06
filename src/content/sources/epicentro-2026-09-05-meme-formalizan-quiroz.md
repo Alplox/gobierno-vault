@@ -9,4 +9,9 @@ notas: Formalización de Francisco Rojas Collío por amenazas y atentado en grad
   de tentativa; arraigo nacional y prohibición de acercarse a Quiroz; el
   imputado dijo que fue un meme sin intención de amenaza y calificó el
   despliegue policial de malgasto de recursos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206212318/https://www.epicentrochile.com/2026/09/05/fue-un-meme-formalizan-a-sujeto-que-amenazo-a-ministro-quiroz
+    fecha: "2026-12-06"
+    snapshot: "20261206212318"
 ---

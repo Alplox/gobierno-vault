@@ -14,4 +14,9 @@ notas: "Versión en inglés de El Ciudadano (25-ago-2026) que traduce la
   creativo de Costabal y convergencia de miembros del actual gobierno;
   confirmación de Jofré. Corrobora con traducción íntegra; no aporta datos
   nuevos independientes. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206203428/https://www.elciudadano.com/en/fernando-cerimedo-links-to-la-moneda-grow-as-king-of-trolls-ties-with-secom-chief-felipe-costabal-surface/08/25
+    fecha: "2026-12-06"
+    snapshot: "20261206203428"
 ---

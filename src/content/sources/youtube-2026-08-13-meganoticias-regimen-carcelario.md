@@ -16,4 +16,9 @@ notas: "Registro audiovisual de Meganoticias (13-ago-2026) con el discurso del
   revisión legislativa de las facultades de Gendarmería y la futura Ley Orgánica
   de Gendarmerías) y el análisis del panel sobre el 'cambio radical' de la
   política carcelaria."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260813210715/https://www.youtube.com/watch?si=EJ4l1MnzrRJ3QFJX&v=GjDu5u5u6SE&feature=youtu.be
+    fecha: "2026-12-06"
+    snapshot: "20260813210715"
 ---

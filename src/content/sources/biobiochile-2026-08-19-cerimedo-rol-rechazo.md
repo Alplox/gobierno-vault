@@ -13,4 +13,9 @@ notas: "BioBioChile (19-ago-2026): perfil de Fernando Cerimedo y su rol activo
   Argentina (Milei) y Chile (Rechazo). Documenta encuesta errónea de Numen para
   el plebiscito de 2020 y campañas de trolls. Corrobora vínculo con Kast y role
   en el proceso constitucional chileno. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261001015549/https://www.biobiochile.cl/noticias/internacional/america-latina/2026/08/19/argentino-acusado-de-planear-sicariato-de-expareja-lidero-campana-digital-por-el-rechazo-en-chile-fernando-cerimedo.shtml
+    fecha: "2026-12-06"
+    snapshot: "20261001015549"
 ---

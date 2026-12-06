@@ -16,4 +16,9 @@ notas: "Análisis de Félix Montano (original de El Clarín Chile, 21-ago-2026,
   Diario en México y las trayectorias Casa Común→Segundo Piso (Irarrázaval,
   Dülger) y Costabal (Rechazo 2020→Kast 2021→Rechazo 2022→Republicanos→Kast
   2025→Secom). Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206203117/https://corporacionuteusach-noticias.cl/2026/08/22/el-caso-cerimedo-sacude-a-la-derecha-latinoamericana-y-vuelve-a-poner-la-mirada-sobre-kast-y-la-moneda
+    fecha: "2026-12-06"
+    snapshot: "20261206203117"
 ---

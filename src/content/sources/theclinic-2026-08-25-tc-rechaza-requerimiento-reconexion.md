@@ -14,4 +14,9 @@ notas: "Detalles procesales del fallo: el Pleno escuchó solo el alegato de
   trámite normal de promulgación. Atribuye la indicación del artículo 31 a Ana
   María Gazmuri (difiere de BioBioChile/Sofía González, evento 20260818-19);
   discrepancia documentada sin conciliar. Evento 20260825-1."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206201909/https://www.theclinic.cl/2026/08/25/tc-rechaza-por-9-votos-contra-1-el-requerimiento-del-gobierno-que-impugnaba-la-reposicion-de-servicios-basicos-en-situaciones-de-catastrofe
+    fecha: "2026-12-06"
+    snapshot: "20261206201909"
 ---

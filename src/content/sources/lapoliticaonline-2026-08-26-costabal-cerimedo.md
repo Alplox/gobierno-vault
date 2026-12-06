@@ -16,4 +16,9 @@ notas: "Rebote argentino (LPO, 26-ago-2026) de la investigación de El Mostrador
   No es fuente primaria chilena; su valor es la proyección internacional del
   caso y el resumen fiel de El Mostrador. Verificada por lectura directa; la URL
   solicitada por el usuario es esta."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206203723/https://www.lapoliticaonline.com/internacionales/revelan-que-el-jefe-de-comunicacion-de-kast-en-chile-trabajaba-para-cerimedo
+    fecha: "2026-12-06"
+    snapshot: "20261206203723"
 ---

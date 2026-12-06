@@ -2140,6 +2140,8 @@
 - [2026/11/20261111-1 - Tercer día del paro nacional: el Gobierno retira el proyecto de tope a las alzas y los camioneros vuelven a La Moneda](src/content/events/2026/11/20261111-1.md) — 17 fuentes
 - [2026/11/20261111-10 - Operación Renta 2026: las mipymes son el 77,6% de las empresas pero solo el 12,3% de las ventas y el 41,5% del empleo](src/content/events/2026/11/20261111-10.md) — 6 fuentes
 - [2026/11/20261111-11 - Pizarro y la «Capitana» Rodríguez protagonizan un altercado en la Cámara por derechos humanos y la sesión se suspende](src/content/events/2026/11/20261111-11.md) — 7 fuentes
+- [2026/11/20261111-12 - Adica cuestiona los nombramientos de Steinert y Gnecco: cargos nuevos o duplicados en medio de la austeridad de Cancillería](src/content/events/2026/11/20261111-12.md) — 5 fuentes
+- [2026/11/20261111-13 - Columna en BioBio: un millón de trabajadores migrantes aportan 11% del empleo y 10,3% del PIB, en medio del debate por expulsiones](src/content/events/2026/11/20261111-13.md) — 6 fuentes
 - [2026/11/20261111-2 - El Gobierno revierte el alza de combustibles y congela los precios hasta febrero de 2027; los gremios mantienen el paro](src/content/events/2026/11/20261111-2.md) — 12 fuentes
 - [2026/11/20261111-3 - La Confech se concentra frente al Mineduc por el Presupuesto 2027 y la Cámara rechaza la partida de Educación 72-72](src/content/events/2026/11/20261111-3.md) — 10 fuentes
 - [2026/11/20261111-4 - Rabat entrega al Senado 308 decretos de rebaja: 291 con orden judicial y 17 firmados sin fallo de la Suprema](src/content/events/2026/11/20261111-4.md) — 9 fuentes
@@ -2156,8 +2158,10 @@
 - [2026/11/20261113-2 - Doce ONG y una ofensiva parlamentaria contra las alertas de Meta a la PDI: piden el convenio, la cifra de detenciones y control judicial previo](src/content/events/2026/11/20261113-2.md) — 6 fuentes
 - [2026/11/20261113-3 - Bloomberg documenta la crisis del vino chileno: viñedos cambian parras por frutas, lujo y turismo mientras caen las exportaciones](src/content/events/2026/11/20261113-3.md) — 11 fuentes
 - [2026/11/20261113-4 - Biministro Mas abre la explotación de yacimientos de Codelco a socios privados y evalúa cambios legales](src/content/events/2026/11/20261113-4.md) — 8 fuentes
+- [2026/11/20261113-5 - «Casas sin gente y gente sin casa»: urbanista compara Chile y España y cifra en 100 mil las viviendas sin vender](src/content/events/2026/11/20261113-5.md) — 6 fuentes
 - [2026/11/20261114-1 - Reportea identifica 22 rebajas de condena a agentes de la dictadura sin orden judicial: 19 de Larraín y tres de Rabat](src/content/events/2026/11/20261114-1.md) — 6 fuentes
 - [2026/11/20261114-2 - FIMAS 2026 aborda el descarte de frutas y verduras por razones estéticas y provoca debate en r/chile](src/content/events/2026/11/20261114-2.md) — 6 fuentes
+- [2026/11/20261114-3 - Desempleo juvenil de 24,4%: 9 a 12 meses para el primer empleo y 80% de las ofertas son prácticas](src/content/events/2026/11/20261114-3.md) — 5 fuentes
 - [2026/11/20261115-1 - Criteria: aprobación de Kast cae al 18% por primera vez y 79% rechaza que Rabat siga en Justicia](src/content/events/2026/11/20261115-1.md) — 14 fuentes
 - [2026/11/20261115-2 - Cadem: aprobación de Kast baja al 27% y 79% respalda el paro de camioneros](src/content/events/2026/11/20261115-2.md) — 6 fuentes
 - [2026/11/20261116-1 - Alvarado interviene en la crisis del Ministerio de Ciencia y cita a Lincolao tras el nuevo round por despidos](src/content/events/2026/11/20261116-1.md) — 12 fuentes
@@ -2176,6 +2180,7 @@
 - [2026/11/20261117-10 - La Suprema ordena a Rabat resolver una rebaja a un violador de niña y desarma su defensa ante la acusación constitucional](src/content/events/2026/11/20261117-10.md) — 7 fuentes
 - [2026/11/20261117-11 - Junaeb evalúa focalizar o prestar los computadores de Yo Elijo Mi PC mientras se negocia el Presupuesto 2027](src/content/events/2026/11/20261117-11.md) — 6 fuentes
 - [2026/11/20261117-12 - Karlezi presenta moción para prohibir reels en el hemiciclo y Alessandri la lleva a comités](src/content/events/2026/11/20261117-12.md) — 7 fuentes
+- [2026/11/20261117-13 - Estudio de Horizontal y Phaway: 53% de los adultos no comprende textos simples y mejorar la lectura elevaría 61% el PIB per cápita a 2100](src/content/events/2026/11/20261117-13.md) — 6 fuentes
 - [2026/11/20261117-2 - Araya e Ibáñez piden a Contraloría revisar el acuerdo con OpenAI, Yeomans oficia a la Cámara y MinCiencia se niega a publicar el texto](src/content/events/2026/11/20261117-2.md) — 67 fuentes
 - [2026/11/20261117-3 - Congreso despacha a ley la postergación de la Ley 21.719 de Datos Personales hasta el 15 de octubre de 2027](src/content/events/2026/11/20261117-3.md) — 8 fuentes
 - [2026/11/20261117-4 - Arenas pide disculpas al PDG tras el 'cúmulo de deseos' y la bancada las rechaza en plena ofensiva por Rabat](src/content/events/2026/11/20261117-4.md) — 8 fuentes
@@ -2202,6 +2207,7 @@
 - [2026/11/20261120-3 - Senado despacha el Presupuesto 2027 a la Cámara tras tres jornadas: rechaza la partida de Agricultura por doble empate y Campos se niega a disculparse](src/content/events/2026/11/20261120-3.md) — 8 fuentes
 - [2026/11/20261120-4 - Desde Asia, Kast defiende a sus ministros y minimiza las ofensivas parlamentarias; en X se polariza el debate por la 'crisis' de su Gobierno](src/content/events/2026/11/20261120-4.md) — 5 fuentes
 - [2026/11/20261120-5 - Contraloría oficia a MinCiencia y da 10 días hábiles para explicar el acuerdo con OpenAI y los gastos del viaje de Lincolao](src/content/events/2026/11/20261120-5.md) — 14 fuentes
+- [2026/11/20261120-6 - Kramer imita a Evelyn Matthei en Vértigo: la exalcaldesa participa de la rutina y el sketch apunta a su candidatura y al Gobierno de Kast](src/content/events/2026/11/20261120-6.md) — 5 fuentes
 - [2026/11/20261122-1 - Lincolao publica una columna en El Mercurio para defender el acuerdo con OpenAI y su diplomacia científico-tecnológica](src/content/events/2026/11/20261122-1.md) — 19 fuentes
 - [2026/11/20261122-2 - Criteria: aprobación de Kast sube cinco puntos al 23% y Rabat queda como el ministro peor evaluado](src/content/events/2026/11/20261122-2.md) — 6 fuentes
 - [2026/11/20261123-1 - La comisión revisora recibe 1.886 decretos de rebaja y Rabat envía a su defensa en lugar de comparecer](src/content/events/2026/11/20261123-1.md) — 17 fuentes

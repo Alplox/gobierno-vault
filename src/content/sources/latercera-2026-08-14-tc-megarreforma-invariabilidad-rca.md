@@ -19,4 +19,9 @@ notas: "Verificada por lectura directa. Análisis del fallo del TC (13-ago-2026)
   Gajardo ('el TC acogió la mayor parte de los requerimientos... en los
   preceptos ambientales, prácticamente todos fueron declarados
   inconstitucionales') y Leslie Sánchez. Evento 20260813-4."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260929104644/https://www.latercera.com/nacional/noticia/oposicion-triunfa-parcialmente-en-el-tc-acota-invariabilidad-tributaria-e-impugna-toda-la-compensacion-por-rca/?outputType=base-amp-type
+    fecha: "2026-12-06"
+    snapshot: "20260929104644"
 ---

@@ -14,4 +14,9 @@ notas: "Versiones cruzadas de las cuatro instituciones; Reinserción pidió sali
   de sus funciones por la vinculación familiar y que el tribunal fijó las
   medidas; Corte de Apelaciones pidió informe al juez y el juzgado despachó la
   orden de detención la tarde del 3-sep."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206212941/https://www.atacamanoticias.cl/2026/09/04/fuga-de-adolescente-condenado-a-10-anos-en-copiapo-reinsercion-fiscalia-defensoria-y-tribunales-entregan-sus-versiones-sobre-la-salida-judicial
+    fecha: "2026-12-06"
+    snapshot: "20261206212941"
 ---

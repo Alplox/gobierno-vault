@@ -10,5 +10,10 @@ notas: |
   económico, cuestiona a Macri por "dejarse correr" ante las protestas de
   diciembre de 2017 —reforma previsional— y cita el lápiz de catorce toneladas
   de piedra. Verificada por lectura completa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261012153924/https://www.canal26.com/politica/2026/09/03/javier-milei-habla-en-el-foro-de-madrid-en-chile-antes-de-reunirse-con-jose-kast/
+    fecha: "2026-12-06"
+    snapshot: "20261012153924"
 ---
 

@@ -18,4 +18,9 @@ notas: "BioBioChile (25-ago-2026, Megam Ossandón, declaraciones directas): dos
   después del 11-mar-2026; Daniel Manouchehri, presidente de esa comisión,
   confirmó a BioBioChile que apoyará la citación. Verificada por lectura
   directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261202221016/https://www.biobiochile.cl/noticias/nacional/chile/2026/08/25/algoritmos-bots-y-pagos-la-cruzada-del-congreso-para-destapar-la-influencia-de-cerimedo-en-chile.shtml
+    fecha: "2026-12-06"
+    snapshot: "20261202221016"
 ---

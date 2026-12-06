@@ -10,5 +10,10 @@ notas: |
   rumbo económico y cuestiona a Macri por "dejarse correr" ante las protestas
   de diciembre de 2017 — reforma previsional — inspiración para la estrategia
   de Kast. Fuente: Infobae (republicado). Verificada por lectura completa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206210853/https://nuevodiariodesalta.com.ar/milei-defendio-el-rumbo-economico-en-chile-y-cuestiono-a-macri-por-dejarse-correr-ante-las-protestas-de-2017
+    fecha: "2026-12-06"
+    snapshot: "20261206210853"
 ---
 

@@ -378,7 +378,7 @@ const umbralesCostoVida = [
         })}
       </div>
       <p class="text-xs text-base-content/80 mt-3">
-        Escala según el máximo real ({formatCLP(maxAjustado)}). El promedio de {formatCLP(promedioPrevios)} es el promedio de cuatro observaciones puntuales de 2006–2022, no una serie completa de salarios. La observación de Kast queda {pctInferiorKast}% por debajo de ese promedio; la dieta legal y el registro CFR se mantienen separados ({formatCLP(legalDiet)} frente a {formatCLP(actualPresidente.sueldo)}).
+        Escala según el máximo real ({formatCLP(maxAjustado)}). El promedio de {formatCLP(promedioPrevios)} es el promedio de cuatro observaciones puntuales de los mandatos 2006–2022, no una serie completa de salarios. La observación de Kast queda {pctInferiorKast}% por debajo de ese promedio; la dieta legal y el registro CFR se mantienen separados ({formatCLP(legalDiet)} frente a {formatCLP(actualPresidente.sueldo)}).
       </p>
     </section>
 
@@ -508,7 +508,7 @@ const umbralesCostoVida = [
         <h2 class="text-lg font-semibold text-base-content">Contexto de ingresos de hogares (CASEN 2024)</h2>
       </div>
       <p class="text-sm text-base-content/80 mb-4">
-        El informe oficial de {casen.periodo} publica promedios de ingresos de hogares y de subgrupos. Cada promedio corresponde al hogar; la remuneración individual se mide en la ESI. <SRef id={casen.fuente.id} />
+        El informe oficial de la CASEN {casen.ano}, con valores en pesos de {casen.periodo}, publica promedios de ingresos de hogares y de subgrupos. Cada promedio corresponde al hogar; la remuneración individual se mide en la ESI. <SRef id={casen.fuente.id} />
       </p>
       <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <div class="rounded-xl border border-base-300 bg-base-200/40 p-4">
@@ -563,11 +563,11 @@ const umbralesCostoVida = [
     </section>
 
     <section id="segundo-piso" class="mb-10 scroll-mt-20 bg-base-100 p-6 rounded-2xl border-0 shadow-[var(--shadow-border)]">
-      <h2 class="text-lg font-semibold text-base-content mb-3">Comparación cargo a cargo ({d.segundo_piso.periodo_label})</h2>
+      <h2 class="text-lg font-semibold text-base-content mb-3">Comparación cargo a cargo del Segundo Piso (Kast, {d.segundo_piso.periodo_label})</h2>
       <p class="text-sm text-base-content/80 mb-3">{d.segundo_piso.nota} <SRef id={segundoPisoFuenteId} /></p>
       <div class="overflow-x-auto">
         <table class="w-full text-sm border-collapse">
-          <caption class="sr-only">Comparación de remuneraciones del Segundo Piso entre Kast y Boric en abril de 2026</caption>
+          <caption class="sr-only">Comparación de remuneraciones del Segundo Piso entre Kast (abril de 2026) y los últimos sueldos de la administración Boric</caption>
           <thead>
             <tr class="border-b border-base-300">
               <th class="sticky left-0 z-10 bg-base-100 text-left py-2 px-3 font-medium text-base-content/80">Cargo</th>

@@ -13,4 +13,9 @@ notas: Verificada por lectura directa. La Primera Sala de la Corte de
   medio y octavo básico); el colegio solo los había dejado condicionales; la
   Corte sostuvo que mantenerlos en el mismo recinto causa 'daño psíquico a las
   víctimas'. Fecha del catálogo de sitemaps (2024-08-01).
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206200720/https://www.cnnchile.com/pais/saint-george-corte-expulsion-alumnos-fotografias-inteligencia-artificial
+    fecha: "2026-12-06"
+    snapshot: "20261206200720"
 ---

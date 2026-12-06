@@ -13,12 +13,12 @@ function init() {
   const total = Number(root.dataset.gvTlTotal || items.length);
   if (!current || !items.length) return () => {};
 
-  // En escritorio el rail tiene scroll propio: la zona visible es la
-  // intersección entre el viewport y ese contenedor, no solo el viewport. En
-  // móvil no hay contenedor con overflow (ver .gv-event-rail-sticky en
-  // global.css) y se usa el viewport. Se resuelve en cada update porque
-  // `is-enhanced` lo aplica otro módulo en astro:page-load: si se calculase una
-  // sola vez al iniciar, dependería del orden de los scripts.
+  // En escritorio la lista del rail tiene scroll propio: la zona visible es
+  // la intersección entre el viewport y ese contenedor, no solo el viewport.
+  // En móvil no hay contenedor con overflow (ver .gv-tl-scroll en global.css)
+  // y se usa el viewport. Se resuelve en cada update porque `is-enhanced` lo
+  // aplica otro módulo en astro:page-load: si se calculase una sola vez al
+  // iniciar, dependería del orden de los scripts.
   function findScroller() {
     let node = stage?.parentElement ?? null;
     while (node && !/(auto|scroll)/.test(getComputedStyle(node).overflowY)) {
@@ -51,17 +51,31 @@ function init() {
   }
   const onFocus = () => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    current.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+    const behavior = reduce ? 'auto' : 'smooth';
+    // En escritorio el scroller es la lista (.gv-tl-scroll): se centra la
+    // tarjeta actual dentro de ella sin mover la página. scrollIntoView
+    // arrastraba también el documento y descolocaba la lectura.
+    const scroller = findScroller();
+    if (scroller) {
+      const s = scroller.getBoundingClientRect();
+      const c = current.getBoundingClientRect();
+      const top = scroller.scrollTop + (c.top - s.top) - (s.height - c.height) / 2;
+      scroller.scrollTo({ top: Math.max(0, top), behavior });
+    } else {
+      current.scrollIntoView({ behavior, block: 'center' });
+    }
   };
 
   button?.addEventListener('click', onFocus);
-  window.addEventListener('scroll', onScroll, { passive: true });
+  // Captura: el scroll de la lista interna no burbujea hasta window y en
+  // escritorio ese es el scroller principal (el rail ya no scrollea entero).
+  document.addEventListener('scroll', onScroll, { capture: true, passive: true });
   window.addEventListener('resize', onScroll, { passive: true });
   update();
 
   return () => {
     button?.removeEventListener('click', onFocus);
-    window.removeEventListener('scroll', onScroll);
+    document.removeEventListener('scroll', onScroll, { capture: true });
     window.removeEventListener('resize', onScroll);
   };
 }

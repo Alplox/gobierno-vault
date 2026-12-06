@@ -93,9 +93,10 @@ segundo_piso:
   periodo_label: abril 2026
   fuente: theclinic-2026-05-19-sueldos-segundo-piso
   nota: >-
-    Primer mes completo con sueldo íntegro. Kast asumió el 11 de marzo; marzo fue
-    proporcional. Comparación basada en el reportaje de The Clinic sobre el Segundo
-    Piso de Kast vs. el de Boric.
+    Primer mes completo con sueldo íntegro de Kast. Kast asumió el 11 de marzo;
+    marzo fue proporcional. Los montos de Boric son los últimos de su
+    administración; los de Kast, de abril de 2026. Comparación basada en el
+    reportaje de The Clinic sobre el Segundo Piso de Kast vs. el de Boric.
   cargos:
     - cargo: Jefe de asesores (Segundo Piso)
       kast: { persona_id: alejandro_irarrazaval, sueldo: 6990000 }
@@ -490,11 +491,11 @@ indicadores:
     periodo: 2022–2026
     utm: 54442
     uf: 30996.73
-    ipc_inicio: 81.45
+    ipc_inicio: 89.11
     ipc_fin: 109.70
-    ipc_inicio_fecha: '2021-03-01'
+    ipc_inicio_fecha: '2022-03-01'
     ipc_fin_fecha: '2026-02-01'
-    nota: 'Medición entre marzo de 2021 y febrero de 2026, último mes completo antes del cambio de gobierno.'
+    nota: 'Medición entre marzo de 2022 y febrero de 2026, último mes completo antes del cambio de gobierno.'
   - gobierno: Piñera II
     periodo: 2018–2022
     utm: 47019

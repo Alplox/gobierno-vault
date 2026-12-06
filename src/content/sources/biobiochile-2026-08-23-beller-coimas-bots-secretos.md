@@ -16,4 +16,9 @@ notas: "BioBioChile (23-ago-2026, Génesis Friz): replicación chilena de la
   facturación de ~US$800 mil mensuales presentada como donaciones e influencia
   de Cerimedo en el gobierno boliviano (oficina en el palacio, reuniones
   sabatinas con Rodrigo Paz). Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260906125755/https://www.biobiochile.cl/noticias/internacional/america-latina/2026/08/23/expareja-de-exasesor-de-milei-habla-tras-ataque-y-revela-coimas-bots-y-secretos-del-poder-argentino.shtml
+    fecha: "2026-12-06"
+    snapshot: "20260906125755"
 ---

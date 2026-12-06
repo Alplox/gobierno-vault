@@ -15,4 +15,9 @@ notas: "Leiva: 'yo pensaba que era el lanzamiento de un nuevo reality de Canal
   'mostrar las acciones de seguridad tiene una lógica del punto de vista del
   temor'). El operativo trasladaba 191 personas privadas de libertad (evento
   20260813-1)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260826192709/https://www.t13.cl/noticia/politica/reality-similar-bukele-diputado-leiva-cuestiona-transmision-traslado-reos-talca-13-8-2026
+    fecha: "2026-12-06"
+    snapshot: "20260826192709"
 ---

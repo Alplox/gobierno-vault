@@ -13,4 +13,9 @@ notas: "Verificada por lectura directa. La promulgación se realizó en el recin
   mediante personal capacitado respetando privacidad, honra, igualdad y debido
   proceso, con mayores facultades a profesores, gestión colaborativa de
   conflictos e involucramiento de apoderados."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260828034946/https://www.chilevision.cl/noticias/nacional/pdte-kast-promulga-ley-que-permite-revision-de-mochilas-en-colegios-el-que-nada-hace-nada-teme/
+    fecha: "2026-12-06"
+    snapshot: "20260828034946"
 ---

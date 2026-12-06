@@ -22,4 +22,9 @@ notas: "Entrevista de Néstor Aburto en BioBioTV/Canal 9 (28-ago-2026) con Nadia
   estructura boliviana pequeña vs Buenos Aires. Enfatiza carácter testimonial
   ('estoy completamente convencida', 'según su relato'). Verificada por lectura
   directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206202002/https://www.canal9.cl/episodios/2026/08/28/decia-que-habia-hecho-un-nuevo-presidente-expareja-de-cerimedo-lo-vincula-con-campana-de-kast
+    fecha: "2026-12-06"
+    snapshot: "20261206202002"
 ---

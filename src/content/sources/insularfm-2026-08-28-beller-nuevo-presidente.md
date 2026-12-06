@@ -13,4 +13,9 @@ notas: Insular FM (28-ago-2026, replica integra de El Periodista, que a su vez
   bots Equipetrol con IA 1.500 contactos. Atribucion final 'Esta publicacion
   aparece primero en elperiodista'. Tercera distribucion regional que confirma
   amplitud de replica. Verificada por lectura directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206202831/https://www.insularfm.cl/expareja-de-cerimedo-asegura-vinculo-de-asesor-con-campana-de-kast-decia-que-habia-hecho-un-nuevo-presidente
+    fecha: "2026-12-06"
+    snapshot: "20261206202831"
 ---

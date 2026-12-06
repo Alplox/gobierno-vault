@@ -26,4 +26,9 @@ notas: "Segmento de análisis del sábado 22-ago. Datos del caso: mini granja de
   industria farmacéutica como mayor cliente de usuarios inauténticos.
   Complementaria/analítica: los datos base están cubiertos por prensa; su valor
   es el caveat metodológico y el contexto académico chileno."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260828062742/https://www.youtube.com/watch?v=s3Bq8V4KEsY
+    fecha: "2026-12-06"
+    snapshot: "20260828062742"
 ---

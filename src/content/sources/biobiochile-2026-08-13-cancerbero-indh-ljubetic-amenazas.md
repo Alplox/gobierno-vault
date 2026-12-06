@@ -15,4 +15,9 @@ notas: "Cobertura de BioBioChile (13-ago-2026, 17:26) de la respuesta del
   mandato autónomo', esencial para el cumplimiento de sus responsabilidades,
   poniendo en riesgo la autonomía de la institución. Se inserta en la crisis del
   INDH bajo el gobierno de Kast (ver evento 20260807-6)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260815173841/https://www.biobiochile.cl/noticias/nacional/chile/2026/08/13/operacion-cancerbero-indh-califica-de-mayor-gravedad-las-amenazas-vertidas-por-republicanos-y-udi.shtml
+    fecha: "2026-12-06"
+    snapshot: "20260815173841"
 ---

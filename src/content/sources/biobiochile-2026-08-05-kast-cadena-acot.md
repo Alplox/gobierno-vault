@@ -19,4 +19,9 @@ notas: "Cobertura principal de la cadena nacional del 5 de agosto 2026 (21:00,
   deber del Estado, pertenencia a organización criminal como delito, régimen
   penitenciario especial, agencia de decomiso). Instrucción a Martín Arrau para
   aprobar ACOT antes de Navidad. Referencia al Imacec de junio (+2,4%)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261025004448/https://www.biobiochile.cl/noticias/nacional/chile/2026/08/05/presidente-kast-anuncia-en-cadena-nacional-su-megarreforma-en-seguridad.shtml
+    fecha: "2026-12-06"
+    snapshot: "20261025004448"
 ---

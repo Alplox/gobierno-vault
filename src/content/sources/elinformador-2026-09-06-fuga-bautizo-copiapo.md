@@ -12,4 +12,9 @@ notas: "Búsqueda intensa de Carabineros y PDI al colombiano de 21 años con
   terceros; replica la declaración de Arrau sobre custodia dispuesta por el
   centro y salida solo con profesionales; órdenes de búsqueda dentro y fuera de
   Atacama con filiación de la SEBV de 1;83 m y cicatriz en el pómulo izquierdo."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206213116/https://www.elinformadorchile.cl/2026/09/06/corrupcion-lo-que-se-sabe-del-reo-condenado-por-homicidio-que-se-fugo-tras-asistir-al-bautizo-de-su-hijo
+    fecha: "2026-12-06"
+    snapshot: "20261206213116"
 ---

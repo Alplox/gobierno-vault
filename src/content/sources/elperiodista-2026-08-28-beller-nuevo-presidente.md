@@ -16,4 +16,9 @@ notas: "El Periodista (28-ago-2026, replica de BioBioChile con attribution
   Bio como origen y enlaces internos a oficios Secom. Segunda prensa distinta
   que valida nucleo factual sin anadir verificacion independiente. Verificada
   por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260911074244/https://www.elperiodista.cl/2026/08/expareja-de-cerimedo-confirma-vinculo-de-asesor-con-campana-de-kast-decia-que-habia-hecho-un-nuevo-presidente/
+    fecha: "2026-12-06"
+    snapshot: "20260911074244"
 ---

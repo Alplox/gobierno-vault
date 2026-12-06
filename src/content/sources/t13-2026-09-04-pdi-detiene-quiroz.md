@@ -13,4 +13,9 @@ notas: Detención de F.M.R.C. por la BIPE Temuco en Cunco por delitos de amenaza
   antecedentes a Meta y Google y cruzó nombre, fecha de nacimiento, teléfono
   de recuperación e interacciones con familiares para identificar al autor;
   diligencias de la Fiscalía de Análisis Criminal y Focos Investigativos de La Araucanía.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260905050752/https://www.t13.cl/noticia/nacional/pdi-detiene-hombre-investigado-amenaza-redes-sociales-contra-ministro-quiroz-4-9-2026
+    fecha: "2026-12-06"
+    snapshot: "20260905050752"
 ---

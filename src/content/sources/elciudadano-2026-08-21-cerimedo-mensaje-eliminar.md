@@ -25,4 +25,9 @@ notas: "Cita a Página/12. La fiscal Yolanda Aguilera confirmó que el block de
   (emol/La Nación consignan 24): vuelo de Aerolíneas Argentinas a las 2 AM,
   detenido una hora antes; violencia física en junio-julio admitida por la
   defensa como 'hechos personales'. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260822023914/https://www.elciudadano.com/latinoamerica/o-la-eliminamos-ya-o-estamos-jodidos-fiscalia-confirma-mensaje-hallado-en-celular-de-cerimedo-mientras-enfrenta-causa-por-tentativa-de-femicidio/08/21/
+    fecha: "2026-12-06"
+    snapshot: "20260822023914"
 ---

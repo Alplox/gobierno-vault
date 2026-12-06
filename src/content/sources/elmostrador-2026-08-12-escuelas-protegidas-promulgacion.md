@@ -15,4 +15,9 @@ notas: "Verificada por lectura directa. La ley permite revisar mochilas y
   facultad de recurrir a Carabineros/PDI ante la negativa del estudiante y la
   inhabilidad de 5 años a la gratuidad universitaria. Contexto de reveses del
   Ejecutivo ante el TC."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260816085118/https://www.elmostrador.cl/noticias/pais/2026/08/12/presidente-kast-advierte-durante-promulgacion-de-escuelas-protegidas-el-que-nada-hace-nada-teme/
+    fecha: "2026-12-06"
+    snapshot: "20260816085118"
 ---

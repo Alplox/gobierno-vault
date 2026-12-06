@@ -13,4 +13,9 @@ notas: "A 20 días del cambio de mando, el Ministerio de Energía aún no
   Estado, ENAP traspasó más de $500 millones a la cartera con promesa de
   devolución, y la deuda pasaría al gobierno entrante. La Ley de Presupuestos
   2026 consideraría fondos."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260221075354/https://www.theclinic.cl/2026/02/19/la-deuda-pendiente-por-gas-a-precio-justo-a-veinte-dias-del-cambio-de-mando-el-ministerio-de-energia-aun-no-concreta-traspaso-de-533-millones-a-enap/
+    fecha: "2026-12-06"
+    snapshot: "20260221075354"
 ---
