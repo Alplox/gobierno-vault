@@ -13,4 +13,9 @@ notas: >-
   una nueva empresa tecnológica. Reitera los hitos de la trayectoria, el
   origen del producto, la ronda de Frontier y la salida de la compañía, y
   cierra con la misma reflexión sobre los fundadores latinos y la inversión.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20210319133003/https://www.youtube.com/watch?v=BJeMyVFVhJA
+    fecha: "2026-12-06"
+    snapshot: "20210319133003"
 ---

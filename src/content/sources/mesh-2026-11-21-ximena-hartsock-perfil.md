@@ -13,4 +13,9 @@ notas: >-
   x.com/ximenahartsock/status/1882425014965645353. La propia plataforma advierte
   que puede cometer errores. Se usa solo como respaldo de que la cuenta de X
   estuvo activa hasta 2025, no como fuente de sus contenidos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206185422/https://me.sh/profile/dr-ximena-hartsock
+    fecha: "2026-12-06"
+    snapshot: "20261206185422"
 ---

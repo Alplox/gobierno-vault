@@ -14,4 +14,9 @@ notas: >-
   software, doctorado en Administracion y Politicas en George Washington,
   participacion en CES 2022 y CES 2026, y 16 referencias de prensa. Contraste
   con entrevistas y cronicas ya citadas.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20131125135223/http://www.crunchbase.com:80/person/ximena-hartsock
+    fecha: "2026-12-06"
+    snapshot: "20131125135223"
 ---

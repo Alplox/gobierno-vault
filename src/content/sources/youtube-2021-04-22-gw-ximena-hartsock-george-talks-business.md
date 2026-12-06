@@ -14,4 +14,9 @@ notas: >-
   trabajos de barman y ninera, su carrera en escuelas publicas de Washington,
   el nombramiento por Adrian Fenty y la fundacion de Phone2Action. Tambien
   describe a BuildWithin como una empresa de aprendizajes tecnologicos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260412190041/https://www.youtube.com/watch?v=ox-lVPz7D9Y
+    fecha: "2026-12-06"
+    snapshot: "20260412190041"
 ---

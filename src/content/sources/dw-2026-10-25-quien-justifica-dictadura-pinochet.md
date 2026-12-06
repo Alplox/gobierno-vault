@@ -12,4 +12,9 @@ notas: Ficha y version en audio del documental de DW (25-oct-2026, seccion
   opinion sobre los perpetradores cambio con el tiempo. Es el mismo contenido
   del video de YouTube del 23-oct, registrado aparte por tratarse de la version
   publicada en el portal del medio.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206184012/https://www.dw.com/es/qui%C3%A9n-y-por-qu%C3%A9-justifica-la-dictadura-de-pinochet/audio-79755539
+    fecha: "2026-12-06"
+    snapshot: "20261206184012"
 ---

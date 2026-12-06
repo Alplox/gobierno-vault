@@ -12,4 +12,9 @@ notas: >-
   como Why I Stopped Doing Annual Employee Reviews, de enero de 2018. Respaldo
   de la identidad profesional Hartsock y de la existencia previa de la cuenta
   de X.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260717075408/https://www.entrepreneur.com/author/ximena-hartsock
+    fecha: "2026-12-06"
+    snapshot: "20260717075408"
 ---

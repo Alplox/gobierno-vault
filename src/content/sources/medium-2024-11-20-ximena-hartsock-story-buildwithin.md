@@ -15,4 +15,9 @@ notas: >-
   Lopez y Philip Minardi. Recuerda que en 2020 fueron la única empresa de
   Virginia en graduar y convertir desarrolladores mediante un aprendizaje
   registrado.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20241130094402/https://medium.com/@ximenahartsock_60317/the-story-of-buildwithin-built-by-and-for-apprentices-28e99d26a30c
+    fecha: "2026-12-06"
+    snapshot: "20241130094402"
 ---

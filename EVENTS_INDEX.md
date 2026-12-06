@@ -2294,6 +2294,7 @@
 - [2025/07/20250728-1 - Robo de $6.150 millones al Banco Itaú de Valparaíso: forado desde local colindante y oxicorte para vaciar la bóveda](src/content/events/2025/07/20250728-1.md) — 11 fuentes
 - [2025/07/20250728-2 - Evelyn Matthei anuncia querella contra el Partido Republicano por campañas de bots y fake news: 'Yo no mando a bots a decir las cosas'](src/content/events/2025/07/20250728-2.md) — 9 fuentes
 - [2025/07/20250730-1 - Contraloría ordena sumario en Melipeuco por contratos de familiares del alcalde Cuminao e irregularidades por $81 millones](src/content/events/2025/07/20250730-1.md) — 6 fuentes
+- [2025/07/20250731-1 - Derrumbe en la mina El Teniente de Codelco deja seis trabajadores fallecidos tras un evento sísmico en Andesita](src/content/events/2025/07/20250731-1.md) — 7 fuentes
 - [2025/08/20250806-1 - Confesiones de un creador de fake news del plebiscito 2022: guiones para desinformar en Rebaño Consultores, un operador de Copesa y visitas de diputados de derecha; su exdirector terminó contratado por la ANFP](src/content/events/2025/08/20250806-1.md) — 3 fuentes
 - [2025/08/20250812-1 - Santa Cruz dice que le doleria la guata gobernar con Kast y el republicano le receta viadil](src/content/events/2025/08/20250812-1.md) — 6 fuentes
 - [2025/08/20250813-1 - Kast no asiste a comisión investigadora por robo de cables de cobre](src/content/events/2025/08/20250813-1.md) — 17 fuentes
@@ -2315,9 +2316,11 @@
 - [2025/10/20251030-1 - Providencia interpone querella contra tres estudiantes del Liceo Lastarria tras disturbios con bombas molotov y estudia su expulsión](src/content/events/2025/10/20251030-1.md) — 5 fuentes
 - [2025/11/20251105-1 - Operación Fortaleza 3: megaoperativo nacional de Carabineros y PDI deja 2.495 detenidos y 452 kilos de droga incautados bajo el gobierno de Boric](src/content/events/2025/11/20251105-1.md) — 5 fuentes
 - [2025/11/20251109-1 - Vocero de Kast dice que el comando 'no va a entrar' en el debate de DD.HH. e indultos, en plena polémica por Kaiser y Punta Peuco](src/content/events/2025/11/20251109-1.md) — 3 fuentes
+- [2025/11/20251109-2 - Reportea revela financiamiento de la Asociación de AFP a la fundación de Bernardo Fontaine y pagos a influencers de la red de trolls que atacó a Matthei y Jara](src/content/events/2025/11/20251109-2.md) — 8 fuentes
 - [2025/11/20251110-1 - Fiscalía abre nueva causa por cohecho contra el alcalde de Río Bueno Luis Reyes tras separar las causas de delitos económicos](src/content/events/2025/11/20251110-1.md) — 3 fuentes
 - [2025/11/20251110-2 - Los ocho candidatos protagonizan el último debate ANATEL antes de la primera vuelta](src/content/events/2025/11/20251110-2.md) — 10 fuentes
 - [2025/11/20251110-3 - Senado aprueba la acusación constitucional contra Antonio Ulloa y lo destituye](src/content/events/2025/11/20251110-3.md) — 7 fuentes
+- [2025/11/20251111-1 - Ministra Paola Plaza condena a Miguel Krassnoff a 20 años por secuestros calificados en Londres 38 y sustracción de dos menores](src/content/events/2025/11/20251111-1.md) — 7 fuentes
 - [2025/11/20251113-1 - CIPER revela DMs de Iván Poduje —del comando de Kast— con cuentas troll que atacaron a Matthei y Jara: 'Tenemos un café pendiente'](src/content/events/2025/11/20251113-1.md) — 6 fuentes
 - [2025/11/20251114-1 - Primer condenado por delito común ingresa al ex penal Punta Peuco](src/content/events/2025/11/20251114-1.md) — 1 fuente
 - [2025/11/20251116-1 - Primera vuelta presidencial 2025: Jeannette Jara y José Antonio Kast pasan a segunda vuelta](src/content/events/2025/11/20251116-1.md) — 6 fuentes

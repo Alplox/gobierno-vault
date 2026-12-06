@@ -19,4 +19,9 @@ notas: >-
   article:published_time de la metadata del sitio de AFGE y no con una versión
   distinta: el cuerpo del comunicado dice "FOR IMMEDIATE RELEASE October 02,
   2009". Fuente secundaria.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260312070715/https://en.wikipedia.org/wiki/Ximena_Lincolao
+    fecha: "2026-12-06"
+    snapshot: "20260312070715"
 ---

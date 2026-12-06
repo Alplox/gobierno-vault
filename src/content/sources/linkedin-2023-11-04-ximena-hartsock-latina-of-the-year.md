@@ -12,4 +12,9 @@ notas: >-
   responde bajo el nombre Dr. Ximena Gates Lincolao y con el cargo de ministra
   de Ciencia, Tecnología, Conocimiento e Innovacion de Chile, metadata actualizada
   con posterioridad. Respaldo del uso combinado de apellidos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206185345/https://es.linkedin.com/posts/rmunita_felicitaciones-dr-ximena-hartsock-un-activity-7126566842457837570-uIUQ
+    fecha: "2026-12-06"
+    snapshot: "20261206185345"
 ---

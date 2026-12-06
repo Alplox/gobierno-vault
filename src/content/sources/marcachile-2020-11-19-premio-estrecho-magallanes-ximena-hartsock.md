@@ -15,4 +15,9 @@ notas: >-
   publicado por Marca Chile el 19-nov-2020; la página no indica fecha propia.
   El premio se enmarca en la conmemoración de los 500 años del descubrimiento
   del estrecho y la primera vuelta al mundo.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20250413110205/https://marcachile.cl/magallanes-500-a%C3%B1os/
+    fecha: "2026-12-06"
+    snapshot: "20250413110205"
 ---

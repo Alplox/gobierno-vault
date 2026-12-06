@@ -19,4 +19,9 @@ notas: >-
   en 2016 declaró que el lenguaje usado contra inmigrantes y quienes son
   distintos era dañino y llamó a construir puentes. Contrástese con las
   entrevistas en primera persona de 2018 y 2021.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20250722025113/https://www.forbes.com/sites/forbestreptalks/2016/11/21/this-immigrant-entrepreneurs-startup-connects-companies-and-causes-with-lawmakers/
+    fecha: "2026-12-06"
+    snapshot: "20250722025113"
 ---

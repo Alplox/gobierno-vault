@@ -12,4 +12,9 @@ notas: >-
   diciembre, con Jeb Ory asumiendo como CEO, mas de 25 millones de usuarios en
   2020 y el anuncio de una nueva empresa tecnológica. Contraste con la carta de
   despedida y con la fundacion de BuildWithin en 2022.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260410151247/https://technical.ly/startups/ximena-hartsock-departs-phone2action/
+    fecha: "2026-12-06"
+    snapshot: "20260410151247"
 ---

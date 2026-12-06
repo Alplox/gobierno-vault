@@ -15,4 +15,9 @@ notas: >-
   capital de 2013 y 2016, la inversion de Frontier en 2019, la venta posterior
   a Quorum, la creacion de BuildWithin en 2022 y las propiedades declaradas en
   McLean, La Reina, Ñuñoa y Coquimbo.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260519182247/https://www.latercera.com/pulso/noticia/la-ministra-lincolao-explica-en-sus-palabras-como-logro-su-sueno-americano/
+    fecha: "2026-12-06"
+    snapshot: "20260519182247"
 ---
