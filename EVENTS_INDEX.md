@@ -2148,7 +2148,7 @@
 - [2026/11/20261111-4 - Rabat entrega al Senado 308 decretos de rebaja: 291 con orden judicial y 17 firmados sin fallo de la Suprema](src/content/events/2026/11/20261111-4.md) — 9 fuentes
 - [2026/11/20261111-5 - AWS pone en marcha su región en Chile con inversión de US$4.000 millones y Kast afirma que el país entra a las grandes ligas](src/content/events/2026/11/20261111-5.md) — 9 fuentes
 - [2026/11/20261111-6 - MinCiencia y ElevenLabs firman un memorando para entregar hasta 44 millones de créditos de IA de voz a startups chilenas](src/content/events/2026/11/20261111-6.md) — 12 fuentes
-- [2026/11/20261111-7 - Quiroz reconoce por primera vez la recesión técnica ante Bloomberg y abre la puerta a más capital privado en Codelco](src/content/events/2026/11/20261111-7.md) — 119 fuentes
+- [2026/11/20261111-7 - Quiroz reconoce por primera vez la recesión técnica ante Bloomberg y abre la puerta a más capital privado en Codelco](src/content/events/2026/11/20261111-7.md) — 120 fuentes
 - [2026/11/20261111-8 - Reportajes Teletrece reconstruye el chat de ministros por el 18-O: Arrau pide prudencia, Barros se opone a callar y Rincón advierte de 'autogoles'](src/content/events/2026/11/20261111-8.md) — 7 fuentes
 - [2026/11/20261111-9 - Contraloría fija en 2027 el primer aporte al Fondo Autónomo de Protección Previsional y Hacienda insiste en 2028](src/content/events/2026/11/20261111-9.md) — 15 fuentes
 - [2026/11/20261112-1 - Kast mantiene su gira a Asia en pleno paro de camioneros: La Moneda evaluó suspenderla y la oposición exige que se quede en Chile](src/content/events/2026/11/20261112-1.md) — 6 fuentes
@@ -2235,7 +2235,7 @@
 - [2026/11/20261125-8 - Sernageomin reordena la Subdirección Nacional de Geología por resolución exenta y genera rechazo de geólogos](src/content/events/2026/11/20261125-8.md) — 6 fuentes
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
-- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 125 fuentes
+- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 127 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 13 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 14 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
@@ -2256,11 +2256,13 @@
 - [2026/11/20261130-2 - Hombre de 32 años se prende fuego frente a La Moneda tras cinco meses desempleado](src/content/events/2026/11/20261130-2.md) — 10 fuentes
 - [2026/11/20261130-3 - Neme cuestiona la falta de agenda del Gobierno y de la oposición en Mucho Gusto y defiende a los matinales](src/content/events/2026/11/20261130-3.md) — 9 fuentes
 - [2026/11/20261130-4 - La Cámara rechaza la acusación constitucional contra Rabat por dos votos y lo mantiene en el cargo](src/content/events/2026/11/20261130-4.md) — 11 fuentes
+- [2026/11/20261130-5 - PAES Regular 2026: 300.810 inscritos, la cifra más alta de su historia, rinden entre el 30-nov y el 2-dic](src/content/events/2026/11/20261130-5.md) — 6 fuentes
 - [2026/12/20261201-1 - Imacec de octubre cae 1,7% y encadena la cuarta contracción anual consecutiva](src/content/events/2026/12/20261201-1.md) — 12 fuentes
 - [2026/12/20261201-2 - Rosanna Costa presenta su renuncia al Banco Central y deja el cargo en febrero de 2027](src/content/events/2026/12/20261201-2.md) — 9 fuentes
 - [2026/12/20261201-3 - Encuesta CEP de diciembre: aprobación de Kast cae a 21% y desaprobación sube a 69%](src/content/events/2026/12/20261201-3.md) — 6 fuentes
 - [2026/12/20261201-4 - Entra en vigencia la exención transitoria del IVA a la venta de viviendas nuevas](src/content/events/2026/12/20261201-4.md) — 5 fuentes
 - [2026/12/20261201-5 - ANEF eleva a cerca de mil las no renovaciones de contratas y Hacienda instala la mesa revisora](src/content/events/2026/12/20261201-5.md) — 12 fuentes
+- [2026/12/20261202-1 - Gobierno propone que la UAF suspenda 15 días transacciones sospechosas y la mixta aprueba el artículo primero por 9-1](src/content/events/2026/12/20261202-1.md) — 5 fuentes
 - [2026/12/20261203-1 - El Ministerio de las Culturas desmiente a Jorge Baradit por la pensión de la viuda de Patricio Guzmán y la hija del cineasta contradice la versión oficial](src/content/events/2026/12/20261203-1.md) — 16 fuentes
 - [2026/12/20261204-1 - Corte de Valparaíso reitera plazo de 24 horas a Justicia por rebaja de condena y advierte multa y eventual desacato](src/content/events/2026/12/20261204-1.md) — 6 fuentes
 - [2026/12/20261204-2 - Kast remueve a Iván Poduje del Minvu tras polémica con la Dipres por cifras de ejecución](src/content/events/2026/12/20261204-2.md) — 20 fuentes
