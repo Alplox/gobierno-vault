@@ -11,4 +11,9 @@ notas: >-
   transportistas", afirma que "ha sido difícil, no ha sido un año fácil" y
   contrasta el alza de combustibles con la baja de robos de camiones. Leída con
   defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261110163708/https://www.24horas.cl/actualidad/nacional/kast-camioneros-pensar-chile-paro-nacional
+    fecha: "2026-12-07"
+    snapshot: "20261110163708"
 ---

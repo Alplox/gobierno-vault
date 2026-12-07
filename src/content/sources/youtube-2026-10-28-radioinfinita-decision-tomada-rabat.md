@@ -14,4 +14,9 @@ notas: >-
   Muñoz y el anuncio de acusación. Fuente redundante de la sesión ya documentada
   en el evento 20261028-7. No se pudo generar snapshot externo; Wayback falló al
   intentar Save Page Now. Metadatos verificados con la transcripción entregada.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261204061840/https://www.youtube.com/watch?v=OIBFt0gCJis
+    fecha: "2026-12-07"
+    snapshot: "20261204061840"
 ---

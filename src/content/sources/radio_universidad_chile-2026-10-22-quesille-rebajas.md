@@ -19,4 +19,9 @@ notas: "Entrevista del 22-oct-2026 a Anuar Quesille en Radioanálisis. Califica 
   propia argumentación'. Afirma que este año hay 'al menos más de 10 sentencias'
   que negaron el beneficio y que la Defensoría no revisará cada caso porque su
   postura es clara."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261113112632/https://radio.uchile.cl/2026/10/22/defensor-de-la-ninez-bajo-ninguna-circunstancia-procede-la-concesion-de-beneficios-para-condenados-por-delitos-sexuales/
+    fecha: "2026-12-07"
+    snapshot: "20261113112632"
 ---

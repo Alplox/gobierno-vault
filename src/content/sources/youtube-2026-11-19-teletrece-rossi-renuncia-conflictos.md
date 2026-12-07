@@ -11,4 +11,9 @@ notas: >-
   por desvinculaciones. Incluye la explicación de la ministra sobre los sumarios
   por hurto y Ley Karin y el respaldo del vicepresidente Claudio Alvarado.
   Transcripción aportada por el usuario con errores de reconocimiento de voz.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261120173454/https://www.youtube.com/watch?v=je1j35a5IWU
+    fecha: "2026-12-07"
+    snapshot: "20261120173454"
 ---

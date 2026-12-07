@@ -13,4 +13,9 @@ notas: "Balance entregado en el Cogrid del Estadio Claro Arena de la Universidad
   estimó en cerca de 200 hectáreas la superficie afectada (el titular consigna
   250). El director nacional subrogante de Sernageomin, Mauricio Lorca, calificó
   el fenómeno como un flash flood."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261009145045/https://www.emol.com/noticias/Nacional/2026/10/09/1213693/aluvion-las-condes-balance-bomberos.html
+    fecha: "2026-12-07"
+    snapshot: "20261009145045"
 ---

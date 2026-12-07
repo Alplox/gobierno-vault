@@ -13,4 +13,9 @@ notas: >-
   octubre 2026", mientras la prensa sitúa la sesión el miércoles 28; la
   discrepancia de fecha no fue conciliada. Verificada por transcripción del
   video.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261126042506/https://www.youtube.com/watch?v=DOPEv2dqn6Q
+    fecha: "2026-12-07"
+    snapshot: "20261126042506"
 ---

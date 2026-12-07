@@ -15,4 +15,9 @@ notas: >-
   Magallanes y de la Federación Centro Sur. Consigna la adhesión de la Asociación
   Gremial de Dueños de Camiones de Talca y el rechazo de la CNDC y la CNTC a la
   convocatoria de Fuerza del Norte. Leída con read_url.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261125023411/https://www.biobiochile.cl/noticias/nacional/chile/2026/11/09/camioneros-de-los-angeles-inician-movilizacion-en-la-ruta-5-sur-por-alza-de-combustibles.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261125023411"
 ---

@@ -15,4 +15,9 @@ notas: >-
   concesión, el alcance exclusivamente metropolitano y la letra chica del
   "hasta", junto a defensas de la medida y cruces entre usuarios; se citan como
   opiniones, sin atribuirles representatividad.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261013013158/https://x.com/GobiernodeChile/status/2109802028830490991
+    fecha: "2026-12-07"
+    snapshot: "20261013013158"
 ---

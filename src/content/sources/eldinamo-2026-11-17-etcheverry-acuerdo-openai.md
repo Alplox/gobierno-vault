@@ -10,4 +10,9 @@ notas: >-
   quién se firmó, el contenido de las colaboraciones, los intercambios y el
   contexto, y afirma que pareciera que se están saltando los protocolos de
   transparencia y de normativa vigente.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119113120/https://www.eldinamo.cl/politica/2026/11/17/las-dudas-de-ex-ministra-etcheverry-por-acuerdo-con-openai-no-prever-que-va-a-generar-preguntas-es-una-torpeza-politica/
+    fecha: "2026-12-07"
+    snapshot: "20261119113120"
 ---

@@ -13,4 +13,9 @@ notas: >-
   de las bancadas. Fuente redundante de la sesión ya documentada en el evento
   20261028-7. No se pudo generar snapshot externo; Wayback falló al intentar
   Save Page Now. Metadatos verificados con la transcripción entregada.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261126060006/https://www.youtube.com/watch?v=2hsQ3ufT8E4
+    fecha: "2026-12-07"
+    snapshot: "20261126060006"
 ---

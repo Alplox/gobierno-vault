@@ -12,4 +12,9 @@ notas: "Transcripción del tenso momento en la entrevista al biministro de
   presupuesto y que una parte importante financiará obras hidráulicas, y que hay
   que analizar el presupuesto en su conjunto con mirada de mediano y largo
   plazo."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261012080814/https://www.lacuarta.com/chile/noticia/no-me-conteste-una-obviedad-poh-neme-prometio-contenerse-pero-termino-a-los-gritos-tras-respuesta-de-ministro-de-op/
+    fecha: "2026-12-07"
+    snapshot: "20261012080814"
 ---

@@ -17,4 +17,9 @@ notas: >-
   y los dos peajes de 4.000 pesos del trayecto Viña del Mar-Santiago. Incluye
   declaraciones de Louis de Grange en EmolTV sobre la antigüedad del contrato
   como variable crítica y no la ubicación de la autopista
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261015081957/https://www.emol.com/noticias/Economia/2026/10/14/1214011/tag-regiones-mop.html
+    fecha: "2026-12-07"
+    snapshot: "20261015081957"
 ---

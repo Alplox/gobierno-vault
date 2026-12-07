@@ -10,4 +10,9 @@ notas: >-
   frase completa de Manouchehri con la comparación "Irrazábal", la versión amplia
   del diagnóstico de Arenas en Tolerancia Cero y el antecedente de que las tres
   ministras salidas del gabinete son mujeres. Retoma declaraciones del 17-nov.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261120112100/https://eldesconcierto.cl/actualidad/racismo-clasismo-y-misoginia-criticas-al-gobierno-diferencia-tratos-ministros-lincolao-y-rabat-n5464206
+    fecha: "2026-12-07"
+    snapshot: "20261120112100"
 ---

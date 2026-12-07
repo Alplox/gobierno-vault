@@ -11,4 +11,9 @@ notas: "Caso análogo previo dentro del mismo patrón de agosto (enlazado por la
   formalizada en Talca el 15-ago-2026 por amenazas contra el presidente Kast
   realizadas en comentarios de Instagram. Contexto del patrón de formalizaciones
   por amenazas a autoridades vía redes."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119033844/https://www.biobiochile.cl/noticias/nacional/region-del-maule/2026/08/15/tras-comentarios-en-instagram-formalizan-por-amenazas-contra-presidente-kast-a-mujer-en-talca.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261119033844"
 ---

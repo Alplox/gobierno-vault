@@ -16,4 +16,9 @@ notas: "El Ciudadano (16-sep-2025, Leonardo Buitrago): perfil exhaustivo de
   información falsa sobre la propuesta constitucional; (6) Rol de socio local
   Enrique José García Arancibia en Chile; (7) Declaración como testigo en el
   Coimagate ANDIS argentino. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206202345/https://www.elciudadano.com/latinoamerica/del-bolsonarismo-y-la-derecha-diario-a-chile-el-itinerario-de-cerimedo-antes-de-ser-testigo-clave-del-coimagate-andis-que-sacude-a-milei/09/16/
+    fecha: "2026-12-06"
+    snapshot: "20261206202345"
 ---

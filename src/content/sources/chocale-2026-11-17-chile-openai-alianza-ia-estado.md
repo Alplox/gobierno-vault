@@ -10,4 +10,9 @@ notas: |
   de Lincolao sobre controles claros, supervisión humana, indicadores concretos
   y servicios más simples, además de las tres áreas prioritarias y el comité
   conjunto que sesionará mensualmente en la fase inicial.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261118055511/https://chocale.cl/2026/11/chile-y-openai-firman-alianza-para-usar-ia-en-el-estado/
+    fecha: "2026-12-07"
+    snapshot: "20261118055511"
 ---

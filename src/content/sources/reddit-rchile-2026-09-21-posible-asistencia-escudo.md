@@ -13,4 +13,9 @@ notas: >-
   indefinición oficial y la espera de una postura formal. Los comentarios se
   usan como registro de recepción de una comunidad autoseleccionada y sus
   afirmaciones no se presentan como hechos. Evento 20260922-3.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207020918/https://www.reddit.com/r/chile/comments/1wmn3ac/posible_asistencia_de_kast_a_escudo_de_las
+    fecha: "2026-12-07"
+    snapshot: "20261207020918"
 ---

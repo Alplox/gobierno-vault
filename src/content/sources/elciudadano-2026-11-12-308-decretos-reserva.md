@@ -14,4 +14,9 @@ notas: >-
   Vodanovic, Daniella Cicardini, Claudia Pascual, Matías Walker (quien pidió
   precisar en cuántos casos hubo recursos de amparo), Arturo Squella y Daniel
   Manouchehri. Leída completa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261121093745/https://www.elciudadano.com/justicia/rabat-entrega-308-decretos-de-rebajas-a-condenados-por-delitos-sexuales-pero-sus-nombres-quedan-bajo-llave/11/12/
+    fecha: "2026-12-07"
+    snapshot: "20261121093745"
 ---

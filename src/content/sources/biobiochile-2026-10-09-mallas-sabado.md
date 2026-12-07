@@ -12,4 +12,9 @@ notas: "Catalina San Martín reveló que la instalación de mallas dinámicas pa
   contenidas. Cifras municipales al 9 de octubre: 3,1 km2 afectados, 2.015
   viviendas afectadas, 55 en condición de inhabitabilidad, 12 km de avenidas y
   3 km de calles dañadas, con vehículos trasladados al Estadio Claro Arena."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261011144307/https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/10/09/el-lamento-de-alcaldesa-de-las-condes-el-sabado-partia-instalacion-de-mallas-para-contener-aluviones.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261011144307"
 ---

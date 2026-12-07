@@ -11,4 +11,9 @@ notas: >-
   la senadora Daniella Cicardini y el diputado Daniel Manouchehri, además de
   la aclaración de Quiroz a T13 de que aumentar capital privado no equivale a
   privatizar. Verificada con fetch-content.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261113060128/https://www.eldinamo.cl/economia/2026/11/11/maximo-pacheco-acusa-campana-para-vender-codelco-y-quiroz-sale-a-explicar-llamado-a-mas-capital-privado/
+    fecha: "2026-12-07"
+    snapshot: "20261113060128"
 ---

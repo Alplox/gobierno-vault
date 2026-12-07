@@ -11,4 +11,9 @@ notas: >-
   alza de combustibles y la falta de reajuste de tarifas, con la advertencia de
   que cientos de pequeños y medianos transportistas estaban al borde de la
   quiebra. URL verificada (HTTP 200).
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261109225203/https://www.adnradio.cl/2026/11/06/camioneros-del-norte-endurecen-postura-y-convocan-a-paro-nacional-por-alza-de-los-combustibles/
+    fecha: "2026-12-07"
+    snapshot: "20261109225203"
 ---

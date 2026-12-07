@@ -13,4 +13,9 @@ notas: >-
   Koehler valoró la aprobación y anunció el nombramiento de consejeros; el Ejecutivo
   debe enviar la primera propuesta al Senado a más tardar nueve meses antes de la
   nueva vigencia.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261124232316/https://www.latercera.com/pulso/noticia/congreso-aprueba-postergacion-de-la-ley-de-proteccion-de-datos/
+    fecha: "2026-12-07"
+    snapshot: "20261124232316"
 ---

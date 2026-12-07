@@ -13,4 +13,9 @@ notas: >-
   rapidez frente al tráfico que hoy pasa por EE.UU., resiliencia y redundancia, y
   ahorro de costos de intermediación-. Cuestiona además la ruptura histórica del
   no alineamiento por el alineamiento con EE.UU. y el Escudo de las Américas.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261117144505/https://www.youtube.com/watch?si=qK2y7oXvbgh5NNgV&v=BVMLVfLoD1k&feature=youtu.be
+    fecha: "2026-12-07"
+    snapshot: "20261117144505"
 ---

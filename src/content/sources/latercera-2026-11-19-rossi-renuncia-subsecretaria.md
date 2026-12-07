@@ -10,4 +10,9 @@ notas: >-
   Presidencia con la aceptación de la renuncia y el nombramiento de Carolina
   Calvo; detalla el correo interno de Rossi y la intervención previa de La
   Moneda. Verificado con r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261121223951/https://www.latercera.com/nacional/noticia/carolina-rossi-renuncia-a-la-subsecretaria-de-ciencia-tras-la-crisis-en-el-ministerio/
+    fecha: "2026-12-07"
+    snapshot: "20261121223951"
 ---

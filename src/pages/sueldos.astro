@@ -36,7 +36,7 @@ const {
 } = d.derivados;
 
 const cargos = d.segundo_piso.cargos;
-const segundoPisoJulio = d.segundo_piso_julio;
+const segundoPisoSep = d.segundo_piso_sep;
 const otrasAutoridades = d.otras_autoridades;
 const segundoPisoFuenteId = d.segundo_piso.fuente.id;
 const topesFuenteId = d.topes_dipres.fuente.id;
@@ -128,7 +128,7 @@ const umbralesCostoVida = [
   <div
     id="gv-sueldos-shell"
     class="gv-event-shell"
-    data-toc-contexto="topes,segundo-piso,segundo-piso-julio,autoridades,remuneraciones-reales,reajustes,legal,fuentes"
+    data-toc-contexto="topes,segundo-piso,segundo-piso-sep,autoridades,remuneraciones-reales,reajustes,legal,fuentes"
   >
     <aside class="gv-event-toc" aria-label="Índice de contenidos">
       <div class="gv-event-toc-sticky not-prose">
@@ -605,21 +605,21 @@ const umbralesCostoVida = [
       </p>
     </section>
 
-    <section id="segundo-piso-julio" class="mb-10 scroll-mt-20 bg-base-100 p-6 rounded-2xl border-0 shadow-[var(--shadow-border)]">
-      <h2 class="text-lg font-semibold text-base-content mb-3">Lectura del Registro a {segundoPisoJulio.periodo_label}</h2>
-      <p class="text-sm text-base-content/80 mb-3">{segundoPisoJulio.nota} <SRef id={segundoPisoJulio.fuente.id} /></p>
+    <section id="segundo-piso-sep" class="mb-10 scroll-mt-20 bg-base-100 p-6 rounded-2xl border-0 shadow-[var(--shadow-border)]">
+      <h2 class="text-lg font-semibold text-base-content mb-3">Lectura del Registro a {segundoPisoSep.periodo_label}</h2>
+      <p class="text-sm text-base-content/80 mb-3">{segundoPisoSep.nota} <SRef id={segundoPisoSep.fuente.id} /></p>
       <div class="overflow-x-auto">
         <table class="w-full text-sm border-collapse">
-          <caption class="sr-only">Remuneraciones del Segundo Piso registradas en {segundoPisoJulio.periodo_label}</caption>
+          <caption class="sr-only">Remuneraciones del Segundo Piso registradas en {segundoPisoSep.periodo_label}</caption>
           <thead>
             <tr class="border-b border-base-300">
               <th class="sticky left-0 z-10 bg-base-100 text-left py-2 px-3 font-medium text-base-content/80">Cargo</th>
               <th class="text-left py-2 px-3 font-medium text-base-content/80">Persona</th>
-              <th class="text-right py-2 px-3 font-medium text-base-content/80">Sueldo {segundoPisoJulio.periodo_label}</th>
+              <th class="text-right py-2 px-3 font-medium text-base-content/80">Sueldo {segundoPisoSep.periodo_label}</th>
             </tr>
           </thead>
           <tbody>
-            {segundoPisoJulio.filas.map((f) => (
+            {segundoPisoSep.filas.map((f) => (
               <tr class="border-b border-base-300">
                 <td class="sticky left-0 bg-base-100 py-2 px-3 text-base-content font-medium">{f.cargo}</td>
                 <td class="py-2 px-3 text-base-content/80">{f.nombre}</td>

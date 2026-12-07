@@ -11,4 +11,9 @@ notas: >-
   inferencia local en UAE) e inversión (Mubadala), más un pacto quinquenal de
   Inception42 y OpenAI. Fija la fecha de los cuatro convenios en noviembre de
   2026, no en mayo.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261129044037/https://www.mediaoffice.abudhabi/en/crown-prince-news/khaled-bin-mohamed-bin-zayed-meets-sam-altman-and-witnesses-signing-of-agreements-with-openai/
+    fecha: "2026-12-07"
+    snapshot: "20261129044037"
 ---

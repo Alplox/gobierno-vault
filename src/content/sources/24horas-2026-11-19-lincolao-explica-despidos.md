@@ -10,4 +10,9 @@ notas: >-
   respondieron a un sumario por hurto, otro por Ley Karin y un tercero por
   problemas de gestión, y que Lincolao descartó que el proceso involucrara a
   otros funcionarios. Verificado con r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261125215434/https://www.24horas.cl/actualidad/nacional/me-veo-obligada-a-dar-este-detalle-ministra-lincolao-explica
+    fecha: "2026-12-07"
+    snapshot: "20261125215434"
 ---

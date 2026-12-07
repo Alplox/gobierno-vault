@@ -12,4 +12,9 @@ notas: >-
   subsecretaria sitúan su decisión de renunciar desde el 11-nov-2026. Incluye
   reacciones de parlamentarios. Transcripción aportada por el usuario con
   errores de reconocimiento de voz.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261121092502/https://www.youtube.com/watch?v=XxtD-x48dCA
+    fecha: "2026-12-07"
+    snapshot: "20261121092502"
 ---

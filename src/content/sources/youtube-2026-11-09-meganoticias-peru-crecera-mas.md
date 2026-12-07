@@ -11,4 +11,9 @@ notas: >-
   Chile en 2027. Título, canal y fecha verificados con yt-dlp; transcripción
   disponible. Aporta el contraste regional y advierte que el PIB per cápita
   chileno sigue siendo muy superior al peruano.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261128172417/https://www.youtube.com/watch?si=0sx2ITVgomzihYVZ&v=n1h46NCS5nU
+    fecha: "2026-12-07"
+    snapshot: "20261128172417"
 ---

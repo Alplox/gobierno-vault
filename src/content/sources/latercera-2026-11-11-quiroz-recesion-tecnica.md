@@ -10,4 +10,9 @@ notas: >-
   entrevista de Bloomberg, las proyecciones del Ipom 2026 (2% a 3% en 2027 y
   2,25% a 3,25% en 2028), la TPM de 4,5% y la inflación interanual de 4,5%.
   Verificada con fetch-content.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261118103624/https://www.latercera.com/pulso/noticia/quiroz-en-bloomberg-reconocio-por-primera-vez-que-la-economia-esta-en-recesion-tecnica/
+    fecha: "2026-12-07"
+    snapshot: "20261118103624"
 ---

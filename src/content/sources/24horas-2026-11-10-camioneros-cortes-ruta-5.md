@@ -10,4 +10,9 @@ notas: >-
   Ruta 5 Sur, en Cabrero y Mulchén, en el kilómetro 600 cerca de Victoria y en
   la Ruta 5 Norte y la Ruta A-65, con afectación del tránsito hacia Arica,
   Antofagasta y faenas mineras. Leída con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261114070617/https://www.24horas.cl/actualidad/nacional/camioneros-movilizaciones-reportan-cortes-parciales-en-la-ruta-5-norte-sur
+    fecha: "2026-12-07"
+    snapshot: "20261114070617"
 ---

@@ -11,4 +11,9 @@ notas: >-
   caída de la producción minera y la proyección de cifras positivas desde enero
   de 2027. El mismo contenido circuló como reel en la cuenta de Instagram
   24horascl. Verificada con fetch-content.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261111220734/https://www.24horas.cl/actualidad/nacional/tras-reconocer-recesion-tecnica-quiroz-apuesta-por-una-recuperacion
+    fecha: "2026-12-07"
+    snapshot: "20261111220734"
 ---

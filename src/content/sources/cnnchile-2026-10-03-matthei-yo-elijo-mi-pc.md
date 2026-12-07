@@ -10,4 +10,9 @@ notas: >-
   de campaña sobre el recorte de US$6 mil millones, muestra un extracto de un
   debate con Kast y cierra con que dejar a miles de niños sin computadores "es
   una decisión que simplemente no se entiende". Leída directamente.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261009014142/https://www.cnnchile.com/pais/van-a-decir-que-estoy-picada-porque-perdi-y-sabia-que-esto-iba-a-suceder-evelyn-matthei-por-la-falta-de-recursos-para-el-programa-yo-elijo-mi-pc/
+    fecha: "2026-12-07"
+    snapshot: "20261009014142"
 ---

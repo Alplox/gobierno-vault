@@ -13,4 +13,9 @@ notas: >-
   el MoU no establece compromisos de inversión ni compra, que las actividades se
   acuerdan por separado y que se apoya en la Política Nacional de IA de Chile. Incluye
   citas literales de Sam Altman y Ximena Lincolao.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206103550/https://openai.com/index/introducing-openai-for-chile/
+    fecha: "2026-12-07"
+    snapshot: "20261206103550"
 ---

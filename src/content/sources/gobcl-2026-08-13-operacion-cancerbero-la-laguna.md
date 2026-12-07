@@ -16,4 +16,9 @@ notas: "Fuente oficial del Ejecutivo (13-ago-2026). Detalla la Operación
   (celdas individuales, uniformes distintivos, visitas por locutorio, patios
   restringidos) y proyección de 1.679 nuevas plazas para alcanzar 2.097 de
   capacidad. Incluye citas de Kast y de Rabat (1.500 cámaras de vigilancia)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206201519/https://www.gob.cl/noticias/gobierno-inicia-operacion-cancerbero-con-traslado-de-reos-de-alta-peligrosidad-a-carcel-la-laguna-de-talca/
+    fecha: "2026-12-06"
+    snapshot: "20261206201519"
 ---

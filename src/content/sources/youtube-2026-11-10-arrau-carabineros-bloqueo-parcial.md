@@ -13,4 +13,9 @@ notas: >-
   que Carabineros actúa en coordinación con las concesionarias. Atribuye el alza
   de combustibles al precio internacional. Transcripción entregada por el
   usuario.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261112161850/https://www.youtube.com/watch?v=JOLVTsQBvPo
+    fecha: "2026-12-07"
+    snapshot: "20261112161850"
 ---

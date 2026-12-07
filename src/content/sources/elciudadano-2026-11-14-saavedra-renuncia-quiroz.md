@@ -11,4 +11,9 @@ notas: >-
   prometer crecimiento y entregar recesión, y cuestiona los beneficios
   tributarios y la apertura de Codelco a capital privado. Leída vía r.jina.ai
   porque el origen responde 403.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261124141241/https://www.elciudadano.com/actualidad/ministro-quiroz-por-el-bien-del-pais-renuncie-senador-gaston-saavedra-arremete-contra-el-titular-de-hacienda/11/14/
+    fecha: "2026-12-07"
+    snapshot: "20261124141241"
 ---

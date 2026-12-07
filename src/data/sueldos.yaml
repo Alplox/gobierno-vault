@@ -113,14 +113,15 @@ segundo_piso:
     - cargo: Administrador de La Moneda
       kast: { persona_id: julio_feres, sueldo: 7866293 }
       boric: { persona_id: antonia_illanes, sueldo: 7724792 }
-  lectura_registro_julio:
-    periodo: '2026-07'
-    periodo_label: julio de 2026
+  lectura_registro_sep:
+    periodo: '2026-09'
+    periodo_label: septiembre de 2026
     fuente: cfr-registro-publico-38bis
     nota: >-
-      Lectura del Registro Público para julio de 2026. Los montos de abril
+      Lectura del Registro Público para septiembre de 2026. Los montos de abril
       provienen del reportaje citado; Irarrázaval y Ugarte subieron respecto
-      de abril y Feres se reajustó levemente.
+      de abril y Feres se reajustó levemente. Los cinco montos no cambian
+      respecto de julio.
     filas:
       - { cargo: Jefe de asesores (Segundo Piso), persona_id: alejandro_irarrazaval, sueldo: 9500000 }
       - { cargo: Jefa de gabinete presidencial, persona_id: catalina_ugarte, sueldo: 7900000 }
@@ -179,9 +180,9 @@ presidentes:
     gobierno: Kast
     periodo: 2026–2030
     sueldo: 11308034
-    fecha_ref: '2026-07-01'
-    fecha_label: julio 2026
-    ipc: 112.45
+    fecha_ref: '2026-09-01'
+    fecha_label: septiembre 2026
+    ipc: 113.59
     ratio_minimo_fecha: '2026-05-01'
     monto_legal: 11070064
     refs:
@@ -223,15 +224,15 @@ presidentes:
         descripcion: Bruta reportada al Registro Público para mayo de 2026
       - monto: 11308034
         desde: '2026-06-01'
-        hasta: '2026-07-31'
+        hasta: '2026-09-30'
         tipo: reportado
         fuente: cfr-registro-publico-38bis
-        descripcion: Bruta reportada al Registro Público para junio y julio de 2026
+        descripcion: Total reportado al Registro Público para junio a septiembre de 2026 (última lectura de septiembre)
     detalle: >-
       El sistema de la Comisión para la Fijación de Remuneraciones entró en
       vigencia el 11 de marzo de 2026. La dieta legal ajustada fue de
       $11.070.064; el Registro Público de la Comisión reporta $11.304.748 en
-      mayo y $11.308.034 en junio y julio de 2026. La diferencia observada entre
+      mayo y $11.308.034 de junio a septiembre de 2026. La diferencia observada entre
       el monto legal y el reportado es de $237.970, y corresponde al gasto de
       representación: el Oficio I N°1 de 2026 de la Comisión lo fija en el 30%
       del sueldo base de la Escala Única de Sueldos asociado al grado del cargo,
@@ -393,9 +394,9 @@ presidentes:
 
 # ---------------------------------------------------------------------------
 # Serie mensual de la bruta presidencial según el Registro Público 38 bis.
-# El registro fue consultado el 25-sep-2026 y cubre desde 2025-01. `tipo`
+# El registro fue consultado el 06-dic-2026 y cubre desde 2025-01. `tipo`
 # distingue montos observados, pagos extraordinarios y el mes proporcional de
-# asunción de Kast. La última lectura disponible es julio de 2026.
+# asunción de Kast. La última lectura disponible es septiembre de 2026.
 serie_registro_publico:
   fuente: cfr-registro-publico-38bis
   transicion_boric_marzo:
@@ -421,7 +422,9 @@ serie_registro_publico:
     - { periodo: '2026-04', gobierno: Kast, monto: 11304748, tipo: observado, nota: Primer mes completo con dieta nueva }
     - { periodo: '2026-05', gobierno: Kast, monto: 11304748, tipo: observado }
     - { periodo: '2026-06', gobierno: Kast, monto: 11308034, tipo: observado }
-    - { periodo: '2026-07', gobierno: Kast, monto: 11308034, tipo: observado, nota: Último registro disponible }
+    - { periodo: '2026-07', gobierno: Kast, monto: 11308034, tipo: observado }
+    - { periodo: '2026-08', gobierno: Kast, monto: 11308034, tipo: observado }
+    - { periodo: '2026-09', gobierno: Kast, monto: 11308034, tipo: observado, nota: Última lectura disponible }
 
 # ---------------------------------------------------------------------------
 # Ingreso mínimo mensual para 18 a 65 años, más reciente primero. La serie
@@ -483,10 +486,10 @@ indicadores:
     utm: 69751
     uf: 39731.79
     ipc_inicio: 110.75
-    ipc_fin: 113.15
+    ipc_fin: 114.13
     ipc_inicio_fecha: '2026-03-01'
-    ipc_fin_fecha: '2026-08-01'
-    nota: 'Medición entre marzo y agosto de 2026; el mandato sigue en curso.'
+    ipc_fin_fecha: '2026-10-01'
+    nota: 'Medición entre marzo y octubre de 2026; el mandato sigue en curso.'
   - gobierno: Boric
     periodo: 2022–2026
     utm: 54442
@@ -556,11 +559,11 @@ indicadores:
 # BCCh, base dic-2023 = 100).
 ipc:
   base: 'dic-2023 = 100'
-  mes_referencia: '2026-09'
-  sep_2026: 113.59
-  registro_presidente_julio_2026:
+  mes_referencia: '2026-10'
+  oct_2026: 114.13
+  registro_presidente_sep_2026:
     monto: 11308034
-    indice: 112.45
+    indice: 113.59
     fuente: cfr-registro-publico-38bis
 
 # ---------------------------------------------------------------------------

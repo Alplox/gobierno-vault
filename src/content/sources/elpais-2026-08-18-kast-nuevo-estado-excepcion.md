@@ -14,4 +14,9 @@ notas: "Detalle de las 8 reformas constitucionales ACOT ingresadas al Senado el
   listado de crimen organizado Tren de Aragua/delito de pertenencia. Contexto
   borrador prestaciones sociales a ley de quorum. Verificada via r.jina (9468
   chars)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206211449/https://elpais.com/chile/2026-08-18/kast-propone-un-nuevo-estado-de-excepcion-para-amenazas-graves-a-la-seguridad-publica-con-fuertes-restricciones.html
+    fecha: "2026-12-06"
+    snapshot: "20261206211449"
 ---

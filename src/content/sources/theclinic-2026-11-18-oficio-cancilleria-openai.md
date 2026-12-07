@@ -15,4 +15,9 @@ notas: >-
   oficio fue revisado y visado y que el acuerdo es "un gran acuerdo". Consigna
   además que la subsecretaria Rossi no fue informada de la firma y recoge las
   defensas de Lincolao del 18-nov.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261120000450/https://www.theclinic.cl/2026/11/18/acuerdo-con-openai-criticas-al-vocero-y-despido-de-funcionarios-las-polemicas-que-tienen-a-lincolao-nuevamente-en-el-centro-de-los-cuestionamientos/
+    fecha: "2026-12-07"
+    snapshot: "20261120000450"
 ---

@@ -13,4 +13,9 @@ notas: >-
   la meta de 100 mil empleos, la matriz primario exportadora y los riesgos de
   privatizar Codelco; incluye comentarios leídos en pantalla sin URLs
   verificables, que no se citan.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261112145859/https://www.youtube.com/watch?v=5_w7t89X4OQ
+    fecha: "2026-12-07"
+    snapshot: "20261112145859"
 ---

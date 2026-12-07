@@ -12,4 +12,9 @@ notas: >-
   al presidente Boric no le hicieron un paro. Explica las dos leyes que negocia
   y la asamblea de Concepción del 11 de noviembre. Transcripción entregada por
   el usuario, sin verificación independiente del audio.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261111080418/https://www.youtube.com/watch?si=-1gSE2mWARzlQC9b&v=vuIaAbEtZDo&feature=youtu.be
+    fecha: "2026-12-07"
+    snapshot: "20261111080418"
 ---

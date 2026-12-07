@@ -100,7 +100,7 @@ type SueldosYaml = {
       kast: { persona_id: string; sueldo: number };
       boric: { persona_id: string; sueldo: number };
     }>;
-    lectura_registro_julio: {
+    lectura_registro_sep: {
       periodo: string;
       periodo_label: string;
       fuente: string;
@@ -132,8 +132,8 @@ type SueldosYaml = {
   ipc: {
     base: string;
     mes_referencia: string;
-    sep_2026: number;
-    registro_presidente_julio_2026: {
+    oct_2026: number;
+    registro_presidente_sep_2026: {
       monto: number;
       indice: number;
       fuente: string;
@@ -324,9 +324,9 @@ function build() {
   assertFuente(yaml.segundo_piso.fuente, 'segundo_piso.fuente');
   assertFuente(yaml.topes_dipres.fuente, 'topes_dipres.fuente');
   assertFuente(yaml.serie_registro_publico.fuente, 'serie_registro_publico.fuente');
-  assertFuente(yaml.segundo_piso.lectura_registro_julio.fuente, 'segundo_piso.lectura_registro_julio.fuente');
+  assertFuente(yaml.segundo_piso.lectura_registro_sep.fuente, 'segundo_piso.lectura_registro_sep.fuente');
   assertFuente(yaml.otras_autoridades.fuente, 'otras_autoridades.fuente');
-  assertFuente(yaml.ipc.registro_presidente_julio_2026.fuente, 'ipc.registro_presidente_julio_2026.fuente');
+  assertFuente(yaml.ipc.registro_presidente_sep_2026.fuente, 'ipc.registro_presidente_sep_2026.fuente');
   assertFuente(yaml.ingresos_esi.fuente, 'ingresos_esi.fuente');
   assertFuente(yaml.costo_vida.fuente, 'costo_vida.fuente');
   assertFuente(yaml.imm_2026.fuente, 'imm_2026.fuente');
@@ -362,11 +362,11 @@ function build() {
   }
   if (!/^\d{4}-\d{2}$/.test(yaml.serie_registro_publico.transicion_boric_marzo.periodo)) throw new Error('sueldos.yaml: periodo inválido en transicion_boric_marzo');
   validarPositivo(yaml.serie_registro_publico.transicion_boric_marzo.monto, 'serie transicion_boric_marzo');
-  if (!/^\d{4}-\d{2}$/.test(yaml.segundo_piso.lectura_registro_julio.periodo)) throw new Error('sueldos.yaml: periodo inválido en lectura_registro_julio');
-  for (const fila of yaml.segundo_piso.lectura_registro_julio.filas) validarPositivo(fila.sueldo, `lectura_registro_julio ${fila.cargo}`);
+  if (!/^\d{4}-\d{2}$/.test(yaml.segundo_piso.lectura_registro_sep.periodo)) throw new Error('sueldos.yaml: periodo inválido en lectura_registro_sep');
+  for (const fila of yaml.segundo_piso.lectura_registro_sep.filas) validarPositivo(fila.sueldo, `lectura_registro_sep ${fila.cargo}`);
   if (!/^\d{4}-\d{2}$/.test(yaml.otras_autoridades.periodo)) throw new Error('sueldos.yaml: periodo inválido en otras_autoridades');
   for (const fila of yaml.otras_autoridades.filas) validarPositivo(fila.monto_modal, `otras_autoridades ${fila.cargo}`);
-  validarPositivo(yaml.ipc.sep_2026, 'ipc.sep_2026');
+  validarPositivo(yaml.ipc.oct_2026, 'ipc.oct_2026');
   for (const p of yaml.remuneraciones_reales.puntos) {
     validarPositivo(p.remuneraciones, `remuneraciones_reales ${p.periodo}`);
     validarPositivo(p.costos, `costos laborales ${p.periodo}`);
@@ -390,7 +390,7 @@ function build() {
   });
 
   // --- Sueldos ajustados a agosto de 2026 ---
-  const ipcRef = yaml.ipc.sep_2026;
+  const ipcRef = yaml.ipc.oct_2026;
   const sueldosAjustados: SueldoAjustado[] = yaml.presidentes.map((p) => ({
     gobierno: p.gobierno,
     periodo: p.periodo,
@@ -520,7 +520,7 @@ function build() {
     comparaciones,
   };
 
-  const registro = yaml.ipc.registro_presidente_julio_2026;
+  const registro = yaml.ipc.registro_presidente_sep_2026;
   const registroAjustado = Math.round((registro.monto * ipcRef) / registro.indice);
   const millonesPrevios = previosABoric.map(enMillones);
 
@@ -544,11 +544,11 @@ function build() {
       boric: { nombre: nombrePersona(c.boric.persona_id), sueldo: c.boric.sueldo },
     })),
   };
-  const segundo_piso_julio = {
-    periodo_label: yaml.segundo_piso.lectura_registro_julio.periodo_label,
-    nota: yaml.segundo_piso.lectura_registro_julio.nota,
-    fuente: fuentesPorId(yaml.segundo_piso.lectura_registro_julio.fuente),
-    filas: yaml.segundo_piso.lectura_registro_julio.filas.map((f) => ({
+  const segundo_piso_sep = {
+    periodo_label: yaml.segundo_piso.lectura_registro_sep.periodo_label,
+    nota: yaml.segundo_piso.lectura_registro_sep.nota,
+    fuente: fuentesPorId(yaml.segundo_piso.lectura_registro_sep.fuente),
+    filas: yaml.segundo_piso.lectura_registro_sep.filas.map((f) => ({
       cargo: f.cargo,
       nombre: nombrePersona(f.persona_id),
       sueldo: f.sueldo,
@@ -571,8 +571,8 @@ function build() {
   const ipc = {
     base: yaml.ipc.base,
     mes_referencia: yaml.ipc.mes_referencia,
-    sep_2026: ipcRef,
-    registro_presidente_julio_2026: {
+    oct_2026: ipcRef,
+    registro_presidente_sep_2026: {
       ...registro,
       fuente: fuentesPorId(registro.fuente),
     },
@@ -592,7 +592,7 @@ function build() {
     presidentes,
     actualPresidente: presidentes.find((p) => p.gobierno === 'Kast') ?? presidentes[0],
     segundo_piso,
-    segundo_piso_julio,
+    segundo_piso_sep,
     topes_dipres,
     otras_autoridades,
     sueldo_minimo: yaml.sueldo_minimo,

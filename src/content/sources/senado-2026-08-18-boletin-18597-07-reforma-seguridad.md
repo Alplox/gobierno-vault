@@ -12,4 +12,9 @@ notas: "Tramitación del Senado (Boletín 18597-07, reforma constitucional,
   informe de la comisión de Constitución, Legislación, Justicia y Reglamento.
   Corrige la fecha de ingreso (Emol 31-ago decía 17-ago). Verificada por
   lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206211536/https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18597-07
+    fecha: "2026-12-06"
+    snapshot: "20261206211536"
 ---

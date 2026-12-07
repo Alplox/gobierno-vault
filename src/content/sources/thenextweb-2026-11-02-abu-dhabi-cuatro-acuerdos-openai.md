@@ -10,4 +10,9 @@ notas: >-
   reglas legibles por IA aplicado a importaciones de alimentos y los acuerdos
   con ADNOC, Mubadala e Inception42. Permite corregir la fecha del precedente
   internacional citado en el evento 20261117-1.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261110172044/https://thenextweb.com/news/openai-abu-dhabi-deals-machine-readable-government-mubadala
+    fecha: "2026-12-07"
+    snapshot: "20261110172044"
 ---

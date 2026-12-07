@@ -11,4 +11,9 @@ notas: Balance del ministro del Interior Claudio Alvarado del viernes 9 de
   el ingreso de un nuevo sistema frontal desde el lunes 12 de octubre, y llama a
   la ciudadanía a informarse por canales oficiales durante el fin de semana
   largo. Informa además la coordinación para las familias evacuadas en Talagante.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261009123213/https://www.adnradio.cl/2026/10/09/tras-devastador-aluvion-en-las-condes-la-advertencia-del-gobierno-para-el-fin-de-semana-largo/
+    fecha: "2026-12-07"
+    snapshot: "20261009123213"
 ---

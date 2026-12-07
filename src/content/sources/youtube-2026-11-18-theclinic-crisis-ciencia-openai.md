@@ -12,4 +12,9 @@ notas: >-
   habría llegado el viernes previo a la firma del lunes (13 de noviembre)-, las
   reuniones previas con Nvidia, Google y Meta y la ausencia de definición sobre
   dónde se procesarán los datos. Transcripción aportada por el usuario.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119030747/https://www.youtube.com/watch?si=AxSqxZQr76qYiYUf&v=H3doXysSsKw
+    fecha: "2026-12-07"
+    snapshot: "20261119030747"
 ---

@@ -16,4 +16,9 @@ notas: >-
   el domingo por la noche, sin conexiones comerciales disponibles. Transcripción
   aportada por el usuario; citar cada segmento en su evento correspondiente.
   Sin respaldo en Wayback: el guardado del video falló en la solicitud; la transcripción fue aportada por el usuario y los metadatos se verifican en la URL original.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261201010945/https://www.youtube.com/watch?v=9mEVyTF4a48
+    fecha: "2026-12-07"
+    snapshot: "20261201010945"
 ---

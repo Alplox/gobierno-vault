@@ -18,4 +18,9 @@ notas: "Fuente oficial (16-ene-2025) de la inauguración de la obra de la cárce
   equipos de detección de drogas y explosivos y sistema de gestión de
   telecomunicaciones para bloquear celulares. Módulos de máxima seguridad con
   celdas individuales y locutorios de visita sin contacto físico."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206201505/https://www.gob.cl/noticias/inauguracion-obras-carcel-talca-seguridad-infraestructura/
+    fecha: "2026-12-06"
+    snapshot: "20261206201505"
 ---

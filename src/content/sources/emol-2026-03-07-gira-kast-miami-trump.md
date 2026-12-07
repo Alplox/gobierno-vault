@@ -12,4 +12,9 @@ notas: "Fuente primaria verificada por lectura directa. Gira del presidente
   de una 'coalición militar' regional contra el narcotráfico, bilaterales con
   mandatarios de la región y almuerzo con Marco Rubio. Kast no firmó el
   documento por su calidad de presidente electo."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207020155/https://www.emol.com/noticias/Nacional/2026/03/07/1193639/resumen-gira-kast-eeuu-trump.html
+    fecha: "2026-12-07"
+    snapshot: "20261207020155"
 ---

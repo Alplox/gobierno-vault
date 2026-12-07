@@ -12,4 +12,9 @@ notas: >-
   Camila Flores advierte que "Santiago no es Chile" y pide extender el beneficio
   a regiones; Franco Parisi lo califica como "muy mal negocio para Chile, pero
   muy buen negocio para las concesionarias". Leída con read_url.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261013020107/https://www.adnradio.cl/2026/10/12/desde-santiago-no-es-chile-hasta-mal-negocio-las-criticas-politicas-a-la-rebaja-del-tag-anunciada-por-el-gobierno/
+    fecha: "2026-12-07"
+    snapshot: "20261013020107"
 ---

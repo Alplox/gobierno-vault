@@ -13,4 +13,9 @@ notas: "Comparación de los tiempos de reacción del Gobierno. En Coquimbo el
   instrumentos, recuerda la emergencia preventiva vigente para Coquimbo desde el
   13 de julio y consigna que Máximo Pavez negó un trato preferencial
   atribuyendo las diferencias a la geografía y la conectividad."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261010112256/https://www.elmostrador.cl/noticias/pais/2026/10/09/la-doble-vara-del-gobierno-coquimbo-espero-6-dias-por-estado-de-catastrofe-y-las-condes-5-horas/
+    fecha: "2026-12-07"
+    snapshot: "20261010112256"
 ---

@@ -12,4 +12,9 @@ notas: >-
   Las reuniones incluyeron OPP, Salud, Energía, Previsión Social, Dirección del Trabajo,
   Economía y Hacienda. El representante Neil Perkins ofreció detección de fraudes,
   análisis de Ley Karin, impuestos y compras públicas coordinadas de IA. Sin acuerdos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119125629/https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/17/la-empresa-de-ia-de-elon-musk-pone-la-mirada-en-chile-revelan-reuniones-de-lobby-con-autoridades.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261119125629"
 ---

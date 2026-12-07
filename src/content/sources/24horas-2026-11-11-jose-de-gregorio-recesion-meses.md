@@ -12,4 +12,9 @@ notas: >-
   reconocida por el ministro Jorge Quiroz. El titular recoge la frase "La
   recesion tecnica la tenemos hace meses". La pagina solo contiene el reproductor
   del video, sin transcripcion ni cifras asociadas a la afirmacion.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261116190234/https://www.24horas.cl/programas/noticias-24/jose-de-gregorio-la-recesion-tecnica-la-tenemos-hace-meses
+    fecha: "2026-12-07"
+    snapshot: "20261116190234"
 ---

@@ -11,4 +11,9 @@ notas: >-
   técnico autorizado por la ley del MEPCO, y anunció un proyecto con discusión
   inmediata para que ninguna alza supere los $20 por litro durante 90 días.
   Leída con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261109182607/https://www.24horas.cl/actualidad/economia/kast-proyecto-alza-bencina-petroleo
+    fecha: "2026-12-07"
+    snapshot: "20261109182607"
 ---
