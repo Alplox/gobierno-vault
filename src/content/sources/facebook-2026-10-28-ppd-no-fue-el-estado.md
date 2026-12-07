@@ -14,4 +14,9 @@ notas: >-
   columna. Complemento del evento 20261028-7. Wayback no preservó el post
   exacto, devolvió una página genérica de plugins/post.php; texto y fecha
   verificados con r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207201124/https://www.facebook.com/plugins/post.php
+    fecha: "2026-12-07"
+    snapshot: "20261207201124"
 ---

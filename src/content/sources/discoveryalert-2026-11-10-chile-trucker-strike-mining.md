@@ -13,4 +13,9 @@ notas: >-
   (componente variable negativo) y los puntos de corte en los kilómetros 491 y
   494. Se usa para acotar el alcance del conflicto minero, no para atribuir
   impactos no confirmados.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207200444/https://discoveryalert.com/news/chile-trucker-strike-route-5-mining-november-2026
+    fecha: "2026-12-07"
+    snapshot: "20261207200444"
 ---

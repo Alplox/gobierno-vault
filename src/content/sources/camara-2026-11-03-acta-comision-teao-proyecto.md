@@ -13,4 +13,9 @@ notas: >-
   número de boletín propio. La URL responde 403 WAF al fetch directo y 520 al
   intentar snapshot; el texto fue verificado en el índice de búsqueda. No
   confundir con el boletín 18.788-07, de otra iniciativa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207200236/https://www.camara.cl/verDoc.aspx
+    fecha: "2026-12-07"
+    snapshot: "20261207200236"
 ---
