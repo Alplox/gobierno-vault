@@ -8,4 +8,9 @@ url: https://df.cl/economia-y-politica/laboral-personas/la-tasa-de-desocupacion-
 notas: >-
   Contextualiza el registro dentro de la serie de siete trimestres de
   deterioro y recoge la lectura de analistas.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261202024800/https://www.df.cl/economia-y-politica/laboral-personas/la-tasa-de-desocupacion-nacional-sube-a-10-en-el-trimestre-agosto-octubre
+    fecha: "2026-12-07"
+    snapshot: "20261202024800"
 ---

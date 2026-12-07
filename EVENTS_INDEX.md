@@ -1772,6 +1772,7 @@
 - [2026/09/20260915-5 - Argentina acelera la Base Naval Integrada de Ushuaia para competir con Punta Arenas por la logística antártica](src/content/events/2026/09/20260915-5.md) — 7 fuentes
 - [2026/09/20260915-6 - Pía Adriasola cede su Toyota 4Runner en comodato gratuito a Presidencia, que asume mantención, seguro y gastos hasta 2030](src/content/events/2026/09/20260915-6.md) — 5 fuentes
 - [2026/09/20260915-7 - Un trabajador de 56 años muere por el desprendimiento de una roca en la faena minera Zulema, cerca de Taltal](src/content/events/2026/09/20260915-7.md) — 8 fuentes
+- [2026/09/20260915-8 - Muere a los 85 años Patricio Guzmán, autor de «La batalla de Chile», y el Gobierno no decreta duelo nacional](src/content/events/2026/09/20260915-8.md) — 12 fuentes
 - [2026/09/20260916-1 - Quiroz repite en el ChileDay Londres la receta para cuadruplicar la inversión y cierra la gira europea con el Make Chile Great Again](src/content/events/2026/09/20260916-1.md) — 7 fuentes
 - [2026/09/20260916-2 - Kast inaugura las fondas del Parque O'Higgins con su primer pie de cueca y una paya junto a Desbordes](src/content/events/2026/09/20260916-2.md) — 10 fuentes
 - [2026/09/20260916-3 - Contraloría oficia al Servicio Civil por los antecedentes académicos de Lucy Depablos y la activista venezolana renuncia al gobierno de Kast](src/content/events/2026/09/20260916-3.md) — 15 fuentes
@@ -2159,6 +2160,7 @@
 - [2026/11/20261113-3 - Bloomberg documenta la crisis del vino chileno: viñedos cambian parras por frutas, lujo y turismo mientras caen las exportaciones](src/content/events/2026/11/20261113-3.md) — 11 fuentes
 - [2026/11/20261113-4 - Biministro Mas abre la explotación de yacimientos de Codelco a socios privados y evalúa cambios legales](src/content/events/2026/11/20261113-4.md) — 8 fuentes
 - [2026/11/20261113-5 - «Casas sin gente y gente sin casa»: urbanista compara Chile y España y cifra en 100 mil las viviendas sin vender](src/content/events/2026/11/20261113-5.md) — 6 fuentes
+- [2026/11/20261113-6 - Undurraga defiende no decretar duelo nacional por Patricio Guzmán y lo contrasta con el de Sebastián Lelio](src/content/events/2026/11/20261113-6.md) — 6 fuentes
 - [2026/11/20261114-1 - Reportea identifica 22 rebajas de condena a agentes de la dictadura sin orden judicial: 19 de Larraín y tres de Rabat](src/content/events/2026/11/20261114-1.md) — 6 fuentes
 - [2026/11/20261114-2 - FIMAS 2026 aborda el descarte de frutas y verduras por razones estéticas y provoca debate en r/chile](src/content/events/2026/11/20261114-2.md) — 6 fuentes
 - [2026/11/20261114-3 - Desempleo juvenil de 24,4%: 9 a 12 meses para el primer empleo y 80% de las ofertas son prácticas](src/content/events/2026/11/20261114-3.md) — 5 fuentes
@@ -2209,9 +2211,9 @@
 - [2026/11/20261120-5 - Contraloría oficia a MinCiencia y da 10 días hábiles para explicar el acuerdo con OpenAI y los gastos del viaje de Lincolao](src/content/events/2026/11/20261120-5.md) — 14 fuentes
 - [2026/11/20261120-6 - Kramer imita a Evelyn Matthei en Vértigo: la exalcaldesa participa de la rutina y el sketch apunta a su candidatura y al Gobierno de Kast](src/content/events/2026/11/20261120-6.md) — 5 fuentes
 - [2026/11/20261122-1 - Lincolao publica una columna en El Mercurio para defender el acuerdo con OpenAI y su diplomacia científico-tecnológica](src/content/events/2026/11/20261122-1.md) — 19 fuentes
-- [2026/11/20261122-2 - Criteria: aprobación de Kast sube cinco puntos al 23% y Rabat queda como el ministro peor evaluado](src/content/events/2026/11/20261122-2.md) — 6 fuentes
+- [2026/11/20261122-2 - Criteria: aprobación de Kast sube cinco puntos al 23% y Rabat queda como el ministro peor evaluado](src/content/events/2026/11/20261122-2.md) — 7 fuentes
 - [2026/11/20261123-1 - La comisión revisora recibe 1.886 decretos de rebaja y Rabat envía a su defensa en lugar de comparecer](src/content/events/2026/11/20261123-1.md) — 17 fuentes
-- [2026/11/20261123-2 - Kast fija 100 días contra el desempleo en el décimo Consejo de Gabinete y Arenas detalla el plan en vocería](src/content/events/2026/11/20261123-2.md) — 18 fuentes
+- [2026/11/20261123-2 - Kast fija 100 días contra el desempleo en el décimo Consejo de Gabinete y Arenas detalla el plan en vocería](src/content/events/2026/11/20261123-2.md) — 24 fuentes
 - [2026/11/20261123-3 - Jiles afirma en Tolerancia Cero que los votos del PDG para la AC retrocedieron y que la decisión se define a último momento](src/content/events/2026/11/20261123-3.md) — 5 fuentes
 - [2026/11/20261123-4 - Estudio Nacional de Encuentro y Polarizaciones 2026: brecha política se mantiene y crece la disposición al diálogo](src/content/events/2026/11/20261123-4.md) — 5 fuentes
 - [2026/11/20261123-5 - Arenas se retracta del permiso a Argentina para el Danstar y traspasa las vocerías del tema a Cancillería](src/content/events/2026/11/20261123-5.md) — 6 fuentes
@@ -2220,7 +2222,7 @@
 - [2026/11/20261124-3 - Paro nacional docente: marcha por la Alameda contra recortes del Presupuesto 2027 termina con barricadas y dispersión de Carabineros](src/content/events/2026/11/20261124-3.md) — 34 fuentes
 - [2026/11/20261124-4 - La Usach anuncia querella por la agresión a un guardia y al vicepresidente de la Feusach durante la marcha docente](src/content/events/2026/11/20261124-4.md) — 15 fuentes
 - [2026/11/20261124-5 - Arenas acusa al PS de 'oposición intransigente' y 'decadencia' y enfrenta réplicas de Espinoza y Sedini](src/content/events/2026/11/20261124-5.md) — 7 fuentes
-- [2026/11/20261124-6 - VII Feria Laboral OMIL de Concepción reúne más de 1.200 ofertas y filas que rodean la Plaza Independencia](src/content/events/2026/11/20261124-6.md) — 6 fuentes
+- [2026/11/20261124-6 - VII Feria Laboral OMIL de Concepción reúne más de 1.200 ofertas y filas que rodean la Plaza Independencia](src/content/events/2026/11/20261124-6.md) — 7 fuentes
 - [2026/11/20261125-1 - Jiles y Parisi presentan licencias médicas antes de la votación de la AC contra Rabat y Fast Check verifica el precedente de 2024](src/content/events/2026/11/20261125-1.md) — 19 fuentes
 - [2026/11/20261125-2 - Reportea denuncia que Justicia declaró reservados los decretos de rebaja y entregó versiones anonimizadas al Congreso](src/content/events/2026/11/20261125-2.md) — 6 fuentes
 - [2026/11/20261125-3 - La comisión revisora envía a Kast 20 preguntas sobre las rebajas, las víctimas y su respaldo a Rabat](src/content/events/2026/11/20261125-3.md) — 6 fuentes
@@ -2232,7 +2234,7 @@
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
 - [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 123 fuentes
-- [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 12 fuentes
+- [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 13 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 14 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
 - [2026/11/20261127-5 - Fiscalía Oriente abre investigación de oficio por la licencia médica de Zandra Parisi](src/content/events/2026/11/20261127-5.md) — 14 fuentes
@@ -2257,6 +2259,7 @@
 - [2026/12/20261201-3 - Encuesta CEP de diciembre: aprobación de Kast cae a 21% y desaprobación sube a 69%](src/content/events/2026/12/20261201-3.md) — 6 fuentes
 - [2026/12/20261201-4 - Entra en vigencia la exención transitoria del IVA a la venta de viviendas nuevas](src/content/events/2026/12/20261201-4.md) — 5 fuentes
 - [2026/12/20261201-5 - ANEF eleva a cerca de mil las no renovaciones de contratas y Hacienda instala la mesa revisora](src/content/events/2026/12/20261201-5.md) — 12 fuentes
+- [2026/12/20261203-1 - El Ministerio de las Culturas desmiente a Jorge Baradit por la pensión de la viuda de Patricio Guzmán y la hija del cineasta contradice la versión oficial](src/content/events/2026/12/20261203-1.md) — 16 fuentes
 - [2026/12/20261204-1 - Corte de Valparaíso reitera plazo de 24 horas a Justicia por rebaja de condena y advierte multa y eventual desacato](src/content/events/2026/12/20261204-1.md) — 6 fuentes
 - [2026/12/20261204-2 - Kast remueve a Iván Poduje del Minvu tras polémica con la Dipres por cifras de ejecución](src/content/events/2026/12/20261204-2.md) — 20 fuentes
 - [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 6 fuentes
@@ -2605,6 +2608,8 @@
 - [2019/04/20190402-2 - El Octavo Juzgado de Garantía sobresee a Pablo Longueira por delitos tributarios en el caso SQM; la Fiscalía apelará](src/content/events/2019/04/20190402-2.md) — 6 fuentes
 - [2019/04/20190409-1 - La DC anuncia su apoyo a la idea de legislar en la reforma tributaria de Piñera y abre una grieta en la oposición](src/content/events/2019/04/20190409-1.md) — 2 fuentes
 - [2019/04/20190424-1 - TDLC sanciona a navieras por cartel del transporte marítimo de vehículos hacia Chile](src/content/events/2019/04/20190424-1.md) — 5 fuentes
+- [2019/05/20190513-1 - Comisión de Trabajo rechaza la idea de legislar la reforma previsional y el Gobierno apuesta a revertirlo en la Sala](src/content/events/2019/05/20190513-1.md) — 7 fuentes
+- [2019/05/20190516-1 - La Cámara aprueba la idea de legislar la reforma previsional tras el acuerdo por un ente público que administre el 4% adicional](src/content/events/2019/05/20190516-1.md) — 10 fuentes
 - [2019/05/20190520-1 - Johnny Olate, el estudiante de la UC que inventó la denuncia de abuso sexual contra el gremialista José Ignacio Palma, era seguidor del movimiento de José Antonio Kast](src/content/events/2019/05/20190520-1.md) — 5 fuentes
 - [2019/09/20190906-1 - Columna de Fernando Barros contra la COP25 y el financiamiento empresarial de la cumbre](src/content/events/2019/09/20190906-1.md) — 5 fuentes
 - [2019/09/20190909-1 - Gobierno, empresariado y parlamentarios se desmarcan de las críticas de Fernando Barros a la COP25](src/content/events/2019/09/20190909-1.md) — 5 fuentes

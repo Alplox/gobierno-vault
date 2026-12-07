@@ -11,4 +11,9 @@ notas: >-
   con video-transcript: más de 200 licitaciones en 16 regiones, cerca de
   23 mil empleos, “no hay nada que celebrar” y “llegamos al gobierno para
   cambiar la realidad de las familias chilenas, no para comentarla”.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207181829/https://www.df.cl/df-stream/videos/ahora-en-df-ministro-mas-por-alza-en-tasa-de-desocupacion-no
+    fecha: "2026-12-07"
+    snapshot: "20261207181829"
 ---

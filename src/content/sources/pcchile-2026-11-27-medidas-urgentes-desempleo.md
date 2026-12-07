@@ -10,4 +10,9 @@ notas: >-
   cesantes, reponer la totalidad de los recursos del Subsidio Unificado al
   Empleo, retrotraer instructivos de Hacienda sobre no renovación de contratas
   y congelar la rebaja de impuesto corporativo. Verificado con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207182042/https://pcchile.cl/ante-un-gobierno-que-abandona-a-las-familias-como-partido-comunista-planteamos-medidas-urgentes-para-enfrentar-el-desempleo-y-proteger-a-las-familias-trabajadoras
+    fecha: "2026-12-07"
+    snapshot: "20261207182042"
 ---

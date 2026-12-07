@@ -10,4 +10,9 @@ notas: >-
   Praderas, Osorno, con los ministros Alvarado, Poduje y Wulf. El Mandatario
   enmarca la cesantía en una serie de 40 meses y defiende el Presupuesto, la
   ley de Sala Cuna y el ordenamiento de la seguridad. Verificado con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261130164254/https://www.latercera.com/politica/noticia/kast-por-cifras-de-desempleo-se-produjeron-en-los-ultimos-ocho-meses-no-llevamos-40-meses-con-cesantia-muy-alta/
+    fecha: "2026-12-07"
+    snapshot: "20261130164254"
 ---

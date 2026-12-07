@@ -10,4 +10,9 @@ notas: >-
   este deterioro y pesadilla en Chile?» y responsabilizó a Bachelet. Contraste
   oficial con la narrativa del hilo de septiembre de 2024. Verificado con
   fetch-content.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207181620/https://www.cnnchile.com/pais/ministra-vallejo-reaccion-jose-antonio-kast-gabriel-boric
+    fecha: "2026-12-07"
+    snapshot: "20261207181620"
 ---

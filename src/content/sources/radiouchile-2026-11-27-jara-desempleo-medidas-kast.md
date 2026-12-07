@@ -10,4 +10,9 @@ notas: >-
   que los despidos en el sector público agravaran la cifra del próximo mes y
   habla de agotamiento del modelo neoliberal. Declaración, no dato verificado.
   Verificado con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261202065916/https://radio.uchile.cl/2026/11/27/jeannette-jara-el-desempleo-ha-incrementado-por-las-medidas-que-ha-tomado-el-presidente-kast/
+    fecha: "2026-12-07"
+    snapshot: "20261202065916"
 ---
