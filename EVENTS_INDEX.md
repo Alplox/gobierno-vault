@@ -2218,6 +2218,7 @@
 - [2026/11/20261123-4 - Estudio Nacional de Encuentro y Polarizaciones 2026: brecha política se mantiene y crece la disposición al diálogo](src/content/events/2026/11/20261123-4.md) — 5 fuentes
 - [2026/11/20261123-5 - Arenas se retracta del permiso a Argentina para el Danstar y traspasa las vocerías del tema a Cancillería](src/content/events/2026/11/20261123-5.md) — 6 fuentes
 - [2026/11/20261124-1 - Bassa se retracta de la 'red internacional de pedofilia' y dice que 'me expliqué mal'](src/content/events/2026/11/20261124-1.md) — 6 fuentes
+- [2026/11/20261124-10 - La Tercera revela la nueva metodología del Interior para evaluar a delegados presidenciales y seremis](src/content/events/2026/11/20261124-10.md) — 10 fuentes
 - [2026/11/20261124-2 - Arenas descarta cambios en el gabinete: 'el desempleo va a estar igual' y defiende el diseño que le acomoda al Presidente](src/content/events/2026/11/20261124-2.md) — 5 fuentes
 - [2026/11/20261124-3 - Paro nacional docente: marcha por la Alameda contra recortes del Presupuesto 2027 termina con barricadas y dispersión de Carabineros](src/content/events/2026/11/20261124-3.md) — 34 fuentes
 - [2026/11/20261124-4 - La Usach anuncia querella por la agresión a un guardia y al vicepresidente de la Feusach durante la marcha docente](src/content/events/2026/11/20261124-4.md) — 15 fuentes
@@ -2237,6 +2238,7 @@
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
 - [2026/11/20261126-3 - CNC: ventas presenciales del comercio en la RM caen 1,5% en octubre y el gremio prevé un cierre 2026 en torno al estancamiento](src/content/events/2026/11/20261126-3.md) — 5 fuentes
+- [2026/11/20261126-4 - La Mesa del Sector Público y Asemuch marchan al Ministerio de Hacienda en la jornada nacional de movilización del 26 de noviembre](src/content/events/2026/11/20261126-4.md) — 8 fuentes
 - [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 138 fuentes
 - [2026/11/20261127-10 - Poduje reconoce evaluaciones negativas en cuatro regiones y adelanta cambios de seremis del Minvu](src/content/events/2026/11/20261127-10.md) — 6 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 18 fuentes
