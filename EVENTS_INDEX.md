@@ -517,6 +517,7 @@
 - [2026/01/20260121-5 - Mala Espina perfila a Catalina Parot, la abogada que vuelve a Bienes Nacionales en el gabinete de Kast: exministra de Piñera, presidenta del CNTV y ex candidata](src/content/events/2026/01/20260121-5.md) — 2 fuentes
 - [2026/01/20260121-6 - Mala Espina perfila a Judith Marín, la profesora evangélica de 30 años que será ministra de la Mujer de Kast: la integrante más joven del gabinete y su perfil conservador](src/content/events/2026/01/20260121-6.md) — 3 fuentes
 - [2026/01/20260121-7 - Entra en vigencia el DS 17/2025 del MMA que modifica el Reglamento del SEIA: nuevos umbrales de ingreso y fin del gatillo ambiental para data centers](src/content/events/2026/01/20260121-7.md) — 12 fuentes
+- [2026/01/20260121-8 - Tensiones partidarias por el gabinete de Kast: crisis radical por Campos, respaldo de RN y críticas a Undurraga](src/content/events/2026/01/20260121-8.md) — 8 fuentes
 - [2026/01/20260122-1 - Mala Espina perfila a Francisca Toledo, la ingeniera de LyD que será ministra de Medio Ambiente de Kast: la crítica del royalty minero que llegó al equipo de La Moneda chica](src/content/events/2026/01/20260122-1.md) — 3 fuentes
 - [2026/01/20260122-2 - Mala Espina perfila a Ximena Lincolao, la primera ministra con ascendencia mapuche directa desde el retorno a la democracia: la emprendedora tecnológica que será ministra de Ciencia de Kast](src/content/events/2026/01/20260122-2.md) — 32 fuentes
 - [2026/01/20260124-1 - Kast realiza cuarta gira internacional por Centroamérica](src/content/events/2026/01/20260124-1.md) — 19 fuentes
@@ -2272,14 +2273,16 @@
 - [2026/12/20261201-5 - ANEF eleva a cerca de mil las no renovaciones de contratas y Hacienda instala la mesa revisora](src/content/events/2026/12/20261201-5.md) — 13 fuentes
 - [2026/12/20261202-1 - Gobierno propone que la UAF suspenda 15 días transacciones sospechosas y la mixta aprueba el artículo primero por 9-1](src/content/events/2026/12/20261202-1.md) — 5 fuentes
 - [2026/12/20261203-1 - El Ministerio de las Culturas desmiente a Jorge Baradit por la pensión de la viuda de Patricio Guzmán y la hija del cineasta contradice la versión oficial](src/content/events/2026/12/20261203-1.md) — 16 fuentes
+- [2026/12/20261203-2 - Juzgado de Garantía de Viña del Mar sobresee definitivamente la causa VIF contra Fidel Espinoza](src/content/events/2026/12/20261203-2.md) — 6 fuentes
 - [2026/12/20261204-1 - Corte de Valparaíso reitera plazo de 24 horas a Justicia por rebaja de condena y advierte multa y eventual desacato](src/content/events/2026/12/20261204-1.md) — 6 fuentes
 - [2026/12/20261204-2 - Kast remueve a Iván Poduje del Minvu tras polémica con la Dipres por cifras de ejecución](src/content/events/2026/12/20261204-2.md) — 20 fuentes
-- [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 6 fuentes
+- [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 9 fuentes
 - [2026/12/20261204-4 - Cámara de Comercio de Santiago deja la CNC por diferencias de gobernanza, transparencia y representación](src/content/events/2026/12/20261204-4.md) — 6 fuentes
 - [2026/12/20261204-5 - MOP reformula cuatro concesiones para hacerlas financieramente viables y atraer inversionistas](src/content/events/2026/12/20261204-5.md) — 5 fuentes
 - [2026/12/20261205-1 - Comités de vivienda protestan frente a La Moneda por la salida de Iván Poduje y piden su regreso](src/content/events/2026/12/20261205-1.md) — 6 fuentes
 - [2026/12/20261207-1 - CDE rechaza suspender el DS 68 de la OGUC en la protección de Ñuñoa y advierte un escenario de incertidumbre](src/content/events/2026/12/20261207-1.md) — 6 fuentes
 - [2026/12/20261207-2 - Banco Central: avisos laborales por internet caen 6,9% en noviembre y completan 13 meses de retrocesos](src/content/events/2026/12/20261207-2.md) — 5 fuentes
+- [2026/12/20261207-3 - Más de 200 representantes de comités de vivienda despiden a Poduje en el Minvu y marchan a La Moneda](src/content/events/2026/12/20261207-3.md) — 6 fuentes
 
 ## 2025
 
