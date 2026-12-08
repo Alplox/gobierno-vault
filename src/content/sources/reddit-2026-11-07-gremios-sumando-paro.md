@@ -12,4 +12,9 @@ notas: >-
   presidente Jorge Guzmán. Los comentarios discuten la adhesión por región, el
   rol de las confederaciones y el financiamiento del gremio. Se registra como
   recepción social y como registro de la adhesión, no como fuente de datos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161436/https://www.reddit.com/r/chile/comments/1xqmdns/se_est%C3%A1n_sumando_m%C3%A1s_gremios_de_camioneros_de_la
+    fecha: "2026-12-08"
+    snapshot: "20261208161436"
 ---

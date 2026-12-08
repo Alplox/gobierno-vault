@@ -11,4 +11,9 @@ notas: >-
   reproducido por el espejo se limita a la entradilla, suficiente para acreditar la
   calificación y la fecha. Manouchehri bajó el perfil del acuerdo con OpenAI y lo
   describió como convenio de capacitación.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208170421/https://www.theclinic.cl/2026/11/17/este-es-un-gobierno-clasista-racista-y-misogino-manouchehri-ps-defiende-a-ministra-lincolao-y-arremete-contra-la-moneda
+    fecha: "2026-12-08"
+    snapshot: "20261208170421"
 ---

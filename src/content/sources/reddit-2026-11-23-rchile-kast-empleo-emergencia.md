@@ -13,4 +13,9 @@ notas: >-
   snapshot en Wayback), por lo que el texto se cita tal como fue aportado y se
   contrastó el hecho central con la prensa del evento 20261123-2. Aporta la
   reacción ciudadana, no el dato del INE. Sin respaldo externo disponible.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208165437/https://www.reddit.com/r/chile/comments/1y3ra9q/kast_pone_el_empleo_como_emergencia_y_promete
+    fecha: "2026-12-08"
+    snapshot: "20261208165437"
 ---

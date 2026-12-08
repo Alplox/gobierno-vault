@@ -12,4 +12,9 @@ notas: >-
   MEPCO y modificaciones a la carga tributaria), el anuncio de usar ahorros
   fiscales y el proyecto de tope de $20 por litro, y la cancelación de la
   recalada de un crucero en Iquique. Leída desde el texto pegado por el usuario.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208162129/https://www.reuters.com/business/energy/truckers-block-roads-chile-protesting-fuel-price-hikes-2026-11-10/
+    fecha: "2026-12-08"
+    snapshot: "20261208162129"
 ---

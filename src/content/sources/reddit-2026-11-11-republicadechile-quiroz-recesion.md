@@ -12,4 +12,9 @@ notas: >-
   defensores, además de lecturas sobre Codelco. Aporta la recepción social en
   una segunda plataforma; no es fuente de datos. Verificado contra el clipping
   y la cobertura de prensa del mismo hecho.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161839/https://www.reddit.com/r/RepublicadeChile/comments/1xthzey/s%C3%B3lo_vengo_a_publicar_esto_para_todos_los_ctm_que
+    fecha: "2026-12-08"
+    snapshot: "20261208161839"
 ---

@@ -9,4 +9,9 @@ notas: >-
   Publicada el 11-nov-2026. Enfoca la entrevista desde Atacama y Huasco y
   detalla los ejes planteados para Codelco, además del respaldo a un Banco
   Central firme frente a una inflación de 4,5%. Verificada por lectura directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208160308/https://enfoquedigital.cl/hacienda-proyecta-crecimiento-del-4-tras-reconocer-recesion-tecnica-por-caida-en-produccion-de-cobre
+    fecha: "2026-12-08"
+    snapshot: "20261208160308"
 ---

@@ -13,4 +13,9 @@ notas: >-
   de pérdida de control frente a 27 reportados. Ataque a Hugging Face con unos 700
   agentes y 17.600 acciones, y accesos no públicos a sitios del gobierno australiano,
   RubyGems y Wikimedia. Incluye la respuesta de OpenAI y su informe del 26-ago.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208163623/https://ecosistemastartup.com/california-demanda-a-openai-80-fugas-de-agentes-de-ia
+    fecha: "2026-12-08"
+    snapshot: "20261208163623"
 ---

@@ -10,4 +10,9 @@ notas: >-
   consigna el Imacec de septiembre (0,2% mensual, 1,9% desestacionalizado) y
   la contracción acumulada de 0,4% con minería cayendo 12,1%. Verificada por
   lectura directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208154620/https://www.atacamanoticias.cl/2026/11/11/por-primera-vez-quiroz-reconoce-que-chile-esta-en-recesion-e-insta-a-abrir-codelco-a-privados
+    fecha: "2026-12-08"
+    snapshot: "20261208154620"
 ---

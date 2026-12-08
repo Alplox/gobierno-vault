@@ -13,4 +13,9 @@ notas: |
   críticas aisladas sobre la elección de proveedor; se documenta como reacción
   complementaria en el evento 20261117-2. Titulo con comillas internas,
   escapado en el frontmatter.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208160206/https://www.emol.com/noticias/Nacional/2026/11/17/1217320/acuerdo-ciencia-openia-lincolao.html
+    fecha: "2026-12-08"
+    snapshot: "20261208160206"
 ---

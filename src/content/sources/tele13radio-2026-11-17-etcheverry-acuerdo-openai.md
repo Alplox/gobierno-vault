@@ -10,4 +10,9 @@ notas: >-
   y vicerrectora de investigación de la Universidad Alberto Hurtado califica el
   entendimiento como noticia preocupante y advierte que se trata de una compañía
   que no es cualquier compañía.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208170301/https://tele13radio.cl/article/aisen-etcheverry-por-acuerdo-con-open-ai-no-prever-que-va-a-generar-preguntas-es-una-torpeza-politica
+    fecha: "2026-12-08"
+    snapshot: "20261208170301"
 ---

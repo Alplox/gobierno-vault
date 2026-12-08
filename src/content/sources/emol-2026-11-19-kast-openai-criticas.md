@@ -10,4 +10,9 @@ notas: >-
   de cierre de la gira por China, la defensa del acuerdo con OpenAI y la
   respuesta a quienes piden transparencia o critican el convenio. Verificado
   con r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208164059/https://www.emol.com/noticias/Nacional/2026/11/19/1217536/presidente-openai-criticas-oposicion.html
+    fecha: "2026-12-08"
+    snapshot: "20261208164059"
 ---

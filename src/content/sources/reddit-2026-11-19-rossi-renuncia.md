@@ -11,4 +11,9 @@ notas: >-
   el ambiente interno del ministerio; también hay referencias a la renuncia
   previa de Rafael Araos. Se registra como recepción social, no como fuente de
   datos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208165356/https://www.reddit.com/r/chile/comments/1y0f9ka/remez%C3%B3n_en_el_ministerio_de_ciencia_carolina
+    fecha: "2026-12-08"
+    snapshot: "20261208165356"
 ---

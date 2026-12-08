@@ -18,4 +18,9 @@ notas: >-
   documentar que la propia cuenta oficial difundió nuevas piezas con la etiqueta
   de IA dos días después del making of que negaba su uso, y registrar la
   reacción en la página oficial.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208164319/https://www.facebook.com/photo.php
+    fecha: "2026-12-08"
+    snapshot: "20261208164319"
 ---

@@ -15,4 +15,9 @@ notas: >-
   los gastos del viaje, la coordinación con la Secretaría de Gobierno Digital y el
   listado de instrumentos con empresas de IA desde el 11-mar-2026. PDF alojado en el
   servidor de documentos de BioBioChile y enlazado desde su nota del 17-nov.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208154722/https://www.biobiochile.cl/static/documentos/2026/11/oficio-contraloria-memorandum-openai.pdf
+    fecha: "2026-12-08"
+    snapshot: "20261208154722"
 ---

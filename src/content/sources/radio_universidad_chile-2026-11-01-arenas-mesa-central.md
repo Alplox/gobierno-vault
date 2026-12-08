@@ -13,4 +13,9 @@ notas: >-
   aprobación, 67,5% de rechazo y 74,2% que pide la renuncia de Rabat) y
   análisis de Alejandro Olivares y Claudia Heiss. Verificada por lectura
   directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161240/https://radio.uchile.cl/2026/11/01/la-salida-de-silva-no-descomprime-nada-permanencia-de-rabat-coincide-con-la-mas-baja-aprobacion-del-gobierno
+    fecha: "2026-12-08"
+    snapshot: "20261208161240"
 ---

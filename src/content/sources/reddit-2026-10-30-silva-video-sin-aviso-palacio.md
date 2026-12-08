@@ -14,4 +14,9 @@ notas: >-
   fanatismo religioso y respuestas que piden la salida de Rabat y Silva. Un
   comentario enlaza la nota de La Tercera sobre la remoción. Se registra como
   recepción social, no como fuente de datos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161323/https://www.reddit.com/r/chile/comments/1xjo35b/sin_previo_aviso_a_palacio_y_en_medio_de_la
+    fecha: "2026-12-08"
+    snapshot: "20261208161323"
 ---

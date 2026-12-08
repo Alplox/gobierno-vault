@@ -10,4 +10,9 @@ notas: >-
   comentarios discuten el precio del Brent, el desfase de dos a cuatro semanas
   entre la compra del crudo y el precio en bomba, la guerra en Irán y el rol de
   ENAP. Se registra como recepción social, no como fuente de datos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161403/https://www.reddit.com/r/chile/comments/1xovj0z/ya_es_la_sexta_los_precios_de_los_combustibles_se
+    fecha: "2026-12-08"
+    snapshot: "20261208161403"
 ---

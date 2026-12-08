@@ -12,4 +12,9 @@ notas: >-
   de la administración anterior; no individualiza las cuatro resoluciones de
   enero y marzo. Leído con fetch-impersonate. Respaldo en Wayback no
   disponible (HTTP 520).
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208151101/https://www.camara.cl/verDoc.aspx?prmID=43307&prmTipo=DOCUMENTO_COMISION_NEW
+    fecha: "2026-12-08"
+    snapshot: "20261208151101"
 ---

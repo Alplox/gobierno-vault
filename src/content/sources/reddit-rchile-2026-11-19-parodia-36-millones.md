@@ -13,4 +13,9 @@ notas: >-
   los Fondecyt y discuten el desglose de los $120 millones. Clipping entregado
   por el usuario, con usuarios, texto literal y puntajes. Rol documentar la
   reacción comunitaria y dejar un lead de verificación.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208165919/https://www.reddit.com/r/chile/comments/1y0o3bo/hacer_este_video_cost%C3%B3_solo_36_millones
+    fecha: "2026-12-08"
+    snapshot: "20261208165919"
 ---

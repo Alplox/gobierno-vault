@@ -12,4 +12,9 @@ notas: >-
   la comparación con las condiciones de las rutas de regiones y la idea de que se
   trata de un refinanciamiento a mayor plazo, junto a defensas del gobierno. El
   dato de los 20 meses está cubierto por La Tercera, CNN Chile y El Dínamo
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208153817/https://www.reddit.com/r/chile/comments/1x4uj7z/la_letra_chica_en_la_rebaja_del_tag_autopista
+    fecha: "2026-12-08"
+    snapshot: "20261208153817"
 ---
