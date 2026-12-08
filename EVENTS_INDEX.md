@@ -2394,6 +2394,7 @@
 - [2024/01/20240116-1 - Condenan a 5 años al mayor de Carabineros Manuel Martínez por dejar sin visión a un manifestante en Temuco](src/content/events/2024/01/20240116-1.md) — 4 fuentes
 - [2024/01/20240119-1 - Nora Cuevas, exalcaldesa de San Bernardo, es imputada por fraude al fisco y malversación por más de $20 mil millones](src/content/events/2024/01/20240119-1.md) — 1 fuente
 - [2024/02/20240202-1 - Megaincendio en Viña del Mar y Quilpué: el siniestro más letal de la historia de Chile, con 138 fallecidos oficiales y estado de excepción](src/content/events/2024/02/20240202-1.md) — 17 fuentes
+- [2024/02/20240206-1 - Muere el expresidente Sebastián Piñera en un accidente de helicóptero en Lago Ranco](src/content/events/2024/02/20240206-1.md) — 8 fuentes
 - [2024/02/20240221-1 - Secuestro y homicidio del exmilitar venezolano Ronald Ojeda: la Fiscalía vincula el crimen al Tren de Aragua](src/content/events/2024/02/20240221-1.md) — 3 fuentes
 - [2024/03/20240313-1 - Primeros recursos de protección contra Worldcoin en Chile por escaneo de iris a menores](src/content/events/2024/03/20240313-1.md) — 6 fuentes
 - [2024/03/20240315-1 - Renuncia el director general de la PDI, Sergio Muñoz, tras el allanamiento por el caso Audios](src/content/events/2024/03/20240315-1.md) — 3 fuentes
@@ -2499,6 +2500,7 @@
 - [2022/07/20220731-1 - Diputado Luis Cuello presenta proyecto de ley para sancionar con 500 UTM la difusión de información falsa sobre el plebiscito de salida](src/content/events/2022/07/20220731-1.md) — 6 fuentes
 - [2022/08/20220803-1 - Boric presenta el Plan PACTO de reparación integral para víctimas de trauma ocular del 18-O](src/content/events/2022/08/20220803-1.md) — 2 fuentes
 - [2022/08/20220805-1 - Boric se refiere al insulto de "merluzo" y reflexiona sobre las cámaras de eco en redes sociales](src/content/events/2022/08/20220805-1.md) — 10 fuentes
+- [2022/08/20220824-1 - PDI detiene en Cañete a Héctor Llaitul, líder de la CAM](src/content/events/2022/08/20220824-1.md) — 10 fuentes
 - [2022/09/20220901-1 - Tribunal Oral de San Bernardo declara culpable a Patricio Maturana, excapitán de Carabineros que dejó ciega a Fabiola Campillai](src/content/events/2022/09/20220901-1.md) — 1 fuente
 - [2022/09/20220904-1 - Plebiscito de salida: la opción Rechazo gana con 61,86% y la propuesta de nueva Constitución es derrotada](src/content/events/2022/09/20220904-1.md) — 6 fuentes
 - [2022/09/20220905-1 - Ricardo Lagos propone imitar a Alessandri Palma con un comité de expertos para redactar nueva Constitución y se ofrece a integrarlo: 'yo quiero a Chile'](src/content/events/2022/09/20220905-1.md) — 4 fuentes
@@ -2674,6 +2676,7 @@
 - [2018/07/20180729-1 - Atacantes enmascarados apuñalan a tres mujeres en marcha por el aborto libre en Santiago; movimiento Social Patriota reivindica la contraprotesta](src/content/events/2018/07/20180729-1.md) — 2 fuentes
 - [2018/08/20180830-1 - Milicogate: Rutherford dicta las primeras condenas contra el cabo Cruz y la sargento Villagrán](src/content/events/2018/08/20180830-1.md) — 5 fuentes
 - [2018/10/20181006-1 - Inédito homenaje a Krassnoff en la Escuela Militar deriva en la baja del director y del hijo del exagente](src/content/events/2018/10/20181006-1.md) — 7 fuentes
+- [2018/11/20181114-1 - GOPE de Carabineros mata a Camilo Catrillanca en Temucuicui: la versión del enfrentamiento se derrumba y el caso termina con condenas a ex uniformados](src/content/events/2018/11/20181114-1.md) — 18 fuentes
 
 ## 2017
 
@@ -2705,6 +2708,7 @@
 
 ## 2014
 
+- [2014/07/20140709-1 - Mepco: la Ley 20.765 que reemplazó al Sipco para estabilizar el precio de los combustibles](src/content/events/2014/07/20140709-1.md) — 9 fuentes
 - [2014/08/20140812-1 - Caso MOP-Gate: la Corte de Apelaciones confirma condenas por sobresueldos con contratos del Ministerio de Obras Públicas](src/content/events/2014/08/20140812-1.md) — 3 fuentes
 - [2014/09/20140902-1 - Caso Cascadas: la SVS aplica la mayor multa de su historia a Ponce Lerou y ejecutivos por el esquema bursátil de SQM](src/content/events/2014/09/20140902-1.md) — 9 fuentes
 - [2014/09/20140925-1 - TDLC condena a Agrosuper, Ariztía y Don Pollo por la colusión de los pollos y ordena disolver la APA](src/content/events/2014/09/20140925-1.md) — 6 fuentes
@@ -2715,6 +2719,7 @@
 
 ## 2013
 
+- [2013/04/20130414-1 - Lavín y el Fosis lanzan el recetario «Recetas para Ahorrar y Saborear a la Chilena» para cocinar por $2.000 diarios](src/content/events/2013/04/20130414-1.md) — 7 fuentes
 - [2013/07/20130716-1 - Caso coimas: Rebolledo baja su candidatura a alcalde tras la condena que marcó el escándalo de Tombolini](src/content/events/2013/07/20130716-1.md) — 2 fuentes
 - [2013/08/20130806-1 - Corrupción en Recoleta: ex director de obras Carlos Reyes es condenado e involucra a los ex alcaldes Gonzalo Cornejo y Sol Letelier](src/content/events/2013/08/20130806-1.md) — 1 fuente
 
