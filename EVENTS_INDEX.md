@@ -2225,6 +2225,7 @@
 - [2026/11/20261124-6 - VII Feria Laboral OMIL de Concepción reúne más de 1.200 ofertas y filas que rodean la Plaza Independencia](src/content/events/2026/11/20261124-6.md) — 7 fuentes
 - [2026/11/20261124-7 - Formando Chile advierte antes de la PAES: 73% cree conocer carreras e instituciones pero solo 40% responde correctamente](src/content/events/2026/11/20261124-7.md) — 7 fuentes
 - [2026/11/20261124-8 - Se posterga la Comisión Mixta de Inteligencia Económica y Araya acusa falta de voluntad del Gobierno con el secreto bancario](src/content/events/2026/11/20261124-8.md) — 6 fuentes
+- [2026/11/20261124-9 - Muere la actriz Delfina Guzmán a los 98 años: duelo oficial y despedida entre el Teatro Nacional, La Moneda y la Catedral](src/content/events/2026/11/20261124-9.md) — 8 fuentes
 - [2026/11/20261125-1 - Jiles y Parisi presentan licencias médicas antes de la votación de la AC contra Rabat y Fast Check verifica el precedente de 2024](src/content/events/2026/11/20261125-1.md) — 19 fuentes
 - [2026/11/20261125-2 - Reportea denuncia que Justicia declaró reservados los decretos de rebaja y entregó versiones anonimizadas al Congreso](src/content/events/2026/11/20261125-2.md) — 6 fuentes
 - [2026/11/20261125-3 - La comisión revisora envía a Kast 20 preguntas sobre las rebajas, las víctimas y su respaldo a Rabat](src/content/events/2026/11/20261125-3.md) — 6 fuentes
@@ -2271,6 +2272,7 @@
 - [2026/12/20261204-2 - Kast remueve a Iván Poduje del Minvu tras polémica con la Dipres por cifras de ejecución](src/content/events/2026/12/20261204-2.md) — 20 fuentes
 - [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 6 fuentes
 - [2026/12/20261204-4 - Cámara de Comercio de Santiago deja la CNC por diferencias de gobernanza, transparencia y representación](src/content/events/2026/12/20261204-4.md) — 6 fuentes
+- [2026/12/20261204-5 - MOP reformula cuatro concesiones para hacerlas financieramente viables y atraer inversionistas](src/content/events/2026/12/20261204-5.md) — 5 fuentes
 - [2026/12/20261205-1 - Comités de vivienda protestan frente a La Moneda por la salida de Iván Poduje y piden su regreso](src/content/events/2026/12/20261205-1.md) — 6 fuentes
 - [2026/12/20261207-1 - CDE rechaza suspender el DS 68 de la OGUC en la protección de Ñuñoa y advierte un escenario de incertidumbre](src/content/events/2026/12/20261207-1.md) — 6 fuentes
 - [2026/12/20261207-2 - Banco Central: avisos laborales por internet caen 6,9% en noviembre y completan 13 meses de retrocesos](src/content/events/2026/12/20261207-2.md) — 5 fuentes
