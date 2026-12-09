@@ -3,10 +3,10 @@
 > Este archivo se genera automáticamente con `pnpm run generate-index`
 > Cada línea indica el número de **fuentes únicas** citadas en el evento (`N fuentes`), es decir, IDs `[[sources/...]]` distintos. Mínimo recomendado: 3 fuentes por evento para reducir sesgo.
 
-## ⚠️ Seguimiento: eventos con menos de 3 fuentes (464)
+## ⚠️ Seguimiento: eventos con menos de 3 fuentes (463)
 
 <details>
-<summary>Ver lista (464 eventos) — priorizar búsqueda de fuentes adicionales</summary>
+<summary>Ver lista (463 eventos) — priorizar búsqueda de fuentes adicionales</summary>
 
 - [2009/06/20090612-1 - Caso de asesores parlamentarios: Fiscalía formaliza a la diputada Claudia Nogueira por presunto fraude](src/content/events/2009/06/20090612-1.md) — **1 fuente**
 - [2010/01/20100108-1 - Municipio de Quillota entrega catastro de fondos concursables 2010 a organizaciones de la comuna](src/content/events/2010/01/20100108-1.md) — **1 fuente**
@@ -234,7 +234,6 @@
 - [2026/09/20260917-8 - Querella criminal contra el ministro Jorge Quiroz por tráfico de influencias, negociación incompatible y prevaricación administrativa es admitida a trámite](src/content/events/2026/09/20260917-8.md) — **1 fuente**
 - [2026/10/20261010-3 - Luis Eduardo Escobar: "Jorge Quiroz diseñó la estrategia económica, así que tiene toda la responsabilidad de la situación económica del país"](src/content/events/2026/10/20261010-3.md) — **1 fuente**
 - [2009/11/20091123-1 - Municipios e Intendencia de Santiago lanzan campaña de tenencia responsable para reducir los perros abandonados de la Región Metropolitana](src/content/events/2009/11/20091123-1.md) — **2 fuentes**
-- [2010/01/20100114-1 - Concejal de Concepción Álvaro Ortiz condenado por violencia intrafamiliar; además enfrentaba proceso por ebriedad y daños](src/content/events/2010/01/20100114-1.md) — **2 fuentes**
 - [2012/11/20121109-1 - Corte Suprema confirma las condenas de la arista Banco Central del caso Inverlink](src/content/events/2012/11/20121109-1.md) — **2 fuentes**
 - [2013/07/20130716-1 - Caso coimas: Rebolledo baja su candidatura a alcalde tras la condena que marcó el escándalo de Tombolini](src/content/events/2013/07/20130716-1.md) — **2 fuentes**
 - [2015/10/20151008-1 - Papa Francisco respalda al obispo de Osorno Juan Barros y califica de 'tontos' y 'zurdos' a los manifestantes que protestaban por el caso Karadima](src/content/events/2015/10/20151008-1.md) — **2 fuentes**
@@ -2750,7 +2749,7 @@
 ## 2010
 
 - [2010/01/20100108-1 - Municipio de Quillota entrega catastro de fondos concursables 2010 a organizaciones de la comuna](src/content/events/2010/01/20100108-1.md) — 1 fuente
-- [2010/01/20100114-1 - Concejal de Concepción Álvaro Ortiz condenado por violencia intrafamiliar; además enfrentaba proceso por ebriedad y daños](src/content/events/2010/01/20100114-1.md) — 2 fuentes
+- [2010/01/20100114-1 - Concejal de Concepción Álvaro Ortiz condenado por violencia intrafamiliar y luego absuelto en apelación; en paralelo enfrentó una causa por ebriedad y daños](src/content/events/2010/01/20100114-1.md) — 5 fuentes
 - [2010/01/20100119-1 - Corte Suprema declara ilegal la prohibición del fiscal nacional a los fiscales de ingresar a casinos y Chahuán acata el fallo](src/content/events/2010/01/20100119-1.md) — 5 fuentes
 - [2010/04/20100407-1 - Formalizan a la diputada Claudia Nogueira por cuatro delitos de fraude al fisco en el caso de los asesores parlamentarios](src/content/events/2010/04/20100407-1.md) — 1 fuente
 - [2010/05/20100507-1 - Sobreseen el caso Pinocheques al no poder determinar que los dineros llegaron a cuentas de Pinochet](src/content/events/2010/05/20100507-1.md) — 1 fuente

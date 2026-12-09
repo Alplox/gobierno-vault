@@ -137,7 +137,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 
 **Total de eventos:** 2278
 
-**Cobertura de fuentes:** 1814 de 2278 eventos con 3+ fuentes (464 requieren más fuentes para reducir sesgo)
+**Cobertura de fuentes:** 1815 de 2278 eventos con 3+ fuentes (463 requieren más fuentes para reducir sesgo)
 
 **Eventos por año:**
 - 2026: 1808
@@ -208,7 +208,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - Personas: 3093
 - Organizaciones: 1897
 - Cifras: 46
-- Fuentes: 14846
+- Fuentes: 14849
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 
