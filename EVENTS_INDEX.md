@@ -2763,6 +2763,7 @@
 - [2009/06/20090612-1 - Caso de asesores parlamentarios: Fiscalía formaliza a la diputada Claudia Nogueira por presunto fraude](src/content/events/2009/06/20090612-1.md) — 1 fuente
 - [2009/08/20090828-1 - Caso Chiledeportes: condenan a Ricardo Vorphal, ex director del ente deportivo, por malversación de fondos públicos](src/content/events/2009/08/20090828-1.md) — 3 fuentes
 - [2009/09/20090929-1 - Caso Pinocheques: Pinochet Hiriart declara como inculpado y se reabre la causa de los cheques de 1989](src/content/events/2009/09/20090929-1.md) — 4 fuentes
+- [2009/10/20091026-1 - Renuncia el intendente de Los Ríos, Iván Flores, tras ser fotografiado con propaganda de Frei en un auto fiscal](src/content/events/2009/10/20091026-1.md) — 9 fuentes
 - [2009/11/20091123-1 - Municipios e Intendencia de Santiago lanzan campaña de tenencia responsable para reducir los perros abandonados de la Región Metropolitana](src/content/events/2009/11/20091123-1.md) — 2 fuentes
 - [2009/12/20091220-1 - Frei invita al Partido Comunista a unirse a su campaña y el PC oficializa su apoyo para la segunda vuelta presidencial de 2009-2010](src/content/events/2009/12/20091220-1.md) — 3 fuentes
 - [2009/12/20091221-1 - Sence amonesta verbalmente a su directora en la X Región tras usar chapita de Frei en actividad pública](src/content/events/2009/12/20091221-1.md) — 2 fuentes

@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 347
+**Total tareas:** 346
 
-**Por año:** 2009: 2 · 2010: 1 · 2012: 1 · 2015: 1 · 2019: 10 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
+**Por año:** 2009: 1 · 2010: 1 · 2012: 1 · 2015: 1 · 2019: 10 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 17 · S: 316 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 315 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,7 +28,6 @@
 | A-2026-014 | ⬜ | 2026-09-26 | Caso Cerimedo — seguimiento judicial | Denuncia viral "bots indios" 31-ago — atribución sin verificar (fenómeno ya en `20260831-5`, ampliar saga con prensa/fact-check) | `20260831-5` `20260831-2` `20260831-3` | Origen: <https://x.com/ElHiloCL/status/2094556435539718614> |
 | A-TRANS-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Creación de Carabineros de Chile (1927) — evento histórico potencial: el Archivo Nacional documenta el DFL N°2.484 de... | — | Origen: <https://example.com/pendiente-revisar> |
 | A-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Juan Luis Ossa asume como nuevo director ejecutivo del CEP (6/7-ago): pendiente de verificar cobertura (El Mostrador ... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-2009-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Renuncia de Iván Flores como intendente de Los Ríos (dic-2009): captado con un folleto de campaña de Frei en un acto ... | `20091221-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2009-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Investigación en la Intendencia de Los Lagos (dic-2009): correo enviado desde un computador fiscal invitando a una ac... | `20091221-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2010-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Formalización de Álvaro Ortiz por ebriedad y daños (San Pedro de la Paz, ene-2010): proceso paralelo a la condena por... | `20100114-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2012-001 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | pendiente: verificar si el requerimiento de inaplicabilidad ante el TC (caso cámaras corporales) fue acogido/rechazad... | — | Origen: <https://example.com/pendiente-revisar> |
