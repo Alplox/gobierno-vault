@@ -2679,6 +2679,7 @@
 
 - [2018/04/20180416-1 - Caso SQM: el entierro del financiamiento politico ilegal](src/content/events/2018/04/20180416-1.md) — 3 fuentes
 - [2018/04/20180426-1 - Proyecto de Evópoli contra el nepotismo genera críticas de UDI-RN, que centran fuego en Felipe Kast](src/content/events/2018/04/20180426-1.md) — 2 fuentes
+- [2018/06/20180611-1 - El Papa acepta la renuncia de Juan Barros como obispo de Osorno tras el escándalo de abusos en la Iglesia chilena](src/content/events/2018/06/20180611-1.md) — 5 fuentes
 - [2018/07/20180729-1 - Atacantes enmascarados apuñalan a tres mujeres en marcha por el aborto libre en Santiago; movimiento Social Patriota reivindica la contraprotesta](src/content/events/2018/07/20180729-1.md) — 2 fuentes
 - [2018/08/20180830-1 - Milicogate: Rutherford dicta las primeras condenas contra el cabo Cruz y la sargento Villagrán](src/content/events/2018/08/20180830-1.md) — 5 fuentes
 - [2018/10/20181006-1 - Inédito homenaje a Krassnoff en la Escuela Militar deriva en la baja del director y del hijo del exagente](src/content/events/2018/10/20181006-1.md) — 7 fuentes
@@ -2728,6 +2729,7 @@
 - [2013/04/20130414-1 - Lavín y el Fosis lanzan el recetario «Recetas para Ahorrar y Saborear a la Chilena» para cocinar por $2.000 diarios](src/content/events/2013/04/20130414-1.md) — 7 fuentes
 - [2013/07/20130716-1 - Caso coimas: Rebolledo baja su candidatura a alcalde tras la condena que marcó el escándalo de Tombolini](src/content/events/2013/07/20130716-1.md) — 2 fuentes
 - [2013/08/20130806-1 - Corrupción en Recoleta: ex director de obras Carlos Reyes es condenado e involucra a los ex alcaldes Gonzalo Cornejo y Sol Letelier](src/content/events/2013/08/20130806-1.md) — 1 fuente
+- [2013/09/20130913-1 - Corte Suprema ordena a Inversiones Torres del Paine restituir $2.496 millones a Corfo por el caso Inverlink](src/content/events/2013/09/20130913-1.md) — 5 fuentes
 
 ## 2012
 

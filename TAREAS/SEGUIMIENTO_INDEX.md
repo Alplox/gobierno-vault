@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 355
+**Total tareas:** 352
 
-**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
+**Por año:** 2009: 3 · 2010: 1 · 2012: 1 · 2015: 1 · 2019: 14 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 17 · S: 324 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 321 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -32,10 +32,8 @@
 | S-2009-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Investigación en la Intendencia de Los Lagos (dic-2009): correo enviado desde un computador fiscal invitando a una ac... | `20091221-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2009-003 | ⬜ | 2012-01-13 | Página /gabinete (9-ago-2026) — feature + gaps de | Pinocheques — audio de "Augustito" (The Clinic 2012): el master 20090929-1 cita el audio exclusivo de Augusto Pinoche... | `20090929-1` | Origen: <https://www.theclinic.cl/2012/01/09/exclusivo-el-audio-secreto-de-%e2%80%9caugustito%e2%80%9d-cuando-estuvo-escondido-en-espana-por-el-caso-pinocheques/> |
 | S-2010-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Formalización de Álvaro Ortiz por ebriedad y daños (San Pedro de la Paz, ene-2010): proceso paralelo a la condena por... | `20100114-1` | Origen: <https://example.com/pendiente-revisar> |
-| S-2010-002 | ⬜ | 2026-08-27 | Página /gabinete (9-ago-2026) — feature + gaps de | Inverlink — arista Corfo: el master 20101118-1 cubre la sentencia de la arista tributaria (2010) y la de Banco Centra... | `20101118-1` | Origen: <https://radio.uchile.cl/2013/09/13/caso-inverlink-suprema-ordena-a-soc-de-inversiones-restituir-dineros-a-la-corfo/> |
 | S-2012-001 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | pendiente: verificar si el requerimiento de inaplicabilidad ante el TC (caso cámaras corporales) fue acogido/rechazad... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2015-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Ley de drogas en FF.AA. y policías — seguimiento: el informe CIPER documentó más de 1.000 test positivos (2015-nov-20... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-2015-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso Papa Francisco-Osorno — seguimiento: verificar si se documenta la renuncia de Juan Barros en 2018 y el desenlace... | `20151008-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso "pacos jalando" / Mentholatum — seguimiento: la investigación interna de Carabineros sobre el video del 20-oct-2... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Repositorios de registro ciudadano del estallido — revisión: considerar un evento/investigación futuro que catalogue ... | `20191220-1` `20201120-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-003 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Análisis de datos Reddit/BigQuery del estallido (Felipe Hoffa, Google Cloud): el artículo de Towards Data Science 'Mo... | — | Origen: <https://example.com/pendiente-revisar> |
@@ -50,7 +48,6 @@
 | S-2019-012 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Cobertura internacional del estallido (nov-2019): BBC, NYT, The Guardian, Reuters cobrieron masivamente Chile en nov-... | — | Origen: <https://www.bbc.com/news/topics/c8nq32jw5r5t> |
 | S-2019-013 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Columnas de opinión (El Mostrador, The Clinic, CIPER, nov-2019): buscar columnas de analistas sobre la acusación cons... | — | Origen: catálogo de sitemaps (grep `'opinion' sitemaps/theclinic/2019.jsonl |
 | S-2019-015 | 🟡 | 2019-11-14 | Eventos nov-2019 — diversificación de fuentes y án | Acuerdo constitucional: debate por los 3 puntos (2019-11-14/26): el desacuerdo sobre composición del órgano constituy... | `20191126-1` | Origen: <https://example.com/pendiente-revisar> |
-| S-2019-016 | ⬜ | 2019-11-21 | Eventos nov-2019 — diversificación de fuentes y án | Perdigones con plomo: estudio de la U. Austral (2019-11-21): la confirmación científica de plomo en perdigones de Car... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2020-005 | ⬜ | 2020-01-11 | Patrón "decir y aclarar" — dichos de Kast que el g | pendiente: días pico del canal sin evento propio (origen: <https://t.me/s/ArchivandoChile>, validar con prensa antes de... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2021-001 | ⬜ | 2023-01-18 | Sugerencias pendientes (para no perderlas) | Incendios del Metro 18-O / dato Bassaletti — seguimiento (eventos 20211016-1, 20211125-1, 20220502-1, 20230118-1, 202... | `20211016-1` `20211125-1` `20220502-1` `20230118-1` `20241018-1` | Origen: <https://www.camara.cl/verDoc.aspx?prmID=71458&prmTipo=INFORME_COMISION> |
 | S-2022-002 | ⬜ | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | Casos de corrupción municipal pendientes de la lista de corrupcion_chile (sin evento aún, para tandas futuras): Virgi... | — | Origen: CSV de corrupcion_chile + investigación web (10-ago-2026). |
