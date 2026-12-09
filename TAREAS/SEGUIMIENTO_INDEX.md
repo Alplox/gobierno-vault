@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 348
+**Total tareas:** 347
 
-**Por año:** 2009: 3 · 2010: 1 · 2012: 1 · 2015: 1 · 2019: 10 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
+**Por año:** 2009: 2 · 2010: 1 · 2012: 1 · 2015: 1 · 2019: 10 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 17 · S: 317 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 316 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,7 +30,6 @@
 | A-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Juan Luis Ossa asume como nuevo director ejecutivo del CEP (6/7-ago): pendiente de verificar cobertura (El Mostrador ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2009-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Renuncia de Iván Flores como intendente de Los Ríos (dic-2009): captado con un folleto de campaña de Frei en un acto ... | `20091221-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2009-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Investigación en la Intendencia de Los Lagos (dic-2009): correo enviado desde un computador fiscal invitando a una ac... | `20091221-1` | Origen: <https://example.com/pendiente-revisar> |
-| S-2009-003 | ⬜ | 2012-01-13 | Página /gabinete (9-ago-2026) — feature + gaps de | Pinocheques — audio de "Augustito" (The Clinic 2012): el master 20090929-1 cita el audio exclusivo de Augusto Pinoche... | `20090929-1` | Origen: <https://www.theclinic.cl/2012/01/09/exclusivo-el-audio-secreto-de-%e2%80%9caugustito%e2%80%9d-cuando-estuvo-escondido-en-espana-por-el-caso-pinocheques/> |
 | S-2010-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Formalización de Álvaro Ortiz por ebriedad y daños (San Pedro de la Paz, ene-2010): proceso paralelo a la condena por... | `20100114-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2012-001 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | pendiente: verificar si el requerimiento de inaplicabilidad ante el TC (caso cámaras corporales) fue acogido/rechazad... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2015-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Ley de drogas en FF.AA. y policías — seguimiento: el informe CIPER documentó más de 1.000 test positivos (2015-nov-20... | — | Origen: <https://example.com/pendiente-revisar> |
