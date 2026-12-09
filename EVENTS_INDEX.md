@@ -2242,6 +2242,7 @@
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
 - [2026/11/20261126-3 - CNC: ventas presenciales del comercio en la RM caen 1,5% en octubre y el gremio prevé un cierre 2026 en torno al estancamiento](src/content/events/2026/11/20261126-3.md) — 5 fuentes
 - [2026/11/20261126-4 - La Mesa del Sector Público y Asemuch marchan al Ministerio de Hacienda en la jornada nacional de movilización del 26 de noviembre](src/content/events/2026/11/20261126-4.md) — 8 fuentes
+- [2026/11/20261126-5 - Campillai se querella contra el exalto mando de Carabineros por apremios ilegítimos por omisión en el 18-O](src/content/events/2026/11/20261126-5.md) — 8 fuentes
 - [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 138 fuentes
 - [2026/11/20261127-10 - Poduje reconoce evaluaciones negativas en cuatro regiones y adelanta cambios de seremis del Minvu](src/content/events/2026/11/20261127-10.md) — 6 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 18 fuentes
@@ -2274,6 +2275,8 @@
 - [2026/12/20261202-1 - Gobierno propone que la UAF suspenda 15 días transacciones sospechosas y la mixta aprueba el artículo primero por 9-1](src/content/events/2026/12/20261202-1.md) — 5 fuentes
 - [2026/12/20261203-1 - El Ministerio de las Culturas desmiente a Jorge Baradit por la pensión de la viuda de Patricio Guzmán y la hija del cineasta contradice la versión oficial](src/content/events/2026/12/20261203-1.md) — 16 fuentes
 - [2026/12/20261203-2 - Juzgado de Garantía de Viña del Mar sobresee definitivamente la causa VIF contra Fidel Espinoza](src/content/events/2026/12/20261203-2.md) — 6 fuentes
+- [2026/12/20261203-3 - Patricio Maturana sale de prisión en libertad condicional tras cumplir la mitad de su condena por el caso Campillai](src/content/events/2026/12/20261203-3.md) — 15 fuentes
+- [2026/12/20261203-4 - Campillai lleva su caso a la UIP en Montevideo y es ovacionada de pie en el Parlamento de Uruguay](src/content/events/2026/12/20261203-4.md) — 7 fuentes
 - [2026/12/20261204-1 - Corte de Valparaíso reitera plazo de 24 horas a Justicia por rebaja de condena y advierte multa y eventual desacato](src/content/events/2026/12/20261204-1.md) — 6 fuentes
 - [2026/12/20261204-2 - Kast remueve a Iván Poduje del Minvu tras polémica con la Dipres por cifras de ejecución](src/content/events/2026/12/20261204-2.md) — 20 fuentes
 - [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 9 fuentes

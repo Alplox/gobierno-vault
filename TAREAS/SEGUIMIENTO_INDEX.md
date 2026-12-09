@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 356
+**Total tareas:** 355
 
-**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 18
+**Por año:** 2009: 3 · 2010: 2 · 2012: 1 · 2015: 2 · 2019: 15 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 17 · S: 325 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 324 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -337,14 +337,13 @@
 | S-2026-291 | ⬜ | 2026-12-08 | Formalización de Chadwick en arista Guerra | Formalización de Andrés Chadwick por cohecho, prevaricación administrativa y violación de secreto: al 7-dic-2026 seguía como imputado sin formalizar; Daza y Horvitz ampliarán su querella y urgen una definición de la Fiscalía, que mantiene pericias del OS-9 y de la Fiscalía Nacional. Hermosilla será reformalizado el 21-ene-2027 y su defensa negocia un procedimiento abreviado | `20261028-16` `20261103-4` | Origen: <https://www.biobiochile.cl/noticias/nacional/chile/2026/12/07/hermosilla-seguira-preso-y-querellantes-emplazan-a-fiscalia-a-formalizar-a-chadwick.shtml> ; <https://www.elmostrador.cl/noticias/pais/2026/12/07/caso-guerra-daza-y-horvitz-ampliaran-querella-contra-chadwick-y-urgen-definicion-de-fiscalia/> |
 | S-2026-292 | ⬜ | 2026-12-15 | Reformalización médico Cesfam Cartagena | Audiencia de reformalización del médico del Cesfam de Cartagena (evento `20261030-14`): verificar si se realizó, los delitos comunicados, la prórroga o cierre de la investigación (plazo de 100 días) y el estado de las cautelares de arraigo nacional y prohibición de acercarse a la víctima y al Cesfam | `20261030-14` | Origen: <https://www.soychile.cl/san-antonio/policial/2026/11/01/970996/detienen-medico-cesfam-cartagena-abuso.html> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-TRANS-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Indulto de Maturana — seguimiento: la respuesta oficial del Ejecutivo (Ministerio de Justicia) a la resolución de la ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Manual de Carabineros / gas CS: quedó pendiente de verificar si el manual fue usado como referencia en las querellas ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-005 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso Khamis/Israel — seguimiento: verificar la respuesta oficial de la Cancillería chilena a la exigencia de los 21 p... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-006 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Alcalde White / San Bernardo — seguimiento: cruzar la denuncia del alcalde ('cifras negras, crimen organizado desatad... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-007 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Interferencia DINA — seguimiento: la columna es opinión sin verificación; verificar si la ANI bajo el gobierno de Kas... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-008 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso Lavín León — seguimiento: registrar el desenlace de la investigación (formalización, juicio o sobreseimiento) y ... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-TRANS-009 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso espionaje a la jueza Rutherford — seguimiento: verificar el desenlace de la investigación del fiscal Jaime Retam... | — | Origen: <https://example.com/pendiente-revisar> |
+| S-TRANS-009 | 🟡 | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso espionaje a la jueza Rutherford — seguimiento: la causa principal cerró con las condenas a Juan Poblete y Schafik Nazal (`20260630-4`); sin registro público de formalización al sargento César Neira ni a otros agentes de la DINE por la vigilancia a Rutherford; verificar aristas de CIPER | `20260630-4` | Origen: <https://www.ciperchile.cl/2026/06/30/operacion-topografo-exjuez-juan-poblete-y-ex-director-de-inteligencia-del-ejercito-schafik-nazal-fueron-condenados-por-espionaje-ilegal/> |
 | S-TRANS-010 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Ley Karin — seguimiento legislativo: registrar la tramitación del proyecto de suspensión por cinco años (Comisión de ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-011 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso Huechuraba — seguimiento judicial: registrar la eventual formalización definitiva/audiencia de juicio del exinfo... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-012 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso Aguilera — seguimiento: verificar el destino de los otros bienes del exalcalde de San Ramón (además de la casa d... | — | Origen: <https://example.com/pendiente-revisar> |
