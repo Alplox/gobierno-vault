@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 352
+**Total tareas:** 348
 
-**Por año:** 2009: 3 · 2010: 1 · 2012: 1 · 2015: 1 · 2019: 14 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
+**Por año:** 2009: 3 · 2010: 1 · 2012: 1 · 2015: 1 · 2019: 10 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 4 · 2025: 15 · 2026: 287 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 17 · S: 321 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 317 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -39,10 +39,6 @@
 | S-2019-003 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Análisis de datos Reddit/BigQuery del estallido (Felipe Hoffa, Google Cloud): el artículo de Towards Data Science 'Mo... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Identidad de las tres víctimas del supermercado Líder de San Bernardo (19-oct-2019): las fuentes documentaron dos muj... | `20191019-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-005 | 🟡 | 2026-09-29 | Sugerencias pendientes (para no perderlas) | Video Reddit r/PublicFreakout (23-oct-2019) — incidente NO identificado: la patrulla del video es del Ejército, no de Carabineros. Métodos agotados (Yandex, catálogo, condenas a militares). Detalle en PENDIENTES/TRANSVERSALES.md | — | Origen: <https://www.reddit.com/r/PublicFreakout/comments/dm20et/chilean_police_abusing_power_in_a_protest_in_chile/> |
-| S-2019-006 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Ampliar fuentes de 20191112-2 (huelga general): buscar artículos de Emol, CNN Chile y El Ciudadano del 12-nov-2019 en... | `20191112-2` | Origen: <https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2019/11/12/barricadas-y-cortes-de-calles-en-distintos-puntos-de-la-capital-ante-llamado-a-huelga-general.shtml> |
-| S-2019-007 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Ampliar fuentes de 20191119-1 (acusación constitucional): El Mostrador, CNN Chile y Radio UChile tienen cobertura del... | `20191119-1` | Origen: <https://www.biobiochile.cl/noticias/nacional/chile/2019/11/19/oposicion-presenta-acusacion-constitucional-contra-presidente-pinera.shtml> |
-| S-2019-008 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Ampliar fuentes de 20191121-1 (Amnistía, perdigones): Emol y CNN Chile del 21-nov-2019. | `20191121-1` | Origen: <https://www.biobiochile.cl/noticias/nacional/chile/2019/11/21/carabineros-cifra-en-mas-de-mil-los-sumarios-en-curso-y-en-mas-de-dos-mil-los-efectivos-heridos.shtml> |
-| S-2019-009 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Ampliar fuentes de 20191126-1 (HRW informe): Emol, CNN Chile y El Ciudadano del 26-nov. | `20191126-1` | Origen: <https://www.biobiochile.cl/noticias/nacional/chile/2019/11/26/informe-de-human-rights-watch-da-cuenta-de-graves-violaciones-a-los-ddhh-piden-reforma-policial.shtml> |
 | S-2019-010 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Reacciones ciudadanas en Reddit r/chile (nov-2019): buscar hilos de discusión sobre la acusación constitucional, el a... | — | Origen: <https://old.reddit.com/r/chile/> |
 | S-2019-011 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Opinión pública (encuestas Cadem, nov-2019): Cadem semanal marcó ~38% de apruebo al plebiscito constitucional en nov-... | — | Origen: <https://www.cadem.cl/> |
 | S-2019-012 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Cobertura internacional del estallido (nov-2019): BBC, NYT, The Guardian, Reuters cobrieron masivamente Chile en nov-... | — | Origen: <https://www.bbc.com/news/topics/c8nq32jw5r5t> |
