@@ -472,30 +472,38 @@ PDF locales pero consume créditos y no siempre recupera texto dentro de imágen
 
 ## Transcripción de videos
 
-`pnpm run video-transcript -- <URL>` extrae transcripciones de videos. Para YouTube usa
-subtítulos (manuales o auto-generados) vía yt-dlp; para TikTok/Instagram/Twitter/Facebook
-descarga el audio y lo transcribe con Whisper.
+`pnpm run video-transcript -- <URL>` extrae transcripciones de videos. Primero intenta la
+pista de subtítulos de la plataforma (yt-dlp, solo subtítulos, sin descargar el video); para
+YouTube agrega fallbacks Invidious y Piped. Solo si no hay captions y no se pasó
+`--captions-only`, descarga el audio y lo transcribe con Whisper local.
 
 - **Uso:** `pnpm run video-transcript -- <https://youtube.com/watch?v=XXXXX>` imprime la transcripción
   (o `--out <ruta>` para guardarlo). `--lang es` para idioma (default: español).
-- **Listar subtítulos:** `pnpm run video-transcript -- <URL> --list`
+- **Solo captions (sin audio ni Whisper):** `pnpm run video-transcript -- <URL> --captions-only`
+- **Listar subtítulos (cualquier plataforma):** `pnpm run video-transcript -- <URL> --list`
 - **Solo auto-subtítulos:** `pnpm run video-transcript -- <URL> --auto`
 - **Verificar disponibilidad:** `pnpm run video-transcript --check`
 
-**Soporte por plataforma:**
+**Soporte por plataforma (verificado dic-2026):**
 
-| Plataforma | Estado | Método |
+| Plataforma | Captions sin video | Método |
 | --- | --- | --- |
-| YouTube | ✅ | Subtítulos manuales/auto-generados (yt-dlp) — ⚠️ sin subtítulos **no** cae a Whisper, ver fallback manual abajo |
-| TikTok | ✅ | Download audio + Whisper transcription |
-| Instagram | ✅ | Download audio + Whisper transcription |
-| Twitter/X | ✅ | Download audio + Whisper transcription |
-| Facebook | ✅ | Download audio + Whisper transcription |
+| YouTube | ✅ siempre (manuales + auto) | yt-dlp → Invidious `/api/v1/captions/<id>` → Piped `/streams/<id>` |
+| Facebook | ✅ a veces | yt-dlp (SRT/VTT); un reel de prueba tenía `en_US` |
+| X/Twitter | ❌ normalmente | yt-dlp solo si el video trae pista; no hay endpoint de transcripción |
+| TikTok | ❌ | auto captions incrustadas en el video; no hay pista |
+| Instagram | ❌ | sin pista; el caption del post no es transcripción de voz |
+| Threads | ❌ | yt-dlp no soporta Threads |
+| Telegram | ⚠️ | solo el caption de texto del post |
+| Bluesky/Mastodon | ⚠️ | sin pista expuesta; solo alt text o captions si existieran |
 
-**Fallback: YouTube SIN subtítulos.** La rama de Whisper del script solo se dispara para
-plataformas distintas de YouTube; con `--list` saliendo en `has no subtitles` / `has no
-automatic captions` hay que hacerlo a mano (los videos de gobierno en vivo —charlas de
-ministros, encuentros-sectoriales— suelen venir sin subtítulos):
+Para las plataformas sin pista, la única transcripción de voz es Whisper local (o un servicio
+ASR hospedado con cuenta). `--captions-only` corta ahí y no descarga audio.
+
+**Fallback: video SIN subtítulos.** Si no hay pista (o `--list` sale con `has no subtitles` /
+`has no automatic captions`), el script descarga el audio y prueba Whisper; para videos largos
+conviene hacerlo a mano (los videos de gobierno en vivo —charlas de ministros,
+encuentros-sectoriales— suelen venir sin subtítulos):
 
 ```bash
 # 1. Metadatos + audio
@@ -526,7 +534,7 @@ citable tal cual.
    - `pip install --user faster-whisper`
    - Soporta GPU NVIDIA con cuantización INT8
 
-Si ninguno está disponible, el script descarga el audio y muestra instrucciones de instalación.
+Si ninguno está disponible, el script informa los backends que faltan y limpia el audio temporal.
 
 **Alternativa CLI independiente:** `transcript` (wrapper para YouTube + TikTok + Instagram)
 - GitHub: `<https://github.com/anthropics/transcript>` (o buscar `pip install transcript`)

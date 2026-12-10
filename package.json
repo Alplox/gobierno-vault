@@ -17,6 +17,7 @@
     "news-search": "node scripts/sitemaps/news-search.mjs",
     "coverage-audit": "node scripts/coverage/audit.mjs",
     "social-search": "node scripts/social/last30days-search.mjs",
+    "social-fetch": "node scripts/social/fetch-social.mjs",
     "add-source": "node scripts/extract/add-source.mjs",
     "archive-sources": "node scripts/archive/archive-sources.mjs",
     "archive-new": "node scripts/archive/archive-sources.mjs --new",

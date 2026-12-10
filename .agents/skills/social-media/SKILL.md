@@ -1,6 +1,6 @@
 ---
 name: social-media
-description: Reacciones comunitarias y verificación de imágenes/audios virales en Reddit, X, Facebook, Instagram, TikTok y YouTube. Usa esta skill SIEMPRE al documentar reacciones ciudadanas, extraer comentarios o verificar imagen/audio viral, incluso si solo dice 'agregar reacciones'.
+description: Reacciones comunitarias y verificación de imágenes/audios virales en Reddit, X, Facebook, Instagram, Threads, TikTok, YouTube, Telegram, Bluesky y Mastodon. Usa esta skill SIEMPRE al documentar reacciones ciudadanas, extraer comentarios o verificar imagen/audio viral, incluso si solo dice 'agregar reacciones'.
 ---
 
 ## Fuentes de redes sociales: metodologia para "reacciones comunitarias"
@@ -83,33 +83,58 @@ La regla depende del **estado editorial del hecho**, no de que el lead haya apar
 - Una extracción vacía, bloqueada o fallida no prueba que no existan comentarios.
 - No usar undelete/PullPush/Pushshift para reconstruir contenido eliminado.
 
+**Cascada automatizada:** `pnpm run social-fetch -- <URL> [--json] [--comments] [--replies]` (`scripts/social/fetch-social.mjs`) detecta la plataforma, intenta sus peldaños y se detiene en el primero que devuelve contenido real, descartando muros de login/bloqueo y soft-404. No escribe archivos ni usa cookies. La matriz completa de peldaños vive en `references/retrieval.md`.
+
 #### Cadena recomendada
 
-- **X:** oEmbed oficial para texto/autor + FxTwitter v2 para métricas, hilo y respuestas; `markdown.new` como muestra secundaria. `nitter.cf`/`xitter.cf` solo para buscar, timeline o RSS.
-- **Reddit:** `embed.reddit.com` + Defuddle para post/comentarios; Redlib para búsqueda y, solo si hace falta, puntajes vía Jina.
-- **Instagram:** `markdown.new` para caption y comentarios visibles; Defuddle para caption/metadatos; navegador o Browsertrix para cargar más comentarios. Con el shortcode del post, `r.jina.ai/<URL del post>` entrega título, pie y fecha de la imagen aunque el perfil exija login (verificado con @cdentistaschile); Pixnoy e Imginn quedaron detrás de CAPTCHA.
-- **Facebook:** navegador público sin cookies, expandiendo `Ver más` en cada comentario citado; Jina/Defuddle solo como pistas y para el cuerpo del post. Si la URL directa cae en `/login`, el embed público `https://www.facebook.com/plugins/post.php?href=<URL codificada>` entrega el autor, el pie y el `data-utime` de la entrada (verificado en un post de @cdentistaschile); la URL citada sigue siendo la original. Wayback captura solo una página de error para ese post, así que no se registra `respaldos[]` útil.
-- **TikTok:** `yt-dlp` para metadatos + wrapper público de TikWM para comentarios/respuestas; oEmbed oficial para una comprobación mínima.
-- **YouTube:** `yt-dlp` con comentarios; usar la API oficial solo si ya hay credenciales y cuota.
+- **X:** FxTwitter v2 (`/2/status/<ID>`, `/2/conversation/<ID>` para respuestas, `/2/profile/<HANDLE>/statuses` para timeline) y oEmbed oficial; el HTML directo del post trae el texto en `og:description`; `nitter.cf` para perfil/RSS/post cuando responda (su búsqueda puede estar en mantenimiento). El endpoint de sindicación `cdn.syndication.twimg.com` devuelve `{}` sin el token derivado del ID: no usarlo solo.
+- **Reddit:** `embed.reddit.com` + Defuddle o `markdown.new` para título/autor/media del post; oEmbed para metadata. El texto de los comentarios solo sale con navegador real que resuelva el challenge JS. JSON responde 403, old.reddit deriva a login y Redlib está detrás de Anubis/429 en la mayoría de instancias.
+- **Instagram:** `markdown.new` para caption y comentarios visibles; `r.jina.ai` y Defuddle como alternativas. El perfil exige login; navegador o Browsertrix para cargar más comentarios. `gallery-dl` responde 401 sin sesión.
+- **Facebook:** `r.jina.ai` para cuerpo y parte de comentarios; `markdown.new` para el cuerpo; oEmbed público sin token para metadata. Navegador público sin cookies, expandiendo `Ver más`, para los comentarios completos. La URL directa puede responder 400; si cae en `/login`, probar el embed público `https://www.facebook.com/plugins/post.php?href=<URL codificada>` (también puede responder 400 según el formato).
+- **Threads:** HTML directo, `markdown.new` o `/embed`; el HTML público ya trae respuestas.
+- **TikTok:** `yt-dlp` para metadatos + TikWM para video y comentarios/respuestas; oEmbed oficial como comprobación mínima.
+- **YouTube:** `yt-dlp` con comentarios, oEmbed, RSS del canal, e Invidious/Piped para comentarios y búsqueda; la API oficial solo con credenciales y cuota.
+- **Telegram:** `t.me/<canal>/<id>` (`og:description`), `t.me/s/<canal>` y `?embed=1`.
+- **Bluesky:** API pública `public.api.bsky.app` (`getPostThread`, `getAuthorFeed`, `getProfile`); `searchPosts` requiere autenticación desde esta red.
+- **Mastodon:** HTML público y endpoints `/api/v1/statuses/<id>`, `/api/v1/accounts/lookup` y `/api/v1/timelines/tag/<tag>`; la timeline pública exige auth.
 
 #### Mirrors y servicios volátiles
 
-- **X:** no promover `sotwe.com`, `x.n0g.xyz`, `xcancel.com` o `nitter.net` sin una comprobación actual. `nitter.cf` y `xitter.cf` funcionan, pero Nitter/teapawt está sujeto a caídas, límites y acciones legales; preferir FxTwitter.
-- **Reddit:** obtener las instancias vigentes de `redlib-org/redlib-instances`; no mantener una lista local de hosts porque cambia frecuentemente.
+- **X:** FxTwitter es el peldaño estable. `nitter.cf` (teapawt) responde para perfil/RSS/post, pero su búsqueda puede estar en mantenimiento y Nitter está sujeto a caídas y acciones legales. `xcancel.com` responde 451, `nitter.net` no presta servicio y `sotwe.com`/`twstalker`/`xTwitterViewer` quedan tras muro o bloqueo.
+- **Reddit:** `embed.reddit.com` es la única lectura de post sin cuenta; los comentarios exigen navegador. Si se prueba Redlib, consultar `redlib-org/redlib-instances` sin mantener hosts fijos.
+- **Proxies de lectura:** `r.jina.ai`, `defuddle.md` y `markdown.new` son los que responden; los proxies CORS genéricos dependen del upstream y los públicos de red no se usan para tráfico con sesión. Detalle y estado en `references/retrieval.md`.
 - **Archivado:** Browsertrix genera WACZ y expande comentarios en varias redes; Bellingcat Auto Archiver es preferible para lotes. Un WACZ puede contener cookies: nunca compartir una captura creada con sesión autenticada.
 
 ### Estado de validación por red social
 
 | Red social | Lectura | Comentarios | Fallback y límite |
 | --- | --- | --- | --- |
-| Reddit | ⚠️ `embed.reddit.com` entrega el título y el número de comentarios, **no el texto**; `old.reddit.com` deriva a login y `r.jina.ai` responde 403 | ✅ texto/autor/fecha/permalink; puntajes vía Redlib/Jina cuando la instancia responde | Redlib es volátil (429/403) y safereddit exige proof-of-work (Anubis). Si ningún camino devuelve los comentarios, no cites voces: deja el hilo como lead en `TAREAS/PENDIENTES/YYYY.md` con el log de métodos o pide el clipping |
-| Facebook | ✅ texto del post | ✅ texto completo en navegador público | Jina/Defuddle pueden devolver login, CAPTCHA o comentarios truncados |
-| X/Twitter | ✅ oEmbed + FxTwitter | ✅ respuestas estructuradas | Búsqueda/timeline vía Nitter/teapawt; preferir el endpoint oficial |
-| Instagram | ✅ `markdown.new` | ✅ comentarios visibles + permalinks | Defuddle para caption; navegador/Browsertrix para cargar más |
-| TikTok | ✅ `yt-dlp` + oEmbed | ✅ comentarios/respuestas vía TikWM | TikWM no es oficial ni tiene SLA; una falla no significa cero comentarios |
-| YouTube | ✅ `social-search` + `yt-dlp` | ✅ `yt-dlp` con IDs, autores y likes | API Data oficial opcional; no usar `0 videos` como prueba de ausencia |
+| Reddit | ⚠️ `embed.reddit.com` + Defuddle: título/autor/media, **no comentarios** | ⚠️ solo navegador real con el challenge JS resuelto | JSON 403, old.reddit login, Redlib con Anubis; si no hay comentarios, dejar el hilo como lead o pedir el clipping |
+| Facebook | ✅ `r.jina.ai` / `markdown.new` | ⚠️ Jina parcial; navegador público para el texto completo | oEmbed sin token para metadata; URL directa/plugin puede dar 400 |
+| X/Twitter | ✅ FxTwitter + oEmbed + HTML `og:description` | ✅ FxTwitter `conversation` / nitter.cf | nitter.cf para timeline/RSS; búsqueda puede estar en mantenimiento |
+| Instagram | ✅ `markdown.new` / `r.jina.ai` / Defuddle | ✅ comentarios visibles; navegador para más | Perfil exige login; `gallery-dl` 401 sin sesión |
+| Threads | ✅ HTML directo / `markdown.new` | ✅ incluidas en el HTML público | Navegador si falta paginación |
+| TikTok | ✅ oEmbed + TikWM + `yt-dlp` | ✅ TikWM `comment/list` | TikWM no es oficial ni tiene SLA; ProxiTok sin instancias |
+| YouTube | ✅ `yt-dlp` + oEmbed + RSS + Invidious/Piped | ✅ Invidious/Piped/`yt-dlp` | API oficial opcional; no usar `0 videos` como prueba de ausencia |
+| Telegram | ✅ `t.me/<canal>/<id>` / `t.me/s/<canal>` | ⚠️ según el canal | Widget `?embed=1` |
+| Bluesky | ✅ API pública (`getPostThread`, `getAuthorFeed`, `getProfile`) | ✅ respuestas en el hilo | `searchPosts` responde 403 desde esta red |
+| Mastodon | ✅ HTML + API de status/cuenta/hashtag | ✅ si el status es público | Timeline pública exige auth (422) |
 
 En TikTok y YouTube, el video por sí solo es fuente complementaria del hecho, no prueba una reacción comunitaria. Para documentar reacciones deben existir varias voces, textos literales verificables y URLs propias.
+
+### Transcripción de video
+
+`pnpm run video-transcript -- <URL> --captions-only` intenta solo pistas de subtítulos (sin descargar el video ni ejecutar Whisper). Estado verificado dic-2026:
+
+| Plataforma | ¿Pista sin descargar video? | Vía |
+| --- | --- | --- |
+| YouTube | ✅ siempre | yt-dlp → Invidious → Piped |
+| Facebook | ✅ a veces | yt-dlp (SRT/VTT) |
+| X, TikTok, Instagram, Threads | ❌ normalmente | solo si el video trae pista; si no, Whisper local |
+| Telegram | ⚠️ caption de texto | `t.me/<canal>/<id>` |
+| Bluesky, Mastodon | ⚠️ solo si existen captions/alt text | API pública |
+
+Sin pista, la transcripción de voz requiere Whisper local o un servicio ASR hospedado (cuenta/pago). Detalle de captions en `.agents/skills/tools/SKILL.md` → «Transcripción de videos».
 
 **Respaldo externo de hilos y posts:** `old.reddit.com` captura `/login` en Save Page Now, así que `archive-sources.mjs` prueba primero `www.reddit.com` y conserva los parámetros `js_challenge` del snapshot (sin ellos Wayback sirve solo el envoltorio). X devuelve 523 y YouTube falla en `save` pero suele tener snapshot en `available`; el detalle y los casos por plataforma están en `.agents/skills/tools/SKILL.md` → «Archivado y recuperación de fuentes». Ningún respaldo reemplaza la URL original citada en la fuente.
 
