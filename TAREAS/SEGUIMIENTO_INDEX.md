@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 336
+**Total tareas:** 333
 
-**Por año:** 2019: 7 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 3 · 2024: 3 · 2025: 13 · 2026: 287 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 2 · 2024: 3 · 2025: 13 · 2026: 287 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 17 · S: 305 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 17 · S: 302 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,19 +29,16 @@
 | A-TRANS-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Creación de Carabineros de Chile (1927) — evento histórico potencial: el Archivo Nacional documenta el DFL N°2.484 de... | — | Origen: <https://example.com/pendiente-revisar> |
 | A-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Juan Luis Ossa asume como nuevo director ejecutivo del CEP (6/7-ago): pendiente de verificar cobertura (El Mostrador ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso "pacos jalando" / Mentholatum — seguimiento: la investigación interna de Carabineros sobre el video del 20-oct-2... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-2019-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Repositorios de registro ciudadano del estallido — revisión: considerar un evento/investigación futuro que catalogue ... | `20191220-1` `20201120-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-005 | 🟡 | 2026-09-29 | Sugerencias pendientes (para no perderlas) | Video Reddit r/PublicFreakout (23-oct-2019) — incidente NO identificado: la patrulla del video es del Ejército, no de Carabineros. Métodos agotados (Yandex, catálogo, condenas a militares). Detalle en PENDIENTES/TRANSVERSALES.md | — | Origen: <https://www.reddit.com/r/PublicFreakout/comments/dm20et/chilean_police_abusing_power_in_a_protest_in_chile/> |
 | S-2019-010 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Reacciones ciudadanas en Reddit r/chile (nov-2019): buscar hilos de discusión sobre la acusación constitucional, el a... | — | Origen: <https://old.reddit.com/r/chile/> |
 | S-2019-012 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Cobertura internacional del estallido (nov-2019): BBC, NYT, The Guardian, Reuters cobrieron masivamente Chile en nov-... | — | Origen: <https://www.bbc.com/news/topics/c8nq32jw5r5t> |
 | S-2019-013 | ⬜ | 2026-08-27 | Eventos nov-2019 — diversificación de fuentes y án | Columnas de opinión (El Mostrador, The Clinic, CIPER, nov-2019): buscar columnas de analistas sobre la acusación cons... | — | Origen: catálogo de sitemaps (grep `'opinion' sitemaps/theclinic/2019.jsonl |
-| S-2019-015 | 🟡 | 2019-11-14 | Eventos nov-2019 — diversificación de fuentes y án | Acuerdo constitucional: debate por los 3 puntos (2019-11-14/26): el desacuerdo sobre composición del órgano constituy... | `20191126-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2020-005 | ⬜ | 2020-01-11 | Patrón "decir y aclarar" — dichos de Kast que el g | pendiente: días pico del canal sin evento propio (origen: <https://t.me/s/ArchivandoChile>, validar con prensa antes de... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2021-001 | ⬜ | 2023-01-18 | Sugerencias pendientes (para no perderlas) | Incendios del Metro 18-O / dato Bassaletti — seguimiento (eventos 20211016-1, 20211125-1, 20220502-1, 20230118-1, 202... | `20211016-1` `20211125-1` `20220502-1` `20230118-1` `20241018-1` | Origen: <https://www.camara.cl/verDoc.aspx?prmID=71458&prmTipo=INFORME_COMISION> |
 | S-2022-002 | ⬜ | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | Casos de corrupción municipal pendientes de la lista de corrupcion_chile (sin evento aún, para tandas futuras): Virgi... | — | Origen: CSV de corrupcion_chile + investigación web (10-ago-2026). |
 | S-2022-004 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Pendiente: cobertura de prensa del caso de la 43° Comisaría de Peñalolén tras la nulidad parcial (penas ajustadas de ... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-2022-005 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | pendiente: cobertura del incidente de la rotura del concentraducto (ago-2022) como evento propio si hay fuentes; esta... | — | Origen: <https://example.com/pendiente-revisar> |
+| S-2022-005 | 🟡 | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Rotura del concentraducto (2022) cubierta en `20220531-1`; pendiente el desenlace del PAO y de los litigios del conflicto con las comunidades del Choapa | `20220531-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2023-001 | ⬜ | 2026-08-27 | Cuentas Públicas — seguimiento de anuncios | CP 2023 (20230601-1) — verificar implementación: (1) los US$1.500 millones adicionales en seguridad dependían de la r... | `20230601-1` | Origen: <https://example.com/pendiente-revisar> |
-| S-2023-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Papeles de la Dictadura — ampliación: el evento 20230911-1 documenta el plan de cierre de Merino; CIPER mantiene el b... | `20230911-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2023-003 | ⬜ | 2023-01-17 | Sugerencias pendientes (para no perderlas) | Polémica listas de espera del Minsal (punto de partida): tuit viral de @MrRangerR1 (17-ene-2023) recuerda el dicho de... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2024-001 | ⬜ | 2026-08-27 | Cuentas Públicas — seguimiento de anuncios | CP 2024 (20240601-1) — verificar implementación: (1) proyecto de aborto legal (¿se ingresó en el 2S 2024? ¿qué pasó c... | `20240601-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2024-004 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Pendiente: verificar cobertura de prensa de los casos menores (Marchant, Navarrete, Leiva, García/Avaria, Luengo, Muñ... | — | Origen: <https://example.com/pendiente-revisar> |
