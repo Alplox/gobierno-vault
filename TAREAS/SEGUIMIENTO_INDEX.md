@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 331
+**Total tareas:** 329
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 286 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 284 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 17 · S: 300 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 15 · S: 300 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,9 +17,7 @@
 | A-2026-003 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Poduje / viviendas en zonas de inundación — validación cruzada (evento 20260806-47): el evento proviene de una única ... | `20260806-47` | Origen: <https://example.com/pendiente-revisar> |
 | A-2026-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | IPC de julio 2026 (publicado 7-ago): La Tercera: "IPC de julio en la parte baja de las proyecciones: alimentos, arrie... | `20260804-20` `20260806-22` | Origen: <https://example.com/pendiente-revisar> |
 | A-2026-005 | ⬜ | 2026-08-12 | Sugerencias pendientes (para no perderlas) | Incidentes de violencia choferes-TNE citados por Junaeb (pista Cuenta Pública Participativa 12-ago-2026): al anunciar... | `20260812-7` | Origen: <https://elpuclitico.cl/index.php/2026/08/13/junaeb-anuncia-digitalizacion-de-la-tne-esperamos-que-pueda-reemplazar-definitivamente-el-uso-fisico/> |
-| A-2026-006 | ⬜ | 2026-08-27 | Caso Gatica — cronología judicial 2026 (seguimient | Segunda fuente para la absolución del 13-ene-2026: el evento 20260113-1 usa El País como fuente principal; buscar cob... | `20260113-1` | Origen: <https://example.com/pendiente-revisar> |
 | A-2026-007 | ⬜ | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | Microtráfico en la Plaza de Armas de Chillán: validación cruzada (desde 10-ago-2026): el evento 20260810-37 quedó con... | `20260810-37` | Origen: <https://nubleonline.cl/la-plaza-de-armas-de-chillan-se-ha-convertido-en-foco-de-drogas/> |
-| A-2026-008 | ⬜ | 2026-08-11 | Patrón "decir y aclarar" — dichos de Kast que el g | Validación cruzada del fallo del riñón equivocado (desde 11-ago-2026): el evento 20260810-38 quedó con fuente única d... | `20260810-38` `20260729-8` | Origen: <https://www.24horas.cl/regiones/zona-centro/valparaiso/corte-suprema-anula-indemnizacion-paciente-rinon-equivocado> |
 | A-2026-009 | ⬜ | 2026-08-11 | Patrón "decir y aclarar" — dichos de Kast que el g | Drones de Carabineros: validación cruzada (desde 11-ago-2026): el evento 20260625-7 quedó con fuente única (Contrapod... | `20260625-7` | Origen: <https://contrapoderchile.cl/estarian-inoperativos-carabineros-compro-drones-en-7-mil-millones-a-empresa-fundada-por-coronel-condenado-por-fraude-al-fisco/> |
 | A-2026-010 | ⬜ | 2026-08-11 | Patrón "decir y aclarar" — dichos de Kast que el g | Discrepancia de operatividad de los drones (desde 11-ago-2026): Infodefensa registró uso del TC-300 en Malleco el 22-... | — | Origen: <https://example.com/pendiente-revisar> |
 | A-2026-011 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Pendiente: 20260813-13 (pudú Temuco) tiene 1 sola fuente (Qué Pasa Araucanía) — buscar cobertura adicional (SAG, pren... | `20260813-13` | Origen: <https://quepasaaraucania.cl/ataque-de-perros-deja-pudu-muerto-camino-a-monteverde-en-temuco-acusan-falta-de-fiscalizacion-de-sag/> |
@@ -52,7 +50,7 @@
 | S-2025-008 | ⬜ | 2026-08-27 | Metro Santa Isabel (incendio Línea 5) — seguimient | Fuentes sin procesar del lote de la Mesa (8-ago): (1) df.cl 'Indemnización a todo evento y contratos por hora: Kast p... | `20250822-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2025-010 | ⬜ | 2026-08-11 | Tanda 8-ago-2026: megaoperativo ACOT + Becas Chile | Megaoperativos previos sin evento propio (para balance de frecuencia y contexto): (1) megaoperativo de marzo 2026 — 2... | `20251105-1` | Origen: <https://www.elciudadano.com/politica/megaoperativos-para-la-foto-seguridad-no-sabe-cuantos-detenidos-quedan-presos-y-steinert-sigue-sin-plan/05/14/> |
 | S-2025-011 | 🟡 | 2026-08-03 | Tanda 9-ago-2026 — batch de 4 (Monsalve, Becas 202 | Monsalve — desenlace: juicio oral, sobreseimiento o sentencia posterior a nov-2024 (el vault lo menciona solo como co... | `20251203-3` `20260806-5` | Origen: <https://www.cooperativa.cl/noticias/pais/politica/caso-monsalve/manuel-monsalve-volvio-a-quedar-bajo-arresto-domiciliario-total/2026-08-03/185459.html> |
-| S-2025-013 | ⬜ | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | LarrainVial — arista SQM/boletas ideológicamente falsas: el repo corrupcion_chile lista a LarrainVial por boletas ide... | `20250113-1` | Origen: investigación web (10-ago-2026). |
+| S-2025-013 | 🟡 | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | LarrainVial — arista SQM/boletas ideológicamente falsas: el repo corrupcion_chile lista a LarrainVial por boletas ide... | `20250113-1` | Origen: investigación web (10-ago-2026). |
 | S-2025-014 | ⬜ | 2026-08-16 | Patrón "decir y aclarar" — dichos de Kast que el g | Déficit estructural US$13.200M (2025) y proyección US$10.604M (2026) — NO verificable en prensa con esas cifras exact... | — | Origen: revisión de discurso público sobre la megarreforma (16-ago-2026); fuente: DIPRES. |
 | S-2026-001 | ⬜ | 2026-08-27 | Cuentas Públicas — seguimiento de anuncios | CP 2026 Kast (20260601-5): verificar el cumplimiento de los anuncios (siete fuerzas de tarea de seguridad, secciones ... | `20260601-5` `20260602-5` | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-002 | ⬜ | 2026-08-22 | Sugerencias pendientes (para no perderlas) | Oficio de Manouchehri a La Moneda por Cerimedo — respuesta del Ejecutivo (eventos 20260821-8, 20260818-14): el diputa... | `20260821-8` `20260818-14` | Origen: <https://x.com/danimanouchehri/status/2091363540313477503> |

@@ -3,10 +3,10 @@
 > Este archivo se genera automáticamente con `pnpm run generate-index`
 > Cada línea indica el número de **fuentes únicas** citadas en el evento (`N fuentes`), es decir, IDs `[[sources/...]]` distintos. Mínimo recomendado: 3 fuentes por evento para reducir sesgo.
 
-## ⚠️ Seguimiento: eventos con menos de 3 fuentes (463)
+## ⚠️ Seguimiento: eventos con menos de 3 fuentes (462)
 
 <details>
-<summary>Ver lista (463 eventos) — priorizar búsqueda de fuentes adicionales</summary>
+<summary>Ver lista (462 eventos) — priorizar búsqueda de fuentes adicionales</summary>
 
 - [2009/06/20090612-1 - Caso de asesores parlamentarios: Fiscalía formaliza a la diputada Claudia Nogueira por presunto fraude](src/content/events/2009/06/20090612-1.md) — **1 fuente**
 - [2010/01/20100108-1 - Municipio de Quillota entrega catastro de fondos concursables 2010 a organizaciones de la comuna](src/content/events/2010/01/20100108-1.md) — **1 fuente**
@@ -423,7 +423,6 @@
 - [2026/08/20260810-29 - FNE aprueba la alianza entre Codelco y Rio Tinto para producir litio en el Salar de Maricunga](src/content/events/2026/08/20260810-29.md) — **2 fuentes**
 - [2026/08/20260810-30 - Filial de Pullman Bus (Tándem) demanda a Codelco por más de $79.423 millones por el contrato de transporte de División Salvador](src/content/events/2026/08/20260810-30.md) — **2 fuentes**
 - [2026/08/20260810-35 - Senador Juan Luis Castro denuncia cierre de UCI y neonatología del Hospital San Borja Arriarán por filtraciones de aguas](src/content/events/2026/08/20260810-35.md) — **2 fuentes**
-- [2026/08/20260810-38 - Corte Suprema deja sin efecto $50 millones por daño moral en el caso de la paciente del riñón equivocado en Quilpué](src/content/events/2026/08/20260810-38.md) — **2 fuentes**
 - [2026/08/20260810-43 - Estudio de Fundación Sol: $100 millones ahorrados en la AFP no alcanzan para una pensión equivalente al sueldo mínimo y la mitad de quienes jubilaron en 2025 autofinancia menos de $86 mil](src/content/events/2026/08/20260810-43.md) — **2 fuentes**
 - [2026/08/20260810-45 - Naveillán a Campillai: 'no fue electa para estar permanentemente victimizándose' y '¿cómo la ha pasado Maturana?'](src/content/events/2026/08/20260810-45.md) — **2 fuentes**
 - [2026/08/20260810-9 - PDI detiene en Carahue a Rosamel Fierro Huenuman, prófugo de la Macrozona Sur desde 2021](src/content/events/2026/08/20260810-9.md) — **2 fuentes**
@@ -549,6 +548,7 @@
 - [2026/03/20260303-3 - CFR instruye que el gasto de representación equivale al 30% del sueldo base de la EUS y sigue vigente bajo el nuevo sistema de remuneraciones](src/content/events/2026/03/20260303-3.md) — 9 fuentes
 - [2026/03/20260303-4 - Cuarto TOP de Santiago condena a 7 años de presidio efectivo al capitán de Carabineros Pablo Carvajal por dejar ciego de un ojo a Brandon González en la Alameda](src/content/events/2026/03/20260303-4.md) — 8 fuentes
 - [2026/03/20260304-1 - Transparencia revela que Capredena pagó más de $121 millones en pensiones a Krassnoff, Iturriaga, Corbalán y Herrera en un año](src/content/events/2026/03/20260304-1.md) — 2 fuentes
+- [2026/03/20260304-2 - El Senado aprueba en general 23-22 el proyecto de cumplimiento alternativo de penas para reos mayores o enfermos, que podría alcanzar a Punta Peuco](src/content/events/2026/03/20260304-2.md) — 7 fuentes
 - [2026/03/20260305-1 - Contraloría detecta que Camila Vallejo usó el auto fiscal con fines político-partidistas; Segegob asegura que envió antecedentes para subsanar](src/content/events/2026/03/20260305-1.md) — 4 fuentes
 - [2026/03/20260305-2 - Codelco y Microsoft firman un memorando de IA, analítica avanzada y ciberseguridad para la minería](src/content/events/2026/03/20260305-2.md) — 7 fuentes
 - [2026/03/20260307-1 - Kast participa en la cumbre política del Escudo de las Américas en Miami; Trump anuncia una coalición militar](src/content/events/2026/03/20260307-1.md) — 18 fuentes
@@ -1249,7 +1249,7 @@
 - [2026/08/20260810-35 - Senador Juan Luis Castro denuncia cierre de UCI y neonatología del Hospital San Borja Arriarán por filtraciones de aguas](src/content/events/2026/08/20260810-35.md) — 2 fuentes
 - [2026/08/20260810-36 - Detienen al concejal de Coronel David Rivas (RN) por mostrar una revisión técnica adulterada en una fiscalización](src/content/events/2026/08/20260810-36.md) — 1 fuente
 - [2026/08/20260810-37 - Detienen a sujeto por microtráfico de drogas en la Plaza de Armas de Chillán](src/content/events/2026/08/20260810-37.md) — 1 fuente
-- [2026/08/20260810-38 - Corte Suprema deja sin efecto $50 millones por daño moral en el caso de la paciente del riñón equivocado en Quilpué](src/content/events/2026/08/20260810-38.md) — 2 fuentes
+- [2026/08/20260810-38 - Corte Suprema deja sin efecto $50 millones por daño moral en el caso de la paciente del riñón equivocado en Quilpué](src/content/events/2026/08/20260810-38.md) — 3 fuentes
 - [2026/08/20260810-39 - Radiografía de los SLEP: 639.156 alumnos siguen fuera del sistema y el Gobierno cambia las reglas de la desmunicipalización](src/content/events/2026/08/20260810-39.md) — 4 fuentes
 - [2026/08/20260810-4 - Terremoto de magnitud 7,4 sacude el occidente de Colombia y Kast ofrece el apoyo de Chile](src/content/events/2026/08/20260810-4.md) — 5 fuentes
 - [2026/08/20260810-40 - Ministro Poduje anuncia demolición de bloques en Mirador del Pacífico de Talcahuano por fallas estructurales](src/content/events/2026/08/20260810-40.md) — 1 fuente
@@ -1998,15 +1998,15 @@
 - [2026/10/20261021-4 - Renuncia Isabel Seoane, segunda jefa de gabinete de Iván Poduje en el Minvu](src/content/events/2026/10/20261021-4.md) — 6 fuentes
 - [2026/10/20261021-5 - IPP UNAB estima una brecha de 668 mil ocupados frente a la tendencia histórica del empleo](src/content/events/2026/10/20261021-5.md) — 8 fuentes
 - [2026/10/20261021-6 - Juez de Garantía de Río Bueno decreta prisión preventiva del alcalde Luis Reyes por cohecho agravado y lavado de activos, confirmada por la Corte de Valdivia](src/content/events/2026/10/20261021-6.md) — 7 fuentes
-- [2026/10/20261022-1 - Las rebajas de condena cruzan a los tres poderes, dividen al oficialismo y llegan a Punta Peuco: la Suprema dice no tener información, la Defensoría las rechaza y el Congreso activa reformas](src/content/events/2026/10/20261022-1.md) — 40 fuentes
+- [2026/10/20261022-1 - Las rebajas de condena cruzan a los tres poderes, dividen al oficialismo y llegan a Punta Peuco: la Suprema dice no tener información, la Defensoría las rechaza y el Congreso activa reformas](src/content/events/2026/10/20261022-1.md) — 45 fuentes
 - [2026/10/20261022-2 - PDI incauta en Lampa 739 kilos de droga de la Operación Tempestad traídos desde Arica, avaluados en $13.500 millones, y detiene a dos camioneros](src/content/events/2026/10/20261022-2.md) — 6 fuentes
 - [2026/10/20261022-3 - Dos tutores del CIP Coronel son sorprendidos fumando marihuana con internos: el seremi confirma la separación de funciones y los gremios exhiben después un test negativo](src/content/events/2026/10/20261022-3.md) — 9 fuentes
-- [2026/10/20261023-1 - Justicia suspende la tramitación de nuevas rebajas de condena y Rabat desliga a Kast de la decisión: "no estaba en conocimiento"](src/content/events/2026/10/20261023-1.md) — 10 fuentes
+- [2026/10/20261023-1 - Justicia suspende la tramitación de nuevas rebajas de condena y Rabat desliga a Kast de la decisión: "no estaba en conocimiento"](src/content/events/2026/10/20261023-1.md) — 11 fuentes
 - [2026/10/20261023-10 - Lagos se incorpora al Segundo Piso como asesor de programación dos días después de dejar la Segegob y el oficialismo cuestiona el destino de las exautoridades](src/content/events/2026/10/20261023-10.md) — 10 fuentes
 - [2026/10/20261023-11 - Rastreo del dinero de Cerimedo: del informe de la billetera al celular a las cuentas en EEUU y Argentina por US$300.000](src/content/events/2026/10/20261023-11.md) — 13 fuentes
 - [2026/10/20261023-12 - Exconsejeros, AFEP y trabajadores del INDH rechazan la reforma del Gobierno y piden al Congreso frenarla](src/content/events/2026/10/20261023-12.md) — 6 fuentes
 - [2026/10/20261023-13 - Wulf presenta el proyecto de resguardo para residencias y el Gobierno anuncia ampliación de atención contra la explotación sexual](src/content/events/2026/10/20261023-13.md) — 6 fuentes
-- [2026/10/20261023-2 - Seis partidos de oposición exigen la salida de Rabat y alistan una acusación constitucional: convocan sesión especial para el 28 de octubre](src/content/events/2026/10/20261023-2.md) — 8 fuentes
+- [2026/10/20261023-2 - Seis partidos de oposición exigen la salida de Rabat y alistan una acusación constitucional: convocan sesión especial para el 28 de octubre](src/content/events/2026/10/20261023-2.md) — 11 fuentes
 - [2026/10/20261023-3 - Larraín contradice a Rabat con la historia de la Ley 21.421 y el cruce con Squella por Paul Schäfer abre un flanco en el oficialismo](src/content/events/2026/10/20261023-3.md) — 13 fuentes
 - [2026/10/20261023-4 - Dos de los 56 beneficiados hablan y T13 identifica cuatro casos, entre ellos un médico con cerca de 20 denuncias: las víctimas no fueron notificadas](src/content/events/2026/10/20261023-4.md) — 18 fuentes
 - [2026/10/20261023-5 - Arenas exhibe decretos de la administración Boric para equiparar las rebajas y el contraste con el criterio anterior abre un nuevo flanco](src/content/events/2026/10/20261023-5.md) — 17 fuentes
@@ -2186,7 +2186,7 @@
 - [2026/11/20261117-11 - Junaeb evalúa focalizar o prestar los computadores de Yo Elijo Mi PC mientras se negocia el Presupuesto 2027](src/content/events/2026/11/20261117-11.md) — 6 fuentes
 - [2026/11/20261117-12 - Karlezi presenta moción para prohibir reels en el hemiciclo y Alessandri la lleva a comités](src/content/events/2026/11/20261117-12.md) — 7 fuentes
 - [2026/11/20261117-13 - Estudio de Horizontal y Phaway: 53% de los adultos no comprende textos simples y mejorar la lectura elevaría 61% el PIB per cápita a 2100](src/content/events/2026/11/20261117-13.md) — 6 fuentes
-- [2026/11/20261117-14 - Gobierno inicia fase 2 del Escudo Fronterizo en Antofagasta: zanja de 12 km con $200 millones sectoriales y 1,3 km ejecutados](src/content/events/2026/11/20261117-14.md) — 11 fuentes
+- [2026/11/20261117-14 - Gobierno inicia fase 2 del Escudo Fronterizo en Antofagasta: zanja de 12 km con $200 millones sectoriales y 1,3 km ejecutados](src/content/events/2026/11/20261117-14.md) — 12 fuentes
 - [2026/11/20261117-2 - Araya e Ibáñez piden a Contraloría revisar el acuerdo con OpenAI, Yeomans oficia a la Cámara y MinCiencia se niega a publicar el texto](src/content/events/2026/11/20261117-2.md) — 67 fuentes
 - [2026/11/20261117-3 - Congreso despacha a ley la postergación de la Ley 21.719 de Datos Personales hasta el 15 de octubre de 2027](src/content/events/2026/11/20261117-3.md) — 8 fuentes
 - [2026/11/20261117-4 - Arenas pide disculpas al PDG tras el 'cúmulo de deseos' y la bancada las rechaza en plena ofensiva por Rabat](src/content/events/2026/11/20261117-4.md) — 8 fuentes
@@ -2214,6 +2214,7 @@
 - [2026/11/20261120-4 - Desde Asia, Kast defiende a sus ministros y minimiza las ofensivas parlamentarias; en X se polariza el debate por la 'crisis' de su Gobierno](src/content/events/2026/11/20261120-4.md) — 5 fuentes
 - [2026/11/20261120-5 - Contraloría oficia a MinCiencia y da 10 días hábiles para explicar el acuerdo con OpenAI y los gastos del viaje de Lincolao](src/content/events/2026/11/20261120-5.md) — 14 fuentes
 - [2026/11/20261120-6 - Kramer imita a Evelyn Matthei en Vértigo: la exalcaldesa participa de la rutina y el sketch apunta a su candidatura y al Gobierno de Kast](src/content/events/2026/11/20261120-6.md) — 5 fuentes
+- [2026/11/20261121-1 - PDI y FBI firman memorándum y crean el primer equipo especial de investigación conjunta en Chile](src/content/events/2026/11/20261121-1.md) — 10 fuentes
 - [2026/11/20261122-1 - Lincolao publica una columna en El Mercurio para defender el acuerdo con OpenAI y su diplomacia científico-tecnológica](src/content/events/2026/11/20261122-1.md) — 19 fuentes
 - [2026/11/20261122-2 - Criteria: aprobación de Kast sube cinco puntos al 23% y Rabat queda como el ministro peor evaluado](src/content/events/2026/11/20261122-2.md) — 7 fuentes
 - [2026/11/20261123-1 - La comisión revisora recibe 1.886 decretos de rebaja y Rabat envía a su defensa en lugar de comparecer](src/content/events/2026/11/20261123-1.md) — 17 fuentes
@@ -2312,6 +2313,7 @@
 - [2025/04/20250424-1 - Kast vinculado a líder de banda criminal detenido por robo de cobre en Coquimbo (2025)](src/content/events/2025/04/20250424-1.md) — 2 fuentes
 - [2025/04/20250429-1 - CIPER publica siete videos de los enfrentamientos de Claudio Crespo con la 'primera línea' grabados por cámaras de Carabineros](src/content/events/2025/04/20250429-1.md) — 11 fuentes
 - [2025/05/20250519-1 - José Antonio Kast presenta el Plan Implacable de seguridad durante campaña presidencial](src/content/events/2025/05/20250519-1.md) — 2 fuentes
+- [2025/05/20250520-1 - Contraloría detecta 25.078 funcionarios con salidas del país durante licencias médicas entre 2023 y 2024](src/content/events/2025/05/20250520-1.md) — 8 fuentes
 - [2025/05/20250527-1 - Papaya Gate: formalizan a la exintendenta Lucía Pinto y a otros tres imputados por fraude al fisco](src/content/events/2025/05/20250527-1.md) — 1 fuente
 - [2025/05/20250528-1 - Boric retira los agregados militares, de defensa y aéreo de la embajada en Tel Aviv por la gravísima situación en Gaza: apoyo de Walker, réplicas de Kaiser y Jara, y contratos con Israel intactos](src/content/events/2025/05/20250528-1.md) — 11 fuentes
 - [2025/06/20250601-1 - Cuarta y última Cuenta Pública de Boric: reforma de pensiones, sueldo mínimo de $539 mil, aborto con plazos y Punta Peuco como penal común](src/content/events/2025/06/20250601-1.md) — 12 fuentes
@@ -2374,7 +2376,7 @@
 - [2025/12/20251203-2 - Columna de El Líbero analiza la estrategia de Kast y su pinza con Kaiser de cara a la elección](src/content/events/2025/12/20251203-2.md) — 2 fuentes
 - [2025/12/20251203-3 - Jara y Kast protagonizan el debate ARCHI, el más cruzado de la campaña, con inédito protagonismo de sus barras](src/content/events/2025/12/20251203-3.md) — 1 fuente
 - [2025/12/20251204-1 - ENAP firma contratos por US$12.000 millones para abastecerse de crudo de Vaca Muerta por el Oleoducto Trasandino, el mayor acuerdo comercial de su historia](src/content/events/2025/12/20251204-1.md) — 11 fuentes
-- [2025/12/20251209-1 - Jara y Kast protagonizan el debate ANATEL, el último cara a cara antes de la segunda vuelta](src/content/events/2025/12/20251209-1.md) — 5 fuentes
+- [2025/12/20251209-1 - Jara y Kast protagonizan el debate ANATEL, el último cara a cara antes de la segunda vuelta](src/content/events/2025/12/20251209-1.md) — 6 fuentes
 - [2025/12/20251210-1 - Kast arremete contra Boric en campaña: 'El miedo no es inventado' y pregunta si sacaría a su guagua a las 2 de la mañana a Plaza Brasil](src/content/events/2025/12/20251210-1.md) — 2 fuentes
 - [2025/12/20251210-2 - El enredo por las 40 horas: Kast asegura que no tocará derechos adquiridos tras la polémica por su propuesta para pymes](src/content/events/2025/12/20251210-2.md) — 9 fuentes
 - [2025/12/20251210-3 - Megaproyecto INNA: la polémica por el hidrógeno verde en Taltal y las posiciones de Jara y Kast frente a los cielos astronómicos](src/content/events/2025/12/20251210-3.md) — 5 fuentes
