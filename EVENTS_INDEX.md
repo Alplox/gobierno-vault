@@ -1774,7 +1774,7 @@
 - [2026/09/20260915-7 - Un trabajador de 56 años muere por el desprendimiento de una roca en la faena minera Zulema, cerca de Taltal](src/content/events/2026/09/20260915-7.md) — 8 fuentes
 - [2026/09/20260915-8 - Muere a los 85 años Patricio Guzmán, autor de «La batalla de Chile», y el Gobierno no decreta duelo nacional](src/content/events/2026/09/20260915-8.md) — 12 fuentes
 - [2026/09/20260916-1 - Quiroz repite en el ChileDay Londres la receta para cuadruplicar la inversión y cierra la gira europea con el Make Chile Great Again](src/content/events/2026/09/20260916-1.md) — 7 fuentes
-- [2026/09/20260916-2 - Kast inaugura las fondas del Parque O'Higgins con su primer pie de cueca y una paya junto a Desbordes](src/content/events/2026/09/20260916-2.md) — 10 fuentes
+- [2026/09/20260916-2 - Kast inaugura las fondas del Parque O'Higgins con su primer pie de cueca y una paya junto a Desbordes](src/content/events/2026/09/20260916-2.md) — 12 fuentes
 - [2026/09/20260916-3 - Contraloría oficia al Servicio Civil por los antecedentes académicos de Lucy Depablos y la activista venezolana renuncia al gobierno de Kast](src/content/events/2026/09/20260916-3.md) — 15 fuentes
 - [2026/09/20260916-4 - Quiroz advierte en Londres una "gran recesión minera" con caída de 7% en el año y adelanta plan de reactivación y Presupuesto 2027 con techo de 1%](src/content/events/2026/09/20260916-4.md) — 7 fuentes
 - [2026/09/20260916-5 - INDH oficia a Senama, Seremi de Salud y Municipalidad de Pitrufquén por incendio en hogar El Edén](src/content/events/2026/09/20260916-5.md) — 5 fuentes
@@ -1782,7 +1782,7 @@
 - [2026/09/20260916-7 - Municipalidad de Santiago se querella contra adultos que habrían pagado $70 mil a exalumno de 14 años por lanzar molotov el 11-S](src/content/events/2026/09/20260916-7.md) — 8 fuentes
 - [2026/09/20260916-8 - Balance a seis meses: el Gobierno de Kast acumula 47 salidas de autoridades, 37 de ellas seremis, y ordena una revisión de la segunda línea regional](src/content/events/2026/09/20260916-8.md) — 7 fuentes
 - [2026/09/20260916-9 - Cicardini y Manouchehri (PS) emplazan a Kast y a Quiroz por el 18 más caro de la historia y piden la salida del ministro](src/content/events/2026/09/20260916-9.md) — 6 fuentes
-- [2026/09/20260917-1 - Kast y White encabezan desfile de Glorias del Ejército en San Bernardo con despliegue inédito tras las amenazas al alcalde](src/content/events/2026/09/20260917-1.md) — 13 fuentes
+- [2026/09/20260917-1 - Kast y White encabezan desfile de Glorias del Ejército en San Bernardo con despliegue inédito tras las amenazas al alcalde](src/content/events/2026/09/20260917-1.md) — 15 fuentes
 - [2026/09/20260917-2 - Robo a departamento de asistente de Producción de Presidencia en San Miguel: investigan sustracción de discos duros con presunta información secreta](src/content/events/2026/09/20260917-2.md) — 27 fuentes
 - [2026/09/20260917-3 - Pancho Saavedra rompe el protocolo en la inauguración de La Gran Fonda con una paya a quienes conducen Chile](src/content/events/2026/09/20260917-3.md) — 10 fuentes
 - [2026/09/20260917-4 - Corte de Santiago rechaza amparo de Iturriaga Neumann para cumplir sus más de 500 años en domicilio; seguirá en Punta Peuco](src/content/events/2026/09/20260917-4.md) — 6 fuentes
@@ -1790,6 +1790,7 @@
 - [2026/09/20260917-6 - Quiroz tras el ChileDay: el bencinazo está envejeciendo bien y evitó US$2.500 millones](src/content/events/2026/09/20260917-6.md) — 5 fuentes
 - [2026/09/20260917-7 - Beller declara en Cámara Gesell por enriquecimiento ilícito de Cerimedo y Fiscalía confirma causa narco en Beni con vínculo del jefe de inteligencia Correa](src/content/events/2026/09/20260917-7.md) — 7 fuentes
 - [2026/09/20260917-8 - Querella criminal contra el ministro Jorge Quiroz por tráfico de influencias, negociación incompatible y prevaricación administrativa es admitida a trámite](src/content/events/2026/09/20260917-8.md) — 1 fuente
+- [2026/09/20260917-9 - Damnificados de El Olivar protestan en La Moneda contra la demolición ordenada por Poduje y la Corte mantiene paralizadas las obras](src/content/events/2026/09/20260917-9.md) — 5 fuentes
 - [2026/09/20260918-1 - Cántico de «Chúpalo Kast» en fondas del Parque O'Higgins y el Estadio Nacional durante Fiestas Patrias y respuesta de Sichel en Ñuñoa](src/content/events/2026/09/20260918-1.md) — 39 fuentes
 - [2026/09/20260918-2 - Chomali pone el desempleo de 9,5% en el centro del Te Deum Ecuménico ante Kast](src/content/events/2026/09/20260918-2.md) — 8 fuentes
 - [2026/09/20260918-3 - Trabajador de 23 años de cocinería muere apuñalado en la Fonda Oficial de Rengo tras compartir alcohol con hombre venezolano en situación irregular; el municipio clausura el local](src/content/events/2026/09/20260918-3.md) — 5 fuentes
@@ -1798,7 +1799,7 @@
 - [2026/09/20260919-3 - El Ciudadano compila balances internacionales de los seis meses de Kast: desempleo de 9,5%, inflación de 4,1% y recorte del crecimiento a 0,25%-0,75%](src/content/events/2026/09/20260919-3.md) — 9 fuentes
 - [2026/09/20260919-4 - Paul Vásquez El Flaco es pifiado en La Pampilla de Coquimbo tras aludir a Kast y abandona el escenario antes de terminar](src/content/events/2026/09/20260919-4.md) — 11 fuentes
 - [2026/09/20260919-5 - Los Viking's 5 responden a las críticas por cantar en el cierre de campaña de Kast: trabajo por plata, sin militancia](src/content/events/2026/09/20260919-5.md) — 6 fuentes
-- [2026/09/20260919-6 - Bachelet baja su candidatura a la Secretaría General de la ONU tras un tercer sondeo adverso del Consejo de Seguridad](src/content/events/2026/09/20260919-6.md) — 16 fuentes
+- [2026/09/20260919-6 - Bachelet baja su candidatura a la Secretaría General de la ONU tras un tercer sondeo adverso del Consejo de Seguridad](src/content/events/2026/09/20260919-6.md) — 20 fuentes
 - [2026/09/20260919-7 - Davor Gjuranovic califica al aire la Parada Militar 2026 como una de las mejores del siglo y responde a las críticas en redes](src/content/events/2026/09/20260919-7.md) — 8 fuentes
 - [2026/09/20260919-8 - Mosca se posó en la cabeza de Kast durante la entrega de medallas en la Parada Militar 2026 y se volvió viral con publicidad de Tanax](src/content/events/2026/09/20260919-8.md) — 9 fuentes
 - [2026/09/20260919-9 - Familiares con cupo y adherentes de Kast denuncian que no pudieron ingresar a las galerías de la Parada Militar 2026](src/content/events/2026/09/20260919-9.md) — 10 fuentes
@@ -1806,13 +1807,21 @@
 - [2026/09/20260920-2 - Lluvias dejan 105 viviendas afectadas en Concepción; en Juan Riquelme y Chaimávida el barro entra a las casas y la sede de la Junta de Vecinos queda inutilizada](src/content/events/2026/09/20260920-2.md) — 10 fuentes
 - [2026/09/20260920-3 - Denuncia ante Contraloría por irregularidades en Boulevard Montemar menciona a Víctor Quiroz, hermano del ministro](src/content/events/2026/09/20260920-3.md) — 6 fuentes
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
-- [2026/09/20260922-1 - Kast debuta ante la Asamblea General de la ONU: Chile está de vuelta, crítica al organismo y tres propuestas de reforma](src/content/events/2026/09/20260922-1.md) — 62 fuentes
+- [2026/09/20260921-2 - 50 años del caso Letelier: informe desclasificado de la CIA, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio en la Cámara](src/content/events/2026/09/20260921-2.md) — 5 fuentes
+- [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 5 fuentes
+- [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 5 fuentes
+- [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 5 fuentes
+- [2026/09/20260921-6 - DIPRES detecta $10.615 millones de sobregasto en compras públicas de 2022-2023: 28 organismos concentran el 91,2%](src/content/events/2026/09/20260921-6.md) — 5 fuentes
+- [2026/09/20260922-1 - Kast debuta ante la Asamblea General de la ONU: Chile está de vuelta, crítica al organismo y tres propuestas de reforma](src/content/events/2026/09/20260922-1.md) — 65 fuentes
+- [2026/09/20260922-10 - Justicia autoriza a Fran Maira a viajar a EE.UU. pese al arraigo nacional por el atropello de un motociclista, previa fianza de $2 millones](src/content/events/2026/09/20260922-10.md) — 5 fuentes
 - [2026/09/20260922-2 - Cámara rechaza por un voto la reforma que ampliaba la detención para expulsiones: 88 a favor con quórum de 89](src/content/events/2026/09/20260922-2.md) — 6 fuentes
 - [2026/09/20260922-3 - Chile anuncia adhesión al Escudo de las Américas tras cita con Trump, en medio de una discrepancia sobre su condición previa](src/content/events/2026/09/20260922-3.md) — 122 fuentes
 - [2026/09/20260922-4 - MINVU abre línea inédita de $5.900 millones para centros comunitarios de culto: 143.800 UF del DS27 en medio del déficit habitacional](src/content/events/2026/09/20260922-4.md) — 16 fuentes
 - [2026/09/20260922-5 - Reportajes T13 revela sobres, diligencia al SII por $228 millones y oficio por terreno de la madre en el caso cuota Flores](src/content/events/2026/09/20260922-5.md) — 6 fuentes
 - [2026/09/20260922-6 - Arrau rechaza levantar el secreto bancario sin orden judicial y advierte que abre una ‘puerta peligrosa’](src/content/events/2026/09/20260922-6.md) — 10 fuentes
 - [2026/09/20260922-7 - Reacciones al debut de Kast en la ONU: de dar en el clavo a un exceso de retórica](src/content/events/2026/09/20260922-7.md) — 8 fuentes
+- [2026/09/20260922-8 - Gabriel Silber queda con arresto domiciliario total tras ser formalizado por soborno y lavado en la trama bielorrusa del caso Audio](src/content/events/2026/09/20260922-8.md) — 5 fuentes
+- [2026/09/20260922-9 - Asesinan a «El Poroto», líder narco de Lo Espejo que ofreció $100 millones por la cabeza de la alcaldesa Javiera Reyes](src/content/events/2026/09/20260922-9.md) — 5 fuentes
 - [2026/09/20260923-1 - Senadores presentan proyecto para penalizar la omisión de medidas de seguridad en establecimientos de cuidado de adultos mayores](src/content/events/2026/09/20260923-1.md) — 6 fuentes
 - [2026/09/20260923-2 - Trump apoya evaluar una restricción a las exportaciones estadounidenses de diésel y Chile queda expuesto a un posible choque de suministro](src/content/events/2026/09/20260923-2.md) — 13 fuentes
 - [2026/09/20260923-3 - UAF advierte que el acceso a información bancaria protegida por secreto bancario tarda 28 días hábiles en promedio](src/content/events/2026/09/20260923-3.md) — 13 fuentes
@@ -1821,11 +1830,13 @@
 - [2026/09/20260923-6 - Cámara aprueba la Ley Antibarricadas 2.0 y la despacha al Senado con la indicación Leiva que exime protestas pacíficas: 89 a favor y revés parcial al Gobierno](src/content/events/2026/09/20260923-6.md) — 8 fuentes
 - [2026/09/20260923-7 - Data Influye de septiembre: aprobación de Kast cae 11 puntos a 25% y desaprobación llega a 62%, mínimo del mandato](src/content/events/2026/09/20260923-7.md) — 8 fuentes
 - [2026/09/20260923-8 - Trabajador muere en accidente en Minera Escondida y BHP suspende las operaciones del área mina](src/content/events/2026/09/20260923-8.md) — 11 fuentes
+- [2026/09/20260923-9 - Cámara declara admisible el proyecto «Sueldos Protegidos» que impide embargar remuneraciones de deudores del CAE: 53 a favor](src/content/events/2026/09/20260923-9.md) — 5 fuentes
 - [2026/09/20260924-1 - Actualización PDI a agosto: caen 93,5% las detecciones en cinco puntos fronterizos y 32,7% los registros amplios](src/content/events/2026/09/20260924-1.md) — 12 fuentes
 - [2026/09/20260924-10 - Caravana de conductores y gremios del transporte recorre Santiago en protesta por el costo del TAG y los peajes](src/content/events/2026/09/20260924-10.md) — 8 fuentes
 - [2026/09/20260924-11 - Cerimedo declara ante fiscales bolivianos y sostiene que puede demostrar el origen lícito del dinero incautado](src/content/events/2026/09/20260924-11.md) — 4 fuentes
 - [2026/09/20260924-12 - Fiscalía allana Autopista Central por fraude en notificaciones de multas del TAG en el Juzgado de La Granja](src/content/events/2026/09/20260924-12.md) — 5 fuentes
 - [2026/09/20260924-13 - Causa por la agresión a Lincolao en la UACh termina con suspensión condicional y sin condena](src/content/events/2026/09/20260924-13.md) — 6 fuentes
+- [2026/09/20260924-14 - El dólar salta a máximos desde octubre de 2025 y bordea los $970 por expectativas de alza de tasas en Estados Unidos](src/content/events/2026/09/20260924-14.md) — 5 fuentes
 - [2026/09/20260924-2 - Senado acorda sesión especial para revisar la adhesión de Chile al Escudo de las Américas y citar a tres ministros](src/content/events/2026/09/20260924-2.md) — 7 fuentes
 - [2026/09/20260924-3 - Camioneros y la organización Uno Punto Cinco exigen al Gobierno un plan urgente de mitigación para el diésel](src/content/events/2026/09/20260924-3.md) — 6 fuentes
 - [2026/09/20260924-4 - Barros anuncia en Punta Arenas un plan de renovación de capacidades estratégicas para la zona suraustral: reemplazo de los F-5, renovación de los UH-1H y los Hércules, patrullaje de largo alcance, Leopard 1 y nuevas bases](src/content/events/2026/09/20260924-4.md) — 12 fuentes
@@ -1835,6 +1846,9 @@
 - [2026/09/20260924-8 - Megaoperativo anticorrupción en Atacama, Biobío y Metropolitana: la PDI detiene a nueve imputados por fraude al fisco, cohecho, asociación ilícita y lavado de activos](src/content/events/2026/09/20260924-8.md) — 11 fuentes
 - [2026/09/20260924-9 - Kast descarta pérdida de soberanía por eventuales ejercicios militares del Escudo y defiende a Pérez Mackenna ante la interpelación](src/content/events/2026/09/20260924-9.md) — 5 fuentes
 - [2026/09/20260925-1 - Sistema frontal golpea La Araucanía: 9.400 personas aisladas y más de 300 viviendas con daños](src/content/events/2026/09/20260925-1.md) — 8 fuentes
+- [2026/09/20260925-10 - Servel sancionó al estratega de redes de la campaña de Kast por propaganda del «Rechazo» fuera de plazo y reconoció que no puede fiscalizar contenido digital](src/content/events/2026/09/20260925-10.md) — 5 fuentes
+- [2026/09/20260925-11 - Roban tres camionetas municipales en Putre y el GPS las ubica en Alto La Paz: el Gobierno recurre a Cancillería](src/content/events/2026/09/20260925-11.md) — 5 fuentes
+- [2026/09/20260925-12 - Exalcalde de Puerto Natales José Fernando Paredes condenado a 5 años y un día por cohecho en el caso de luminarias LED](src/content/events/2026/09/20260925-12.md) — 5 fuentes
 - [2026/09/20260925-2 - Subsecretaría de Evaluación Social integra 25 programas sociales en nueve para el Presupuesto 2027 y objeta técnicamente tres](src/content/events/2026/09/20260925-2.md) — 14 fuentes
 - [2026/09/20260925-3 - El embajador de Israel publica y borra un mensaje contra Michelle Bachelet, lo republica y enfrenta a Carmen Hertz en X; Winter e Insunza exigen una respuesta de La Moneda](src/content/events/2026/09/20260925-3.md) — 10 fuentes
 - [2026/09/20260925-4 - Comisión de Defensa sesiona en Punta Arenas por el Estrecho de Magallanes en plena visita de Barros](src/content/events/2026/09/20260925-4.md) — 7 fuentes
@@ -1850,6 +1864,7 @@
 - [2026/09/20260927-3 - Pulso Ciudadano de septiembre: aprobación de Kast cae a 28,2% y desaprobación sube a 57,6%, con desconfianza en máximo histórico](src/content/events/2026/09/20260927-3.md) — 8 fuentes
 - [2026/09/20260927-4 - Barros aborda en Radio Polar la disputa por Malvinas y respalda el comercio entre Punta Arenas y las islas; Argentina lo tilda de confuso y Alvarado lo respalda](src/content/events/2026/09/20260927-4.md) — 13 fuentes
 - [2026/09/20260927-5 - Cabo segundo Christopher Aguilera muere tras ser baleado en Lo Espejo y el Gobierno decreta tres días de duelo](src/content/events/2026/09/20260927-5.md) — 7 fuentes
+- [2026/09/20260927-6 - Ocho alcaldes de la RM piden al Gobierno revertir la postergación del tramo soterrado Lo Errázuriz-Alameda del Tren Santiago-Melipilla](src/content/events/2026/09/20260927-6.md) — 5 fuentes
 - [2026/09/20260928-1 - García Ruminot reúne a timoneles en su casa y a jefes de bancada en La Moneda para recomponer la coordinación tras las derrotas legislativas](src/content/events/2026/09/20260928-1.md) — 5 fuentes
 - [2026/09/20260928-2 - Diputados de oposición llevan a Contraloría la adhesión al Escudo de las Américas y acusan un tratado internacional encubierto](src/content/events/2026/09/20260928-2.md) — 9 fuentes
 - [2026/09/20260928-3 - Cámara aprueba solicitar al presidente Kast explicar los alcances del Escudo de las Américas](src/content/events/2026/09/20260928-3.md) — 6 fuentes
@@ -1858,11 +1873,12 @@
 - [2026/09/20260928-6 - 28S en Santiago: pañuelazo en Baquedano y marcha por el aborto legal con carta de 35 colectividades al Congreso por el Presupuesto 2027](src/content/events/2026/09/20260928-6.md) — 8 fuentes
 - [2026/09/20260928-7 - Milei ordena arbitraje contra el Reino Unido por Sea Lion y acciones penales por vuelos entre Malvinas y Punta Arenas](src/content/events/2026/09/20260928-7.md) — 13 fuentes
 - [2026/09/20260928-8 - Gobierno confirma la salida del director nacional del Sernac Andrés Herrera tras un sumario por acoso laboral](src/content/events/2026/09/20260928-8.md) — 8 fuentes
+- [2026/09/20260928-9 - Dominga: Andes Iron se desiste de sus recursos ante la Corte Suprema y el proyecto queda rechazado](src/content/events/2026/09/20260928-9.md) — 5 fuentes
 - [2026/09/20260929-1 - Kast firma proyecto que extiende bonos de combustibles hasta diciembre y capitaliza el Fogape](src/content/events/2026/09/20260929-1.md) — 18 fuentes
 - [2026/09/20260929-2 - Encuesta Chile Actual de Nodo XXI, 38,2% de quienes votaron por Kast en 2025 hoy cambiaría su voto](src/content/events/2026/09/20260929-2.md) — 10 fuentes
 - [2026/09/20260929-3 - Quiroz dice que el Presupuesto 2026 está lleno de errores y que el gasto 2027 crecerá sobre el 1% respecto del ejecutado, y Brito advierte recortes en regiones y programas](src/content/events/2026/09/20260929-3.md) — 25 fuentes
 - [2026/09/20260929-4 - Confusam inicia paro nacional de 48 horas por el per cápita de la atención primaria y marcha en Valparaíso ante el ingreso del Presupuesto 2027](src/content/events/2026/09/20260929-4.md) — 10 fuentes
-- [2026/09/20260929-5 - Se conoce la declaración de Luis Hermosilla ante la Fiscalía: admite pagos en efectivo de Piñera y gestiones en nombramientos de jueces](src/content/events/2026/09/20260929-5.md) — 8 fuentes
+- [2026/09/20260929-5 - Se conoce la declaración de Luis Hermosilla ante la Fiscalía: admite pagos en efectivo de Piñera y gestiones en nombramientos de jueces](src/content/events/2026/09/20260929-5.md) — 9 fuentes
 - [2026/09/20260929-6 - Vodanovic en 24 Horas califica la reforma de seguridad de espanto juridico, pide retirarla e impulsar el boletin 16707-07](src/content/events/2026/09/20260929-6.md) — 9 fuentes
 - [2026/09/20260929-7 - La Moneda evalúa continuidad de Zaliasnik tras declaración de Hermosilla: Alvarado evita juicios y diputados piden su salida](src/content/events/2026/09/20260929-7.md) — 11 fuentes
 - [2026/09/20260929-8 - El embajador Brandon Judd asiste al funeral del cabo Christopher Aguilera y un matinal de Chilevisión cuestiona su presencia](src/content/events/2026/09/20260929-8.md) — 6 fuentes
