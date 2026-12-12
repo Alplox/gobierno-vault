@@ -652,6 +652,7 @@
 - [2026/04/20260416-2 - Gobierno anuncia que no renovará el subsidio eléctrico y luego rectifica: 2 millones de hogares expuestos antes del tarifazo](src/content/events/2026/04/20260416-2.md) — 5 fuentes
 - [2026/04/20260416-3 - Contrapoder revela que al menos seis ministros del gabinete de Kast se beneficiarían de la exención de contribuciones para mayores de 65 años](src/content/events/2026/04/20260416-3.md) — 2 fuentes
 - [2026/04/20260416-4 - El norte anuncia el paro y el sur se ordena: Tarapacá fija movilización con plazo de 5 días y Valparaíso convoca para el lunes 20](src/content/events/2026/04/20260416-4.md) — 8 fuentes
+- [2026/04/20260416-5 - Gobierno pone término anticipado al contrato de la segunda etapa del GAM por falta de financiamiento](src/content/events/2026/04/20260416-5.md) — 8 fuentes
 - [2026/04/20260417-1 - Seremi de Culturas de Aysén Ángela Valdebenito renuncia por falta de experiencia](src/content/events/2026/04/20260417-1.md) — 2 fuentes
 - [2026/04/20260417-2 - Luis Calderón asume como Seremi de Seguridad de La Araucanía](src/content/events/2026/04/20260417-2.md) — 2 fuentes
 - [2026/04/20260417-3 - Mario Sepúlveda es reemplazado como seremi de Seguridad de La Araucanía tras 16 días](src/content/events/2026/04/20260417-3.md) — 5 fuentes
@@ -683,6 +684,7 @@
 - [2026/05/20260501-2 - ANCI investiga presunta filtración de datos que afectaría a TGR, Registro Civil y operadores de telecomunicaciones (caso Rutify)](src/content/events/2026/05/20260501-2.md) — 12 fuentes
 - [2026/05/20260503-1 - Quiroz defiende en Estado Nacional el oficio de Hacienda: niega recorte a la PGU y cifra el ajuste por decreto en $1,7 billones](src/content/events/2026/05/20260503-1.md) — 7 fuentes
 - [2026/05/20260504-1 - Diputados activan ofensiva para indagar nexo de Kast con red de Orbán investigada en Hungría](src/content/events/2026/05/20260504-1.md) — 4 fuentes
+- [2026/05/20260504-2 - MOP reconoce en el Senado que el Fisco pagará $6.274 millones por cancelar las obras de la segunda etapa del GAM](src/content/events/2026/05/20260504-2.md) — 6 fuentes
 - [2026/05/20260505-1 - CFA presenta dura crítica a la megarreforma y detecta nueve riesgos directos para las arcas fiscales](src/content/events/2026/05/20260505-1.md) — 1 fuente
 - [2026/05/20260506-1 - Renuncia seremi de Bienes Nacionales de Antofagasta](src/content/events/2026/05/20260506-1.md) — 2 fuentes
 - [2026/05/20260506-2 - Kast responde al informe del CFA y asegura que mantendrá la urgencia de la megarreforma](src/content/events/2026/05/20260506-2.md) — 3 fuentes
@@ -1786,6 +1788,7 @@
 - [2026/09/20260916-9 - Cicardini y Manouchehri (PS) emplazan a Kast y a Quiroz por el 18 más caro de la historia y piden la salida del ministro](src/content/events/2026/09/20260916-9.md) — 6 fuentes
 - [2026/09/20260917-1 - Kast y White encabezan desfile de Glorias del Ejército en San Bernardo con despliegue inédito tras las amenazas al alcalde](src/content/events/2026/09/20260917-1.md) — 13 fuentes
 - [2026/09/20260917-10 - Diputada Ossandón y diputado Ross ingresan proyecto para rebautizar la Región Metropolitana como “Región Metropolitana del General Manuel Baquedano”](src/content/events/2026/09/20260917-10.md) — 19 fuentes
+- [2026/09/20260917-11 - Parot descarta vender el GAM y anuncia que el Gobierno evalúa una concesión de uso oneroso para reactivar las obras](src/content/events/2026/09/20260917-11.md) — 7 fuentes
 - [2026/09/20260917-2 - Robo a departamento de asistente de Producción de Presidencia en San Miguel: investigan sustracción de discos duros con presunta información secreta](src/content/events/2026/09/20260917-2.md) — 27 fuentes
 - [2026/09/20260917-3 - Pancho Saavedra rompe el protocolo en la inauguración de La Gran Fonda con una paya a quienes conducen Chile](src/content/events/2026/09/20260917-3.md) — 10 fuentes
 - [2026/09/20260917-4 - Corte de Santiago rechaza amparo de Iturriaga Neumann para cumplir sus más de 500 años en domicilio; seguirá en Punta Peuco](src/content/events/2026/09/20260917-4.md) — 6 fuentes
@@ -2310,6 +2313,7 @@
 - [2026/12/20261207-2 - Banco Central: avisos laborales por internet caen 6,9% en noviembre y completan 13 meses de retrocesos](src/content/events/2026/12/20261207-2.md) — 5 fuentes
 - [2026/12/20261207-3 - Más de 200 representantes de comités de vivienda despiden a Poduje en el Minvu y marchan a La Moneda](src/content/events/2026/12/20261207-3.md) — 6 fuentes
 - [2026/12/20261209-1 - Kast oficializa a Guillermo Rolando en el Minvu y nombra a Gonzalo Arenas ministro de la Segegob](src/content/events/2026/12/20261209-1.md) — 10 fuentes
+- [2026/12/20261209-2 - Amplían la querella contra Andrés Chadwick por soborno e inducción a la violación de secreto tras la declaración de Hermosilla que lo sitúa como destinatario de la información de Guerra](src/content/events/2026/12/20261209-2.md) — 6 fuentes
 
 ## 2025
 
