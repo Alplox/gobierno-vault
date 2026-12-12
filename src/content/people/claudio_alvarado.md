@@ -1,7 +1,7 @@
 ---
 nombre: Claudio Alvarado Andrade
-cargo: Biministro del Interior y Segegob
-organizacion: ministerio_interior
+cargo: Ministro del Interior
+organizacion: ministerio_del_interior
 cargos:
   - cargo: Diputado por Chiloé y Palena
     organizacion: camara_diputados
@@ -28,12 +28,16 @@ cargos:
     desde: 2020-08-04
     hasta: 2022-03-11
   - cargo: Ministro del Interior
-    organizacion: ministerio_interior
+    organizacion: ministerio_del_interior
     desde: 2026-03-11
     hasta: 2026-05-19
   - cargo: Biministro del Interior y Segegob
-    organizacion: ministerio_interior
+    organizacion: ministerio_del_interior
     desde: 2026-05-19
+    hasta: 2026-12-09  # https://www.interior.gob.cl/noticias/2026/12/09/ministro-alvarado-acompana-a-s-e-presidente-de-la-republica-en-tercer-cambio-de-gabinete/
+  - cargo: Ministro del Interior
+    organizacion: ministerio_del_interior
+    desde: 2026-12-09  # https://www.interior.gob.cl/noticias/2026/12/09/ministro-alvarado-acompana-a-s-e-presidente-de-la-republica-en-tercer-cambio-de-gabinete/
 notas: "Militante UDI desde 2001. Ingeniero Comercial de la Escuela de Negocios
   de Valparaíso (actual UAI). Alcalde designado de Quemchi (1985-1986) bajo
   Pinochet. Diputado por Chiloé y Palena 1994-2010. Subsecretario de la Segpres
@@ -42,6 +46,8 @@ notas: "Militante UDI desde 2001. Ingeniero Comercial de la Escuela de Negocios
   senatorial de Víctor Pérez (Ñuble, 2020-2022). Rol histórico de negociador con
   la oposición; lideró el acuerdo constitucional de 2019. Autor de 9 proyectos
   que se convirtieron en ley (BCN: 19.710, 19.752, 20.046, 20.090, 20.109,
-  20.400, 20.476, 21.032, 21.334). Cargos y leyes verificados con BCN y perfil
-  de la serie r/chile 'Quién es quién en el gabinete' (complementario)."
+  20.400, 20.476, 21.032, 21.334). Dejó la Segegob el 9 de diciembre de 2026,
+  cuando Gonzalo Arenas fue nombrado ministro de esa cartera. Cargos y leyes
+  verificados con BCN y perfil de la serie r/chile 'Quién es quién en el
+  gabinete' (complementario)."
 ---

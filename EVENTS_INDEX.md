@@ -1572,6 +1572,7 @@
 - [2026/09/20260901-1 - Bancada PS presenta 'ley Cerimedo' para transparentar gasto electoral digital y detectar bots](src/content/events/2026/09/20260901-1.md) — 4 fuentes
 - [2026/09/20260901-10 - Hacienda confirma test de drogas positivo de exseremi Vergara pero reserva el informe completo](src/content/events/2026/09/20260901-10.md) — 7 fuentes
 - [2026/09/20260901-11 - El Senado suspende la votación de Sala Cuna Universal tras gritos desde las tribunas y cierra las galerías](src/content/events/2026/09/20260901-11.md) — 5 fuentes
+- [2026/09/20260901-12 - La Cámara aprueba y despacha al Senado el proyecto que sanciona las ofensas graves contra Carabineros, la PDI y Gendarmería](src/content/events/2026/09/20260901-12.md) — 7 fuentes
 - [2026/09/20260901-2 - Diputado Bassa (FA) propone tipificar como delito el uso de redes de bots para manipular elecciones](src/content/events/2026/09/20260901-2.md) — 6 fuentes
 - [2026/09/20260901-3 - Gobierno pide la renuncia al seremi de Transportes de Arica Patricio Löhr por presiones a la DGAC en favor de su empresa](src/content/events/2026/09/20260901-3.md) — 5 fuentes
 - [2026/09/20260901-4 - Imacec de julio cae 1,5%, su mayor retroceso desde marzo de 2023, y reabre debate por el punto de inflexión de Quiroz](src/content/events/2026/09/20260901-4.md) — 56 fuentes
@@ -2308,6 +2309,7 @@
 - [2026/12/20261207-1 - CDE rechaza suspender el DS 68 de la OGUC en la protección de Ñuñoa y advierte un escenario de incertidumbre](src/content/events/2026/12/20261207-1.md) — 6 fuentes
 - [2026/12/20261207-2 - Banco Central: avisos laborales por internet caen 6,9% en noviembre y completan 13 meses de retrocesos](src/content/events/2026/12/20261207-2.md) — 5 fuentes
 - [2026/12/20261207-3 - Más de 200 representantes de comités de vivienda despiden a Poduje en el Minvu y marchan a La Moneda](src/content/events/2026/12/20261207-3.md) — 6 fuentes
+- [2026/12/20261209-1 - Kast oficializa a Guillermo Rolando en el Minvu y nombra a Gonzalo Arenas ministro de la Segegob](src/content/events/2026/12/20261209-1.md) — 10 fuentes
 
 ## 2025
 
