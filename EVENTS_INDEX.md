@@ -1800,6 +1800,7 @@
 - [2026/09/20260918-1 - Cántico de «Chúpalo Kast» en fondas del Parque O'Higgins y el Estadio Nacional durante Fiestas Patrias y respuesta de Sichel en Ñuñoa](src/content/events/2026/09/20260918-1.md) — 43 fuentes
 - [2026/09/20260918-2 - Chomali pone el desempleo de 9,5% en el centro del Te Deum Ecuménico ante Kast](src/content/events/2026/09/20260918-2.md) — 13 fuentes
 - [2026/09/20260918-3 - Trabajador de 23 años de cocinería muere apuñalado en la Fonda Oficial de Rengo tras compartir alcohol con hombre venezolano en situación irregular; el municipio clausura el local](src/content/events/2026/09/20260918-3.md) — 5 fuentes
+- [2026/09/20260918-4 - Colisión frontal en la ruta T-206 Paillaco-Valdivia deja dos fallecidos y tres heridos en riesgo vital al inicio de Fiestas Patrias](src/content/events/2026/09/20260918-4.md) — 8 fuentes
 - [2026/09/20260919-1 - Parada Militar 2026 en la elipse del Parque O'Higgins, primera encabezada por Kast y con debut de Gendarmería](src/content/events/2026/09/20260919-1.md) — 7 fuentes
 - [2026/09/20260919-10 - Reinauguran con desfile el monumento al general Baquedano en Plaza Baquedano tras la restauración de su plinto](src/content/events/2026/09/20260919-10.md) — 12 fuentes
 - [2026/09/20260919-2 - Adolescente de 16 años muere baleado en La Pintana y su hermano queda en riesgo vital tras ataque desde un vehículo al volver de una fonda en Maipú](src/content/events/2026/09/20260919-2.md) — 5 fuentes
@@ -1815,7 +1816,7 @@
 - [2026/09/20260920-3 - Denuncia ante Contraloría por irregularidades en Boulevard Montemar menciona a Víctor Quiroz, hermano del ministro](src/content/events/2026/09/20260920-3.md) — 6 fuentes
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
 - [2026/09/20260921-2 - 50 años del caso Letelier: informe desclasificado de la CIA, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio en la Cámara](src/content/events/2026/09/20260921-2.md) — 5 fuentes
-- [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 5 fuentes
+- [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 9 fuentes
 - [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 5 fuentes
 - [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 5 fuentes
 - [2026/09/20260921-6 - DIPRES detecta $10.615 millones de sobregasto en compras públicas de 2022-2023: 28 organismos concentran el 91,2%](src/content/events/2026/09/20260921-6.md) — 5 fuentes
