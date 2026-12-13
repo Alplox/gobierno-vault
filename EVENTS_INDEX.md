@@ -1797,7 +1797,7 @@
 - [2026/09/20260917-7 - Beller declara en Cámara Gesell por enriquecimiento ilícito de Cerimedo y Fiscalía confirma causa narco en Beni con vínculo del jefe de inteligencia Correa](src/content/events/2026/09/20260917-7.md) — 7 fuentes
 - [2026/09/20260917-8 - Querella criminal contra el ministro Jorge Quiroz por tráfico de influencias, negociación incompatible y prevaricación administrativa es admitida a trámite](src/content/events/2026/09/20260917-8.md) — 1 fuente
 - [2026/09/20260917-9 - Damnificados de El Olivar protestan en La Moneda contra la demolición ordenada por Poduje y la Corte mantiene paralizadas las obras](src/content/events/2026/09/20260917-9.md) — 9 fuentes
-- [2026/09/20260918-1 - Cántico de «Chúpalo Kast» en fondas del Parque O'Higgins y el Estadio Nacional durante Fiestas Patrias y respuesta de Sichel en Ñuñoa](src/content/events/2026/09/20260918-1.md) — 40 fuentes
+- [2026/09/20260918-1 - Cántico de «Chúpalo Kast» en fondas del Parque O'Higgins y el Estadio Nacional durante Fiestas Patrias y respuesta de Sichel en Ñuñoa](src/content/events/2026/09/20260918-1.md) — 43 fuentes
 - [2026/09/20260918-2 - Chomali pone el desempleo de 9,5% en el centro del Te Deum Ecuménico ante Kast](src/content/events/2026/09/20260918-2.md) — 13 fuentes
 - [2026/09/20260918-3 - Trabajador de 23 años de cocinería muere apuñalado en la Fonda Oficial de Rengo tras compartir alcohol con hombre venezolano en situación irregular; el municipio clausura el local](src/content/events/2026/09/20260918-3.md) — 5 fuentes
 - [2026/09/20260919-1 - Parada Militar 2026 en la elipse del Parque O'Higgins, primera encabezada por Kast y con debut de Gendarmería](src/content/events/2026/09/20260919-1.md) — 7 fuentes
@@ -2336,7 +2336,7 @@
 - [2025/04/20250402-1 - Boric dice desde India que Trump pareciera pretender ser un nuevo emperador](src/content/events/2025/04/20250402-1.md) — 5 fuentes
 - [2025/04/20250409-1 - Estudio UDD revela impacto desigual de las alertas SAE en los incendios de Valparaíso de 2024](src/content/events/2025/04/20250409-1.md) — 1 fuente
 - [2025/04/20250424-1 - Kast vinculado a líder de banda criminal detenido por robo de cobre en Coquimbo (2025)](src/content/events/2025/04/20250424-1.md) — 2 fuentes
-- [2025/04/20250424-2 - Sernageomin reestructura el OVDAS: funcionarios y volcanólogos advierten riesgo para la vigilancia volcánica y la Cámara pide suspender el plan](src/content/events/2025/04/20250424-2.md) — 8 fuentes
+- [2025/04/20250424-2 - Sernageomin reestructura el OVDAS: funcionarios y volcanólogos advierten riesgo para la vigilancia volcánica y una comisión de la Cámara pide suspender el plan](src/content/events/2025/04/20250424-2.md) — 8 fuentes
 - [2025/04/20250429-1 - CIPER publica siete videos de los enfrentamientos de Claudio Crespo con la 'primera línea' grabados por cámaras de Carabineros](src/content/events/2025/04/20250429-1.md) — 11 fuentes
 - [2025/05/20250519-1 - José Antonio Kast presenta el Plan Implacable de seguridad durante campaña presidencial](src/content/events/2025/05/20250519-1.md) — 2 fuentes
 - [2025/05/20250520-1 - Contraloría detecta 25.078 funcionarios con salidas del país durante licencias médicas entre 2023 y 2024](src/content/events/2025/05/20250520-1.md) — 8 fuentes
