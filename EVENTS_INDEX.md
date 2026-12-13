@@ -619,6 +619,7 @@
 - [2026/04/20260401-1 - Gobierno revoca nombramiento de Patricia Dinamarca como seremi de Educación de Los Lagos tras posts sobre estallido social](src/content/events/2026/04/20260401-1.md) — 2 fuentes
 - [2026/04/20260401-2 - Gobierno designa a ex dirigente camionero Baldemar Higueras como seremi de Transportes del Maule](src/content/events/2026/04/20260401-2.md) — 7 fuentes
 - [2026/04/20260401-3 - Kast anuncia aporte de US$225 millones a municipios para gas licuado y bono de $100 mil a la pesca artesanal ante el bencinazo](src/content/events/2026/04/20260401-3.md) — 6 fuentes
+- [2026/04/20260402-1 - TOP de Temuco condena a seis exintegrantes de la UIOE por el montaje de Operación Huracán: 12 años para Alex Smith y 10 para Leonardo Osses](src/content/events/2026/04/20260402-1.md) — 5 fuentes
 - [2026/04/20260404-1 - Gobierno de Kast autoriza participación de la estatal israelí IAI en FIDAE 2026 y la Comunidad Palestina denuncia quiebre de la política de Estado](src/content/events/2026/04/20260404-1.md) — 6 fuentes
 - [2026/04/20260405-1 - Renuncia seremi de Salud de Valparaíso Aldo Ibani tras tres días por cuestionamientos a su idoneidad](src/content/events/2026/04/20260405-1.md) — 3 fuentes
 - [2026/04/20260405-2 - Gobierno desestima la auditoría externa internacional al Estado pese a promesa de campaña](src/content/events/2026/04/20260405-2.md) — 4 fuentes
@@ -1209,7 +1210,7 @@
 - [2026/08/20260808-5 - Megaoperativo nacional ACOT: 1.341 detenidos y 862 kilos de droga incautados en el primer gran despliegue tras la agenda de seguridad](src/content/events/2026/08/20260808-5.md) — 11 fuentes
 - [2026/08/20260808-6 - Aclara confirma que contratistas militares figuran entre los posibles compradores de tierras raras de Penco](src/content/events/2026/08/20260808-6.md) — 3 fuentes
 - [2026/08/20260808-7 - Lautaro Carmona viaja por tercera vez a Cuba y se reúne con Miguel Díaz-Canel en vísperas del centenario de Fidel Castro](src/content/events/2026/08/20260808-7.md) — 3 fuentes
-- [2026/08/20260808-8 - Escolta del exministro Luis Cordero frustra a disparos un portonazo en Vitacura: cinco detenidos y prisión preventiva para tres adultos](src/content/events/2026/08/20260808-8.md) — 3 fuentes
+- [2026/08/20260808-8 - Escolta del exministro Luis Cordero frustra a disparos un portonazo en Vitacura: cuatro detenidos y prisión preventiva para tres adultos](src/content/events/2026/08/20260808-8.md) — 3 fuentes
 - [2026/08/20260808-9 - Aumentan a nueve las denuncias por Ley Karin contra la seremi de Salud de Los Lagos: Afusalud insiste en su renuncia](src/content/events/2026/08/20260808-9.md) — 1 fuente
 - [2026/08/20260809-1 - Quiroz anuncia comisión transversal para abordar el estatuto administrativo y anticipa la definición del nuevo subsecretario de Hacienda](src/content/events/2026/08/20260809-1.md) — 8 fuentes
 - [2026/08/20260809-10 - The Clinic reconstruye el laberinto de La Moneda tras el caso Rodríguez: tensión, dudas y la ofensiva de Squella](src/content/events/2026/08/20260809-10.md) — 1 fuente
@@ -1676,6 +1677,7 @@
 - [2026/09/20260908-18 - Judd no descarta vender el F-35 a Chile y afirma que EEUU conversa sobre todas las opciones](src/content/events/2026/09/20260908-18.md) — 9 fuentes
 - [2026/09/20260908-19 - Desalojo del Patio 3 de la Macroferia de Talca: municipio y Delegación despejan el recinto y anuncian la demolición de estructuras irregulares](src/content/events/2026/09/20260908-19.md) — 10 fuentes
 - [2026/09/20260908-2 - Confesión a 18 años de la desaparición de Mariana Sepúlveda en Conchalí: vecino detenido, hallazgo óseo bajo su cama y control de detención con debate por prescripción](src/content/events/2026/09/20260908-2.md) — 9 fuentes
+- [2026/09/20260908-20 - Tricel rechaza por tres votos contra dos el requerimiento de destitución contra Claudio Orrego](src/content/events/2026/09/20260908-20.md) — 8 fuentes
 - [2026/09/20260908-3 - Cámara aprueba por 57 votos interpelar al canciller Francisco Pérez Mackenna el 28 de septiembre por Magallanes y la conducción de la política exterior](src/content/events/2026/09/20260908-3.md) — 17 fuentes
 - [2026/09/20260908-4 - PISA 2025: Chile anota su peor resultado en Matemática con 59% bajo el nivel básico y retrocede en Lectura](src/content/events/2026/09/20260908-4.md) — 6 fuentes
 - [2026/09/20260908-5 - IPC de agosto sube 0,6%, el doble de lo esperado, y lleva la inflación a 12 meses a 4,1% con la UF rumbo a $41.130](src/content/events/2026/09/20260908-5.md) — 8 fuentes
@@ -2320,6 +2322,7 @@
 - [2026/12/20261207-3 - Más de 200 representantes de comités de vivienda despiden a Poduje en el Minvu y marchan a La Moneda](src/content/events/2026/12/20261207-3.md) — 6 fuentes
 - [2026/12/20261209-1 - Kast oficializa a Guillermo Rolando en el Minvu y nombra a Gonzalo Arenas ministro de la Segegob](src/content/events/2026/12/20261209-1.md) — 10 fuentes
 - [2026/12/20261209-2 - Amplían la querella contra Andrés Chadwick por soborno e inducción a la violación de secreto tras la declaración de Hermosilla que lo sitúa como destinatario de la información de Guerra](src/content/events/2026/12/20261209-2.md) — 6 fuentes
+- [2026/12/20261212-1 - Muere Leonardo Osses, excapitán de Carabineros condenado a 10 años por Operación Huracán, sin que la Corte de Valdivia resolviera su nulidad](src/content/events/2026/12/20261212-1.md) — 6 fuentes
 
 ## 2025
 
