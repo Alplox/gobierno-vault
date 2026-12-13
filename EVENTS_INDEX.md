@@ -1789,6 +1789,7 @@
 - [2026/09/20260917-1 - Kast y White encabezan desfile de Glorias del Ejército en San Bernardo con despliegue inédito tras las amenazas al alcalde](src/content/events/2026/09/20260917-1.md) — 15 fuentes
 - [2026/09/20260917-10 - Diputada Ossandón y diputado Ross ingresan proyecto para rebautizar la Región Metropolitana como “Región Metropolitana del General Manuel Baquedano”](src/content/events/2026/09/20260917-10.md) — 19 fuentes
 - [2026/09/20260917-11 - Parot descarta vender el GAM y anuncia que el Gobierno evalúa una concesión de uso oneroso para reactivar las obras](src/content/events/2026/09/20260917-11.md) — 7 fuentes
+- [2026/09/20260917-12 - Neme improvisa «que lo cargue el que lo votó» con Los Viking's 5 en Mucho Gusto y se abre el debate por su voto nulo](src/content/events/2026/09/20260917-12.md) — 16 fuentes
 - [2026/09/20260917-2 - Robo a departamento de asistente de Producción de Presidencia en San Miguel: investigan sustracción de discos duros con presunta información secreta](src/content/events/2026/09/20260917-2.md) — 28 fuentes
 - [2026/09/20260917-3 - Pancho Saavedra rompe el protocolo en la inauguración de La Gran Fonda con una paya a quienes conducen Chile](src/content/events/2026/09/20260917-3.md) — 10 fuentes
 - [2026/09/20260917-4 - Corte de Santiago rechaza amparo de Iturriaga Neumann para cumplir sus más de 500 años en domicilio; seguirá en Punta Peuco](src/content/events/2026/09/20260917-4.md) — 6 fuentes
@@ -2413,7 +2414,8 @@
 - [2025/12/20251210-4 - La Tercera perfila a Claudio Alvarado como el favorito para la Segpres de un eventual gobierno de Kast: la trayectoria del 'Coronel UDI' que terminó en Interior](src/content/events/2025/12/20251210-4.md) — 5 fuentes
 - [2025/12/20251210-5 - Exsocio acusa a Jorge Quiroz de apropiarse de Sierra Atacama y obtiene retención de US$2,8 millones](src/content/events/2025/12/20251210-5.md) — 9 fuentes
 - [2025/12/20251212-1 - Contraloría audita al OVDAS por el volcán Villarrica: 597 equipos sin uso, planes de emergencia desactualizados y reparo por $42,8 millones](src/content/events/2025/12/20251212-1.md) — 5 fuentes
-- [2025/12/20251214-1 - José Antonio Kast gana la segunda vuelta presidencial con 58,16% de los votos](src/content/events/2025/12/20251214-1.md) — 7 fuentes
+- [2025/12/20251212-2 - Neme anuncia que votará nulo en la segunda vuelta y una vecina de La Florida lo encara en vivo por esa decisión](src/content/events/2025/12/20251212-2.md) — 8 fuentes
+- [2025/12/20251214-1 - José Antonio Kast gana la segunda vuelta presidencial con 58,16% de los votos](src/content/events/2025/12/20251214-1.md) — 8 fuentes
 - [2025/12/20251215-1 - Cadem informa que su sondeo privado durante la veda proyectó correctamente el resultado del balotaje (58% para Kast)](src/content/events/2025/12/20251215-1.md) — 1 fuente
 - [2025/12/20251215-2 - Gobierno de Boric entrega nota de protesta a Colombia por dichos inaceptables de Petro contra Kast electo (hijo de Hitler)](src/content/events/2025/12/20251215-2.md) — 15 fuentes
 - [2025/12/20251216-1 - Columna de José Joaquín Brunner analiza la 'estrategia de ocultamiento valórico' de Kast y su pinza con Kaiser](src/content/events/2025/12/20251216-1.md) — 2 fuentes
