@@ -665,6 +665,7 @@
 - [2026/04/20260422-2 - Correo interno de la directora del Programa de DDHH revela instrucción de no alegar en causas de lesa humanidad y contradice al ministro Rabat](src/content/events/2026/04/20260422-2.md) — 3 fuentes
 - [2026/04/20260423-1 - Robo de equipos audiovisuales y especies en el Ministerio de la Mujer y Equidad de Género: denuncia ante la PDI y sumario interno](src/content/events/2026/04/20260423-1.md) — 8 fuentes
 - [2026/04/20260423-2 - ICVU 2025: Punta Arenas se consolida como la única ciudad intermedia en nivel alto de calidad de vida urbana](src/content/events/2026/04/20260423-2.md) — 5 fuentes
+- [2026/04/20260423-3 - Exposición interna de Carabineros revela 12.222 vacantes y 4.393 policías de calle menos que en 2019; Yáñez atribuye la caída al abandono de políticas estatales](src/content/events/2026/04/20260423-3.md) — 6 fuentes
 - [2026/04/20260424-1 - Encuesta Black & White: 52% apoya el Plan de Reconstrucción en general y la mayoría rechaza la rebaja del impuesto corporativo](src/content/events/2026/04/20260424-1.md) — 1 fuente
 - [2026/04/20260424-2 - Filtrado el Oficio Circular N°16 de Hacienda que recomendaba descontinuar 142 programas y rebajar otros 260](src/content/events/2026/04/20260424-2.md) — 15 fuentes
 - [2026/04/20260425-1 - Kast responde a críticas por recortes y critica al gobierno anterior: 'Ustedes le quitaron los alimentos a los niños'](src/content/events/2026/04/20260425-1.md) — 7 fuentes
@@ -1464,6 +1465,7 @@
 - [2026/08/20260820-26 - Cadem 682: 58% rechaza que el Presidente decrete solo el estado de excepción, pero el apoyo sube a 52% con aprobación del Congreso](src/content/events/2026/08/20260820-26.md) — 7 fuentes
 - [2026/08/20260820-27 - La Autoridad del Canal de Panamá reduce cupos diarios por menor precipitación y aplaza ajustes de calado](src/content/events/2026/08/20260820-27.md) — 6 fuentes
 - [2026/08/20260820-28 - PDI detiene en La Granja a traficante con 9 armas argentinas para narcos y grabados de instituciones trasandinas](src/content/events/2026/08/20260820-28.md) — 10 fuentes
+- [2026/08/20260820-29 - Decreto 88: Carabineros podrá recibir postulantes desde los 17 años y reincorporar exfuncionarios hasta los 40](src/content/events/2026/08/20260820-29.md) — 5 fuentes
 - [2026/08/20260820-3 - Rebelión oficialista contra la reforma de seguridad: Kaiser rechaza, Cruz-Coke advierte que faltan votos, Evópoli plantea reparos y Boric la califica como 'limitación de libertades inédita'](src/content/events/2026/08/20260820-3.md) — 13 fuentes
 - [2026/08/20260820-4 - Camioneros no descartan paralización si sigue la subida del diésel: 'Esto no soporta ningún cálculo'](src/content/events/2026/08/20260820-4.md) — 2 fuentes
 - [2026/08/20260820-5 - Abogado recién titulado hace 8 meses asumió como jefe de gabinete de la Subsecretaría de Educación Superior con sueldo de $4,8 millones: quinto caso de la 'generación sin currículum'](src/content/events/2026/08/20260820-5.md) — 1 fuente
@@ -1816,6 +1818,7 @@
 - [2026/09/20260920-1 - Agenda Criteria 20 de septiembre: aprobación de Kast cae a 29% y desaprobación sube a 59%, peor registro del mandato](src/content/events/2026/09/20260920-1.md) — 7 fuentes
 - [2026/09/20260920-2 - Lluvias dejan 105 viviendas afectadas en Concepción; en Juan Riquelme y Chaimávida el barro entra a las casas y la sede de la Junta de Vecinos queda inutilizada](src/content/events/2026/09/20260920-2.md) — 10 fuentes
 - [2026/09/20260920-3 - Denuncia ante Contraloría por irregularidades en Boulevard Montemar menciona a Víctor Quiroz, hermano del ministro](src/content/events/2026/09/20260920-3.md) — 6 fuentes
+- [2026/09/20260920-4 - Escuela de Carabineros cierra la admisión 2026 con 2.845 postulantes, su cifra más alta en 20 años: Arrau y Kast la celebran y usuarios contrastan la tendencia desde 2023](src/content/events/2026/09/20260920-4.md) — 8 fuentes
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
 - [2026/09/20260921-2 - 50 años del caso Letelier: informe desclasificado de la CIA, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio en la Cámara](src/content/events/2026/09/20260921-2.md) — 5 fuentes
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
@@ -2544,6 +2547,7 @@
 - [2022/07/20220731-1 - Diputado Luis Cuello presenta proyecto de ley para sancionar con 500 UTM la difusión de información falsa sobre el plebiscito de salida](src/content/events/2022/07/20220731-1.md) — 6 fuentes
 - [2022/08/20220803-1 - Boric presenta el Plan PACTO de reparación integral para víctimas de trauma ocular del 18-O](src/content/events/2022/08/20220803-1.md) — 2 fuentes
 - [2022/08/20220805-1 - Boric se refiere al insulto de "merluzo" y reflexiona sobre las cámaras de eco en redes sociales](src/content/events/2022/08/20220805-1.md) — 10 fuentes
+- [2022/08/20220811-1 - Gobierno de Boric anuncia cambios a los requisitos de ingreso a Carabineros para 2023: edad hasta 30 años, menor estatura y fin de exclusiones por pie plano o tatuajes](src/content/events/2022/08/20220811-1.md) — 5 fuentes
 - [2022/08/20220824-1 - PDI detiene en Cañete a Héctor Llaitul, líder de la CAM](src/content/events/2022/08/20220824-1.md) — 10 fuentes
 - [2022/09/20220901-1 - Tribunal Oral de San Bernardo declara culpable a Patricio Maturana, excapitán de Carabineros que dejó ciega a Fabiola Campillai](src/content/events/2022/09/20220901-1.md) — 1 fuente
 - [2022/09/20220904-1 - Plebiscito de salida: la opción Rechazo gana con 61,86% y la propuesta de nueva Constitución es derrotada](src/content/events/2022/09/20220904-1.md) — 6 fuentes
