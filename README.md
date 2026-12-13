@@ -208,7 +208,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - Personas: 3101
 - Organizaciones: 1907
 - Cifras: 46
-- Fuentes: 15189
+- Fuentes: 15190
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 
