@@ -520,6 +520,7 @@
 - [2026/01/20260124-1 - Kast realiza cuarta gira internacional por Centroamérica](src/content/events/2026/01/20260124-1.md) — 19 fuentes
 - [2026/01/20260126-1 - Gobierno de Boric enfrenta crisis de gobernabilidad por incendios](src/content/events/2026/01/20260126-1.md) — 1 fuente
 - [2026/01/20260126-2 - Corte Suprema ratifica condena al capitán de Carabineros Tomás Rodríguez por disparar al rostro de la actriz María Paz Grandjean](src/content/events/2026/01/20260126-2.md) — 6 fuentes
+- [2026/01/20260127-1 - El ICE detiene a Armando Fernández Larios, lo incluye en 'lo peor de lo peor' y lo libera tras una demanda por detención ilegal](src/content/events/2026/01/20260127-1.md) — 6 fuentes
 - [2026/01/20260131-1 - Undurraga anuncia que suspenderá el Pase Cultural por uso fraudulento; Boric y el ministerio lo defienden](src/content/events/2026/01/20260131-1.md) — 8 fuentes
 - [2026/01/20260131-2 - Aluvión en Las Condes: el desborde de la Quebrada Honda anega viviendas en San Carlos de Apoquindo](src/content/events/2026/01/20260131-2.md) — 7 fuentes
 - [2026/01/20260131-3 - Quilicura se convierte en IA humana por un día para visibilizar el consumo de agua de los data centers](src/content/events/2026/01/20260131-3.md) — 12 fuentes
@@ -619,7 +620,7 @@
 - [2026/04/20260401-1 - Gobierno revoca nombramiento de Patricia Dinamarca como seremi de Educación de Los Lagos tras posts sobre estallido social](src/content/events/2026/04/20260401-1.md) — 2 fuentes
 - [2026/04/20260401-2 - Gobierno designa a ex dirigente camionero Baldemar Higueras como seremi de Transportes del Maule](src/content/events/2026/04/20260401-2.md) — 7 fuentes
 - [2026/04/20260401-3 - Kast anuncia aporte de US$225 millones a municipios para gas licuado y bono de $100 mil a la pesca artesanal ante el bencinazo](src/content/events/2026/04/20260401-3.md) — 6 fuentes
-- [2026/04/20260401-4 - Publican la Ley 21.809 de Convivencia, Buen Trato y Bienestar: coordinador obligatorio, protocolos y pórticos detectores de metales en colegios](src/content/events/2026/04/20260401-4.md) — 7 fuentes
+- [2026/04/20260401-4 - Publican la Ley 21.809 de Convivencia, Buen Trato y Bienestar: coordinador obligatorio, protocolos y pórticos detectores de metales en colegios](src/content/events/2026/04/20260401-4.md) — 8 fuentes
 - [2026/04/20260402-1 - TOP de Temuco condena a seis exintegrantes de la UIOE por el montaje de Operación Huracán: 12 años para Alex Smith y 10 para Leonardo Osses](src/content/events/2026/04/20260402-1.md) — 5 fuentes
 - [2026/04/20260404-1 - Gobierno de Kast autoriza participación de la estatal israelí IAI en FIDAE 2026 y la Comunidad Palestina denuncia quiebre de la política de Estado](src/content/events/2026/04/20260404-1.md) — 6 fuentes
 - [2026/04/20260405-1 - Renuncia seremi de Salud de Valparaíso Aldo Ibani tras tres días por cuestionamientos a su idoneidad](src/content/events/2026/04/20260405-1.md) — 3 fuentes
@@ -782,6 +783,7 @@
 - [2026/06/20260618-3 - Ministro del Trabajo confirma que el Gobierno evalúa una indemnización laboral a todo evento](src/content/events/2026/06/20260618-3.md) — 4 fuentes
 - [2026/06/20260618-4 - Investigación de Contrapoder revela que Ecomac, ligada al biministro Daniel Mas, mantiene dos proyectos habitacionales vigentes con el MINVU de Coquimbo por casi $25 mil millones](src/content/events/2026/06/20260618-4.md) — 2 fuentes
 - [2026/06/20260618-5 - Estación Central encuentra a 7 niños haitianos hacinados con tutor y la PDI ubica a otros 25](src/content/events/2026/06/20260618-5.md) — 6 fuentes
+- [2026/06/20260618-6 - La ministra Paola Plaza condena a 15 años a Espinoza, Zara e Iturriaga por el homicidio de Ronni Moffitt en el caso Letelier](src/content/events/2026/06/20260618-6.md) — 7 fuentes
 - [2026/06/20260619-1 - Aprueban la instalación del cable submarino Humboldt de Google que unirá Chile con Asia-Pacífico](src/content/events/2026/06/20260619-1.md) — 1 fuente
 - [2026/06/20260619-2 - Gobierno confirma hallazgo de 33 de 64 niños haitianos alertados por Contraloría](src/content/events/2026/06/20260619-2.md) — 6 fuentes
 - [2026/06/20260619-3 - A días del cobro del Cupón de Gas: denuncian sobreprecios de distribuidoras y reventa en redes; el Gobierno anuncia sanciones](src/content/events/2026/06/20260619-3.md) — 8 fuentes
@@ -1824,8 +1826,9 @@
 - [2026/09/20260920-3 - Denuncia ante Contraloría por irregularidades en Boulevard Montemar menciona a Víctor Quiroz, hermano del ministro](src/content/events/2026/09/20260920-3.md) — 6 fuentes
 - [2026/09/20260920-4 - Escuela de Carabineros cierra la admisión 2026 con 2.845 postulantes, su cifra más alta en 20 años: Arrau y Kast la celebran y usuarios contrastan la tendencia desde 2023](src/content/events/2026/09/20260920-4.md) — 8 fuentes
 - [2026/09/20260920-5 - Padres de una estudiante que se quitó la vida demandan a la Superintendencia de Educación por falta de servicio en fiscalización de bullying](src/content/events/2026/09/20260920-5.md) — 8 fuentes
+- [2026/09/20260920-6 - El gobierno de Trump busca deportar a Virgilio Paz Romero, condenado por el atentado a Letelier, 50 años después](src/content/events/2026/09/20260920-6.md) — 5 fuentes
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
-- [2026/09/20260921-2 - 50 años del caso Letelier: informe desclasificado de la CIA, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio en la Cámara](src/content/events/2026/09/20260921-2.md) — 5 fuentes
+- [2026/09/20260921-2 - 50 años del caso Letelier: informes desclasificados de la CIA y el FBI sobre Pinochet, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio](src/content/events/2026/09/20260921-2.md) — 13 fuentes
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
 - [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 5 fuentes
 - [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 5 fuentes
