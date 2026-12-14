@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 323
+**Total tareas:** 320
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 278 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 275 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 15 · S: 295 · V: 13 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 15 · S: 292 · V: 13 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -141,7 +141,6 @@
 | S-2026-091 | ⬜ | 2026-08-27 | Tanda 9-ago-2026 — batch de 4 (Monsalve, Becas 202 | Silber desclasifica discusión con portazos y gritos con Lagos y Vargas por los supuestos pagos a Migueles (La Tercera... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-092 | ⬜ | 2026-08-27 | Tanda 9-ago-2026 — batch de 4 (Monsalve, Becas 202 | Trama bielorrusa: rechazo a adelantar revisión de cautelares de Lagos (La Tercera, 10-jun-2026); la primera formaliza... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-093 | ⬜ | 2026-08-27 | Tanda 9-ago-2026 — batch de 4 (Monsalve, Becas 202 | Tokio — desenlace: juicio/sentencia de los 14 con prisión preventiva y medidas concretas de la CMF tras su informe de... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-2026-094 | ⬜ | 2026-07-21 | Tanda 9-ago-2026 — batch de 4 (Monsalve, Becas 202 | CIPER publicó URL duplicada del reportaje Fundamenta (2026-07-21, mismo titular que el 15-jul) — verificar si es repu... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-095 | ⬜ | 2026-08-27 | Tanda 9-ago-2026 — batch de 4 (Monsalve, Becas 202 | Vivanco declaró ante el OS7 los días 5 y 6 de agosto (arista bielorrusa); registrar sus descargos formales cuando se ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-096 | ⬜ | 2026-08-27 | Tanda 9-ago-2026 (2ª) — fuentes del 5° estado de e | ️ Detalles NO verificados (documentados en el pendiente de la reforma constitucional arriba): 120 días/2×60 días, arr... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-097 | ⬜ | 2026-08-27 | Tanda 9-ago-2026 (2ª) — fuentes del 5° estado de e | Candidato a evento: los cambios migratorios de la ACOT (retención administrativa ampliada, plazos de expulsión) anunc... | — | Origen: <https://example.com/pendiente-revisar> |
@@ -161,7 +160,6 @@
 | S-2026-113 | 🟡 | 2026-08-27 | Página /gabinete (9-ago-2026) — feature + gaps de | — Seguimiento de la capitalización de Codelco (evento 20260810-5): Fontaine prometió presentar "en los próximos meses... | `20260810-5` | Origen: <https://www.codelco.com/prensa/2026/codelco-capitalizara-por-primera-vez-el-100-de-sus-utilidades-anuales> |
 | S-2026-114 | 🟡 | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | — Tramitación en el Congreso de la reforma constitucional ACOT (desde 10-ago-2026): pese a la expectativa de ingreso ... | `20260810-7` `20260811-9` | Origen: <https://www.radio.uchile.cl/2026/08/10/presidente-kast-firma-reforma-constitucional-de-la-acot-y-pide-celeridad-en-su-tramitacion/> |
 | S-2026-116 | ⬜ | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | Reacciones ampliadas a la capilla evangélica de la Secom (desde 10-ago-2026): el evento 20260810-8 cubre la revelació... | `20260810-8` | Origen: <https://www.cooperativa.cl/noticias/pais/gobierno/gobierno-instalo-una-capilla-evangelica-permanente-en-la-moneda/2026-08-10/160212.html> |
-| S-2026-117 | 🟡 | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | — Verificar la afirmación de "ceremonias judías" en La Moneda (desde 10-ago-2026): un comentario de r/chile en el hil... | — | Origen: <https://old.reddit.com/r/chile/comments/1vkumri/gobierno_convirtió_oficina_de_marketing_de_la/> |
 | S-2026-118 | ⬜ | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | Te Deum evangélico y vínculo histórico de la dictadura con los evangélicos (desde 10-ago-2026): el hilo de r/chile so... | — | Origen: comentarios del hilo Reddit (10-ago-2026) |
 | S-2026-119 | ⬜ | 2026-08-10 | Página /gabinete (9-ago-2026) — feature + gaps de | Respuesta del SAG a las observaciones de la consulta de semillas (desde 10-ago-2026): el SAG anunció que publicará la... | — | Origen: <https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/08/08/regulacion-de-la-semilla-en-chile-que-plantea-el-sag-y-por-que-ha-generado-inquietud-en-el-sector.shtml> |
 | S-2026-120 | 🟡 | 2026-08-27 | Página /gabinete (9-ago-2026) — feature + gaps de | — Verificar denuncia de falta de consulta indígena previa (Convenio 169) en la resolución del SAG: organizaciones den... | — | Origen: <https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/08/08/regulacion-de-la-semilla-en-chile-que-plantea-el-sag-y-por-que-ha-generado-inquietud-en-el-sector.shtml> |
@@ -198,7 +196,6 @@
 | S-2026-153 | ⬜ | 2026-08-12 | Patrón "decir y aclarar" — dichos de Kast que el g | Ley de Incendios — seguimiento de la comisión mixta (evento 20260812-9): la comisión mixta se frustró por falta de qu... | `20260812-9` | Origen: <https://www.biobiochile.cl/noticias/nacional/chile/2026/08/12/faltaron-3-diputados-del-bio-bio-se-frustra-comision-mixta-que-debia-destrabar-ley-de-incendios.shtml> |
 | S-2026-154 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Verificación de ausencias de Kast como diputado — cierre: el evento 20260813-3 documentó la verificación con 4 fuente... | `20260813-3` | Origen: comentario de Foxus67 en <https://old.reddit.com/r/chile/comments/1vnhjab/> |
 | S-2026-155 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Cadem — percepción de la delincuencia (serie post-cambio metodológico): el evento 20260812-8 documentó la edición 680... | `20260812-8` | Origen: <https://old.reddit.com/r/chile/comments/1vmxyb9/> |
-| S-2026-156 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Verificar la denominación del partido de las diputadas Sara Concha y Francesca Muñoz (agosto 2026): los medios usan "... | `20260812-4` | Origen: discrepancia detectada al cruzar ADN/CNN/La Nación por el evento 20260812-4. |
 | S-2026-157 | ⬜ | 2026-08-14 | Patrón "decir y aclarar" — dichos de Kast que el g | Reacción oficial de la Cancillería chilena a la carta de EE.UU. sobre elegir bando en IA: el evento 20260814-9 regist... | `20260814-9` | Origen: <https://www.reuters.com/world/china/us-tell-partners-they-must-pick-sides-ai-race-with-china-2026-08-14/> |
 | S-2026-158 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Declaración conjunta Chile-EE.UU. sobre minerales críticos y tierras raras (marzo 2026) y memorándum de abril: citado... | `20260625-8` `20260730-4` | Origen: <https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/03/12/chile-y-eeuu-firman-acuerdo-para-avanzar-en-la-cooperacion-sobre-minerales-criticos-y-tierras-raras.shtml> |
 | S-2026-159 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Rivalidad WAICO vs Pax Silica y desenlace de la carta: seguimiento de si EE.UU. envía la carta, si Chile responde y s... | `20260814-9` | Origen: evento 20260814-9. |
