@@ -619,6 +619,7 @@
 - [2026/04/20260401-1 - Gobierno revoca nombramiento de Patricia Dinamarca como seremi de Educación de Los Lagos tras posts sobre estallido social](src/content/events/2026/04/20260401-1.md) — 2 fuentes
 - [2026/04/20260401-2 - Gobierno designa a ex dirigente camionero Baldemar Higueras como seremi de Transportes del Maule](src/content/events/2026/04/20260401-2.md) — 7 fuentes
 - [2026/04/20260401-3 - Kast anuncia aporte de US$225 millones a municipios para gas licuado y bono de $100 mil a la pesca artesanal ante el bencinazo](src/content/events/2026/04/20260401-3.md) — 6 fuentes
+- [2026/04/20260401-4 - Publican la Ley 21.809 de Convivencia, Buen Trato y Bienestar: coordinador obligatorio, protocolos y pórticos detectores de metales en colegios](src/content/events/2026/04/20260401-4.md) — 7 fuentes
 - [2026/04/20260402-1 - TOP de Temuco condena a seis exintegrantes de la UIOE por el montaje de Operación Huracán: 12 años para Alex Smith y 10 para Leonardo Osses](src/content/events/2026/04/20260402-1.md) — 5 fuentes
 - [2026/04/20260404-1 - Gobierno de Kast autoriza participación de la estatal israelí IAI en FIDAE 2026 y la Comunidad Palestina denuncia quiebre de la política de Estado](src/content/events/2026/04/20260404-1.md) — 6 fuentes
 - [2026/04/20260405-1 - Renuncia seremi de Salud de Valparaíso Aldo Ibani tras tres días por cuestionamientos a su idoneidad](src/content/events/2026/04/20260405-1.md) — 3 fuentes
@@ -1519,6 +1520,7 @@
 - [2026/08/20260826-13 - Falla informática expone granja de bots que inflaba apoyo a Milei en X: cuentas con etiquetas 'Reply1:'/'Reply7:' en publicaciones de Santiago Oría](src/content/events/2026/08/20260826-13.md) — 10 fuentes
 - [2026/08/20260826-14 - Diputada Betancurt (PDG) presenta reforma constitucional que exige tres años de experiencia para asesores, jefaturas y directivos del Estado](src/content/events/2026/08/20260826-14.md) — 7 fuentes
 - [2026/08/20260826-15 - Designación de Patricia Arancibia Clavel al directorio del Centro Cultural La Moneda](src/content/events/2026/08/20260826-15.md) — 5 fuentes
+- [2026/08/20260826-16 - La Pampilla Solidaria 2026: el concejo de Coquimbo aprueba $550 millones para escenario y pabellón y las licitaciones suman $730 millones con seguridad](src/content/events/2026/08/20260826-16.md) — 6 fuentes
 - [2026/08/20260826-2 - Contraloría detecta $796 mil millones en saldos contables sin movimiento en organismos públicos y municipios vía RADAR](src/content/events/2026/08/20260826-2.md) — 7 fuentes
 - [2026/08/20260826-3 - Matthei acusa a Kast de mentir sobre bots y apunta a Cerimedo: 'No le creí nada y sigo no creyéndole nada'](src/content/events/2026/08/20260826-3.md) — 6 fuentes
 - [2026/08/20260826-4 - Arica: detecciones de ingresos irregulares suben 62,3% y Gobierno precisa que no equivale a nuevos cruces fronterizos](src/content/events/2026/08/20260826-4.md) — 9 fuentes
@@ -1821,6 +1823,7 @@
 - [2026/09/20260920-2 - Lluvias dejan 105 viviendas afectadas en Concepción; en Juan Riquelme y Chaimávida el barro entra a las casas y la sede de la Junta de Vecinos queda inutilizada](src/content/events/2026/09/20260920-2.md) — 10 fuentes
 - [2026/09/20260920-3 - Denuncia ante Contraloría por irregularidades en Boulevard Montemar menciona a Víctor Quiroz, hermano del ministro](src/content/events/2026/09/20260920-3.md) — 6 fuentes
 - [2026/09/20260920-4 - Escuela de Carabineros cierra la admisión 2026 con 2.845 postulantes, su cifra más alta en 20 años: Arrau y Kast la celebran y usuarios contrastan la tendencia desde 2023](src/content/events/2026/09/20260920-4.md) — 8 fuentes
+- [2026/09/20260920-5 - Padres de una estudiante que se quitó la vida demandan a la Superintendencia de Educación por falta de servicio en fiscalización de bullying](src/content/events/2026/09/20260920-5.md) — 8 fuentes
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
 - [2026/09/20260921-2 - 50 años del caso Letelier: informe desclasificado de la CIA, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio en la Cámara](src/content/events/2026/09/20260921-2.md) — 5 fuentes
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
