@@ -1715,6 +1715,7 @@
 - [2026/09/20260910-16 - Tribunal sustituye el arresto domiciliario nocturno de Galdames por firma semanal y mantiene el arraigo nacional](src/content/events/2026/09/20260910-16.md) — 2 fuentes
 - [2026/09/20260910-17 - Kaiser admite que no hay disposición del Gobierno para indultos a exuniformados del estallido social](src/content/events/2026/09/20260910-17.md) — 8 fuentes
 - [2026/09/20260910-18 - Alvarado emplaza a Judd a explicar sus dichos y descarta nota de protesta; Ossandón y Vidal acusan intervencionismo](src/content/events/2026/09/20260910-18.md) — 7 fuentes
+- [2026/09/20260910-19 - U. de Chile libera en YouTube el documental «Gabriela Mistral y la Universidad de Chile»](src/content/events/2026/09/20260910-19.md) — 5 fuentes
 - [2026/09/20260910-2 - Rau se desmarca de la meta de 6% de desempleo de Quiroz y luego se alinea: Quiroz reafirma 6,5% y crecimiento 4% tras seminario Clapes UC](src/content/events/2026/09/20260910-2.md) — 12 fuentes
 - [2026/09/20260910-3 - Carabineros rechaza reincorporar a Claudio Crespo tras su absolución en el caso Gatica: su defensa acusa ilegalidad y anuncia recurso de revisión](src/content/events/2026/09/20260910-3.md) — 7 fuentes
 - [2026/09/20260910-4 - Kast encabeza largada protocolar del WRC Rally Chile Biobío 2026 en Concepción entre pifias y aplausos](src/content/events/2026/09/20260910-4.md) — 15 fuentes
@@ -2831,6 +2832,7 @@
 ## 2007
 
 - [2007/05/20070509-1 - Gobierno de Bachelet firma acuerdo marco con Microsoft y el proyecto Domicilio Digital naufraga tras la polémica por datos personales y neutralidad tecnológica](src/content/events/2007/05/20070509-1.md) — 9 fuentes
+- [2007/05/20070511-1 - El Estado de Chile recibe en donación el legado documental de Gabriela Mistral](src/content/events/2007/05/20070511-1.md) — 7 fuentes
 
 ## 2006
 
@@ -2926,4 +2928,40 @@
 
 - [1969/03/19690309-1 - Desalojo de la toma de Pampa Irigoin en Puerto Montt con 11 pobladores muertos](src/content/events/1969/03/19690309-1.md) — 7 fuentes
 - [1969/10/19691021-1 - Acuartelamiento del Regimiento Tacna encabezado por el general Viaux (Tacnazo)](src/content/events/1969/10/19691021-1.md) — 6 fuentes
+
+## 1960
+
+- [1960/03/19600322-1 - Traslado de los restos de Gabriela Mistral desde el Cementerio General a Montegrande](src/content/events/1960/03/19600322-1.md) — 6 fuentes
+
+## 1957
+
+- [1957/01/19570118-1 - Velatorio de Gabriela Mistral en el Salón de Honor de la Universidad de Chile y funerales multitudinarios](src/content/events/1957/01/19570118-1.md) — 9 fuentes
+
+## 1954
+
+- [1954/09/19540910-1 - La Universidad de Chile entrega a Gabriela Mistral el primer Doctor Honoris Causa de su historia](src/content/events/1954/09/19540910-1.md) — 6 fuentes
+
+## 1951
+
+- [1951/08/19510803-1 - Chile otorga a Gabriela Mistral el Premio Nacional de Literatura y la U. de Chile le rinde un homenaje en el Estadio Nacional](src/content/events/1951/08/19510803-1.md) — 8 fuentes
+
+## 1945
+
+- [1945/11/19451115-1 - Gabriela Mistral obtiene el Premio Nobel de Literatura](src/content/events/1945/11/19451115-1.md) — 7 fuentes
+
+## 1939
+
+- [1939/11/19391114-1 - La Facultad de Filosofía y Educación de la Universidad de Chile presenta la primera postulación oficial de Gabriela Mistral al Premio Nobel](src/content/events/1939/11/19391114-1.md) — 6 fuentes
+
+## 1923
+
+- [1923/03/19230326-1 - La Universidad de Chile otorga a Gabriela Mistral el título de profesora de Castellano](src/content/events/1923/03/19230326-1.md) — 5 fuentes
+
+## 1922
+
+- [1922/06/19220623-1 - Gabriela Mistral viaja a México para colaborar en la reforma educacional, tras publicarse Desolación en Nueva York](src/content/events/1922/06/19220623-1.md) — 6 fuentes
+
+## 1921
+
+- [1921/05/19210514-1 - Gabriela Mistral asume la dirección del Liceo de Niñas N°6 de Santiago y sus pares cuestionan su falta de título](src/content/events/1921/05/19210514-1.md) — 6 fuentes
 
