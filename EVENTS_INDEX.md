@@ -2718,10 +2718,12 @@
 - [2019/11/20191118-1 - Bioquímicos y científicos desmienten a Carabineros: el Mentholatum no alivia e incluso puede potenciar el efecto de los gases lacrimógenos](src/content/events/2019/11/20191118-1.md) — 4 fuentes
 - [2019/11/20191119-1 - Oposición presenta acusación constitucional contra Piñera por vulneración de derechos humanos](src/content/events/2019/11/20191119-1.md) — 17 fuentes
 - [2019/11/20191119-2 - Incendios forestales arrasan cerca de 3.000 hectáreas en Valparaíso: alerta roja regional, evacuaciones en Rodelillo y querellas por delito terrorista](src/content/events/2019/11/20191119-2.md) — 20 fuentes
+- [2019/11/20191120-1 - LASTESIS estrena en Valparaíso «Un violador en tu camino», la performance feminista que dio la vuelta al mundo](src/content/events/2019/11/20191120-1.md) — 6 fuentes
 - [2019/11/20191121-1 - Informe de Amnistía Internacional, perdigones con plomo y acuerdo por pensiones marcan el 21 de noviembre](src/content/events/2019/11/20191121-1.md) — 14 fuentes
 - [2019/11/20191121-2 - Estudio de la U. Austral ratifica plomo en perdigones de Carabineros: microscopía electrónica confirma 80% metálico y Fiscalía investiga fraude al fisco](src/content/events/2019/11/20191121-2.md) — 7 fuentes
 - [2019/11/20191126-1 - Human Rights Watch publica informe sobre Chile y acuerdo constitucional sigue sin concretarse](src/content/events/2019/11/20191126-1.md) — 18 fuentes
 - [2019/11/20191126-2 - Saquean e incendian las oficinas del diario El Líder de San Antonio en pleno estallido social](src/content/events/2019/11/20191126-2.md) — 5 fuentes
+- [2019/11/20191129-1 - Réplica mundial de «Un violador en tu camino»: LASTESIS convoca y la performance se canta en Chile, Europa y América](src/content/events/2019/11/20191129-1.md) — 5 fuentes
 - [2019/12/20191212-1 - Cámara rechaza la acusación constitucional contra Piñera por las violaciones a los DD.HH. del estallido al acoger la 'cuestión previa' (79-73)](src/content/events/2019/12/20191212-1.md) — 4 fuentes
 - [2019/12/20191220-1 - Jornada del 20 de diciembre de 2019 en Plaza de la Dignidad: copamiento policial y uso masivo de gas lacrimógeno](src/content/events/2019/12/20191220-1.md) — 5 fuentes
 - [2019/12/20191223-1 - Informe Anual 2019 del INDH: 'las más graves violaciones a los DD.HH. desde 1989' durante el estallido social](src/content/events/2019/12/20191223-1.md) — 2 fuentes
