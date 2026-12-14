@@ -1784,6 +1784,7 @@
 - [2026/09/20260915-6 - Pía Adriasola cede su Toyota 4Runner en comodato gratuito a Presidencia, que asume mantención, seguro y gastos hasta 2030](src/content/events/2026/09/20260915-6.md) — 5 fuentes
 - [2026/09/20260915-7 - Un trabajador de 56 años muere por el desprendimiento de una roca en la faena minera Zulema, cerca de Taltal](src/content/events/2026/09/20260915-7.md) — 8 fuentes
 - [2026/09/20260915-8 - Muere a los 85 años Patricio Guzmán, autor de «La batalla de Chile», y el Gobierno no decreta duelo nacional](src/content/events/2026/09/20260915-8.md) — 12 fuentes
+- [2026/09/20260915-9 - Denuncian la sustracción de la placa memorial de los «vuelos de la muerte» frente al Aeródromo Tobalaba](src/content/events/2026/09/20260915-9.md) — 7 fuentes
 - [2026/09/20260916-1 - Quiroz repite en el ChileDay Londres la receta para cuadruplicar la inversión y cierra la gira europea con el Make Chile Great Again](src/content/events/2026/09/20260916-1.md) — 7 fuentes
 - [2026/09/20260916-10 - Fast Check califica de falso que los homicidios aumentaran durante los cuatro años de Boric, como afirmó Kast en Radio Agricultura](src/content/events/2026/09/20260916-10.md) — 13 fuentes
 - [2026/09/20260916-2 - Kast inaugura las fondas del Parque O'Higgins con su primer pie de cueca y una paya junto a Desbordes](src/content/events/2026/09/20260916-2.md) — 23 fuentes
@@ -1807,7 +1808,7 @@
 - [2026/09/20260917-8 - Querella criminal contra el ministro Jorge Quiroz por tráfico de influencias, negociación incompatible y prevaricación administrativa es admitida a trámite](src/content/events/2026/09/20260917-8.md) — 1 fuente
 - [2026/09/20260917-9 - Damnificados de El Olivar protestan en La Moneda contra la demolición ordenada por Poduje y la Corte mantiene paralizadas las obras](src/content/events/2026/09/20260917-9.md) — 9 fuentes
 - [2026/09/20260918-1 - Cántico de «Chúpalo Kast» en fondas del Parque O'Higgins y el Estadio Nacional durante Fiestas Patrias y respuesta de Sichel en Ñuñoa](src/content/events/2026/09/20260918-1.md) — 45 fuentes
-- [2026/09/20260918-2 - Chomali pone el desempleo de 9,5% en el centro del Te Deum Ecuménico ante Kast](src/content/events/2026/09/20260918-2.md) — 13 fuentes
+- [2026/09/20260918-2 - Chomali pone el desempleo de 9,5% en el centro del Te Deum Ecuménico ante Kast](src/content/events/2026/09/20260918-2.md) — 18 fuentes
 - [2026/09/20260918-3 - Trabajador de 23 años de cocinería muere apuñalado en la Fonda Oficial de Rengo tras compartir alcohol con hombre venezolano en situación irregular; el municipio clausura el local](src/content/events/2026/09/20260918-3.md) — 5 fuentes
 - [2026/09/20260918-4 - Colisión frontal en la ruta T-206 Paillaco-Valdivia deja dos fallecidos y tres heridos en riesgo vital al inicio de Fiestas Patrias](src/content/events/2026/09/20260918-4.md) — 8 fuentes
 - [2026/09/20260919-1 - Parada Militar 2026 en la elipse del Parque O'Higgins, primera encabezada por Kast y con debut de Gendarmería](src/content/events/2026/09/20260919-1.md) — 7 fuentes
@@ -2501,6 +2502,7 @@
 - [2023/01/20230117-1 - Acuerdo por Chile: fuerzas políticas firman nuevo itinerario constituyente para 2023](src/content/events/2023/01/20230117-1.md) — 2 fuentes
 - [2023/01/20230118-1 - El informe de la comisión investigadora de la Cámara sobre los incendios del Metro: televigilancia VENUS, peritajes deficientes y el dato Bassaletti](src/content/events/2023/01/20230118-1.md) — 1 fuente
 - [2023/01/20230127-1 - Tribunal rechaza la prisión preventiva del werken de Temucuicui Mijael Carvones](src/content/events/2023/01/20230127-1.md) — 3 fuentes
+- [2023/02/20230207-1 - La Reina rechaza en consulta ciudadana el memorial del Aeródromo Tobalaba impulsado por AMAT](src/content/events/2023/02/20230207-1.md) — 11 fuentes
 - [2023/02/20230214-1 - Comunidad de Temucuicui amenaza con un levantamiento mapuche por la incautación de cosechas en Ercilla](src/content/events/2023/02/20230214-1.md) — 8 fuentes
 - [2023/02/20230216-1 - Kast califica de muy débil la respuesta de Cancillería a la intromisión de Fernández por la carta del Grupo de Puebla en apoyo a ME-O en el caso SQM](src/content/events/2023/02/20230216-1.md) — 6 fuentes
 - [2023/03/20230307-1 - Condenan a 4 años a la cabo de Carabineros Nadia Muñoz por vejaciones y agresiones contra manifestantes en Quilpué](src/content/events/2023/03/20230307-1.md) — 3 fuentes
