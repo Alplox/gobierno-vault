@@ -618,7 +618,7 @@
 - [2026/03/20260331-4 - Incendio al interior del Liceo José Victorino Lastarria obligó a cerrar avenida Providencia](src/content/events/2026/03/20260331-4.md) — 7 fuentes
 - [2026/03/20260331-5 - Kast en su primera entrevista con la ARCHI: dice que los sectores que protestan "estuvieron hibernando y ahora despertaron" y anuncia controles de identidad y responsabilidad de los apoderados](src/content/events/2026/03/20260331-5.md) — 6 fuentes
 - [2026/04/20260401-1 - Gobierno revoca nombramiento de Patricia Dinamarca como seremi de Educación de Los Lagos tras posts sobre estallido social](src/content/events/2026/04/20260401-1.md) — 2 fuentes
-- [2026/04/20260401-2 - Gobierno designa a ex dirigente camionero Baldemar Higueras como seremi de Transportes del Maule](src/content/events/2026/04/20260401-2.md) — 7 fuentes
+- [2026/04/20260401-2 - Gobierno designa a ex dirigente camionero Baldemar Higueras como seremi de Transportes del Maule](src/content/events/2026/04/20260401-2.md) — 11 fuentes
 - [2026/04/20260401-3 - Kast anuncia aporte de US$225 millones a municipios para gas licuado y bono de $100 mil a la pesca artesanal ante el bencinazo](src/content/events/2026/04/20260401-3.md) — 6 fuentes
 - [2026/04/20260401-4 - Publican la Ley 21.809 de Convivencia, Buen Trato y Bienestar: coordinador obligatorio, protocolos y pórticos detectores de metales en colegios](src/content/events/2026/04/20260401-4.md) — 8 fuentes
 - [2026/04/20260402-1 - TOP de Temuco condena a seis exintegrantes de la UIOE por el montaje de Operación Huracán: 12 años para Alex Smith y 10 para Leonardo Osses](src/content/events/2026/04/20260402-1.md) — 5 fuentes
@@ -1800,6 +1800,7 @@
 - [2026/09/20260917-10 - Diputada Ossandón y diputado Ross ingresan proyecto para rebautizar la Región Metropolitana como “Región Metropolitana del General Manuel Baquedano”](src/content/events/2026/09/20260917-10.md) — 19 fuentes
 - [2026/09/20260917-11 - Parot descarta vender el GAM y anuncia que el Gobierno evalúa una concesión de uso oneroso para reactivar las obras](src/content/events/2026/09/20260917-11.md) — 7 fuentes
 - [2026/09/20260917-12 - Neme improvisa «que lo cargue el que lo votó» con Los Viking's 5 en Mucho Gusto y se abre el debate por su voto nulo](src/content/events/2026/09/20260917-12.md) — 16 fuentes
+- [2026/09/20260917-13 - Chile vota a favor de la resolución que permite a Palestina participar a distancia en la Asamblea General de la ONU](src/content/events/2026/09/20260917-13.md) — 10 fuentes
 - [2026/09/20260917-2 - Robo a departamento de asistente de Producción de Presidencia en San Miguel: investigan sustracción de discos duros con presunta información secreta](src/content/events/2026/09/20260917-2.md) — 28 fuentes
 - [2026/09/20260917-3 - Pancho Saavedra rompe el protocolo en la inauguración de La Gran Fonda con una paya a quienes conducen Chile](src/content/events/2026/09/20260917-3.md) — 10 fuentes
 - [2026/09/20260917-4 - Corte de Santiago rechaza amparo de Iturriaga Neumann para cumplir sus más de 500 años en domicilio; seguirá en Punta Peuco](src/content/events/2026/09/20260917-4.md) — 6 fuentes
@@ -1835,7 +1836,7 @@
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
 - [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 5 fuentes
 - [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 5 fuentes
-- [2026/09/20260921-6 - DIPRES detecta $10.615 millones de sobregasto en compras públicas de 2022-2023: 28 organismos concentran el 91,2%](src/content/events/2026/09/20260921-6.md) — 5 fuentes
+- [2026/09/20260921-6 - DIPRES detecta $10.615 millones de sobregasto en compras públicas de 2022-2023: 28 organismos concentran el 91,2%](src/content/events/2026/09/20260921-6.md) — 18 fuentes
 - [2026/09/20260921-7 - El Hombre Pan cierra la primera Pampilla televisada: rutina elogiada por el municipio y criticada como «fome», con una broma sobre Gabriela Mistral](src/content/events/2026/09/20260921-7.md) — 9 fuentes
 - [2026/09/20260921-8 - Fiscalía acusa a seis exintegrantes del OS7 Aconcagua por sustraer droga incautada y reemplazarla por tierra](src/content/events/2026/09/20260921-8.md) — 6 fuentes
 - [2026/09/20260922-1 - Kast debuta ante la Asamblea General de la ONU: Chile está de vuelta, crítica al organismo y tres propuestas de reforma](src/content/events/2026/09/20260922-1.md) — 64 fuentes
@@ -2318,6 +2319,7 @@
 - [2026/12/20261201-5 - ANEF eleva a cerca de mil las no renovaciones de contratas y Hacienda instala la mesa revisora](src/content/events/2026/12/20261201-5.md) — 13 fuentes
 - [2026/12/20261201-6 - Chile y EEUU firman tres acuerdos de seguridad: BITMAP biométrico y dos memorandos aduaneros](src/content/events/2026/12/20261201-6.md) — 8 fuentes
 - [2026/12/20261202-1 - Gobierno propone que la UAF suspenda 15 días transacciones sospechosas y la mixta aprueba el artículo primero por 9-1](src/content/events/2026/12/20261202-1.md) — 5 fuentes
+- [2026/12/20261202-2 - Ciberataque a Fundación Integra: incidente del 27-nov, filtración de WallStreet y alerta sindical por remuneraciones de diciembre](src/content/events/2026/12/20261202-2.md) — 8 fuentes
 - [2026/12/20261203-1 - El Ministerio de las Culturas desmiente a Jorge Baradit por la pensión de la viuda de Patricio Guzmán y la hija del cineasta contradice la versión oficial](src/content/events/2026/12/20261203-1.md) — 16 fuentes
 - [2026/12/20261203-2 - Juzgado de Garantía de Viña del Mar sobresee definitivamente la causa VIF contra Fidel Espinoza](src/content/events/2026/12/20261203-2.md) — 6 fuentes
 - [2026/12/20261203-3 - Patricio Maturana sale de prisión en libertad condicional tras cumplir la mitad de su condena por el caso Campillai](src/content/events/2026/12/20261203-3.md) — 15 fuentes
