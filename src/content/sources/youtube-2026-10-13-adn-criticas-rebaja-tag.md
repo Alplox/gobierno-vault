@@ -17,4 +17,9 @@ notas: >-
   millones al año y el liderazgo de Troncal Quillota entre los peajes más caros.
   Menciona que COPSA, presidida por la exministra Gloria Hutt, no comentó el
   acuerdo. Transcripción aportada por el usuario
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261016093525/https://www.youtube.com/watch?v=DuLCsJBSkUw
+    fecha: "2026-12-07"
+    snapshot: "20261016093525"
 ---

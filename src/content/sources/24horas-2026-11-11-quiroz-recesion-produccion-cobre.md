@@ -10,4 +10,9 @@ notas: >-
   Bloomberg y la explicación posterior de Quiroz en Buenos Días a Todos sobre
   el concepto de recesión técnica y el ingreso de más capital privado a
   Codelco. Verificada por lectura directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261112142720/https://www.24horas.cl/actualidad/economia/quiroz-chile-recesion-caida-produccion-cobre
+    fecha: "2026-12-07"
+    snapshot: "20261112142720"
 ---

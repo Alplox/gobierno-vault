@@ -10,4 +10,9 @@ notas: "AFUSE responsabiliza a la dirección del centro y a la directora regiona
   Judicial; un tutor y un chofer no son dispositivo adecuado, falta dotación de
   trato directo y capacitación desde la creación del Servicio; el director del
   centro ingresó sin concurso público."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206213816/https://www.soy-chile.cl/copiapo/sociedad/2026/09/06/964158/fuga-imputado-copiapo.html
+    fecha: "2026-12-06"
+    snapshot: "20261206213816"
 ---

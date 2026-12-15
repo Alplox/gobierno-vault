@@ -130,6 +130,7 @@ Si la fuente directa contradice la prensa, documenta la desincronización con p�
 | BCN — LeyChile (normas) | <https://www.bcn.cl/leychile> | Texto vigente de leyes, historia de la ley |
 | BCN — Historia Política | <https://www.bcn.cl/historiapolitica> | Biografías oficiales 1823–presente (presidentes, ministros, parlamentarios, gobernadores, constituyentes) |
 | Cámara — Sesiones | <https://www.camara.cl/legislacion/sesiones/> | |
+| Cámara — Noticias y prensa | <https://www.camara.cl/cms/AAAA/MM/DD/slug/> | Comunicados por sesión y comisión, fetchables sin WAF (a diferencia de las votaciones); traen conteo oficial, quórum y acuerdos, útiles como fuente primaria para eventos legislativos históricos |
 | Cámara — Votaciones (sesión) | <https://www.camara.cl/legislacion/sala_sesiones/votaciones.aspx> | Detalle nominal por votación (a favor/en contra/abstención); `web.archive.org/save` sobre `camara.cl` devuelve HTTP 520, así que estas fuentes quedan sin `respaldos[]` y la ausencia se anota en `notas` |
 | Cámara — Votaciones por proyecto | <https://www.camara.cl/legislacion/ProyectosDeLey/votaciones.aspx?prmBOLETIN=18216-05&prmID=18872> | Todas las votaciones de un boletín |
 | Senado — Tramitación | <https://www.senado.cl/tramitacion-de-proyectos> | |

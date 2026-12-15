@@ -14,4 +14,9 @@ notas: >-
   Señala que mas del 90 por ciento de los usuarios de celulares usa mensajes
   de texto a diario y que casi 7.000 de las 12.000 solicitudes del programa
   llegaron por esa vía. Registro temprano de la actividad de Phone2Action.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20231113233133/https://www.youtube.com/watch?v=nzfXog1H-sM
+    fecha: "2026-12-06"
+    snapshot: "20231113233133"
 ---

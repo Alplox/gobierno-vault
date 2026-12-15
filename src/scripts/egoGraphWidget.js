@@ -37,18 +37,24 @@ function init() {
   const tip = root.querySelector('[data-gv-ego-tip]');
   const expandBtn = root.querySelector('[data-gv-ego-expand]');
   const card = root.querySelector('[data-gv-ego-card]');
-  const moreBtn = root.querySelector('[data-gv-ego-more]');
   const layoutEl = root.querySelector('[data-gv-ego-layout]');
   const LAYOUTS = ['libre', 'fecha-h', 'fecha-v'];
+  const LAYOUT_KEY = 'gv-ego-layout';
   const readLayout = () => {
     const v = layoutEl?.value || 'libre';
     return LAYOUTS.includes(v) ? v : 'libre';
   };
+  // La preferencia de orden solo vive en el modo ampliado: el cuadrado del
+  // sidebar arranca siempre en «libre» para no heredar un eje de fecha que
+  // dejaría nodos fuera de su ventana chica.
+  const savedLayout = () => {
+    try {
+      const saved = localStorage.getItem(LAYOUT_KEY);
+      if (LAYOUTS.includes(saved)) return saved;
+    } catch { /* almacenamiento bloqueado */ }
+    return 'libre';
+  };
   let layout = 'libre';
-  try {
-    const saved = localStorage.getItem('gv-ego-layout');
-    if (LAYOUTS.includes(saved)) layout = saved;
-  } catch { /* almacenamiento bloqueado */ }
   if (layoutEl) layoutEl.value = layout;
   const isDate = () => layout !== 'libre';
   const isH = () => layout === 'fecha-h';
@@ -56,16 +62,20 @@ function init() {
 
   let data;
   try { data = JSON.parse(dataEl.textContent); } catch { return; }
-  const nodes = (data.nodes ?? []).map((n) => ({
-    ...n,
-    r: n.kind === 'center' ? 12 : n.kind === 'inferred' ? 5 : 8,
-  }));
-  const links = (data.links ?? []).map((l) => ({ ...l }));
-  // Nodos de segundo salto: vienen todos en el payload pero se revelan en
-  // tandas. Al agregarlos se mutan `nodes`/`links` (mismas referencias de la
-  // simulación) y se recalienta d3, sin reconstruir el SVG ni perder el estado.
-  const indirect = (data.indirect ?? []).map((n) => ({ ...n, r: 5.5 }));
-  const indirectLinks = data.indirectLinks ?? [];
+  // Todos los nodos de una vez: los indirectos (segundo salto) vienen en el
+  // payload y se suman al arrancar. Sin tandas ni botón «cargar más»: el
+  // grafo es completo desde el inicio y el widget no gana altura extra.
+  const nodes = [
+    ...(data.nodes ?? []).map((n) => ({
+      ...n,
+      r: n.kind === 'center' ? 12 : n.kind === 'inferred' ? 5 : 8,
+    })),
+    ...(data.indirect ?? []).map((n) => ({ ...n, r: 5.5 })),
+  ];
+  const links = [
+    ...(data.links ?? []).map((l) => ({ ...l })),
+    ...(data.indirectLinks ?? []).map((l) => ({ ...l })),
+  ];
   const colors = data.colors ?? {};
   if (nodes.length < 2) return;
 
@@ -164,8 +174,6 @@ function init() {
       'pointer-events': 'none',
     });
     date.textContent = n.fecha ?? '';
-    // Los indirectos se crean después del primer applyLayout: nacer ya visibles
-    // en modo fecha evita que falte su fecha al pulsar «cargar más».
     date.style.display = isDate() ? '' : 'none';
     a.append(bg, circle, label, date);
     gNodes.appendChild(a);
@@ -174,13 +182,18 @@ function init() {
   }
   for (const n of nodes) addNodeEl(n);
 
+  // Los indirectos (segundo salto) entran todos al arrancar: se mantienen más
+  // cerca de su padre y con menos repulsión para que el lienzo pequeño no se
+  // sature; los directos conservan la separación original.
+  const chargeOf = (d) => (d.kind === 'indirect' ? -80 : -160);
+  const collideOf = (d) => d.r + (d.kind === 'indirect' ? 8 : 18);
   const linkForce = forceLink(links).id((d) => d.id)
-    .distance((l) => (l.kind === 'inferred' ? 116 : l.kind === 'indirect' ? 96 : 78))
-    .strength((l) => (l.kind === 'indirect' ? 0.35 : 0.55));
+    .distance((l) => (l.kind === 'inferred' ? 116 : l.kind === 'indirect' ? 70 : 78))
+    .strength((l) => (l.kind === 'indirect' ? 0.4 : 0.55));
   const sim = forceSimulation(nodes)
     .force('link', linkForce)
-    .force('charge', forceManyBody().strength(-160))
-    .force('collide', forceCollide().radius((d) => d.r + 18))
+    .force('charge', forceManyBody().strength(chargeOf))
+    .force('collide', forceCollide().radius(collideOf))
     .force('center', forceCenter(W / 2, H / 2))
     .force('x', forceX(W / 2).strength(0.045))
     .force('y', forceY(H / 2).strength(0.045))
@@ -212,6 +225,20 @@ function init() {
       n.y = at; n.fy = at; n.fx = null;
     }
   }
+  // En modo fecha cada nodo tiene fijada solo su coordenada temporal; al nodo
+  // actual se le fija también la otra en el centro del lienzo para que quede
+  // exactamente centrado (y no lo desplace forceCollide).
+  function pinCenter() {
+    if (!isDate()) return;
+    if (isH()) { centerNode.fy = H / 2; centerNode.y = H / 2; }
+    else { centerNode.fx = W / 2; centerNode.x = W / 2; }
+  }
+  function centerOnCurrent() {
+    tx = W / 2 - (centerNode.x ?? W / 2);
+    ty = H / 2 - (centerNode.y ?? H / 2);
+    scale = 1;
+    applyTransform();
+  }
   function applyForces() {
     if (isDate()) {
       sim.force('link', null)
@@ -222,8 +249,8 @@ function init() {
         .force('collide', forceCollide().radius((d) => d.r + 10).strength(1).iterations(2));
     } else {
       sim.force('link', linkForce)
-        .force('charge', forceManyBody().strength(-160))
-        .force('collide', forceCollide().radius((d) => d.r + 18))
+        .force('charge', forceManyBody().strength(chargeOf))
+        .force('collide', forceCollide().radius(collideOf))
         .force('center', forceCenter(W / 2, H / 2))
         .force('x', forceX(W / 2).strength(0.045))
         .force('y', forceY(H / 2).strength(0.045));
@@ -232,17 +259,22 @@ function init() {
   function applyLayout({ scatter = true, resetView = true } = {}) {
     if (isDate()) {
       rerank();
-      nodes.forEach((n) => placeOnAxis(n, scatter || n.__fresh === true));
+      nodes.forEach((n) => placeOnAxis(n, scatter));
+      pinCenter();
     }
-    for (const n of nodes) delete n.__fresh;
     applyForces();
     if (!isDate()) {
       for (const n of nodes) { n.fx = null; n.fy = null; }
       centerNode.fx = W / 2;
       centerNode.fy = H / 2;
+      centerNode.x = W / 2;
+      centerNode.y = H / 2;
     }
     for (const e of nodeEls) e.date.style.display = isDate() ? '' : 'none';
-    if (resetView) { tx = 0; ty = 0; scale = 1; applyTransform(); }
+    if (resetView) {
+      if (isDate()) centerOnCurrent();
+      else { tx = 0; ty = 0; scale = 1; applyTransform(); }
+    }
     sim.alpha(0.9).restart();
   }
 
@@ -267,18 +299,28 @@ function init() {
     W = stage.clientWidth || 320;
     H = stage.clientHeight || 300;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    scale = 1;
     if (isDate()) {
       rerank();
       nodes.forEach((n) => placeOnAxis(n, false));
+      pinCenter();
+      // La vista se centra en el evento actual: en el eje de fechas puede
+      // quedar en un extremo (o fuera del recorte del stage) y al abrir el
+      // modo ampliado el nodo activo debe verse siempre.
+      centerOnCurrent();
     } else {
       centerNode.fx = W / 2;
       centerNode.fy = H / 2;
+      // Snap inmediato: sin esto el nodo actual queda un instante en la
+      // coordenada del tamaño anterior hasta que la simulación lo mueve.
+      centerNode.x = W / 2;
+      centerNode.y = H / 2;
       sim.force('center', forceCenter(W / 2, H / 2))
         .force('x', forceX(W / 2).strength(0.045))
         .force('y', forceY(H / 2).strength(0.045));
+      tx = 0; ty = 0;
+      applyTransform();
     }
-    tx = 0; ty = 0; scale = 1;
-    applyTransform();
     sim.alpha(0.5).restart();
   }
 
@@ -295,55 +337,10 @@ function init() {
     }
   }
 
-  // Revela el segundo salto en tandas: se mutan las mismas referencias que
-  // usan d3-force y el tick, así que basta con recalentar la simulación.
-  const BATCH = 12;
-  let shownIndirect = 0;
-  function updateMoreButton() {
-    if (!moreBtn) return;
-    const remaining = indirect.length - shownIndirect;
-    moreBtn.classList.toggle('hidden', remaining <= 0);
-    moreBtn.textContent = `Cargar conexiones indirectas (+${remaining})`;
-  }
-  function loadMore() {
-    const batch = indirect.slice(shownIndirect, shownIndirect + BATCH);
-    if (!batch.length) return;
-    const batchIds = new Set(batch.map((n) => n.id));
-    for (const n of batch) {
-      n.__fresh = true;
-      nodes.push(n);
-      addNodeEl(n);
-      if (!adjacency.has(n.parentId)) adjacency.set(n.parentId, new Set());
-      if (!adjacency.has(n.id)) adjacency.set(n.id, new Set());
-      adjacency.get(n.parentId).add(n.id);
-      adjacency.get(n.id).add(n.parentId);
-    }
-    for (const l of indirectLinks) {
-      if (!batchIds.has(l.target)) continue;
-      links.push(l);
-      addLinkEl(l);
-    }
-    shownIndirect += batch.length;
-    sim.nodes(nodes);
-    linkForce.links(links);
-    if (isDate()) {
-      // En modo fecha el rango de TODOS los nodos cambia al agregar indirectos:
-      // reasigna el eje y dispersa solo los recién llegados en la otra dimensión.
-      rerank();
-      nodes.forEach((n) => placeOnAxis(n, false));
-      for (const n of nodes) delete n.__fresh;
-    }
-    sim.alpha(0.65).restart();
-    updateMoreButton();
-    highlight();
-  }
-  moreBtn?.addEventListener('click', loadMore);
-  offs.push(() => moreBtn?.removeEventListener('click', loadMore));
-  updateMoreButton();
 
   const onLayoutChange = () => {
     layout = readLayout();
-    try { localStorage.setItem('gv-ego-layout', layout); } catch { /* noop */ }
+    try { localStorage.setItem(LAYOUT_KEY, layout); } catch { /* noop */ }
     applyLayout();
   };
   layoutEl?.addEventListener('change', onLayoutChange);
@@ -411,15 +408,18 @@ function init() {
       try { a.setPointerCapture?.(e.pointerId); } catch { /* puntero sintético */ }
       const start = { x: e.clientX, y: e.clientY };
       let moved = false;
+      // Umbral de 6 px (antes 4): el toque en un nodo tiene algo de deriva
+      // natural en pantallas táctiles y abría la tarjeta sin querer.
+      const DRAG_MIN = 6;
       n.fx = n.x; n.fy = n.y;
       sim.alphaTarget(0.25).restart();
       const move = (ev) => {
-        if (Math.hypot(ev.clientX - start.x, ev.clientY - start.y) > 4) moved = true;
+        if (Math.hypot(ev.clientX - start.x, ev.clientY - start.y) > DRAG_MIN) moved = true;
         const p = toLocal(ev.clientX, ev.clientY);
         n.fx = p.x; n.fy = p.y;
       };
       const up = (ev) => {
-        if (ev && Math.hypot(ev.clientX - start.x, ev.clientY - start.y) > 4) moved = true;
+        if (ev && Math.hypot(ev.clientX - start.x, ev.clientY - start.y) > DRAG_MIN) moved = true;
         window.removeEventListener('pointermove', move);
         window.removeEventListener('pointerup', up);
         sim.alphaTarget(0);
@@ -521,6 +521,13 @@ function init() {
     expandBtn?.setAttribute('aria-label', open ? 'Cerrar grafo expandido' : 'Expandir grafo');
     root.querySelector('.gv-ego-expand-in')?.classList.toggle('hidden', open);
     root.querySelector('.gv-ego-expand-out')?.classList.toggle('hidden', !open);
+    // El orden por fecha es una preferencia del modo ampliado: al abrirlo se
+    // recupera lo guardado y al minimizar vuelve a «libre», para que el
+    // cuadrado del sidebar no quede con nodos fuera de su ventana.
+    layout = open ? savedLayout() : 'libre';
+    if (layoutEl) layoutEl.value = layout;
+    clearSelection();
+    applyLayout();
     fit();
   }
   expandBtn?.addEventListener('click', toggleExpand);

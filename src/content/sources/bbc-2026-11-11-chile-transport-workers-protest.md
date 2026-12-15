@@ -13,4 +13,9 @@ notas: >-
   carreteras") y del presidente de la Asociación de Dueños de Buses
   Interurbanos, Juan Cornejo ("hemos llegado a nuestro límite"). Leída con
   read_url.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261112003115/https://www.bbc.com/news/articles/c6e3d895zne7o
+    fecha: "2026-12-07"
+    snapshot: "20261112003115"
 ---

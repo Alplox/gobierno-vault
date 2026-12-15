@@ -13,4 +13,9 @@ notas: "Oficio de la Dirección Administrativa de La Moneda (13-abr-2026) ante
   normativa' de compras públicas. La vocera Sedini aseguró además que el
   almuerzo con excompañeros se pagó con recursos propios, aunque con
   garzones y cocineros funcionarios de La Moneda."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260415072713/https://www.theclinic.cl/2026/04/13/la-moneda-contesta-a-contraloria-que-coctel-con-mil-invitados-realizado-el-11-de-marzo-se-financio-con-recursos-del-propio-presidente-kast/
+    fecha: "2026-12-06"
+    snapshot: "20260415072713"
 ---

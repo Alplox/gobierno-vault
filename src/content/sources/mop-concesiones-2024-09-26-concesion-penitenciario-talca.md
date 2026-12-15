@@ -18,4 +18,9 @@ notas: "Ficha oficial de la Dirección General de Concesiones (MOP) del proyecto
   Presupuesto oficial: UF 1.400.000 (MM USD 63). Permite fechar con precisión la
   etapa de habilitación/operación bajo el gobierno de Boric, anterior al
   traslado masivo de Kast (13-ago-2026)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261006235644/https://concesiones.mop.gob.cl/project/concesion-nuevo-establecimiento-penitenciario-de-talca/
+    fecha: "2026-12-06"
+    snapshot: "20261006235644"
 ---

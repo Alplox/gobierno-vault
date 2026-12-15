@@ -10,4 +10,9 @@ notas: >-
   de pesos para 100.000 empleos, el proyecto de ley para limitar alzas de
   combustibles por 90 días y el interés en inversión estadounidense en
   refinerías. Verificada por lectura directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208155511/https://desenfoque.cl/2026/11/11/quiroz-admite-que-chile-esta-en-recesion-tecnica-y-propone-abrir-codelco-a-capitales-privados
+    fecha: "2026-12-08"
+    snapshot: "20261208155511"
 ---

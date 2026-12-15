@@ -15,4 +15,9 @@ notas: Norma vigente (verificada por lectura directa en leychile idNorma=6374 y
   titular no autoriza, el SII debe obtener una resolución judicial que lo
   autorice (art. 62 bis). Relevante para el análisis de los límites temporales y
   de alcance del levantamiento (evento 20260812-3).
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206201144/https://www.bcn.cl/leychile/navegar
+    fecha: "2026-12-06"
+    snapshot: "20261206201144"
 ---

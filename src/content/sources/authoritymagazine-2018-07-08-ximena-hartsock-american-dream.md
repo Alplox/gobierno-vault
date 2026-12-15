@@ -14,4 +14,9 @@ notas: >-
   escuelas de Washington D.C. y la fundación de Phone2Action. Afirma "Being
   indigenous descent and poor did not help", declaración de 2018 sobre su
   ascendencia anterior a su nombramiento ministerial.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260907115217/https://medium.com/authority-magazine/i-am-living-proof-of-the-american-dream-ximena-hartsock-co-founder-of-phone2action-318404051299
+    fecha: "2026-12-06"
+    snapshot: "20260907115217"
 ---

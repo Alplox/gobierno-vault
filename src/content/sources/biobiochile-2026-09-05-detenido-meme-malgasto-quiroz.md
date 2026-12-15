@@ -11,4 +11,9 @@ notas: Formalización de Francisco Rojas Collío (44 años) en el Juzgado de
   la autoridad; quedó con arraigo nacional y prohibición de acercarse a Jorge
   Quiroz; audiencia reservada; el imputado declaró a la prensa que la publicación
   era un meme y calificó el despliegue policial de malgasto de recursos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260906052712/https://www.biobiochile.cl/noticias/nacional/chile/2026/09/05/detenido-por-amenaza-contra-quiroz-asegura-que-se-trato-de-un-meme-y-que-es-un-malgasto-de-recursos.shtml
+    fecha: "2026-12-06"
+    snapshot: "20260906052712"
 ---

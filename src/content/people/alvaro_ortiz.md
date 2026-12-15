@@ -20,8 +20,9 @@ cargos:
 notas: Político DC. Concejal de Concepción y director regional del INJUV del
   Bío-Bío en 2009-2010, cuando fue condenado por el Juzgado de Familia de
   Concepción por violencia intrafamiliar (multa de 2 UTM y tratamiento de
-  control de impulsos, enero 2010) y formalizado por conducción en estado de
-  ebriedad y daños en San Pedro de la Paz. Diputado DC desde 2026, crítico de la
+  control de impulsos, enero 2010); la Corte de Apelaciones de Concepción
+  revocó ese fallo y lo absolvió en agosto de 2010. En paralelo fue formalizado
+  por conducción en estado de ebriedad y daños en San Pedro de la Paz. Diputado DC desde 2026, crítico de la
   megarreforma. En noviembre de 2026 anunció en X (@alvaroortizv) que votaría a
   favor de la acusación constitucional contra el ministro Fernando Rabat.
 ---

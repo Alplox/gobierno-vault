@@ -13,4 +13,9 @@ notas: "El Comité de Diputadas y Diputados del Partido Comunista e Independient
   del artículo no recuperable por el extractor (plantilla JS); los hechos constan
   en la descripción del medio y en el seguimiento de Interferencia, que registra
   el anuncio de sesión especial de Marcos Barraza."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261027115507/https://www.biobiochile.cl/noticias/nacional/chile/2026/10/22/pc-pausa-interpelacion-a-rabat-por-rebaja-de-penas-a-violadores-y-pedira-sesion-especial.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261027115507"
 ---

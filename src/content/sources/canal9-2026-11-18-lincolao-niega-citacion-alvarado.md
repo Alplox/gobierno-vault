@@ -10,4 +10,9 @@ notas: >-
   autora y el mismo cuerpo, con información de Francisca Cares. Reproduce las
   declaraciones de la ministra sobre el memorándum y su negativa a haber sido
   citada por el vicepresidente Alvarado.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261118164152/https://www.canal9.cl/episodios/2026/11/18/entre-openai-y-las-criticas-del-vocero-de-gobierno-lincolao-niega-citacion-de-alvarado-a-la-moneda
+    fecha: "2026-12-07"
+    snapshot: "20261118164152"
 ---

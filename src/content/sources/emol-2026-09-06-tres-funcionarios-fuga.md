@@ -11,4 +11,9 @@ notas: "Tres funcionarios del Centro IP-IRC de Copiapó detenidos por la fuga de
   ampliada con formalización el lunes mientras PDI y Carabineros buscan al
   prófugo; filiación de 1;83 m con cicatriz en el pómulo y condena dictada
   cuando era menor de edad."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206213335/https://www.emol.com/noticias/Nacional/2026/09/06/1210664/detenidos-fuga-copiapo.html
+    fecha: "2026-12-06"
+    snapshot: "20261206213335"
 ---

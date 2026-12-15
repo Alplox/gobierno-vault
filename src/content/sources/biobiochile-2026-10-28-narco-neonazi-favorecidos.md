@@ -16,4 +16,9 @@ notas: >-
   firma de Rabat). Suma los casos de Cristian Delgado Oyarzo, Alan Araya Lemus
   y Claudio Faúndez Chacón y reproduce la defensa de Rabat ante la Cámara.
   Verificada por lectura directa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261117222042/https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/10/28/narco-de-la-mafia-italiana-y-neonazi-homicida-estos-son-los-otros-favorecidos-por-rabat-y-silva.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261117222042"
 ---

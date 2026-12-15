@@ -10,4 +10,9 @@ notas: Silvana Espinosa, experta en Clima y Ecosistemas de Greenpeace, recordó 
   aluvión de enero de 2026 no estaban ejecutadas al momento de la nueva
   emergencia. Cuestionó la planificación urbana y la adaptación al cambio
   climático.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261013100736/https://www.cnnchile.com/pais/greenpeace-apunta-a-falta-de-prevencion-tras-aluvion-en-las-condes-afirman-que-obras-comprometidas-en-quebradas-no-estaban-ejecutadas/
+    fecha: "2026-12-07"
+    snapshot: "20261013100736"
 ---

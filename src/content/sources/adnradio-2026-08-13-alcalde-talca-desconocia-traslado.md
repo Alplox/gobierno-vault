@@ -18,4 +18,9 @@ notas: "Cobertura de ADN Radio (13-ago-2026) de las declaraciones del alcalde de
   que el municipio exigirá al gobierno central garantías de seguridad para el
   entorno inmediato (además del oficio formal). ADN consigna el operativo con
   191 personas privadas de libertad en la jornada."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260830045514/https://www.adnradio.cl/2026/08/13/alcalde-de-talca-asegura-que-desconocia-traslado-de-reos-de-alta-peligrosidad-a-carcel-la-laguna-no-teniamos-ese-antecedente/
+    fecha: "2026-12-06"
+    snapshot: "20260830045514"
 ---

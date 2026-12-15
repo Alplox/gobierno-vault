@@ -14,4 +14,9 @@ notas: >-
   de la ministra de la Mujer sobre no haber sido informada. Transcripción
   aportada por el usuario. Respaldo Wayback intentado el 24-nov-2026 sin éxito
   (fetch failed); contenido cotejado con la prensa del día.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261124221021/https://www.youtube.com/watch?v=angcLODmUNE
+    fecha: "2026-12-07"
+    snapshot: "20261124221021"
 ---

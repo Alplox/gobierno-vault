@@ -12,4 +12,9 @@ notas: >-
   Phone2Action, y dice que en Chile fue educada y que ahora vive en la
   capital de Estados Unidos. Compara el descubrimiento del estrecho con la
   nueva ruta de participación ciudadana que impulsa la plataforma.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20250413172237/https://www.youtube.com/watch?v=XQL4Kt9DBfs
+    fecha: "2026-12-06"
+    snapshot: "20250413172237"
 ---

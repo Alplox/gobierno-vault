@@ -13,4 +13,9 @@ notas: >-
   producción de 2024 y 2025. Wayback devolvió una URL canónica ajena al artículo
   al intentar el respaldo; se descarta ese snapshot y se mantiene solo la URL
   original verificada con r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261122221424/https://unonoticias.cl/2026/11/11/ministro-quiroz-reconoce-que-chile-esta-en-recesion-tecnica-y-plantea-abrir-codelco-a-privados/
+    fecha: "2026-12-07"
+    snapshot: "20261122221424"
 ---

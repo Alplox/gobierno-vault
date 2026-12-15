@@ -12,4 +12,9 @@ notas: >-
   y cotejada con la cobertura de prensa del día. Metadatos verificados con
   yt-dlp el 26-nov-2026. Sin respaldo externo: Save Page Now de Wayback falló
   en la consulta del 26-nov-2026.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261126193707/https://www.youtube.com/watch?v=av5dGChTF1I
+    fecha: "2026-12-07"
+    snapshot: "20261126193707"
 ---

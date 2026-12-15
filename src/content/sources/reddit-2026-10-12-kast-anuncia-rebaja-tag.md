@@ -12,4 +12,9 @@ notas: >-
   28-oct-2026. Se registran posiciones de rechazo al acuerdo, de apoyo a la
   medida y de debate sobre el efecto en congestión y transporte público; sin
   métricas de interacción porque el clipping no las trae
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208153744/https://www.reddit.com/r/chile/comments/1x4iu8e/presidente_kast_anuncia_rebaja_de_hasta_25_en
+    fecha: "2026-12-08"
+    snapshot: "20261208153744"
 ---

@@ -21,4 +21,9 @@ notas: "Perfil de BBC News Mundo reproducido por El Mostrador (usa como imagen
   cuestionando urnas electrónicas; Milei evitó referirse pero reposteó mensajes
   que sugieren una 'opereta' política; cita a la experta Natalia Aruguete
   (Conicet). Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260828213743/https://www.elmostrador.cl/noticias/sin-editar/2026/08/21/quien-es-fernando-cerimedo-el-rey-de-los-trolls/
+    fecha: "2026-12-06"
+    snapshot: "20260828213743"
 ---

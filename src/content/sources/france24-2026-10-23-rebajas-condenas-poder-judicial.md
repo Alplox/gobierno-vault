@@ -13,4 +13,9 @@ notas: >-
   Suprema. Recoge la exigencia del Partido Socialista de revisar e invalidar los
   decretos y la posibilidad de un juicio político planteada por la Democracia
   Cristiana. Leída por r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261027020823/https://www.france24.com/es/am%C3%A9rica-latina/20261023-chile-rebaja-de-condenas-a-56-pederastas-enfrenta-al-gobierno-de-kast-con-el-poder-judicial
+    fecha: "2026-12-07"
+    snapshot: "20261027020823"
 ---

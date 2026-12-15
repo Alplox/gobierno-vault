@@ -13,4 +13,9 @@ notas: >-
   la exministra Antonia Orellana y del exministro Luis Cordero sobre la
   responsabilidad política. Transcripción aportada por el usuario. Respaldo
   Wayback intentado el 25-nov-2026 sin éxito (fetch failed).
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261125050843/https://www.youtube.com/watch?v=la5S88cd2kU
+    fecha: "2026-12-07"
+    snapshot: "20261125050843"
 ---

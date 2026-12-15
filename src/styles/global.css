@@ -334,14 +334,75 @@
    (is-enhanced, que eventTocClient aplica con matchMedia ≥76rem). En móvil la
    línea de tiempo es una sección más del flujo: sin max-height ni overflow se
    ve completa y no captura el scroll de la página. */
-.gv-event-shell.is-enhanced .gv-event-toc-sticky,
-.gv-event-shell.is-enhanced .gv-event-rail-sticky {
+.gv-event-shell.is-enhanced .gv-event-toc-sticky {
   position: sticky;
   top: 5rem;
   max-height: calc(100vh - 6.5rem);
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
+}
+/* El rail NO scrollea entero: el grafo (arriba) y la cabecera de la línea de
+   tiempo quedan fijos y solo scrollea la lista de tarjetas (.gv-tl-scroll).
+   Así el título "Línea de tiempo" siempre está visible al desplazarse. */
+.gv-event-shell.is-enhanced .gv-event-rail-sticky {
+  position: sticky;
+  top: 5rem;
+  max-height: calc(100vh - 6.5rem);
+  display: flex;
+  flex-direction: column;
+  /* Fallback: si la ventana es tan baja que el grafo + cabecera no dejan
+     espacio para la lista, el rail entero scrollea en vez de recortar. */
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.gv-event-shell.is-enhanced .gv-event-rail-sticky > #linea-tiempo,
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-tl {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-tl {
+  margin-bottom: 0;
+}
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-tl-head {
+  flex: 0 0 auto;
+}
+/* En el rail sobra explicar lo que el grafo y las tarjetas ya muestran: el
+   reparto por fecha y el contador de tarjetas fuera de vista se ocultan (siguen
+   en el flujo móvil, donde no hay rail). */
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-tl-summary,
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-tl-offscreen {
+  display: none;
+}
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-tl-scroll {
+  flex: 1 1 auto;
+  /* Piso: con ventanas muy bajas la lista conserva altura usable y el rail
+     entero scrollea (fallback del sticky) en vez de colapsar a 0. */
+  min-height: 8rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+/* El grafo de Conexiones vive arriba de la línea de tiempo en el rail: lienzo
+   cuadrado (como el grafo de Obsidian) para repartir mejor los nodos. Solo en
+   el cuadrado: el overlay ampliado usa el alto disponible de la ventana. */
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-rail-graph {
+  flex: 0 0 auto;
+}
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-ego-widget:not(.is-expanded) {
+  margin-bottom: 0.75rem;
+}
+/* En el rail angosto la pista de interacción ocupa 3 renglones: el título del
+   evento y la tarjeta de nodo ya explican lo mismo. Se oculta solo aquí. */
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-ego-widget:not(.is-expanded) > p {
+  display: none;
+}
+.gv-event-shell.is-enhanced .gv-event-rail-sticky .gv-ego-widget:not(.is-expanded) [data-gv-ego-stage] {
+  height: auto;
+  aspect-ratio: 1 / 1;
 }
 .gv-event-toc-list {
   display: flex;
@@ -433,9 +494,15 @@
 .gv-ego-stage line.is-lit { stroke-width: 2.6; stroke-opacity: 0.95; }
 /* Nodos de segundo salto: un poco más tenues que los vecinos directos. */
 .gv-ego-stage a.is-extra circle { fill-opacity: 0.85; }
-.gv-ego-more:focus-visible,
 .gv-ego-select:focus-visible { outline: 2px solid var(--color-base-content); outline-offset: 1px; }
-.gv-ego-card { position: relative; z-index: 5; }
+/* Tarjeta del nodo: overlay dentro del stage (no un bloque bajo el grafo), así
+   tocar un nodo no agranda el widget ni empuja la línea de tiempo. */
+.gv-ego-card {
+  position: absolute;
+  inset-inline: 0.375rem;
+  bottom: 0.375rem;
+  z-index: 5;
+}
 .gv-ego-card.is-open { display: block; }
 .gv-ego-tip strong { font-weight: 600; }
 .gv-ego-widget.is-expanded {
@@ -451,7 +518,13 @@
   flex: 1 1 auto;
   height: auto;
 }
+/* Orden solo en el modo ampliado: en el cuadrado del rail el espacio se
+   reserva al grafo y los botones quedan pegados a la esquina superior derecha. */
+.gv-ego-widget:not(.is-expanded) .gv-ego-order { display: none; }
 body.gv-ego-expanded { overflow: hidden; }
+/* El overlay ampliado arranca a 2rem del borde: sin esto la navbar del sitio
+   (sticky, arriba) tapa su barra superior. */
+body.gv-ego-expanded #gv-main-nav { visibility: hidden; }
 @media (max-width: 640px) {
   .gv-ego-widget.is-expanded { inset: 0.5rem; }
 }

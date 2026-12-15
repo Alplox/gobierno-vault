@@ -14,4 +14,9 @@ notas: |
   Enade y firma el 16-nov). Advierte que el texto completo no estaba disponible
   para la prensa al 17-nov, por lo que las afirmaciones oficiales no pudieron
   contrastarse con las cláusulas. No es cobertura independiente.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208160846/https://latendencia.cl/acuerdo-del-ministerio-de-ciencia-con-openai-que-incluye-y-por-que-la-oposicion-lo-cuestiona
+    fecha: "2026-12-08"
+    snapshot: "20261208160846"
 ---

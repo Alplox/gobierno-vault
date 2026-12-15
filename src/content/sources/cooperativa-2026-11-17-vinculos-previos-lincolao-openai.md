@@ -16,4 +16,9 @@ notas: >-
   previos de la ministra (Phone2Action, GovPredict, BuildWithin) y aclara que no
   acreditan una relación previa con Altman. Consigna que la cartera afirma que
   el acuerdo fue visado por Cancillería.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261120163428/https://www.cooperativa.cl/noticias/pais/gobierno/los-vinculos-previos-entre-la-ministra-lincolao-y-openai/2026-11-17/163440.html
+    fecha: "2026-12-07"
+    snapshot: "20261120163428"
 ---

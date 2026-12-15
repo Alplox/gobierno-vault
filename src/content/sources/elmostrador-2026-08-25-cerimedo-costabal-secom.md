@@ -27,4 +27,9 @@ notas: "Investigación Unidad de Investigación de El Mostrador (25-ago-2026):
   emitida por Costabal (CIPER), sociedad Costabal y Prieto SpA con Leonardo
   Prieto (Porcel TV/TVN). Costabal no respondió consultas. Verificada por
   lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260906150655/https://www.elmostrador.cl/unidad-de-investigacion/2026/08/25/la-huella-de-cerimedo-en-la-moneda-director-de-la-secom-tambien-trabajo-con-el-rey-de-los-trolls/
+    fecha: "2026-12-06"
+    snapshot: "20260906150655"
 ---

@@ -13,4 +13,9 @@ notas: >-
   desfase frente al precio internacional. Cifra en $170 el aporte estatal por
   cada litro de diésel y plantea que las señales geopolíticas podrían moderar la
   situación desde enero de 2027. Leída con read_url.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207195921/https://www.adnradio.cl/2026/11/09/alza-de-los-combustibles-en-chile-gobierno-evalua-usar-ahorros-fiscales-para-moderar-el-impacto-en-los-precios
+    fecha: "2026-12-07"
+    snapshot: "20261207195921"
 ---

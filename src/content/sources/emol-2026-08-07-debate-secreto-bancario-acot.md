@@ -15,4 +15,9 @@ notas: "Emol recoge la ampliación del debate por el levantamiento del secreto
   Interior Máximo Pavez tilda la insistencia opositora de 'excusa, consigna'; el
   criminólogo Juan Castañeda (U. Autónoma) relativiza la medida ('está lejos de
   ser la única respuesta') y analiza la experiencia internacional (México)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206201051/https://www.emol.com/noticias/Nacional/2026/08/07/1207859/secreto-bancario-agenda-seguridad-kast.html
+    fecha: "2026-12-06"
+    snapshot: "20261206201051"
 ---

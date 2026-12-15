@@ -18,4 +18,9 @@ notas: "Cobertura de Radio Universidad de Chile (13-ago-2026, Constanza Vargas)
   fue inaugurada por Boric y los uniformes comenzaron en esa administración;
   oficiarán por el costo del despliegue) y Raúl Leiva (PS: 'connotaciones
   propias de El Salvador y de Bukele')."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260815103821/https://radio.uchile.cl/2026/08/13/operacion-cancerbero-enciende-alarmas-en-la-oposicion-por-despliegue-al-estilo-bukele/
+    fecha: "2026-12-06"
+    snapshot: "20260815103821"
 ---

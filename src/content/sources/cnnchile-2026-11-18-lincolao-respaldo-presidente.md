@@ -11,4 +11,9 @@ notas: >-
   disposición a reunirse con Arenas. Contextualiza la denuncia por Ley Karin
   contra la subsecretaria Carolina Rossi y las versiones sobre un cambio de
   gabinete.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119085833/https://www.cnnchile.com/pais/ministra-lincolao-tras-dichos-del-subsecretario-arenas-siempre-he-sentido-el-respaldo-del-presidente/
+    fecha: "2026-12-07"
+    snapshot: "20261119085833"
 ---

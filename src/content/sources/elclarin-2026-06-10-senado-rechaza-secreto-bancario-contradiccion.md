@@ -16,4 +16,9 @@ notas: "Análisis de El Clarín: el empate 24-24 en el Senado contra la norma qu
   empresas de fachada y ejecutivos bancarios). Argumentos: control judicial
   previo y protección de la privacidad vs eficacia persecutoria. Verificado por
   lectura completa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260722134614/https://www.elclarin.cl/2026/06/10/senado-rechaza-levantamiento-del-secreto-bancario-y-abre-una-incomoda-contradiccion-en-la-agenda-de-seguridad-del-gobierno/
+    fecha: "2026-12-06"
+    snapshot: "20260722134614"
 ---

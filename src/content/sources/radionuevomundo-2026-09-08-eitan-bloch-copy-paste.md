@@ -13,4 +13,9 @@ notas: >-
   cuestiona su nacionalidad argentina; ese encuadre se cita como opinión del
   medio, no como hecho acreditado. Cuerpo verificado en el índice de búsqueda;
   el sitio no responde a fetch directo ni a espejos desde esta red.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260909031617/https://radionuevomundo.cl/2026/09/eitan-bloch-el-argentino-que-asesora-a-kast-en-materia-internacional-con-sueldo-millonario-y-hace-copy-paste/
+    fecha: "2026-12-06"
+    snapshot: "20260909031617"
 ---

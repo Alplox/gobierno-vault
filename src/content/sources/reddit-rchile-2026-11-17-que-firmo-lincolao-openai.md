@@ -16,4 +16,9 @@ notas: |
   los eventos del vault; la mención a AIPAC y la supuesta postergación de la ley de
   ciberseguridad no fueron verificadas. Fuente complementaria de reacciones, no
   respalda cifras por sí sola.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208165659/https://www.reddit.com/r/chile/comments/1xyuy0o/qu%C3%A9_firm%C3%B3_lincolao_con_openai_acuerdo_abre_dudas
+    fecha: "2026-12-08"
+    snapshot: "20261208165659"
 ---

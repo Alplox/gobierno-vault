@@ -12,4 +12,9 @@ notas: >-
   de datos-, su negativa a haber sido citada por el vicepresidente Alvarado, su
   respuesta al vocero Arenas -opinión personal, no evaluación del Gobierno- y la
   referencia al respaldo presidencial. Verificada con fetch vía r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119035146/https://www.biobiochile.cl/noticias/nacional/chile/2026/11/18/entre-openai-y-las-criticas-del-vocero-de-gobierno-lincolao-niega-citacion-de-alvarado-a-la-moneda.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261119035146"
 ---

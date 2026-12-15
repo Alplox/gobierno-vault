@@ -11,4 +11,9 @@ notas: >-
   económico tras las declaraciones del ministro de Hacienda. El texto de la
   página identifica a la entrevistada y el tema; no se dispone de transcripción
   del video.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261115202153/https://www.t13.cl/videos/nacional/economista-explica-alcances-recesion-tecnica-chile-cuales-son-sus-efectos
+    fecha: "2026-12-07"
+    snapshot: "20261115202153"
 ---

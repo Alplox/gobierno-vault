@@ -14,4 +14,9 @@ notas: "Cifras de Hacienda obtenidas vía Ley de Transparencia: los municipios
   exentas, pasando de 77% a 80% las propiedades exentas a nivel nacional. La
   votación en el Senado está agendada para el 4 de agosto y el Ejecutivo
   contaría con los votos."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261012003753/https://www.latercera.com/nacional/noticia/contribuciones-hacienda-calcula-que-las-condes-lo-barnechea-y-vitacura-dejaran-de-aportar-51-mil-millones-al-fondo-comun-municipal/
+    fecha: "2026-12-06"
+    snapshot: "20261012003753"
 ---

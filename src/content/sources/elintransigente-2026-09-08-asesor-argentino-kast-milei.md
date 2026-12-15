@@ -11,4 +11,9 @@ notas: >-
   el Segundo Piso, y subraya que no existe denuncia ni antecedente público que
   permita afirmar que haya actuado contra los intereses de Chile. Contraste
   regional del mismo hecho.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260909030456/https://elintransigente.com/2026/09/kast-asesor-argentino-milei/
+    fecha: "2026-12-07"
+    snapshot: "20260909030456"
 ---

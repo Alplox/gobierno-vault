@@ -11,4 +11,9 @@ notas: Cobertura de BioBioChile (13-ago-2026) del masivo traslado matinal de
   Gendarmería con apoyo de Carabineros y la PDI, en el marco de la Operación
   Cancerbero, con la caracterización de 'cárcel al estilo Bukele' por la puesta
   en escena.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261023143013/https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/08/13/gendarme-realiza-masivo-traslado-de-reos-desde-santiago-hacia-talca.shtml
+    fecha: "2026-12-06"
+    snapshot: "20261023143013"
 ---

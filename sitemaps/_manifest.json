@@ -1,7 +1,7 @@
 {
   "version": 1,
   "descripcion": "Catálogo de artículos de prensa extraído de los sitemaps de cada medio. Cada línea JSONL: {u: url, d: fecha ISO, t: título (si existe), s: fuente del título}. Título derivado del slug solo si el sitemap no lo provee.",
-  "actualizado": "2026-12-05T13:16:42.864Z",
+  "actualizado": "2026-12-08T03:10:36.499Z",
   "medios": {
     "cooperativa": {
       "nombre": "Cooperativa",
@@ -145,9 +145,9 @@
     },
     "df": {
       "nombre": "Diario Financiero",
-      "ultima_sync": "2026-12-05T12:49:45.063Z",
-      "articulos": 368937,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-08T03:10:36.499Z",
+      "articulos": 369023,
+      "nuevos": 86,
       "años": 3
     },
     "diarioestrategia": {

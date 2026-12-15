@@ -10,4 +10,9 @@ notas: >-
   correo interno en que calificó los despidos como "poco ético" y la
   intervención de Carolina Calvo como refuerzo de La Moneda. Verificado con
   r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261121120055/https://www.chilevision.cl/noticias/nacional/crisis-en-el-ministerio-de-ciencia-renuncia-subsecretaria-carolina-rossi-tras-disputa-con-ximena-lincolao/
+    fecha: "2026-12-07"
+    snapshot: "20261121120055"
 ---

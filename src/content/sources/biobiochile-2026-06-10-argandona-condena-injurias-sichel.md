@@ -14,4 +14,9 @@ notas: "Verificada por lectura vía r.jina.ai (título y fecha de publicación
   multa de 11 UTM, costas y suspensión de cargos y oficios públicos por 85 días.
   Respalda la ficha de la persona andres_argandona y el contexto citado en los
   eventos 20260811-16 y 20260812-3."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260719221458/https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/06/10/nunoa-firma-y-multa-para-concejal-argandona-tras-condena-por-injurias-en-contra-del-alcalde-sichel.shtml
+    fecha: "2026-12-06"
+    snapshot: "20260719221458"
 ---

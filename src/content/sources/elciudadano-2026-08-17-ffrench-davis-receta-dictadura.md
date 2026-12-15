@@ -15,4 +15,9 @@ notas: "Entrevista a Ricardo Ffrench-Davis (Premio Nacional de Humanidades 2005,
   logró 7,1% con regulación de cuenta de capitales, aumento de impuestos y gasto
   social. Propone llevar I+D del 0,39% al 2,5% del PIB. Califica a Marcel como
   quien 'salvó' al gobierno de Boric."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260822134058/https://www.elciudadano.com/economia/estan-cometiendo-el-mismo-error-del-gobierno-militar-ffrench-davis-advierte-que-kast-repite-la-receta-de-la-dictadura-de-bajar-impuestos-y-gasto-fiscal/08/17/
+    fecha: "2026-12-07"
+    snapshot: "20260822134058"
 ---

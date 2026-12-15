@@ -12,4 +12,9 @@ notas: >-
   Washington Business Journal y Washingtonian. Incluye declaraciones en primera
   persona sobre el origen de la idea, la relacion con los clientes y el mercado
   laboral.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261130095200/https://ideamensch.com/ximena-hartsock/
+    fecha: "2026-12-06"
+    snapshot: "20261130095200"
 ---

@@ -12,4 +12,9 @@ notas: >-
   Contraloría, y respaldos de los senadores Rojo Edwards y Javier Macaya. Fija la
   tramitación de la Ley 21.719, Senado aprobó el 28-oct la nueva fecha 15-oct-2027 y
   al 17-nov seguía en la Cámara.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261118045653/https://eldesconcierto.cl/actualidad/openai-entra-al-estado-chileno-la-mano-ximena-lincolao-dudas-licitacion-y-soberania-datos-n5464118
+    fecha: "2026-12-07"
+    snapshot: "20261118045653"
 ---

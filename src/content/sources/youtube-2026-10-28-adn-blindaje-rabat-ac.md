@@ -15,4 +15,9 @@ notas: >-
   coalición contra los cárteles y la foto del subsecretario Pavés en un avión
   de la FACH. Transcripción aportada por el usuario. Respaldo Wayback intentado
   el 24-nov-2026 sin éxito (fetch failed); contenido cotejado con la prensa del día.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261124220946/https://www.youtube.com/watch?v=GIRW5tUTdn0
+    fecha: "2026-12-07"
+    snapshot: "20261124220946"
 ---

@@ -17,4 +17,9 @@ notas: "Crónica de El País Chile (13-ago-2026, Maolis Castro) con contexto
   Laguna inaugurada por Boric en enero de 2025 ('proyecto de Estado que se
   empezó a pensar hace 15 años', según Kast); procedencia de los reos (REPAS,
   Puente Alto, Colina I y II, Alto Hospicio, Puerto Montt)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260814214707/https://elpais.com/chile/2026-08-13/el-gobierno-de-kast-ejecuta-un-traslado-masivo-de-reos-de-alta-peligrosidad-en-un-operativo-al-estilo-bukele.html
+    fecha: "2026-12-06"
+    snapshot: "20260814214707"
 ---

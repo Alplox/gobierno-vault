@@ -14,4 +14,9 @@ notas: >-
   coincide con la fuente ya registrada en el evento; las afirmaciones sobre
   espionaje, venta de datos o entrenamiento con información chilena no fueron
   verificadas en la prensa revisada. Fuente complementaria, no respalda cifras.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208165614/https://www.reddit.com/r/ChileStartup/comments/1xyv01e/chile_y_openai_firman_acuerdo_de_colaboraci%C3%B3n
+    fecha: "2026-12-08"
+    snapshot: "20261208165614"
 ---

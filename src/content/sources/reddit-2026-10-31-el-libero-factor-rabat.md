@@ -16,4 +16,9 @@ notas: >-
   de los hechos que comenta. Evento 20261030-2. Wayback devolvió HTTP 520
   sin URL canónica al intentar guardar el snapshot el 05-dic-2026, en dos
   intentos; esta fuente queda sin respaldo externo.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261205154659/https://www.reddit.com/r/chile/comments/1xk9ibp/el_factor_rabat_el_l%C3%ADbero/
+    fecha: "2026-12-07"
+    snapshot: "20261205154659"
 ---

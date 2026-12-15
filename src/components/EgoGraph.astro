@@ -168,10 +168,10 @@ const fallbackPoints = fallbackNodes.map((n: any, i: number) => {
     <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-base-content">
       <GitFork class="h-3.5 w-3.5 shrink-0 text-base-content" />
       Grafo interactivo
-      <span class="font-normal text-base-content/80">· {neighbors.size} directos{indirect.length > 0 ? ` · +${indirect.length} indirectos` : ''}</span>
     </span>
-    <span class="inline-flex items-center gap-2">
-      <label for="gv-ego-layout" class="flex items-center gap-1 text-[10px] font-medium text-base-content/80">
+    <span class="ml-auto inline-flex items-center gap-2">
+      {/* Orden solo en modo ampliado: en el cuadrado del rail robaría espacio. */}
+      <label for="gv-ego-layout" class="gv-ego-order flex items-center gap-1 text-[10px] font-medium text-base-content/80">
         Orden
         <select id="gv-ego-layout" data-gv-ego-layout class="gv-ego-select rounded border border-base-300 bg-base-200 px-1.5 py-0.5 text-[11px] text-base-content">
           <option value="libre">Libre</option>
@@ -205,23 +205,26 @@ const fallbackPoints = fallbackNodes.map((n: any, i: number) => {
       <circle cx={fx} cy={fy} r="10" fill={centerColor} stroke="var(--color-base-100)" stroke-width="2" />
       <text x={fx} y={fy + 24} text-anchor="middle" fill="var(--color-base-content)" font-size="8" font-weight="600">{trunc(event.data.titulo, 32)}</text>
     </svg>
-  </div>
-  {indirect.length > 0 && (
-    <div class="border-t border-base-300 px-3 py-2">
-      <button type="button" data-gv-ego-more class="gv-ego-more hidden w-full rounded-lg border border-base-300 bg-base-200/60 px-2.5 py-1.5 text-[11px] font-semibold text-base-content transition-colors hover:bg-base-200">
-        Cargar conexiones indirectas
-      </button>
-    </div>
-  )}
-  <div data-gv-ego-card class="gv-ego-card hidden border-t border-base-300 bg-base-200/60 px-3 py-2">
-    <div class="flex items-start justify-between gap-2">
-      <div class="min-w-0">
-        <p data-gv-ego-card-relation class="text-[10px] font-semibold uppercase tracking-wide text-base-content"></p>
-        <p data-gv-ego-card-title class="mt-0.5 text-xs font-semibold leading-snug text-base-content"></p>
+    {/* Tarjeta del nodo: overlay DENTRO del stage, no crece el widget ni empuja
+        la línea de tiempo. Un toque muestra título y «Abrir evento»; otro toque
+        en el mismo nodo navega. */}
+    <div data-gv-ego-card class="gv-ego-card hidden rounded-lg border border-base-300 bg-base-100/95 px-2.5 py-2 shadow-md backdrop-blur-sm">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <p data-gv-ego-card-relation class="text-[10px] font-semibold uppercase tracking-wide text-base-content"></p>
+          <p data-gv-ego-card-title class="mt-0.5 text-xs font-semibold leading-snug text-base-content"></p>
+        </div>
+        <button type="button" data-gv-ego-card-close class="gv-ego-icon shrink-0" aria-label="Cerrar detalle" title="Cerrar detalle">✕</button>
       </div>
-      <button type="button" data-gv-ego-card-close class="gv-ego-icon shrink-0" aria-label="Cerrar detalle" title="Cerrar detalle">✕</button>
+      {/* Separado del título por una línea y con forma de botón: sin esto el
+          enlace se leía como parte del texto del título. */}
+      <div class="mt-2 border-t border-base-300/70 pt-1.5">
+        <a data-gv-ego-card-open href="#" class="inline-flex items-center gap-1 rounded-md border border-base-300 bg-base-200 px-2 py-0.5 text-[11px] font-semibold text-base-content transition-colors hover:bg-base-300 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-base-content">
+          Abrir evento
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
     </div>
-    <a data-gv-ego-card-open href="#" class="mt-1.5 inline-flex text-[11px] font-semibold text-base-content underline decoration-base-300 underline-offset-2 hover:decoration-base-content">Abrir evento →</a>
   </div>
   <div data-gv-ego-tip class="gv-ego-tip pointer-events-none fixed z-50 hidden max-w-[15rem] rounded-lg border border-base-300 bg-base-100 px-2.5 py-1.5 text-xs text-base-content/80 shadow-lg"></div>
   <p class="border-t border-base-300 px-3 py-1.5 text-[10px] text-base-content/80">Arrastra nodos · scroll para acercar · toca un nodo para ver su título. «Fecha» ordena por cronología.</p>

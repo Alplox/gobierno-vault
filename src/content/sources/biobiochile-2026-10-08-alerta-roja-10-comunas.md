@@ -11,4 +11,9 @@ notas: Alerta Roja vigente desde las 18.20 del jueves 8 para San José de Maipo,
   afectados, Camino El Alba al norte, Quebrada Onda Sur, Vital Apoquindo Poniente
   y General Blanche. Incluye las instrucciones de Senapred de monitoreo de
   caudales, alistamiento para evacuación y alerta por lluvia sobre nieve.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261012054827/https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/10/08/decretan-alerta-roja-en-las-condes-y-otras-9-comunas-de-la-rm-tras-aluvion-en-san-carlos-de-apoquindo.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261012054827"
 ---

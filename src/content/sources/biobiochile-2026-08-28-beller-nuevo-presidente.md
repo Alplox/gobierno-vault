@@ -21,4 +21,9 @@ notas: "BioBioChile/BioBioTV - El Tema del Dia con Nestor Aburto (28-ago-2026
   Enfatiza caracter testimonial. Replica con matices de El Mostrador 28-ago y
   Canal 9. Verificada por lectura directa (defuddle/webfetch) y cross-check con
   El Periodista/Insular FM."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261118223639/https://www.biobiochile.cl/noticias/entrevistas-bbcl/entrevista-nacional/2026/08/28/decia-que-habia-hecho-un-nuevo-presidente-expareja-de-cerimedo-lo-vincula-con-campana-de-kast.shtml
+    fecha: "2026-12-06"
+    snapshot: "20261118223639"
 ---

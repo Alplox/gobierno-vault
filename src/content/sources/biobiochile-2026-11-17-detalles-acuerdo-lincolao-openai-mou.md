@@ -17,4 +17,9 @@ notas: |
   futuro de Latam-GPT y que Ciencia dijo que OpenAI no fue escogida sobre otras
   empresas, entre ellas las nueve de Stack Público. El clipping lo registra a
   Megam Ossandón; el texto publicado está firmado por Agencia UNO, Edición BBCL.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261122201803/https://www.biobiochile.cl/noticias/nacional/chile/2026/11/17/los-detalles-del-acuerdo-entre-lincolao-y-openai-confidencialidad-reunion-mensual-y-uso-de-datos.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261122201803"
 ---

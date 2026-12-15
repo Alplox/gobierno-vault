@@ -18,4 +18,9 @@ notas: "Investigación transnacional que cierra el caso: documenta el tríptico
   Puente Alto, la desactivación posterior del sitio y el contexto Numen SpA
   (constituida el 8-sep-2020 por Enrique García Arancibia, luego árbitro del
   Comité Técnico de Admisibilidad por el PDG). Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20250523172103/https://contracorriente.red/2023/07/31/el-argentino-que-desinforma-en-chile-y-su-vinculo-con-uno-de-los-arbitros-de-la-constitucion/
+    fecha: "2026-12-06"
+    snapshot: "20250523172103"
 ---

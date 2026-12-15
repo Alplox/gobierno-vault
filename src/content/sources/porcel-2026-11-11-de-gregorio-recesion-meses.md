@@ -11,4 +11,9 @@ notas: >-
   explicitamente que no se informaron cifras especificas junto con ella, que
   no consta reaccion oficial del Gobierno y que el diagnostico requiere
   contraste con datos oficiales. Fuente secundaria de la declaracion.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208160954/https://noticias.porcel.cl/de-gregorio-prende-las-alarmas-la-recesion-tecnica-la-tenemos-hace-meses
+    fecha: "2026-12-08"
+    snapshot: "20261208160954"
 ---

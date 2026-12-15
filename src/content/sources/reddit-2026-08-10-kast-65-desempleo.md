@@ -20,4 +20,9 @@ notas: "Hilo de reacción comunitaria (10 de agosto de 2026) a la declaración d
   Big-Persimmon-9567). Fuente complementaria de opinión comunitaria (redes
   sociales), NO fuente primaria de datos: los hechos están cubiertos por T13,
   BioBioChile, Emol y La Tercera (evento 20260810-1)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206200346/https://www.reddit.com/r/chile/comments/1vkn8si/kast_las_cifras_a_las_que_queremos_llegar_el_65
+    fecha: "2026-12-06"
+    snapshot: "20261206200346"
 ---

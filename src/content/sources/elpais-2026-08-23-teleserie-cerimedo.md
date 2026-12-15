@@ -22,4 +22,9 @@ notas: "Tribuna de Juan Pardo (sociólogo, socio y director de Feedback) que
   ninguna de las 72 recomendaciones de la Comisión Asesora contra la
   Desinformación (dic-2023) es ley. Nota de opinión firmada: usar por sus datos
   verificables, no como fuente neutra. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206202623/https://elpais.com/chile/2026-08-23/teleserie.html
+    fecha: "2026-12-06"
+    snapshot: "20261206202623"
 ---

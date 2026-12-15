@@ -14,4 +14,9 @@ notas: >-
   acuerdo, el proceso de selección y las garantías de protección de datos y
   soberanía tecnológica. Documento oficial alojado en el repositorio de la
   Cámara; el sitio responde con WAF a peticiones automatizadas.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208154745/https://camara.cl/verdoc.aspx?DESTINOID=299951&prmID=343023&prmTIPO=OFICIO
+    fecha: "2026-12-08"
+    snapshot: "20261208154745"
 ---

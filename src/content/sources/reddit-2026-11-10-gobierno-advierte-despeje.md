@@ -10,4 +10,9 @@ notas: >-
   las rutas. Los comentarios citados son opiniones; el hilo registra la crítica
   a la amenaza de desalojo y la percepción de que el Gobierno negociaba con los
   grandes gremios y no con los movilizados.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161659/https://www.reddit.com/r/chile/comments/1xsloth/gobierno_advierte_despeje_de_carreteras_si
+    fecha: "2026-12-08"
+    snapshot: "20261208161659"
 ---

@@ -12,4 +12,9 @@ notas: "Desglose independiente de los cuatro ejes: 50 barrios críticos,
   barricadas como delito, reclutamiento de menores, reforma constitucional,
   régimen carcelario especial, agencia de decomiso. Meta pre-Navidad,
   instrucción a Arrau. Frase 'no hay marcha atrás'."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260810114120/https://www.adnradio.cl/2026/08/05/agenda-contra-el-crimen-organizado-y-el-terrorismo-acot-los-4-ejes-de-la-nueva-apuesta-legislativa-del-gobierno/
+    fecha: "2026-12-06"
+    snapshot: "20260810114120"
 ---

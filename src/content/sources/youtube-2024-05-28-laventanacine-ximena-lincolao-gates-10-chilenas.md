@@ -18,4 +18,9 @@ notas: >-
   años, que creció en la Villa General Baquedano de Maipú y que sus padres
   son mapuche. Atribuye a su madre la máxima de que si vas a barrer, sé la
   mejor barrendera.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260128064759/https://www.youtube.com/watch?si=w8nT5dHHrTdprCqA&v=tMlMKYWHVIo&feature=youtu.be
+    fecha: "2026-12-06"
+    snapshot: "20260128064759"
 ---

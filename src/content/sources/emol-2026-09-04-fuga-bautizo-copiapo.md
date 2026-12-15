@@ -11,4 +11,9 @@ notas: "Primera cobertura del caso (4-sep 20:24): replica la declaración del
   dirección del centro había dispuesto custodia de Gendarmería y el tribunal
   ordenó salida sin custodia ni esposas o grilletes; el condenado eludió la
   supervisión acompañado por profesionales del centro."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206213244/https://www.emol.com/noticias/Nacional/2026/09/04/1210602/arrau-fuga-reo-copiapo.html
+    fecha: "2026-12-06"
+    snapshot: "20261206213244"
 ---

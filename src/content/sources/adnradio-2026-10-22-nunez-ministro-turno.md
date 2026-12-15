@@ -14,4 +14,9 @@ notas: "Paulina Núñez (RN), presidenta del Senado, desde La Moneda: 'Creo que 
   depender del ministro que esté de turno'. Confirma que ingresó un proyecto
   firmado transversalmente y que estudiará con revisión jurídica la posibilidad de
   revertir los beneficios ya concedidos."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207195743/https://www.adnradio.cl/2026/10/22/presidenta-del-senado-y-rebajas-de-condenas-por-delitos-sexuales-contra-menores-no-puede-depender-del-ministro-de-turno
+    fecha: "2026-12-07"
+    snapshot: "20261207195743"
 ---

@@ -11,4 +11,9 @@ notas: >-
   carga hacia los terminales y depósitos, que el acceso para vehículos livianos
   seguía habilitado y que se suspendió la recalada del crucero Viking Polaris.
   Leída con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207200104/https://www.atacamanoticias.cl/2026/11/10/movilizacion-de-camioneros-impide-ingreso-de-carga-al-puerto-de-iquique-y-suspende-arribo-de-crucero
+    fecha: "2026-12-07"
+    snapshot: "20261207200104"
 ---

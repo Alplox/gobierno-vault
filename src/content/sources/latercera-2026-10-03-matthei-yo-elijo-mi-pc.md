@@ -11,4 +11,9 @@ notas: >-
   fiscales y con su advertencia de campaña sobre un ajuste de US$6 mil millones.
   El video y las citas completas están transcritos por CNN Chile, Cooperativa y
   Chilevisión.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261005074946/https://www.latercera.com/politica/noticia/matthei-arremete-contra-el-gobierno-por-el-fin-del-programa-yo-elijo-mi-pc-sabia-que-esto-iba-a-suceder/
+    fecha: "2026-12-07"
+    snapshot: "20261005074946"
 ---

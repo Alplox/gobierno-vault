@@ -10,4 +10,9 @@ notas: >-
   paywall; el texto completo se verificó en la reproducción gratuita de Emol y en el
   espejo de unwall.app. Se conserva la URL original del artículo. El respaldo en Wayback
   corresponde al espejo de unwall.app, que sí contiene el texto de la columna.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208155822/https://www.elmercurio.com/blogs/Registro/Login.aspx
+    fecha: "2026-12-08"
+    snapshot: "20261208155822"
 ---

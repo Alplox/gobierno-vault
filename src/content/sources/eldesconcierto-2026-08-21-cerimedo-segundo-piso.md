@@ -14,4 +14,9 @@ notas: "Sistematiza la investigación de El Mostrador con las cifras oficiales
   Dülger en Casa Común no demuestra relación directa con Cerimedo y que la
   acusación sobre 'Make Chile Fome Again' no corresponde presentarla como hecho
   establecido. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261011115348/https://eldesconcierto.cl/actualidad/fernando-cerimedo-y-los-vinculos-que-llegan-el-rechazo-al-segundo-piso-la-moneda-n5461567
+    fecha: "2026-12-06"
+    snapshot: "20261011115348"
 ---

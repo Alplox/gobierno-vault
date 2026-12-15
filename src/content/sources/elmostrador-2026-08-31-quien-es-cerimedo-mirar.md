@@ -12,4 +12,9 @@ notas: >-
   dirección de la Secom, las imputaciones bolivianas, la negativa de Kast a reconocer
   trabajo de campaña y los oficios anunciados por diputados de oposición al Servel y
   a La Moneda. Evento 20260818-14.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261004073920/https://www.elmostrador.cl/noticias/pais/2026/08/31/quien-es-fernando-cerimedo-y-por-que-hay-que-mirar-con-atencion-lo-que-pase-con-el
+    fecha: "2026-12-06"
+    snapshot: "20261004073920"
 ---

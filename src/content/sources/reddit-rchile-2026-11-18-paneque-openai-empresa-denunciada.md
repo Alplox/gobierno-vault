@@ -13,4 +13,9 @@ notas: >-
   whiteredandblack -99-, Big-Persimmon-9567 -57-, moonthekidd -45-, Trububbl3
   -31- y Teddythehead -41-. Aporta reacciones y no respalda cifras por sí solo;
   la mención a que La Tercera publicó el memorándum no se verificó en esa fecha.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208165733/https://www.reddit.com/r/chile/comments/1xzgoqs/una_empresa_denunciada_en_su_pa%C3%ADs_y_estado_tere
+    fecha: "2026-12-08"
+    snapshot: "20261208165733"
 ---

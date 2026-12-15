@@ -13,4 +13,9 @@ notas: >-
   experiencias similares y advertencias de otros usuarios. Sin respaldo en
   Wayback, Save Page Now devolvió HTTP 520 sin URL canónica; texto y puntajes
   verificados con el clipping entregado.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261127192453/https://www.reddit.com/r/chile/comments/1xjxnyc/me_siento_un_fracaso_solo_y_con_cada_vez_menos/
+    fecha: "2026-12-07"
+    snapshot: "20261127192453"
 ---

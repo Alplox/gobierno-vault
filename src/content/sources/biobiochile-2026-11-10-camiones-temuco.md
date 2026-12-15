@@ -12,4 +12,9 @@ notas: >-
   biministro de Economía y Minería, Daniel Mas, de que "en algún momento será
   necesario despejar las rutas", aunque el Gobierno seguiría privilegiando el
   diálogo. Leída con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261111113858/https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/11/10/mas-de-100-camiones-ingresan-a-area-urbana-de-temuco-en-medio-de-movilizacion-por-alza-de-combustibles.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261111113858"
 ---

@@ -13,4 +13,9 @@ notas: >-
   prórroga de la Ley de Protección de Datos Personales, la falta de gobernanza
   multiactor y el riesgo para datos estatales como ClaveÚnica y FONASA.
   Transcripción aportada por el usuario.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261121043145/https://www.youtube.com/watch?v=j0D0oiH8ymU&feature=youtu.be
+    fecha: "2026-12-07"
+    snapshot: "20261121043145"
 ---

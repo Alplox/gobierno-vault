@@ -15,4 +15,9 @@ notas: "Síntesis de El Desconcierto (25-ago-2026 08:18) que replica la
   controversias posteriores (minuta 'quiebra', protocolo); oficios de
   Araya/Manouchehri/Santana al Servel y La Moneda; Costabal no respondió.
   Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260826054754/https://eldesconcierto.cl/actualidad/fernando-cerimedo-y-sus-nexos-la-moneda-jefe-la-secom-kast-trabajo-el-el-rechazo-n5461643
+    fecha: "2026-12-06"
+    snapshot: "20260826054754"
 ---

@@ -13,4 +13,9 @@ notas: >-
   cualquiera de los dos sentidos y en 4.400 pesos el cruce de la Ruta del Itata,
   de unos 100 kilómetros, y pide transparentar con qué concesionarias de
   regiones existen conversaciones
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208152736/https://www.nubleactual.cl/region-de-nuble/en-regiones-estan-los-peajes-mas-caros-de-chile-diputado-martinez-pide-al-gobierno-incluir-a-autopistas-interurbanas-en-renegociacion-de-contratos
+    fecha: "2026-12-08"
+    snapshot: "20261208152736"
 ---

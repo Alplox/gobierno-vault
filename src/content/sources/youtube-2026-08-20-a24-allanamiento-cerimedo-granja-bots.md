@@ -27,4 +27,9 @@ notas: "Emisión en vivo del canal argentino A24 la noche del jueves 20-ago desd
   audiencia. Complementaria: los mismos hechos están en prensa (Clarín,
   Página/12 vía El Ciudadano); su valor propio es el acta policial y la
   entrevista al ministro."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260822201816/https://www.youtube.com/watch?v=05rg65fD5Ao
+    fecha: "2026-12-06"
+    snapshot: "20260822201816"
 ---

@@ -14,4 +14,9 @@ notas: "Fuente primaria oficial: video de la cadena nacional del 5 de agosto de
   reforma constitucional para consagrar la seguridad como deber del Estado y la
   meta de aprobar todas las herramientas antes de Navidad. Incluye la frase 'no
   hay marcha atrás' y las cifras al 26 de julio."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260806043410/https://www.youtube.com/watch?v=9-amwvyUYdQ&list=PL_JxilfvWIrj57gyc0aZIAYd-viIOx7IX&index=45
+    fecha: "2026-12-06"
+    snapshot: "20260806043410"
 ---

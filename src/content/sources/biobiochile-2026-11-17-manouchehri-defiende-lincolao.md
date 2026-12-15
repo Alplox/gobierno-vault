@@ -11,4 +11,9 @@ notas: >-
   y, a su juicio, humilla en público a la ministra Lincolao, y recuerda su
   defensa previa frente a los reparos del Segundo Piso a la indicación de
   inteligencia artificial. Verificada con fetch vía r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261118045736/https://www.biobiochile.cl/noticias/nacional/chile/2026/11/17/manouchehri-defiende-a-lincolao-tras-criticas-de-arenas-la-humilla-en-publico-y-a-rabat-lo-blindan.shtml
+    fecha: "2026-12-07"
+    snapshot: "20261118045736"
 ---

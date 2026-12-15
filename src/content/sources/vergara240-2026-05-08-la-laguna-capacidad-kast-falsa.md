@@ -16,4 +16,9 @@ notas: "Fact-check de Verifica UDP (Vergara 240, Escuela de Periodismo UDP,
   población penal era mayor a la que describió. Cita además que el penal fue
   inaugurado el 16-ene-2025 por Boric y el ministro Jaime Gajardo, y que el
   funcionamiento total sería en 540 días desde la inauguración."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260517063351/https://vergara240.udp.cl/es-falso-que-la-carcel-la-laguna-tiene-entre-200-y-300-presos-y-que-su-capacidad-es-para-3-000-reclusos/
+    fecha: "2026-12-06"
+    snapshot: "20260517063351"
 ---

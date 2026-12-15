@@ -11,4 +11,9 @@ notas: "Fiscalía de Atacama pidió ampliar la detención de dos hombres y una m
   antes de la formalización por el cúmulo de diligencias de la Unidad
   Anticorrupción y Litigación Estratégica; el prófugo seguía buscado en Atacama
   y el resto del país."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260907081119/https://www.latercera.com/nacional/noticia/amplian-detencion-de-tres-funcionarios-vinculados-a-fuga-de-condenado-por-homicidio-en-copiapo/
+    fecha: "2026-12-06"
+    snapshot: "20260907081119"
 ---

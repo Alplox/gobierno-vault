@@ -10,4 +10,9 @@ notas: >-
   el reconocimiento de la recesión por parte de Jorge Quiroz. Aporta la
   proyección internacional del hecho; el texto es un despacho de la agencia
   y no una crónica independiente.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261120105326/https://gestion.pe/mundo/internacional/quiroz-dice-que-la-recesion-en-chile-sera-corta-y-el-repunte-vendra-rapido-noticia/
+    fecha: "2026-12-07"
+    snapshot: "20261120105326"
 ---

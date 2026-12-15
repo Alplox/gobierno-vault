@@ -12,4 +12,9 @@ notas: >-
   de $170 por litro y un costo semanal estimado de US$80 millones. La propia
   nota advierte que no pudo verificar por una vía independiente la formalización
   del retiro. Leída con read_url.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208162023/https://www.redimin.cl/gobierno-retira-proyecto-para-limitar-alzas-de-combustibles-y-abre-incertidumbre-sobre-costos-del-transporte
+    fecha: "2026-12-08"
+    snapshot: "20261208162023"
 ---

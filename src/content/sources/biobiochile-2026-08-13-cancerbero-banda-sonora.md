@@ -15,4 +15,9 @@ notas: "Verificada por lectura directa (vía mirror). Análisis de la
   Parade, crítica al gasto militar y al capitalismo, de una banda con posiciones
   de izquierda/antiautoritarias (Tom Morello se define socialista), cuyo
   incidente con Steve Forbes en SNL 1996 se rememora. Evento 20260813-1."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260816071829/https://www.biobiochile.cl/noticias/nacional/chile/2026/08/13/rage-against-the-machine-y-nsync-contradictoria-banda-sonora-del-gobierno-para-publicitar-operativo.shtml
+    fecha: "2026-12-06"
+    snapshot: "20260816071829"
 ---

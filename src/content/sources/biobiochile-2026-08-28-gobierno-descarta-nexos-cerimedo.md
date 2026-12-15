@@ -15,4 +15,9 @@ notas: "BioBioChile (28-ago-2026 19:49). Subsecretario del Interior Maximo Pavez
   Irarrazaval y Costabal en Casa Comun, y modus operandi granja bots con
   Milei/Bolsonaro/Rodrigo Paz. Contrapeso oficial esencial para reducir sesgo.
   Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260830102147/https://www.biobiochile.cl/noticias/nacional/chile/2026/08/28/gobierno-de-kast-descarta-nexos-con-fernando-cerimedo-rey-de-los-trolls-no-hay-vinculo-alguno.shtml
+    fecha: "2026-12-06"
+    snapshot: "20260830102147"
 ---

@@ -15,4 +15,9 @@ notas: "Hilo de reacción comunitaria (complementario, no fuente de datos):
   Ackerman', Make Chile Fome Again) y relatos sobre astroturfing durante la
   campaña. Los hechos están cubiertos por El Mostrador, El País, BioBioChile y
   El Ciudadano."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260821013154/https://www.reddit.com/r/chile/comments/1vu1s9b/la_detenci%C3%B3n_del_rey_de_los_trolls_y_el_suicidio/
+    fecha: "2026-12-06"
+    snapshot: "20260821013154"
 ---

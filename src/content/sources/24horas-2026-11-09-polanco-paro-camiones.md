@@ -14,4 +14,9 @@ notas: >-
   Agricultura, y afirma que no los representan las confederaciones de Sergio
   Pérez y Manuel Araya. Freddy Martínez reporta decenas de vehículos entre Los
   Ángeles y el Salto del Laja y una protesta en el Maule. Leída con read_url.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261109182512/https://www.24horas.cl/actualidad/nacional/camioneros-paro-petroleo-sur
+    fecha: "2026-12-07"
+    snapshot: "20261109182512"
 ---

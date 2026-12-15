@@ -11,4 +11,9 @@ notas: Cronica y análisis del día siguiente. Corrobora la agenda de más de 30
   para esquivar las recientes derrotas del Ejecutivo ante el TC (Ley de Escuelas
   Protegidas y quinto estado de excepción) y como el anuncio de mayor alcance
   político. Cita a Arrau y la meta.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260807105040/https://www.latercera.com/politica/noticia/los-anuncios-de-seguridad-de-kast-reforma-constitucional-mas-atribuciones-policiales-y-ofensiva-contra-el-crimen-organizado/
+    fecha: "2026-12-06"
+    snapshot: "20260807105040"
 ---

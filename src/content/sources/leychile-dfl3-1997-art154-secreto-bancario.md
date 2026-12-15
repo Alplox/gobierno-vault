@@ -19,4 +19,9 @@ notas: "Norma vigente (última modificación 17-dic-2025, verificada por lectura
   resolución fundada del art. 236 CPP, pueden requerir todos los antecedentes de
   las personas investigadas. Base del debate del secreto bancario en 2026
   (eventos 20260807-9/10 y 20260812-3)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261017133415/https://www.bcn.cl/leychile/Navegar?idNorma=83135
+    fecha: "2026-12-06"
+    snapshot: "20261017133415"
 ---

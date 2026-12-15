@@ -13,4 +13,9 @@ notas: "ADN Radio (16-ago-2026): el exgeneral director de Carabineros Ricardo
   restrictivo'; se suma a los cuestionamientos del exministro de Justicia Jaime
   Gajardo; también defendió un rol policial en la conducción del nuevo estado de
   excepción. Amplía el evento 20260813-1. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260827183654/https://www.adnradio.cl/2026/08/16/se-corre-un-riesgo-ricardo-yanez-cuestiona-transmision-en-vivo-de-operacion-cancerbero/
+    fecha: "2026-12-06"
+    snapshot: "20260827183654"
 ---

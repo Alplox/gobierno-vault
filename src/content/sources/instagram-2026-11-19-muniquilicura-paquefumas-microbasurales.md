@@ -13,4 +13,9 @@ notas: >-
   consulta registraba 54,3 mil reproducciones y 1,1 mil me gusta. Fuente
   primaria de la reacción de una cuenta gubernamental; el texto se verificó
   contra la cobertura de prensa del mismo día.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261120182822/https://www.instagram.com/reel/Df7iv7RxTuU/
+    fecha: "2026-12-07"
+    snapshot: "20261120182822"
 ---

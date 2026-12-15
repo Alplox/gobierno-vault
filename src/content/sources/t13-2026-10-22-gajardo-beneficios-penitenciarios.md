@@ -14,4 +14,9 @@ notas: "El exministro de Justicia Jaime Gajardo (Radio Infinita) sostiene que Ra
   que, aun antes de la exclusión legal de 2022, el ministerio rechazaba las
   solicitudes de quienes habían cometido delitos sexuales contra menores y que la
   posición tenía por objetivo la protección de las víctimas."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261022222242/https://www.t13.cl/noticia/politica/gajardo-advierte-rebaja-condena-sentenciados-por-delitos-sexuales-podria-tener-22-10-2026
+    fecha: "2026-12-07"
+    snapshot: "20261022222242"
 ---

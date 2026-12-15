@@ -135,31 +135,31 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 
 > Generado por `pnpm run generate-index` (no editar a mano). Para el índice por evento ver `EVENTS_INDEX.md`.
 
-**Total de eventos:** 2233
+**Total de eventos:** 2352
 
-**Cobertura de fuentes:** 1768 de 2233 eventos con 3+ fuentes (465 requieren más fuentes para reducir sesgo)
+**Cobertura de fuentes:** 1890 de 2352 eventos con 3+ fuentes (462 requieren más fuentes para reducir sesgo)
 
 **Eventos por año:**
-- 2026: 1777
-- 2025: 102
-- 2024: 47
-- 2023: 37
-- 2022: 38
+- 2026: 1861
+- 2025: 111
+- 2024: 48
+- 2023: 38
+- 2022: 41
 - 2021: 26
 - 2020: 58
-- 2019: 52
-- 2018: 5
+- 2019: 56
+- 2018: 7
 - 2017: 2
 - 2016: 6
 - 2015: 11
-- 2014: 7
-- 2013: 2
-- 2012: 5
+- 2014: 8
+- 2013: 4
+- 2012: 6
 - 2011: 5
 - 2010: 7
-- 2009: 6
+- 2009: 7
 - 2008: 1
-- 2007: 1
+- 2007: 2
 - 2006: 3
 - 2005: 1
 - 2003: 1
@@ -179,36 +179,45 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - 1972: 1
 - 1971: 3
 - 1969: 2
+- 1960: 1
+- 1957: 1
+- 1954: 1
+- 1951: 1
+- 1945: 1
+- 1939: 1
+- 1923: 1
+- 1922: 1
+- 1921: 1
 
 **Temas más frecuentes (Top 10):**
-- Politica (811)
-- Justicia (643)
-- Economia (496)
-- Defensa y seguridad (375)
-- Derechos humanos (299)
-- Gobierno y gestion presidencial (294)
-- Administración pública (273)
-- Proceso legislativo (231)
-- Relaciones internacionales (205)
-- Finanzas publicas (195)
+- Politica (837)
+- Justicia (678)
+- Economia (519)
+- Defensa y seguridad (379)
+- Gobierno y gestion presidencial (326)
+- Derechos humanos (320)
+- Administración pública (282)
+- Proceso legislativo (238)
+- Relaciones internacionales (211)
+- Finanzas publicas (197)
 
 **Tipos de eventos más frecuentes (Top 10):**
-- accion (492)
-- declaracion (321)
-- investigacion (285)
-- reaccion (205)
-- resultado (197)
-- publicacion (191)
-- anuncio (159)
-- fallo_judicial (146)
-- entrevista (65)
-- votacion (51)
+- accion (536)
+- declaracion (332)
+- investigacion (295)
+- resultado (210)
+- reaccion (210)
+- publicacion (195)
+- anuncio (162)
+- fallo_judicial (157)
+- entrevista (69)
+- votacion (54)
 
 **Entidades registradas:**
-- Personas: 3066
-- Organizaciones: 1875
+- Personas: 3132
+- Organizaciones: 1940
 - Cifras: 46
-- Fuentes: 14484
+- Fuentes: 15451
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 

@@ -12,4 +12,9 @@ notas: >-
   Metadatos (título, canal y fecha) verificados con oEmbed oficial y la página
   del video. No se cita contenido alguno de este registro. No se pudo generar
   snapshot externo; Wayback falló al intentar Save Page Now.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261126060115/https://www.youtube.com/watch?v=rTgDgnHTxgE
+    fecha: "2026-12-07"
+    snapshot: "20261126060115"
 ---

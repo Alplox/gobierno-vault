@@ -13,4 +13,9 @@ notas: >-
   Recoge además la advertencia del diputado Raúl Soto sobre informes de
   Gendarmería y la intervención del defensor de la niñez. Transcripción aportada
   por el usuario.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261202084323/https://www.youtube.com/watch?v=sCMBq3vk8S0&feature=youtu.be
+    fecha: "2026-12-07"
+    snapshot: "20261202084323"
 ---

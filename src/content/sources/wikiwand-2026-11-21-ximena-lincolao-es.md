@@ -13,4 +13,9 @@ notas: >-
   condicion de primera mujer mapuche en un gabinete chileno. Las fuentes que
   cita en sus notas al pie, BCN Mujeres Científicas, Emol, Ciper, Ex-Ante,
   Authority Magazine y AFGE, ya estan documentadas en el vault. Secundaria.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206185540/https://www.wikiwand.com/es/Ximena_Lincolao
+    fecha: "2026-12-06"
+    snapshot: "20261206185540"
 ---

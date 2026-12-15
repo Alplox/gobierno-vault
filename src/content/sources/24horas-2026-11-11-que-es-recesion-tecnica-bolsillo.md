@@ -12,4 +12,9 @@ notas: >-
   alimentos y las proyecciones de la EEE de noviembre para 2027 y 2028.
   Cita a Ignacio Mieres (XTB), Francisco Castañeda (Universidad Central),
   Natalia Paredes (Cheaf) y Jorge Hermann (Universidad de Chile).
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119073411/https://www.24horas.cl/actualidad/economia/que-es-recesion-tecnica-chile-como-afecta
+    fecha: "2026-12-07"
+    snapshot: "20261119073411"
 ---

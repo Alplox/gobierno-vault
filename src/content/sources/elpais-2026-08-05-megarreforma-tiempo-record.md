@@ -15,4 +15,9 @@ notas: Cobertura internacional del despacho de la megarreforma, verificada por
   pérdidas según el MOP), la rebaja del impuesto corporativo 27% a 23% (primera
   en cuatro décadas), los tres vetos supresivos y los tres requerimientos ante
   el TC.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260805032445/https://elpais.com/chile/2026-08-05/kast-logra-aprobar-su-megarreforma-economica-en-el-congreso-en-el-tiempo-record-de-tres-meses.html
+    fecha: "2026-12-06"
+    snapshot: "20260805032445"
 ---

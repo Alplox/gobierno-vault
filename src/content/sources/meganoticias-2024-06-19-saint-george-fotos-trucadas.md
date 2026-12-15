@@ -13,4 +13,9 @@ notas: Verificada por lectura directa. El 29-feb-2024 comenzaron a circular
   degradante contra menores y producción, difusión y almacenamiento de
   pornografía infantil; Marggie Muñoz (Superintendencia de Educación) señaló que
   el colegio tenía obligación de denunciar.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260721222918/https://www.meganoticias.cl/nacional/450580-caso-alumnos-colegio-saint-george-fotos-trucadas-companeras-inteligencia-artificial-brk-19-6-2024.html
+    fecha: "2026-12-06"
+    snapshot: "20260721222918"
 ---

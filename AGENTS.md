@@ -140,7 +140,7 @@ Estadisticas del vault: ver `README.md` › Estadísticas del vault (sección au
 | Catalogo sitemaps + YouTube (sync, search, cobertura historica) **(obligatorio)** | `.agents/skills/sitemaps/SKILL.md` |
 | Fetch/paywall, navegador real (Puppeteer/nodriver), PDF/Office/OCR, video transcript, ripgrep, mirrors **(obligatorio)** | `.agents/skills/tools/SKILL.md` |
 | Fuente gubernamental directa (Presidencia, ministerios, BCN, Cámara/Senado, servicios) — anti-sesgo (si toca Estado/cifra/voto) | `.agents/skills/fuentes-gubernamentales/SKILL.md` |
-| Redes sociales / reacciones comunitarias / verificacion imagen-viral (si toca Reddit/X/FB) | `.agents/skills/social-media/SKILL.md`; para búsqueda social ampliada usar `pnpm run social-search -- "<tema>"` (wrapper `last30days` fijado, solo Reddit/X/YouTube, sin cookies/Store/publicación) |
+| Redes sociales / reacciones comunitarias / verificacion imagen-viral (si toca Reddit/X/FB) | `.agents/skills/social-media/SKILL.md`; para búsqueda social ampliada usar `pnpm run social-search -- "<tema>"` (wrapper `last30days` fijado, solo Reddit/X/YouTube, sin cookies/Store/publicación); para leer un post usar `pnpm run social-fetch -- <URL>` |
 | Gabinete, `cargos[]`, Cuentas Publicas (si toca gabinete) | `.agents/skills/gabinete/SKILL.md` |
 | Tocar timeline/rail, grafo, filtros `/events`, View Transitions, TTS, estilos | `.agents/skills/frontend/SKILL.md` |
 | Build falla, validate, deploy, pnpm, Cloudflare, Tailwind | `.agents/skills/build-deploy/SKILL.md` |

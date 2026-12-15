@@ -19,4 +19,9 @@ notas: "Fact-check publicado el 24-ago-2026 (19:45 UTC) que califica como FALSA
   Infobae (mayo-2023): 'El año pasado me la pasé viajando porque estaba
   trabajando para la campaña contra la propuesta de la nueva Constitución en
   Chile'. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206203649/https://www.fastcheck.cl/2026/08/24/la-mujer-en-esta-foto-con-fernando-cerimedo-no-es-la-diputada-paz-charpentier
+    fecha: "2026-12-06"
+    snapshot: "20261206203649"
 ---

@@ -21,4 +21,9 @@ notas: >-
   la CTA. Fundó Innova Neen con sus hermanas en 2020 para llevar programas
   tecnológicos con historias de héroes mapuche y de otros pueblos
   originarios.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260711031551/https://www.youtube.com/watch?v=38HZnP48s2I
+    fecha: "2026-12-06"
+    snapshot: "20260711031551"
 ---

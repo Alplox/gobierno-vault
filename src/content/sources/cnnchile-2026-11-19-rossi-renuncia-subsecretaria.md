@@ -10,4 +10,9 @@ notas: >-
   Presidencia que acepta la renuncia y designa a Carolina Calvo como
   subsecretaria subrogante; reconstruye los despidos y las versiones de Rossi
   y Lincolao. Verificado con el texto aportado por el usuario.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261121223500/https://www.cnnchile.com/pais/remezon-en-el-ministerio-de-ciencia-carolina-rossi-presenta-su-renuncia-a-la-subsecretaria/
+    fecha: "2026-12-07"
+    snapshot: "20261121223500"
 ---

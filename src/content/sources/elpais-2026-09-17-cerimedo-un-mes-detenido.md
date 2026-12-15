@@ -13,4 +13,9 @@ notas: >-
   imputación del 8 de septiembre, la negativa de la CAF a reconocer vínculo
   contractual, la comisión investigadora de la Cámara de Diputados de Chile y la
   indagatoria penal por delitos informáticos. Evento 20260818-14.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261004181601/https://elpais.com/america/2026-09-17/fernando-cerimedo-el-estratega-digital-de-la-derecha-latinoamericana-caido-en-desgracia.html
+    fecha: "2026-12-06"
+    snapshot: "20261004181601"
 ---

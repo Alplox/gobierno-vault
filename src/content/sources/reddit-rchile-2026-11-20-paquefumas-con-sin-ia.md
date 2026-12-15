@@ -15,4 +15,9 @@ notas: >-
   de la industria audiovisual sostiene que la exigencia era que no se viera IA
   y otro advierte que la etiqueta de Meta a veces se aplica a arte humano;
   ambas afirmaciones se registran como lo que son, sin verificación adicional.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261120232309/https://www.reddit.com/r/chile/comments/1y16dlv/bueno_entonces_fue_con_o_sin_ia/
+    fecha: "2026-12-07"
+    snapshot: "20261120232309"
 ---

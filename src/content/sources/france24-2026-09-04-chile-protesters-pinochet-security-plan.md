@@ -16,4 +16,9 @@ notas: "Despacho AFP del 04-09-2026 (foto Eduardo Vasquez): cientos de
   década atrás), llegada del Tren de Aragua; reformas sin debate en el Congreso,
   con críticas de DD.HH., oposición y sectores oficialistas. Verificada por
   lectura completa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260905161245/https://www.france24.com/en/live-news/20260904-chile-protesters-see-shades-of-pinochet-in-new-security-plan
+    fecha: "2026-12-06"
+    snapshot: "20260905161245"
 ---

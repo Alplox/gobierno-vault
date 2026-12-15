@@ -19,4 +19,9 @@ notas: "Medio argentino afín al PTS (matiz editorial pronunciado; usar solo por
   descargo en X de Javier Negre desmarcándose; foto del allanamiento muestra
   dinero y una placa entregada por Rodrigo Paz. Las afirmaciones de Beller sobre
   los audios son declaraciones de la víctima, no hecho establecido."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261012020557/https://www.laizquierdadiario.com/Caso-Cerimedo-Nadia-Beller-podria-declarar-en-Argentina-lo-que-sabe-de-las-coimas-de-Karina
+    fecha: "2026-12-06"
+    snapshot: "20261012020557"
 ---

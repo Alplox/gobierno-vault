@@ -13,4 +13,9 @@ notas: "Verificación de tres afirmaciones de la cadena nacional ACOT del
   por sorpresa, según CEAD); (3) #Real 'los ingresos irregulares por nuestras
   fronteras cayeron un 86,5%' (1.175 ingresos irregulares ene-jul 2026 vs 8.610
   en 2025, validado por Sermig; 11.242 denuncias por paso no habilitado, -33%)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260809233626/https://www.fastcheck.cl/2026/08/06/fact-checking-a-la-segunda-cadena-nacional-del-presidente-jose-antonio-kast/
+    fecha: "2026-12-06"
+    snapshot: "20260809233626"
 ---

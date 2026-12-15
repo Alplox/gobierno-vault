@@ -10,4 +10,9 @@ notas: >-
   Bloch está radicado en Chile desde los 15 años y que, sin pertenecer a la
   estructura de la Cancillería, ganó influencia en las definiciones de política
   exterior del Presidente.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261020025058/https://www.noticiaslosrios.cl/2026/09/06/argentino-de-32-anos-es-uno-de-los-principales-asesores-de-kast-en-politica-internacional/
+    fecha: "2026-12-06"
+    snapshot: "20261020025058"
 ---

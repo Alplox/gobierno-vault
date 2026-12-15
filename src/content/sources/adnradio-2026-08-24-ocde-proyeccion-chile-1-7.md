@@ -15,4 +15,9 @@ notas: "Proyecciones OCDE: desaceleración de 2,6% (2025) a 1,7% (2026),
   frente a IA/automatización/transición verde; riesgos: crisis energética
   persistente y tensiones en disponibilidad de ácido sulfúrico para la minería.
   Evento 20260824-7."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260824210710/https://www.adnradio.cl/2026/08/24/ocde-proyecta-caida-del-crecimiento-para-chile-al-17-en-2026-esta-son-las-razones/
+    fecha: "2026-12-07"
+    snapshot: "20260824210710"
 ---

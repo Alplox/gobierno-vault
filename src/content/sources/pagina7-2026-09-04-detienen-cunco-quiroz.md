@@ -11,4 +11,9 @@ notas: Detención en Cunco de un hombre de 44 años por amenazas contra Quiroz;
   Quiroz con disparo en la cabeza en el grupo 'Los Laureles Chile' más foto
   similar de Jaime Guzmán; unidad especializada de la PDI junto al Ministerio
   Público.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206212652/https://www.pagina7.cl/actualidad/detienen-en-cunco-a-hombre-investigado-por-amenazas-en-redes-sociales-contra-ministro-jorge-quiroz
+    fecha: "2026-12-06"
+    snapshot: "20261206212652"
 ---

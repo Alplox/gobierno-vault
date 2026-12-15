@@ -16,4 +16,9 @@ notas: "La megarreforma modifica el artículo 107 de la Ley de Impuesto a la
   el mayor atractivo para segmentos de menores ingresos. Es el respaldo de
   prensa al debate en r/chile sobre 'impuesto cero a las ganancias de acciones'
   (evento 20260804-6)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260823000413/https://www.emol.com/noticias/Economia/2026/08/08/1207911/107-lir-gobierno-megarreforma.html
+    fecha: "2026-12-06"
+    snapshot: "20260823000413"
 ---

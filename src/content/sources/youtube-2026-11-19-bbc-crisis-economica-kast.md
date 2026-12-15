@@ -12,4 +12,9 @@ notas: >-
   Título, canal y fecha verificados con yt-dlp; transcripción y comentarios
   provistos por el usuario. Los comentarios selectos se citan como reacción
   comunitaria, no como fuente de los datos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261123234410/https://www.youtube.com/watch?v=ZdQ2s6c4V-0
+    fecha: "2026-12-07"
+    snapshot: "20261123234410"
 ---

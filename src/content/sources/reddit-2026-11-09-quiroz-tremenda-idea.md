@@ -14,4 +14,9 @@ notas: >-
   de la captura (173 puntos) contrasta el "no hay plata" de marzo de 2026 con la
   propuesta de noviembre y llama a Quiroz "un genio" en tono irónico. Se registra
   como recepción social, no como fuente de datos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161555/https://www.reddit.com/r/chile/comments/1xrupic/ministro_quiroz_y_su_tremenda_idea
+    fecha: "2026-12-08"
+    snapshot: "20261208161555"
 ---

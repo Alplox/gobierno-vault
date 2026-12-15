@@ -14,4 +14,9 @@ notas: >-
   el ministro respondió que las utilidades no dependen del acuerdo para rebajar
   el TAG. Reproduce su explicación sobre la brecha entre el alza de los peajes y
   el ingreso per cápita
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261015131023/https://www.eldinamo.cl/pais/2026/10/13/de-grange-y-rebaja-del-tag-las-autopistas-no-ganan-platacon-prorroga-de-concesiones/
+    fecha: "2026-12-07"
+    snapshot: "20261015131023"
 ---

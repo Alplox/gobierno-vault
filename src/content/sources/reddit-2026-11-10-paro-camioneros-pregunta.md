@@ -12,4 +12,9 @@ notas: >-
   impuesto específico en el PIB, el rol de ENAP y la paridad de importación, y
   la lectura política del paro en un gobierno de derecha. Se registra como
   recepción social, no como fuente de datos.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161732/https://www.reddit.com/r/chile/comments/1xsoiw8/paro_de_camioneros_pregunta
+    fecha: "2026-12-08"
+    snapshot: "20261208161732"
 ---

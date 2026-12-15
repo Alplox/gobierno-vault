@@ -16,4 +16,9 @@ notas: Post del 10 de octubre de 2026 que afirma que Christian Pino confesó en
   respuestas del hilo del 10 de octubre (@AnimadorRorro, @hernan_sr, @dbaeza_,
   @patrickTmz17, @AlzamoraPina, @BEATLERIANO, @Andrezautomata y @RicardoSzalai),
   citadas con su texto literal en el evento 20261008-6.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261012175237/https://x.com/hernan_sr/status/2108896196513120489
+    fecha: "2026-12-07"
+    snapshot: "20261012175237"
 ---

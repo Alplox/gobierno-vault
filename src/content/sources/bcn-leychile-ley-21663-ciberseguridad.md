@@ -13,4 +13,9 @@ notas: >-
   el 1 de marzo de 2025. Verificada el 18-nov-2026: no registra postergación de
   su vigencia; la única modificación en trámite listada es el boletín 18415-18,
   sobre infancia y adolescencia en entornos digitales.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261203122156/https://www.bcn.cl/leychile/navegar?idNorma=1202434
+    fecha: "2026-12-07"
+    snapshot: "20261203122156"
 ---

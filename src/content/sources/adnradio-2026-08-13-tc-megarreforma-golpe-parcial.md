@@ -21,4 +21,9 @@ notas: "Verificada por lectura directa. Detalle del fallo del TC (13-ago-2026,
   el Gobierno y el Senado expusieron Arturo Fermandois y Catalina Salem; por los
   requirentes Jorge Correa Sutil, Diego Pardo y Melissa Mallega. Evento
   20260813-4."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260814073438/https://www.adnradio.cl/2026/08/13/golpe-parcial-del-tc-a-la-megarreforma-declara-inconstitucionales-normas-tributarias-y-ambientales/
+    fecha: "2026-12-06"
+    snapshot: "20260814073438"
 ---

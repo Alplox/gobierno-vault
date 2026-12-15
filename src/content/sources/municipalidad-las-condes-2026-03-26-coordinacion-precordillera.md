@@ -11,4 +11,9 @@ notas: "Nota oficial de la Municipalidad de Las Condes. El 26 de marzo de 2026 l
   externalidades del estadio Claro Arena, abordó la urgencia de obras de
   infraestructura en las quebradas ante la proximidad del invierno, tras el
   aluvión del 31 de enero de 2026."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260811015002/https://www.lascondes.cl/alcaldesa-san-martin-y-delegado-codina-fortalecen-coordinacion-tecnica-por-eventos-masivos-y-seguridad-en-la-precordillera/
+    fecha: "2026-12-07"
+    snapshot: "20260811015002"
 ---

@@ -15,4 +15,9 @@ notas: >-
   jurídico y las consecuencias políticas y sociales. 71% país por mal camino,
   68% pesimismo sobre el futuro, 92% evalúa mal la situación del empleo.
   Verificada por lectura directa de la ficha del estudio.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261110225841/https://cadem.cl/estudios/aprobacion-del-presidente-kast-cae-a-26-3pts-su-nivel-mas-bajo-y-acumula-un-retroceso-de-7-puntos-desde-que-comenzara-el-caso-rabat/
+    fecha: "2026-12-07"
+    snapshot: "20261110225841"
 ---

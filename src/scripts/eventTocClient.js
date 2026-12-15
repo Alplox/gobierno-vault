@@ -166,10 +166,31 @@ function build() {
   }
 
   const mq = window.matchMedia(WIDE_QUERY);
+  // Una sola instancia del grafo: en escritorio se reubica arriba de la línea
+  // de tiempo (rail derecho) y en móvil vuelve a Conexiones. Mover el nodo
+  // conserva listeners, SVG y estado de d3; su ResizeObserver re-encuadra al
+  // cambiar de tamaño. No se duplica markup ni IDs.
+  const railGraph = shell.querySelector('[data-gv-rail-graph]');
+  const ego = shell.querySelector('[data-gv-ego-widget]');
+  let egoHome = null;
+  function placeEgo(wide) {
+    if (!railGraph || !ego) return;
+    // Sin línea de tiempo el rail no existe en la página (no-timeline): el
+    // grafo se queda en Conexiones.
+    if (wide && hasTimeline) {
+      if (ego.parentElement !== railGraph) {
+        egoHome = egoHome ?? { parent: ego.parentElement, next: ego.nextSibling };
+        railGraph.appendChild(ego);
+      }
+    } else if (ego.parentElement === railGraph && egoHome) {
+      egoHome.parent.insertBefore(ego, egoHome.next);
+    }
+  }
   function applyMode() {
     const wide = mq.matches;
     shell.classList.toggle('is-enhanced', wide);
     shell.classList.toggle('no-timeline', !hasTimeline);
+    placeEgo(wide);
     // En escritorio la línea de tiempo ya está siempre visible en el rail:
     // enlace redundante y que además sabotearía el resaltado del TOC.
     const hideTimelineLink = wide && hasTimeline;
@@ -191,6 +212,11 @@ function build() {
     window.removeEventListener('resize', onScroll);
     mq.removeEventListener('change', applyMode);
     mobileBar?.removeEventListener('toggle', onBarToggle);
+    // Deja el grafo en su lugar original: el próximo build parte de Conexiones
+    // y no perdería la referencia de vuelta si el viewport se angosta.
+    if (ego && egoHome && ego.parentElement === railGraph) {
+      egoHome.parent.insertBefore(ego, egoHome.next);
+    }
   };
 }
 

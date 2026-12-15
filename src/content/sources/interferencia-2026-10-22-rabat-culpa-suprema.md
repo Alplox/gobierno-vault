@@ -23,4 +23,9 @@ notas: "Seguimiento publicado el 22-oct-2026 (06:00). Rabat reconoce que los
   reparación' y la decisión 'representa un retroceso para la protección efectiva
   de la niñez'. Menciona la tesis del PC de que las rebajas anticipan indultos a
   condenados por violaciones a los derechos humanos."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261102065330/https://interferencia.cl/articulos/rabat-culpa-la-suprema-por-56-decretos-que-rebajaron-condena-pederastas
+    fecha: "2026-12-07"
+    snapshot: "20261102065330"
 ---

@@ -12,4 +12,9 @@ notas: >-
   centrado en el incentivo al uso del automóvil, el efecto sobre el transporte
   público y el reajuste por IPC previo a la rebaja. Sin métricas de interacción
   porque el clipping no las trae
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208153710/https://www.reddit.com/r/chile_transporte/comments/1x4ihjb/presidente_kast_anuncia_rebaja_de_hasta_25_en
+    fecha: "2026-12-08"
+    snapshot: "20261208153710"
 ---

@@ -12,4 +12,9 @@ notas: >-
   julio de 2026 y sostiene que se creó un peligro público y se vulneraron leyes de
   competencia desleal. Primera demanda de este tipo presentada por un estado de EE.UU.
   Recoge la respuesta del portavoz Drew Pusateri.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261121193724/https://www.bbc.com/news/articles/c6wy4xv2mxglo
+    fecha: "2026-12-07"
+    snapshot: "20261121193724"
 ---

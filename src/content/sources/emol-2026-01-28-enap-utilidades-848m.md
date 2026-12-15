@@ -11,4 +11,9 @@ notas: "Resultados 2025 de ENAP: utilidades récord de US$847,8 millones (+108%
   quinto año consecutivo de ganancias (2021-2025) y deuda financiera bruta
   reducida a US$3.103 millones. Valida los dichos de Giorgio Jackson en su cruce
   con Constanza Hube (agosto 2026)."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261019133140/https://www.emol.com/noticias/Economia/2026/01/28/1189878/enap-cierra-financiero-2025.html
+    fecha: "2026-12-06"
+    snapshot: "20261019133140"
 ---

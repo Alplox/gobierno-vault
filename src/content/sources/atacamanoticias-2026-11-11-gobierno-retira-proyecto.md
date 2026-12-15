@@ -12,4 +12,9 @@ notas: >-
   reingresarlo esa misma semana. La iniciativa había ingresado la noche del
   martes con discusión inmediata y estaba prevista para votarse el 16 de
   noviembre. Leída con defuddle.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207200149/https://www.atacamanoticias.cl/2026/11/11/a-menos-de-24-horas-de-su-ingreso-gobierno-retira-proyecto-de-ley-para-frenar-alza-de-combustibles
+    fecha: "2026-12-07"
+    snapshot: "20261207200149"
 ---

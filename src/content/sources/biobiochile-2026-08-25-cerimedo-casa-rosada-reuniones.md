@@ -17,4 +17,9 @@ notas: "Replica despacho de EFE: el portavoz presidencial argentino Adrián
   Javier Negre y La Derecha Diario se desvinculan formalmente (acuerdo de venta
   de participación); Ravier pidió esperar a la justicia boliviana. Evento
   20260818-14."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260829085234/https://www.biobiochile.cl/noticias/internacional/america-latina/2026/08/25/gobierno-argentino-confirma-que-cerimedo-tuvo-reuniones-en-la-casa-rosada-durante-2024-fernando.shtml
+    fecha: "2026-12-06"
+    snapshot: "20260829085234"
 ---

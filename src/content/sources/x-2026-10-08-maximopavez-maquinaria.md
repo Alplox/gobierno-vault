@@ -10,4 +10,9 @@ notas: Declaración del subsecretario del Interior, Máximo Pavez, durante la
   través de la unidad de emergencia del Ministerio del Interior. Fuente primaria
   de la acción estatal temprana; el despliegue posterior quedó documentado por
   prensa.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261008211927/https://x.com/MaximoPavezC/status/2108295892453507453
+    fecha: "2026-12-07"
+    snapshot: "20261008211927"
 ---

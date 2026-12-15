@@ -11,4 +11,9 @@ notas: Informe municipal del 24 de junio de 2026 presentado en el COGRID comunal
   febrero y otra por adjudicarse el 23 de octubre. La directora de Senapred,
   Alicia Cebrián, calificó el desastre como fenómeno súbito. El artículo migró
   en octubre de 2026 de /noticias/ a /noticia/; esta ficha usa la URL vigente.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261019173627/https://www.t13.cl/noticia/reportajes-teletrece/documento-interno-las-condes-advirtio-junio-riesgo-aluvion-tras-incen-9-10-2026
+    fecha: "2026-12-07"
+    snapshot: "20261019173627"
 ---

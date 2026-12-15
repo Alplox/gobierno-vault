@@ -11,4 +11,9 @@ notas: "Nota internacional publicada el 03-sep-2026 a las 20:16 UTC sobre la
   cifras a reportes de medios chilenos y a publicaciones en redes sociales,
   sin verificación propia. Cita la convocatoria a través de TeleSur y estima
   la magnitud en cien mil estudiantes sin fuente identificada."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206211612/https://ultimasnoticias.com.ve/miranda/crean-clubes-de-emprendimiento-comunal-en-ocumare-del-tuy-con-herramientas-digitales
+    fecha: "2026-12-06"
+    snapshot: "20261206211612"
 ---

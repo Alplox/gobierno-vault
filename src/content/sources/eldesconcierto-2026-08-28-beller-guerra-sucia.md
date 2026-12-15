@@ -18,4 +18,9 @@ notas: "Réplica de El Desconcierto (28-ago-2026 19:06) de la entrevista de El
   frustrado, enriquecimiento ilícito, drogas). No aporta verificación
   independiente; registra como declaración de la víctima. Verificada por lectura
   directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261013060945/https://eldesconcierto.cl/actualidad/hacian-bastante-guerra-sucia-expareja-cerimedo-revela-cercania-kast-y-modus-operandi-bots-chile-n5461816
+    fecha: "2026-12-06"
+    snapshot: "20261013060945"
 ---

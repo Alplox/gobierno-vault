@@ -11,4 +11,9 @@ notas: >-
   servicios para presentar propuestas de inteligencia artificial, según el registro de
   la Ley de Lobby. BioBioChile del 17-nov reproduce el detalle de las reuniones, los
   organismos y los temas tratados.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261117152608/https://www.df.cl/df-lab/tech-empresas/las-desconocidas-reuniones-de-lobby-que-sostuvo-spacexai-de-elon-musk-para
+    fecha: "2026-12-07"
+    snapshot: "20261117152608"
 ---

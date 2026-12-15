@@ -12,4 +12,9 @@ notas: >-
   información reservada, dónde se almacenaría, si serviría para entrenar modelos y si
   hubo evaluación de riesgos. Cuestiona el comité conjunto y pregunta por los $412
   millones del Presupuesto 2027 para cómputo de IA.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261118091731/https://www.cnnchile.com/pais/diputada-yeomans-fa-oficia-a-ministra-lincolao-tras-acuerdo-con-openai-y-pide-explicar-que-pasara-con-los-datos-de-las-personas/
+    fecha: "2026-12-07"
+    snapshot: "20261118091731"
 ---

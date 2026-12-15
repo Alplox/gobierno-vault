@@ -21,4 +21,9 @@ notas: "Hilo de r/chile que replica la nota de ADN Radio sobre la explicación d
   (8 puntos) que reproduce la cita del ministro y enlaza la cobertura de La
   Tercera, y una de u/Faabianski (10 puntos) que responde con ironía a la defensa
   del Gobierno."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261207195100/https://www.reddit.com/r/chile/comments/1x17cab/m%C3%A1s_confusi%C3%B3n_que_ayuda_ministro_alvarado_explica
+    fecha: "2026-12-07"
+    snapshot: "20261207195100"
 ---

@@ -18,4 +18,9 @@ notas: "Investigación que revela que dos miembros activos de 'Casa Común' —e
   su entorno) y la confirmación de Agustín Romo (LLA) de que Cerimedo trabajó en
   campañas de Kast y Bolsonaro. Presidencia no respondió consultas al cierre.
   Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260829100036/https://www.elmostrador.cl/unidad-de-investigacion/2026/08/21/la-sombra-del-rey-de-los-trolls-en-el-segundo-piso-de-la-moneda/
+    fecha: "2026-12-06"
+    snapshot: "20260829100036"
 ---

@@ -17,4 +17,9 @@ notas: |
   conspirativa antisemita en una respuesta y otros datos no verificados no se
   transcriben como hechos. Fuente complementaria de reacciones, no respalda
   cifras por si sola.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208170104/https://www.reddit.com/r/chileIT/comments/1xyxrtn/lincolao_firm%C3%B3_acuerdo_con_ceo_de_openai_para
+    fecha: "2026-12-08"
+    snapshot: "20261208170104"
 ---

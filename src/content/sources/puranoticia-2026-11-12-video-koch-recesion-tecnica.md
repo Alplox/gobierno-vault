@@ -11,4 +11,9 @@ notas: >-
   técnica, advierte que el estancamiento se arrastra desde el estallido social
   y plantea analizar empleo, ingresos y profundidad antes de hablar de una
   recuperación. La página original es la fuente citada.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261208161200/https://puranoticia.pnt.cl/video/economista-luz-maria-koch-y-recesion-tecnica-en-chile-es-un-concepto
+    fecha: "2026-12-08"
+    snapshot: "20261208161200"
 ---

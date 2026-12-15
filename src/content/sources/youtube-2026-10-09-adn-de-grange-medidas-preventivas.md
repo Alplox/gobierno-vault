@@ -14,4 +14,9 @@ notas: "Entrevista de 13 minutos del biministro de Obras Públicas y Transporte
   cientos de vehículos destruidos, unas 200 a 250 hectáreas afectadas en San
   Carlos de Apoquindo, 40 casas sin luz y una planta de tratamiento de agua con
   turbidad respaldada por otros proveedores."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261010015908/https://www.youtube.com/watch?v=wGHmfGclnh0
+    fecha: "2026-12-07"
+    snapshot: "20261010015908"
 ---

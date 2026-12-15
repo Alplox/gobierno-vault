@@ -12,4 +12,9 @@ notas: >-
   exige control humano cuando la ley lo requiere y, tras la enmienda, prohibe
   expresamente la vigilancia de personas estadounidenses y el uso por agencias
   de inteligencia como la NSA sin un acuerdo nuevo. Verificada por webfetch.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261203102215/https://openai.com/index/our-agreement-with-the-department-of-war/
+    fecha: "2026-12-07"
+    snapshot: "20261203102215"
 ---

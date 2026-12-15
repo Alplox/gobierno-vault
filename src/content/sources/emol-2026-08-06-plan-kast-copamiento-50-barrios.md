@@ -16,4 +16,9 @@ notas: "Detalles de implementación de la ACOT entregados por Arrau y el
   policial. Arrau: 'Se acabó que el crimen organizado controla nuestras
   fronteras (...) nuestras calles, nuestras cárceles'. Verificada por lectura
   completa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206200032/https://www.emol.com/noticias/Nacional/2026/08/06/1207731/plan-de-kast-cadena-nacional.html
+    fecha: "2026-12-06"
+    snapshot: "20261206200032"
 ---

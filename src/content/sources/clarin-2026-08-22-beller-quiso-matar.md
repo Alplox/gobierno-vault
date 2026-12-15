@@ -23,4 +23,9 @@ notas: "Clarín (22-ago-2026, enviado especial a Santa Cruz): entrevista de Nadi
   ataque ('¿Fuiste vos?') con llanto de Cerimedo, quien según Beller estaba en
   Cotoca y no en La Paz; nombre elegido para el bebé: Gabriel Fernando. Paywall
   parcial, accesible vía r.jina.ai. Verificada por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261206202131/https://www.clarin.com/politica/nadia-beller-hospital-fernando-cerimedo-quiso-matar-podia-contar-sabia_0_qHRxCR6NFA.html
+    fecha: "2026-12-06"
+    snapshot: "20261206202131"
 ---

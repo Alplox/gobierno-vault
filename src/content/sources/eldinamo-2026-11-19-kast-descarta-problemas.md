@@ -10,4 +10,9 @@ notas: >-
   sobre la reunión de Alvarado y Lincolao, su defensa de los convenios
   tecnológicos y su crítica a quienes ven problemas en cada acuerdo.
   Verificado con r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261123184711/https://www.eldinamo.cl/politica/2026/11/19/estamos-mirando-hacia-adelante-kast-descarta-problemas-por-reunion-de-alvarado-con-lincolao/
+    fecha: "2026-12-07"
+    snapshot: "20261123184711"
 ---

@@ -10,4 +10,9 @@ notas: >-
   persona en dejar la subsecretaría en menos de siete meses, tras Rafael
   Araos, y que Carolina Calvo había sido enviada desde Presidencia para
   intervenir el conflicto. Verificado con r.jina.ai.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261126031313/https://www.lacuarta.com/chile/noticia/remezon-total-en-el-ministerio-de-ciencia-renuncio-la-subsecretaria-rossi-la-segunda-en-dejar-el-cargo-en-solo-meses/
+    fecha: "2026-12-07"
+    snapshot: "20261126031313"
 ---

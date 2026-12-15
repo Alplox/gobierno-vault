@@ -12,4 +12,9 @@ notas: >-
   del diputado Manouchehri de que el Gobierno actúa con un doble estándar.
   Transcripción aportada por el usuario; los nombres propios del audio
   automático se cotejaron con la cobertura escrita del mismo día.
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20261119023836/https://www.youtube.com/watch?si=rMy1kiG5UFAay0F0&v=bH_1Tv8Pj6M&feature=youtu.be
+    fecha: "2026-12-07"
+    snapshot: "20261119023836"
 ---

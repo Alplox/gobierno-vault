@@ -28,4 +28,9 @@ notas: "Entrevista central de la Unidad de Investigación (28-ago-2026). Beller,
   Viru). Declaraciones de la víctima, no hechos establecidos; incluye tesis
   fiscal del móvil y verificación de que Presidencia no respondió. Verificada
   por lectura directa."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260907155026/https://www.elmostrador.cl/unidad-de-investigacion/2026/08/28/nadia-beller-sobre-el-rey-de-los-trolls-el-era-cercano-tenia-proximidad-con-kast/
+    fecha: "2026-12-06"
+    snapshot: "20260907155026"
 ---

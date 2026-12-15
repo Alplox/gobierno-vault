@@ -14,4 +14,9 @@ notas: "Reportaje FYI de Fast Check (8-may-2026) sobre la participación de la
   Trump; registra ganancias millonarias. Cuerpo tras paywall premium: registrado
   solo el contenido verificable del bajada (liberado al acceso libre el
   9-may-2026). Evento 20260122-2."
+respaldos:
+  - servicio: wayback
+    url: https://web.archive.org/web/20260613021741/https://www.fastcheck.cl/2026/05/08/ministra-y-ceo-buildwithin-la-empresa-de-ximena-lincolao-y-las-dudas-sobre-su-rol-en-ella/
+    fecha: "2026-12-06"
+    snapshot: "20260613021741"
 ---
