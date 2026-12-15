@@ -9,6 +9,6 @@ url: https://www.emol.com/noticias/Nacional/2026/12/03/1218934/patricio-maturana
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261205052956/https://www.emol.com/noticias/Nacional/2026/12/03/1218934/patricio-maturana-libertad-condicional.html
-    fecha: 2026-12-09
+    fecha: "2026-12-09"
     snapshot: "20261205052956"
 ---

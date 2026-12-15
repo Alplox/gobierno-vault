@@ -9,6 +9,6 @@ url: https://eldinamo.cl/pais/2026/12/03/justicia-sobresee-y-archiva-causa-por-v
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261205184905/https://www.eldinamo.cl/pais/2026/12/03/justicia-sobresee-y-archiva-causa-por-violencia-intrafamiliar-contra-fidel-espinoza/
-    fecha: 2026-12-08
+    fecha: "2026-12-08"
     snapshot: "20261205184905"
 ---

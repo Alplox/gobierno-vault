@@ -9,6 +9,6 @@ url: https://www.latercera.com/nacional/noticia/condenado-por-caso-campillai-exc
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261206162100/https://www.latercera.com/nacional/noticia/condenado-por-caso-campillai-excarabinero-patricio-maturana-abandona-la-carcel-tras-acceder-a-libertad-condicional/
-    fecha: 2026-12-09
+    fecha: "2026-12-09"
     snapshot: "20261206162100"
 ---

@@ -9,6 +9,6 @@ url: https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/0
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261208204354/https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/08/portazo-a-poduje-director-de-serviu-valparaiso-sigue-en-cargo-pese-a-que-exministro-pidio-su-renuncia.shtml
-    fecha: 2026-12-08
+    fecha: "2026-12-08"
     snapshot: "20261208204354"
 ---

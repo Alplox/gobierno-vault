@@ -10,6 +10,6 @@ url: https://cnnchile.com/pais/fidel-espinoza-doble-agenda-judicial-vif-caso-fir
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261207020409/https://www.cnnchile.com/pais/fidel-espinoza-doble-agenda-judicial-vif-caso-firmas/
-    fecha: 2026-12-08
+    fecha: "2026-12-08"
     snapshot: "20261207020409"
 ---

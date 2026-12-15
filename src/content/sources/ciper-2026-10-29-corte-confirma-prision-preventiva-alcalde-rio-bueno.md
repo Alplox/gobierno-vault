@@ -10,6 +10,6 @@ url: https://www.ciperchile.cl/2026/10/29/desempleo-sube-a-98-camioneros-de-san-
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261031101214/https://www.ciperchile.cl/2026/10/29/desempleo-sube-a-98-camioneros-de-san-antonio-inician-el-primer-paro-del-gobierno-de-kast-y-corte-confirma-prision-preventiva-para-alcalde-de-rio-bueno-por-cohecho-y-lavado-de-activos/
-    fecha: 2026-12-10
+    fecha: "2026-12-10"
     snapshot: "20261031101214"
 ---

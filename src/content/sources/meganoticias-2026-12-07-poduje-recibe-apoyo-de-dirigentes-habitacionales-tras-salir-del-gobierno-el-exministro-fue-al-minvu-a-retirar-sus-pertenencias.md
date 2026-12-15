@@ -9,6 +9,6 @@ url: https://www.meganoticias.cl/nacional/538132-ivan-poduje-recibe-apoyo-manife
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261207172453/https://www.meganoticias.cl/nacional/538132-ivan-poduje-recibe-apoyo-manifestacion-dirigentes-habitacionales-salida-minvu-07-12-2026.html
-    fecha: 2026-12-08
+    fecha: "2026-12-08"
     snapshot: "20261207172453"
 ---

@@ -9,6 +9,6 @@ url: https://eldinamo.cl/politica/2026/12/07/la-jugada-del-director-del-serviu-d
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261207203821/https://www.eldinamo.cl/politica/2026/12/07/la-jugada-del-director-del-serviu-de-valparaiso-para-frenar-su-salida-tras-solicitud-de-poduje/
-    fecha: 2026-12-08
+    fecha: "2026-12-08"
     snapshot: "20261207203821"
 ---
