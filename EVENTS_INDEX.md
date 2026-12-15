@@ -544,6 +544,7 @@
 - [2026/02/20260225-1 - Michelle Bachelet y Ricardo Lagos se excusan de asistir al cambio de mando; Eduardo Frei decidió estar presente](src/content/events/2026/02/20260225-1.md) — 1 fuente
 - [2026/02/20260226-1 - Transición se tensa: Kast emplaza a Boric a reunión ampliada por cable submarino chino](src/content/events/2026/02/20260226-1.md) — 3 fuentes
 - [2026/03/20260302-1 - Tribunal de Juicio Oral en lo Penal de Chillán condena a 5 años y un día a Víctor Ortiz Baeza por robar dos paquetes de galletas Carioca con un rifle de aire comprimido en Bulnes](src/content/events/2026/03/20260302-1.md) — 8 fuentes
+- [2026/03/20260302-2 - Reinician las obras de la segunda etapa del GAM tras casi ocho años detenidas](src/content/events/2026/03/20260302-2.md) — 7 fuentes
 - [2026/03/20260303-1 - Quiebre en la transición: Kast suspende el traspaso de mando tras tensa reunión con Boric por el cable submarino chino](src/content/events/2026/03/20260303-1.md) — 5 fuentes
 - [2026/03/20260303-2 - Defensa de Iturriaga Neumann pide en Colina devolverle su refrigerador en Punta Peuco por su insuficiencia renal](src/content/events/2026/03/20260303-2.md) — 7 fuentes
 - [2026/03/20260303-3 - CFR instruye que el gasto de representación equivale al 30% del sueldo base de la EUS y sigue vigente bajo el nuevo sistema de remuneraciones](src/content/events/2026/03/20260303-3.md) — 9 fuentes
@@ -692,6 +693,7 @@
 - [2026/05/20260505-1 - CFA presenta dura crítica a la megarreforma y detecta nueve riesgos directos para las arcas fiscales](src/content/events/2026/05/20260505-1.md) — 1 fuente
 - [2026/05/20260506-1 - Renuncia seremi de Bienes Nacionales de Antofagasta](src/content/events/2026/05/20260506-1.md) — 2 fuentes
 - [2026/05/20260506-2 - Kast responde al informe del CFA y asegura que mantendrá la urgencia de la megarreforma](src/content/events/2026/05/20260506-2.md) — 3 fuentes
+- [2026/05/20260506-3 - Abucheos e interrupciones a Undurraga en el GAM: «Abucheen un poco más, si esto es lo que vienen a hacer»](src/content/events/2026/05/20260506-3.md) — 7 fuentes
 - [2026/05/20260507-1 - Comité de Ministros revierte el tercer rechazo ambiental y aprueba la planta de potasio NX Uno de Peine en el Salar de Atacama](src/content/events/2026/05/20260507-1.md) — 10 fuentes
 - [2026/05/20260508-1 - Dictan prisión preventiva a Joaquín Lavín León: la formalización por fraude al Fisco, tráfico de influencias y falsificación que lo llevó a Capitán Yáber](src/content/events/2026/05/20260508-1.md) — 4 fuentes
 - [2026/05/20260508-2 - Fiscalía presenta acusación contra el exalcalde de Puerto Montt Gervoy Paredes y pide pena de 14 años de cárcel por corrupción](src/content/events/2026/05/20260508-2.md) — 2 fuentes
@@ -1813,6 +1815,7 @@
 - [2026/09/20260918-2 - Chomali pone el desempleo de 9,5% en el centro del Te Deum Ecuménico ante Kast](src/content/events/2026/09/20260918-2.md) — 18 fuentes
 - [2026/09/20260918-3 - Trabajador de 23 años de cocinería muere apuñalado en la Fonda Oficial de Rengo tras compartir alcohol con hombre venezolano en situación irregular; el municipio clausura el local](src/content/events/2026/09/20260918-3.md) — 5 fuentes
 - [2026/09/20260918-4 - Colisión frontal en la ruta T-206 Paillaco-Valdivia deja dos fallecidos y tres heridos en riesgo vital al inicio de Fiestas Patrias](src/content/events/2026/09/20260918-4.md) — 8 fuentes
+- [2026/09/20260918-5 - Suspenden el Te Deum y el desfile militar en Iquique y Alto Hospicio por un temporal de viento y arena](src/content/events/2026/09/20260918-5.md) — 6 fuentes
 - [2026/09/20260919-1 - Parada Militar 2026 en la elipse del Parque O'Higgins, primera encabezada por Kast y con debut de Gendarmería](src/content/events/2026/09/20260919-1.md) — 7 fuentes
 - [2026/09/20260919-10 - Reinauguran con desfile el monumento al general Baquedano en Plaza Baquedano tras la restauración de su plinto](src/content/events/2026/09/20260919-10.md) — 12 fuentes
 - [2026/09/20260919-11 - Hijo del suboficial Manuel Enrique Cisterna Badilla rompe medio siglo de silencio y cuestiona la versión oficial de suicidio](src/content/events/2026/09/20260919-11.md) — 5 fuentes
@@ -1902,6 +1905,7 @@
 - [2026/09/20260928-8 - Gobierno confirma la salida del director nacional del Sernac Andrés Herrera tras un sumario por acoso laboral](src/content/events/2026/09/20260928-8.md) — 8 fuentes
 - [2026/09/20260928-9 - Dominga: Andes Iron se desiste de sus recursos ante la Corte Suprema y el proyecto queda rechazado](src/content/events/2026/09/20260928-9.md) — 5 fuentes
 - [2026/09/20260929-1 - Kast firma proyecto que extiende bonos de combustibles hasta diciembre y capitaliza el Fogape](src/content/events/2026/09/20260929-1.md) — 18 fuentes
+- [2026/09/20260929-10 - Poduje pide disculpas por el atraso de dos años y medio en El Olivar y el Minvu entrega ocho viviendas](src/content/events/2026/09/20260929-10.md) — 5 fuentes
 - [2026/09/20260929-2 - Encuesta Chile Actual de Nodo XXI, 38,2% de quienes votaron por Kast en 2025 hoy cambiaría su voto](src/content/events/2026/09/20260929-2.md) — 10 fuentes
 - [2026/09/20260929-3 - Quiroz dice que el Presupuesto 2026 está lleno de errores y que el gasto 2027 crecerá sobre el 1% respecto del ejecutado, y Brito advierte recortes en regiones y programas](src/content/events/2026/09/20260929-3.md) — 25 fuentes
 - [2026/09/20260929-4 - Confusam inicia paro nacional de 48 horas por el per cápita de la atención primaria y marcha en Valparaíso ante el ingreso del Presupuesto 2027](src/content/events/2026/09/20260929-4.md) — 10 fuentes
@@ -1970,6 +1974,7 @@
 - [2026/10/20261006-1 - Kast promulga la ampliación de la flagrancia de 12 a 24 horas y emplaza a la izquierda tras el asesinato del sargento Urrea](src/content/events/2026/10/20261006-1.md) — 8 fuentes
 - [2026/10/20261006-10 - Fontaine responde oficio de la Cámara: renunció a la Fundación Ciudadanos en Acción en abril y no se inhabilitó en litio](src/content/events/2026/10/20261006-10.md) — 6 fuentes
 - [2026/10/20261006-11 - Subsidio Unificado al Empleo entra en vigencia con más de 70 mil postulaciones y un beneficio que fusiona tres subsidios](src/content/events/2026/10/20261006-11.md) — 6 fuentes
+- [2026/10/20261006-12 - Peritaje judicial concluye que las viviendas de El Olivar se construyeron conforme al proyecto aprobado por el Serviu](src/content/events/2026/10/20261006-12.md) — 6 fuentes
 - [2026/10/20261006-2 - Presupuesto 2027 abre fractura oficialista y recorta 86% de la Ley Cholito y el cierre de Prodemu](src/content/events/2026/10/20261006-2.md) — 13 fuentes
 - [2026/10/20261006-3 - Presupuesto 2027 inicia su discusión en el Congreso con petición de endeudamiento por US$25.000 millones y Quiroz rebajando el crecimiento a 0,7%](src/content/events/2026/10/20261006-3.md) — 13 fuentes
 - [2026/10/20261006-4 - Primer tropiezo del Presupuesto 2027: la Cuarta Subcomisión Mixta rechaza la rebaja de 12% al Servel](src/content/events/2026/10/20261006-4.md) — 6 fuentes
@@ -2265,6 +2270,7 @@
 - [2026/11/20261123-3 - Jiles afirma en Tolerancia Cero que los votos del PDG para la AC retrocedieron y que la decisión se define a último momento](src/content/events/2026/11/20261123-3.md) — 5 fuentes
 - [2026/11/20261123-4 - Estudio Nacional de Encuentro y Polarizaciones 2026: brecha política se mantiene y crece la disposición al diálogo](src/content/events/2026/11/20261123-4.md) — 5 fuentes
 - [2026/11/20261123-5 - Arenas se retracta del permiso a Argentina para el Danstar y traspasa las vocerías del tema a Cancillería](src/content/events/2026/11/20261123-5.md) — 6 fuentes
+- [2026/11/20261123-6 - Operación Ganadero: la PDI desarticula tres bandas de fraude tributario en ferias ganaderas del sur](src/content/events/2026/11/20261123-6.md) — 10 fuentes
 - [2026/11/20261124-1 - Bassa se retracta de la 'red internacional de pedofilia' y dice que 'me expliqué mal'](src/content/events/2026/11/20261124-1.md) — 6 fuentes
 - [2026/11/20261124-10 - La Tercera revela la nueva metodología del Interior para evaluar a delegados presidenciales y seremis](src/content/events/2026/11/20261124-10.md) — 10 fuentes
 - [2026/11/20261124-2 - Arenas descarta cambios en el gabinete: 'el desempleo va a estar igual' y defiende el diseño que le acomoda al Presidente](src/content/events/2026/11/20261124-2.md) — 5 fuentes
