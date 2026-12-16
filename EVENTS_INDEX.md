@@ -2692,6 +2692,7 @@
 - [2019/03/20190304-1 - La ministra Rutherford procesa al exjefe de finanzas del Ejército Jozo Santic Palomino por fraude al fisco](src/content/events/2019/03/20190304-1.md) — 2 fuentes
 - [2019/03/20190308-1 - Paro feminista del 8M 2019: una de las marchas más masivas del país y la polémica por la no participación de la ministra Plá](src/content/events/2019/03/20190308-1.md) — 2 fuentes
 - [2019/03/20190328-1 - Ministros de Piñera divididos ante la petición de separar el proyecto de reforma previsional](src/content/events/2019/03/20190328-1.md) — 2 fuentes
+- [2019/03/20190328-2 - Toma del Campus Oriente de la UC y desalojo de Fuerzas Especiales con 57 detenidas](src/content/events/2019/03/20190328-2.md) — 7 fuentes
 - [2019/03/20190329-1 - La Contraloría toma razón del plan de descontaminación de Concón, Quintero y Puchuncaví y entra en vigencia](src/content/events/2019/03/20190329-1.md) — 6 fuentes
 - [2019/04/20190402-1 - La exministra Javiera Blanco es sobreseída en el caso Gendarmería por fraude al fisco y nombramiento ilegal](src/content/events/2019/04/20190402-1.md) — 2 fuentes
 - [2019/04/20190402-2 - El Octavo Juzgado de Garantía sobresee a Pablo Longueira por delitos tributarios en el caso SQM; la Fiscalía apelará](src/content/events/2019/04/20190402-2.md) — 6 fuentes
@@ -2700,6 +2701,7 @@
 - [2019/05/20190513-1 - Comisión de Trabajo rechaza la idea de legislar la reforma previsional y el Gobierno apuesta a revertirlo en la Sala](src/content/events/2019/05/20190513-1.md) — 7 fuentes
 - [2019/05/20190516-1 - La Cámara aprueba la idea de legislar la reforma previsional tras el acuerdo por un ente público que administre el 4% adicional](src/content/events/2019/05/20190516-1.md) — 10 fuentes
 - [2019/05/20190520-1 - Johnny Olate, el estudiante de la UC que inventó la denuncia de abuso sexual contra el gremialista José Ignacio Palma, era seguidor del movimiento de José Antonio Kast](src/content/events/2019/05/20190520-1.md) — 5 fuentes
+- [2019/06/20190604-1 - La Cámara aprueba en general el proyecto de ley de cuotas de género para elecciones municipales y regionales](src/content/events/2019/06/20190604-1.md) — 5 fuentes
 - [2019/09/20190906-1 - Columna de Fernando Barros contra la COP25 y el financiamiento empresarial de la cumbre](src/content/events/2019/09/20190906-1.md) — 5 fuentes
 - [2019/09/20190909-1 - Gobierno, empresariado y parlamentarios se desmarcan de las críticas de Fernando Barros a la COP25](src/content/events/2019/09/20190909-1.md) — 5 fuentes
 - [2019/09/20190911-1 - Varela detalla financiamiento y logística de la COP25 y Barros reafirma sus críticas con apoyos privados](src/content/events/2019/09/20190911-1.md) — 7 fuentes
@@ -2719,6 +2721,7 @@
 - [2019/10/20191026-1 - Sochiof reporta 88 pacientes con trauma ocular severo por balines a una semana del estallido](src/content/events/2019/10/20191026-1.md) — 5 fuentes
 - [2019/10/20191028-1 - Cambio de gabinete del 28 de octubre de 2019: Chadwick sale de Interior, entra Blumel y Piñera anuncia el fin del estado de emergencia](src/content/events/2019/10/20191028-1.md) — 4 fuentes
 - [2019/10/20191030-1 - Piñera anuncia la cancelación de la cumbre APEC y el traslado de la COP25 por el estallido social](src/content/events/2019/10/20191030-1.md) — 2 fuentes
+- [2019/10/20191030-2 - El Congreso aprueba el mecanismo de estabilización de tarifas eléctricas que congela la luz hasta 2021](src/content/events/2019/10/20191030-2.md) — 5 fuentes
 - [2019/11/20191112-1 - Manifestantes derriban con láseres un dron policial en Santiago, táctica difundida desde las protestas de Hong Kong](src/content/events/2019/11/20191112-1.md) — 1 fuente
 - [2019/11/20191112-2 - Huelga general del 12 de noviembre marca cuarta semana de protestas con masiva participación](src/content/events/2019/11/20191112-2.md) — 25 fuentes
 - [2019/11/20191113-1 - Audio filtrado del general Mario Rozas ante suboficiales — "A nadie voy a dar de baja por procedimiento policial, aunque me obliguen"](src/content/events/2019/11/20191113-1.md) — 7 fuentes
@@ -2737,6 +2740,7 @@
 - [2019/11/20191126-1 - Human Rights Watch publica informe sobre Chile y acuerdo constitucional sigue sin concretarse](src/content/events/2019/11/20191126-1.md) — 18 fuentes
 - [2019/11/20191126-2 - Saquean e incendian las oficinas del diario El Líder de San Antonio en pleno estallido social](src/content/events/2019/11/20191126-2.md) — 5 fuentes
 - [2019/11/20191129-1 - Réplica mundial de «Un violador en tu camino»: LASTESIS convoca y la performance se canta en Chile, Europa y América](src/content/events/2019/11/20191129-1.md) — 5 fuentes
+- [2019/12/20191211-1 - Contraloría toma razón y revoca el Premio Nacional de Ciencias de la Educación a Hugo Montes](src/content/events/2019/12/20191211-1.md) — 6 fuentes
 - [2019/12/20191212-1 - Cámara rechaza la acusación constitucional contra Piñera por las violaciones a los DD.HH. del estallido al acoger la 'cuestión previa' (79-73)](src/content/events/2019/12/20191212-1.md) — 4 fuentes
 - [2019/12/20191220-1 - Jornada del 20 de diciembre de 2019 en Plaza de la Dignidad: copamiento policial y uso masivo de gas lacrimógeno](src/content/events/2019/12/20191220-1.md) — 5 fuentes
 - [2019/12/20191223-1 - Informe Anual 2019 del INDH: 'las más graves violaciones a los DD.HH. desde 1989' durante el estallido social](src/content/events/2019/12/20191223-1.md) — 2 fuentes
