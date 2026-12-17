@@ -2606,6 +2606,7 @@
 - [2021/04/20210414-1 - Presidencia ordena compra de $35 millones en productos marinos para La Moneda y Cerro Castillo y niega que se compraran machas o erizos](src/content/events/2021/04/20210414-1.md) — 6 fuentes
 - [2021/05/20210515-1 - Elección de la Convención Constitucional: independientes y oposición dominan la asamblea que escribirá la nueva Constitución](src/content/events/2021/05/20210515-1.md) — 3 fuentes
 - [2021/05/20210517-1 - Caso San Ramón: Miguel Ángel Aguilera gana la reelección pese a que será formalizado por corrupción](src/content/events/2021/05/20210517-1.md) — 2 fuentes
+- [2021/07/20210704-1 - Instalación de la Convención Constitucional: Elisa Loncón asume la presidencia y Jaime Bassa la vicepresidencia](src/content/events/2021/07/20210704-1.md) — 34 fuentes
 - [2021/07/20210724-1 - CDE se querella contra la ex intendenta de Coquimbo Lucía Pinto por fraude al Fisco en compra de terrenos por $9.800 millones](src/content/events/2021/07/20210724-1.md) — 1 fuente
 - [2021/07/20210726-1 - Formalizan a Miguel Ángel Aguilera y decretan prisión preventiva: el exalcalde de San Ramón queda preso por corrupción](src/content/events/2021/07/20210726-1.md) — 5 fuentes
 - [2021/08/20210803-1 - Hacienda modifica los parámetros del Mepco y baja las bencinas entre $19 y $26 por litro](src/content/events/2021/08/20210803-1.md) — 5 fuentes

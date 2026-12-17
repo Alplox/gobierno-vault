@@ -13,7 +13,6 @@
 | Conscripto del Ejército David Veloso detenido por negarse a participar del Estado de Emergencia | 2019-10-25 | accion | ⬜ (fuente: estallidosocial.com) |
 | Marasea multitudinaria Viña del Mar–Valparaíso que colmó la autopista | 2019-10-27 | accion | ⬜ |
 | Muerte de Alex Núñez (39) tras golpe de Carabineros en Maipú ("los pacos me pegaron") | 2019-10-29 | investigacion | ⬜ (fuente: estallidosocial.com no-olvidamos) |
-| Inicio de los trabajos de la Convención Constitucional (4-jul-2021), un mes después de su elección | 2021-07-04 | accion | ⬜ (fuente: France24 `france24-2021-07-04-inicio-convencion-constitucional`; complementa `20210515-1`) |
 | Ola latinoamericana: protestas en Colombia (21-nov-2019) y otros países citando a Chile como referente | 2019-11-21/22 | accion | ⬜ (fuente: Salon `salon-2019-11-22-protestas-colombia-ola-latinoamericana`; contexto internacional del estallido) |
 | Marcha feminista "Ni una menos" / día contra la violencia de género durante el estallido (manifestantes lanzan piedras, enfrentamiento con policías mujeres) | 2019-11 (25-N) | accion | ⬜ |
 | Recepción internacional del estallido en Reddit/redes: hilo r/AskTheWorld sobre cómo otros países cubrieron el 18-O | 2025-11 | debate | ⬜ (fuente complementaria de opinión; no es dato verificable por sí sola) |
