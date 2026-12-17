@@ -2346,6 +2346,7 @@
 - [2026/12/20261209-1 - Kast oficializa a Guillermo Rolando en el Minvu y nombra a Gonzalo Arenas ministro de la Segegob](src/content/events/2026/12/20261209-1.md) — 10 fuentes
 - [2026/12/20261209-2 - Amplían la querella contra Andrés Chadwick por soborno e inducción a la violación de secreto tras la declaración de Hermosilla que lo sitúa como destinatario de la información de Guerra](src/content/events/2026/12/20261209-2.md) — 6 fuentes
 - [2026/12/20261212-1 - Muere Leonardo Osses, excapitán de Carabineros condenado a 10 años por Operación Huracán, sin que la Corte de Valdivia resolviera su nulidad](src/content/events/2026/12/20261212-1.md) — 6 fuentes
+- [2026/12/20261213-1 - Carlos Peña cuestiona en El Mercurio la complacencia de los medios con el Gobierno de Kast en la columna 'Un presidente acunado'](src/content/events/2026/12/20261213-1.md) — 9 fuentes
 
 ## 2025
 
@@ -2750,6 +2751,7 @@
 - [2019/11/20191129-1 - Réplica mundial de «Un violador en tu camino»: LASTESIS convoca y la performance se canta en Chile, Europa y América](src/content/events/2019/11/20191129-1.md) — 5 fuentes
 - [2019/12/20191211-1 - Contraloría toma razón y revoca el Premio Nacional de Ciencias de la Educación a Hugo Montes](src/content/events/2019/12/20191211-1.md) — 6 fuentes
 - [2019/12/20191212-1 - Cámara rechaza la acusación constitucional contra Piñera por las violaciones a los DD.HH. del estallido al acoger la 'cuestión previa' (79-73)](src/content/events/2019/12/20191212-1.md) — 4 fuentes
+- [2019/12/20191215-1 - Consulta ciudadana municipal del 15 de diciembre: 2.463.663 participantes y 92,2% por una nueva Constitución](src/content/events/2019/12/20191215-1.md) — 19 fuentes
 - [2019/12/20191220-1 - Jornada del 20 de diciembre de 2019 en Plaza de la Dignidad: copamiento policial y uso masivo de gas lacrimógeno](src/content/events/2019/12/20191220-1.md) — 5 fuentes
 - [2019/12/20191223-1 - Informe Anual 2019 del INDH: 'las más graves violaciones a los DD.HH. desde 1989' durante el estallido social](src/content/events/2019/12/20191223-1.md) — 2 fuentes
 - [2019/12/20191229-1 - Schalper afirma en Estado Nacional haber recopilado '44 videos falsos' sobre Carabineros y protagoniza lapsus 'candado chino'](src/content/events/2019/12/20191229-1.md) — 6 fuentes
