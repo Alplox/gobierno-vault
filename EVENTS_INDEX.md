@@ -2717,6 +2717,7 @@
 - [2019/10/20191019-2 - 20 estaciones de Metro quemadas y 41 con daños: el recuento oficial de las jornadas de protesta del 18-O](src/content/events/2019/10/20191019-2.md) — 2 fuentes
 - [2019/10/20191020-1 - Video viral muestra a tres carabineros de Fuerzas Especiales aspirando una sustancia blanca en plena calle; Carabineros asegura que era Mentholatum contra los gases lacrimógenos](src/content/events/2019/10/20191020-1.md) — 12 fuentes
 - [2019/10/20191020-2 - Militar dispara y mata a Romario Veloz en los estacionamientos del Mall Plaza La Serena](src/content/events/2019/10/20191020-2.md) — 5 fuentes
+- [2019/10/20191020-3 - Incendios en saqueos del 20-oct-2019 dejan seis muertos: cinco en bodegas Kayser de Renca y uno en supermercado Líder de Matucana](src/content/events/2019/10/20191020-3.md) — 98 fuentes
 - [2019/10/20191021-1 - Muerte de Manuel Rebolledo Navarrete: infante de marina atropella a joven en Talcahuano durante el toque de queda](src/content/events/2019/10/20191021-1.md) — 29 fuentes
 - [2019/10/20191022-1 - INDH reporta 15 muertos, 1.420 detenidos y 84 heridos por armas de fuego; denuncia torturas y violencia sexual en comisarías durante el estallido social](src/content/events/2019/10/20191022-1.md) — 11 fuentes
 - [2019/10/20191022-2 - Muerte de Alex Núñez Sandoval: trabajador golpeado por Carabineros en Maipú durante el estallido social](src/content/events/2019/10/20191022-2.md) — 20 fuentes
