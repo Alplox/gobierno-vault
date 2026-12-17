@@ -2606,7 +2606,7 @@
 - [2021/04/20210414-1 - Presidencia ordena compra de $35 millones en productos marinos para La Moneda y Cerro Castillo y niega que se compraran machas o erizos](src/content/events/2021/04/20210414-1.md) — 6 fuentes
 - [2021/05/20210515-1 - Elección de la Convención Constitucional: independientes y oposición dominan la asamblea que escribirá la nueva Constitución](src/content/events/2021/05/20210515-1.md) — 3 fuentes
 - [2021/05/20210517-1 - Caso San Ramón: Miguel Ángel Aguilera gana la reelección pese a que será formalizado por corrupción](src/content/events/2021/05/20210517-1.md) — 2 fuentes
-- [2021/07/20210704-1 - Instalación de la Convención Constitucional: Elisa Loncón asume la presidencia y Jaime Bassa la vicepresidencia](src/content/events/2021/07/20210704-1.md) — 34 fuentes
+- [2021/07/20210704-1 - Instalación de la Convención Constitucional: Elisa Loncón asume la presidencia y Jaime Bassa la vicepresidencia](src/content/events/2021/07/20210704-1.md) — 36 fuentes
 - [2021/07/20210724-1 - CDE se querella contra la ex intendenta de Coquimbo Lucía Pinto por fraude al Fisco en compra de terrenos por $9.800 millones](src/content/events/2021/07/20210724-1.md) — 1 fuente
 - [2021/07/20210726-1 - Formalizan a Miguel Ángel Aguilera y decretan prisión preventiva: el exalcalde de San Ramón queda preso por corrupción](src/content/events/2021/07/20210726-1.md) — 5 fuentes
 - [2021/08/20210803-1 - Hacienda modifica los parámetros del Mepco y baja las bencinas entre $19 y $26 por litro](src/content/events/2021/08/20210803-1.md) — 5 fuentes
@@ -2717,7 +2717,9 @@
 - [2019/10/20191019-2 - 20 estaciones de Metro quemadas y 41 con daños: el recuento oficial de las jornadas de protesta del 18-O](src/content/events/2019/10/20191019-2.md) — 2 fuentes
 - [2019/10/20191020-1 - Video viral muestra a tres carabineros de Fuerzas Especiales aspirando una sustancia blanca en plena calle; Carabineros asegura que era Mentholatum contra los gases lacrimógenos](src/content/events/2019/10/20191020-1.md) — 12 fuentes
 - [2019/10/20191020-2 - Militar dispara y mata a Romario Veloz en los estacionamientos del Mall Plaza La Serena](src/content/events/2019/10/20191020-2.md) — 5 fuentes
+- [2019/10/20191021-1 - Muerte de Manuel Rebolledo Navarrete: infante de marina atropella a joven en Talcahuano durante el toque de queda](src/content/events/2019/10/20191021-1.md) — 29 fuentes
 - [2019/10/20191022-1 - INDH reporta 15 muertos, 1.420 detenidos y 84 heridos por armas de fuego; denuncia torturas y violencia sexual en comisarías durante el estallido social](src/content/events/2019/10/20191022-1.md) — 11 fuentes
+- [2019/10/20191022-2 - Muerte de Alex Núñez Sandoval: trabajador golpeado por Carabineros en Maipú durante el estallido social](src/content/events/2019/10/20191022-2.md) — 20 fuentes
 - [2019/10/20191023-1 - Carabineros golpean brutalmente a Mario Acuña en Buin durante el estallido social; condena de 12 años y 183 días ratificada en 2023](src/content/events/2019/10/20191023-1.md) — 11 fuentes
 - [2019/10/20191023-2 - Banco Central reduce tasa de interés a 1,75% y advierte que la crisis social tendrá efectos económicos significativos](src/content/events/2019/10/20191023-2.md) — 2 fuentes
 - [2019/10/20191023-3 - Más de 400 artistas exigen fin del estado de emergencia y el Partido Comunista trabaja en acusación constitucional a Piñera](src/content/events/2019/10/20191023-3.md) — 4 fuentes
