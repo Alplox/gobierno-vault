@@ -1,7 +1,11 @@
 ---
 nombre: Diego Schalper
-cargo: Diputado (Renovación Nacional)
-organizacion: renovacion_nacional
+cargo: Ministro de Trabajo y Previsión Social
+organizacion: ministerio_trabajo
+cargos:
+  - cargo: Ministro de Trabajo y Previsión Social
+    organizacion: ministerio_trabajo
+    desde: 2026-12-18  # https://www.t13.cl/noticia/politica/asi-quedo-conformado-equipo-ministerial-presidente-kast-cambio-gabinete-18-12-2026
 notas: "Diputado RN. Jefe de bancada. Impulsor del proyecto que prohíbe el
   acceso de menores de 16 años a redes sociales y plataformas digitales. El 6 de
   agosto de 2026 calificó la Agenda ACOT de Kast como 'respuesta clara y
