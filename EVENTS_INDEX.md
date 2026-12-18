@@ -1975,6 +1975,7 @@
 - [2026/10/20261005-5 - Presupuesto 2027 recorta 59% la línea climática NDC y deja a Escazú sin asignación en Medio Ambiente](src/content/events/2026/10/20261005-5.md) — 6 fuentes
 - [2026/10/20261005-6 - La resolución que contrató a Natalia Ducó como asesora senior en deportes fija honorarios brutos por $17,1 millones hasta diciembre](src/content/events/2026/10/20261005-6.md) — 7 fuentes
 - [2026/10/20261005-7 - Informe OCEC-UDP: informalidad de extranjeros sube a 30,8% y entre venezolanos salta a 34,4%](src/content/events/2026/10/20261005-7.md) — 5 fuentes
+- [2026/10/20261005-8 - El Líbero: SLEP Santiago Centro paga $87.353.887 mensuales a 41 funcionarios suspendidos por sumario, 90% heredados](src/content/events/2026/10/20261005-8.md) — 3 fuentes
 - [2026/10/20261006-1 - Kast promulga la ampliación de la flagrancia de 12 a 24 horas y emplaza a la izquierda tras el asesinato del sargento Urrea](src/content/events/2026/10/20261006-1.md) — 8 fuentes
 - [2026/10/20261006-10 - Fontaine responde oficio de la Cámara: renunció a la Fundación Ciudadanos en Acción en abril y no se inhabilitó en litio](src/content/events/2026/10/20261006-10.md) — 6 fuentes
 - [2026/10/20261006-11 - Subsidio Unificado al Empleo entra en vigencia con más de 70 mil postulaciones y un beneficio que fusiona tres subsidios](src/content/events/2026/10/20261006-11.md) — 6 fuentes
@@ -2297,10 +2298,11 @@
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
 - [2026/11/20261126-3 - CNC: ventas presenciales del comercio en la RM caen 1,5% en octubre y el gremio prevé un cierre 2026 en torno al estancamiento](src/content/events/2026/11/20261126-3.md) — 5 fuentes
-- [2026/11/20261126-4 - La Mesa del Sector Público y Asemuch marchan al Ministerio de Hacienda en la jornada nacional de movilización del 26 de noviembre](src/content/events/2026/11/20261126-4.md) — 8 fuentes
+- [2026/11/20261126-4 - La Mesa del Sector Público y Asemuch marchan al Ministerio de Hacienda en la jornada nacional de movilización del 26 de noviembre](src/content/events/2026/11/20261126-4.md) — 14 fuentes
 - [2026/11/20261126-5 - Campillai se querella contra el exalto mando de Carabineros por apremios ilegítimos por omisión en el 18-O](src/content/events/2026/11/20261126-5.md) — 8 fuentes
 - [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 138 fuentes
 - [2026/11/20261127-10 - Poduje reconoce evaluaciones negativas en cuatro regiones y adelanta cambios de seremis del Minvu](src/content/events/2026/11/20261127-10.md) — 6 fuentes
+- [2026/11/20261127-11 - Gobierno y Mesa del Sector Público cierran el reajuste 2027: 4,6% en dos cuotas, bonos de hasta $180.000 y 13 de 16 gremios firmantes](src/content/events/2026/11/20261127-11.md) — 44 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 18 fuentes
 - [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 15 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
