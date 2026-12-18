@@ -2354,9 +2354,10 @@
 - [2026/12/20261213-1 - Carlos Peña cuestiona en El Mercurio la complacencia de los medios con el Gobierno de Kast en la columna 'Un presidente acunado'](src/content/events/2026/12/20261213-1.md) — 9 fuentes
 - [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
 - [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
-- [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 10 fuentes
-- [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 11 fuentes
-- [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 15 fuentes
+- [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 18 fuentes
+- [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 12 fuentes
+- [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 18 fuentes
+- [2026/12/20261217-2 - Rau deja el Trabajo por diferencias con Hacienda y Kast cita para el viernes su cuarto cambio de gabinete](src/content/events/2026/12/20261217-2.md) — 41 fuentes
 
 ## 2025
 
