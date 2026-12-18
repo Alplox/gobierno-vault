@@ -3,9 +3,9 @@
 > Este archivo se genera automáticamente con `pnpm run sitemaps-index`
 > Los datos crudos viven en `sitemaps/websites/<medio>/<año>.jsonl` y `sitemaps/youtube_channels/<slug>/<año>.jsonl` (una línea JSON por artículo/video).
 
-- **Última sincronización:** 5/12/2026, 10:16:42
+- **Última sincronización:** 18/12/2026, 19:18:05
 - **Medios registrados:** 568
-- **Artículos indexados:** 13.520.786
+- **Artículos indexados:** 13.539.495
 - **Canales de YouTube:** 30 (587.712 videos)
 
 ## Por medio
@@ -13,103 +13,103 @@
 | Medio | Artículos |
 | --- | --- |
 | Radio Bío Bío | 1.183.792 |
-| Emol | 1.120.878 |
+| Emol | 1.122.047 |
 | La Segunda | 903.653 |
 | Meganoticias | 439.250 |
-| RFI Español | 404.134 |
-| Diario Financiero | 368.937 |
-| El Ciudadano | 308.707 |
+| RFI Español | 405.550 |
+| Diario Financiero | 369.023 |
+| El Ciudadano | 309.094 |
 | Radio Agricultura | 304.902 |
 | Chilevisión | 287.185 |
-| El Dínamo | 254.536 |
+| El Dínamo | 254.914 |
 | Voz de América | 254.425 |
-| France 24 | 245.107 |
+| France 24 | 246.176 |
 | CNN Chile | 231.055 |
 | Página 7 | 223.401 |
-| 24 Horas | 196.951 |
-| The Clinic | 195.019 |
+| 24 Horas | 198.334 |
+| The Clinic | 195.313 |
 | El Pingüino | 194.531 |
 | IPS Agencia de Noticias | 111.159 |
 | Radio Universidad de Chile | 109.255 |
+| Mediabanco | 108.454 |
 | PortalPortuario | 108.188 |
-| Mediabanco | 108.161 |
 | El Periódico de la Energía | 92.852 |
 | Epicentro Chile | 91.460 |
-| El Periodista | 88.008 |
+| El Periodista | 88.151 |
 | AIT News | 79.452 |
 | El Observador | 77.818 |
 | El Líbero | 73.864 |
+| TVN | 71.574 |
 | El Rancagüino | 70.968 |
-| TVN | 70.608 |
 | La Prensa Austral | 69.413 |
 | Noticias del Lago | 65.757 |
 | El Reportero de Iquique | 62.235 |
 | Radio Duna | 59.793 |
-| Nuevo Poder | 59.528 |
+| Nuevo Poder | 59.765 |
 | Diario de Valdivia | 59.355 |
 | Diario UACh | 58.672 |
-| Diario Futrono | 57.659 |
-| Diario Paillaco | 57.425 |
+| Diario Futrono | 57.828 |
+| Diario Paillaco | 57.593 |
 | Canal 9 | 55.897 |
-| REDIMIN | 54.662 |
+| REDIMIN | 55.589 |
+| País Lobo | 53.558 |
 | Tierramarillano | 53.360 |
 | Está Pasando | 53.227 |
-| País Lobo | 53.224 |
-| Diario Lago Ranco | 52.184 |
-| VLN Radio | 49.251 |
-| Infogate | 49.141 |
+| Diario Lago Ranco | 52.327 |
+| VLN Radio | 49.723 |
+| Infogate | 49.339 |
 | Chicureo Hoy | 49.133 |
+| La Hora | 48.828 |
 | La Unión | 48.566 |
-| La Hora | 48.339 |
 | MercoPress | 47.063 |
-| Radio Activa | 46.461 |
+| Radio Activa | 46.472 |
+| Diario San José | 44.046 |
 | Diario USACH | 43.912 |
-| Diario San José | 43.901 |
-| Terra Chile | 43.307 |
+| Terra Chile | 43.348 |
 | San Carlos On Line | 43.160 |
 | Diario El Ranco | 42.802 |
-| UCSC | 41.889 |
+| UCSC | 41.911 |
 | Diálogo Sur | 41.506 |
 | Serena y Coquimbo | 41.034 |
 | Radio Paulina | 40.830 |
 | Mi Radio LS | 40.602 |
-| La Serena Online | 40.425 |
-| Capa9 | 37.575 |
+| La Serena Online | 40.594 |
+| Capa9 | 37.636 |
 | Diario Chañarcillo | 35.415 |
-| Publimicro | 34.822 |
+| Publimicro | 35.149 |
 | El Calbucano | 34.765 |
-| Sabes.cl | 34.308 |
+| Sabes.cl | 34.705 |
+| Atacama Noticias | 34.168 |
 | Vilas Radio | 34.084 |
 | Portal Minero | 33.827 |
-| Atacama Noticias | 33.755 |
 | Radio Festival | 33.002 |
 | Radio Las Nieves | 32.725 |
 | Reuters | 31.542 |
-| Fundación Terram | 31.217 |
+| Fundación Terram | 31.265 |
 | Nostálgica | 31.216 |
+| HolaNews | 30.898 |
 | Diario de Osorno | 30.770 |
 | Portal Frutícola | 30.437 |
 | Ovalle Hoy | 30.202 |
 | Piensa Chile | 30.018 |
 | El Sol de Iquique | 29.666 |
-| HolaNews | 29.624 |
 | El Contraste | 29.495 |
 | Radio Imagina | 29.227 |
 | Diario Antofagasta | 29.078 |
-| Duplos | 28.469 |
-| UDLA | 27.953 |
+| Duplos | 28.663 |
+| UDLA | 27.989 |
 | Edición Cero | 27.000 |
-| Central Noticia | 26.367 |
+| Central Noticia | 26.446 |
+| Diario Regional Aysén | 26.332 |
 | Clave 9 | 26.316 |
 | Vallenar Digital | 26.304 |
 | El Noticiero del Huasco | 26.208 |
-| Diario Regional Aysén | 26.183 |
 | Música y Noticias | 24.923 |
 | El Maule Informa | 24.079 |
 | El Diario de Santiago | 23.820 |
-| Ex-Ante | 23.180 |
-| Diario de Puerto Montt | 22.932 |
-| El Maipo | 22.922 |
+| El Maipo | 23.243 |
+| Ex-Ante | 23.215 |
+| Diario de Puerto Montt | 23.036 |
 | El Filtrador | 22.724 |
 | La Tercera | 22.288 |
 | Maule Hoy | 22.073 |
@@ -118,8 +118,8 @@
 | Diario Talca | 21.147 |
 | Alerta Noticias Temuco | 21.019 |
 | La Nación | 20.939 |
+| Diario Chiloé | 20.578 |
 | CauquenesNet | 20.478 |
-| Diario Chiloé | 20.477 |
 | Enfoque Digital O'Higgins | 20.468 |
 | Los Ríos al Día | 20.350 |
 | Timeline | 20.279 |
@@ -133,21 +133,21 @@
 | Araucanía Cuenta | 18.463 |
 | Radio Maray | 18.346 |
 | Hora de Noticias | 18.339 |
-| Diario El Centro | 18.270 |
+| Diario El Centro | 18.289 |
 | Diario Angamos | 18.061 |
 | El Marino (Pichilemu) | 18.029 |
 | El Quinto Poder | 17.812 |
 | Somos Chile | 17.687 |
 | Calama en Línea | 17.604 |
 | Senado de Chile | 17.512 |
-| Diario El Longino | 16.518 |
+| Diario El Longino | 16.666 |
 | Radio HVA | 16.510 |
 | Universidad Adolfo Ibáñez | 16.248 |
 | En Línea Maule | 16.005 |
 | Radio Comunicativa (Ovalle) | 15.929 |
 | ITV Patagonia | 15.664 |
 | Libertad y Desarrollo | 15.460 |
-| Radio Nuevo Mundo | 15.094 |
+| Radio Nuevo Mundo | 15.116 |
 | Atacama en Línea | 14.852 |
 | Chocale | 14.851 |
 | Pontificia Universidad Católica de Valparaíso | 14.843 |
@@ -159,7 +159,7 @@
 | Ñuble Actual | 14.392 |
 | El Insular | 14.260 |
 | Cabrero en Línea | 14.119 |
-| La Cuarta | 13.836 |
+| La Cuarta | 13.936 |
 | Universidad de Concepción | 13.521 |
 | Portal Metropolitano | 13.130 |
 | En La Línea | 13.126 |
@@ -171,8 +171,8 @@
 | Alerta Noticias | 12.445 |
 | La Voz de los que Sobran | 12.166 |
 | Radio Melodía | 12.042 |
-| Prensa Eventos | 11.869 |
-| Margamarga TV | 11.776 |
+| Prensa Eventos | 11.947 |
+| Margamarga TV | 11.907 |
 | Radio UdeC | 11.165 |
 | SENDA | 11.104 |
 | Novena Digital | 10.871 |
@@ -180,6 +180,8 @@
 | AmCham Chile | 10.666 |
 | Central Web | 10.229 |
 | Antofagasta Noticias | 10.123 |
+| Radio La Señal | 10.106 |
+| Radio Polar (Magallanes) | 9767 |
 | Diario Curicó | 9685 |
 | Universidad Autónoma de Chile | 9657 |
 | Desierto FM (Antofagasta) | 9599 |
@@ -187,11 +189,9 @@
 | Quilpué Online | 9591 |
 | Ministerio del Medio Ambiente | 9395 |
 | Sera Noticia | 9386 |
-| Radio Polar (Magallanes) | 9376 |
 | Noticias del Sur | 9314 |
 | El Morro de Arica | 9286 |
 | Noticias U. del Bío-Bío | 9177 |
-| Radio La Señal | 9138 |
 | El Informador Los Andes | 9059 |
 | TVO San Vicente | 9005 |
 | Iquique TV | 8910 |
@@ -201,11 +201,11 @@
 | Mestizos Magazine | 8639 |
 | El Porteño | 8611 |
 | El Diario de La Araucanía | 8566 |
-| Futura FM (Talca) | 8262 |
+| Futura FM (Talca) | 8283 |
 | aDiarioCR | 8244 |
 | Temuco Diario | 8147 |
-| Mala Espina | 7863 |
-| Las Noticias de Malleco | 7852 |
+| Mala Espina | 7934 |
+| Las Noticias de Malleco | 7901 |
 | Diario Linares | 7799 |
 | Traiguén City | 7788 |
 | El Aconcagua | 7682 |
@@ -213,6 +213,7 @@
 | Arica es Noticia | 7594 |
 | Actualidad UDLA | 7566 |
 | Base Nacional | 7477 |
+| Enfoque Digital | 7369 |
 | Anda | 7285 |
 | Radio Santa María | 7170 |
 | InfoSalmón | 7136 |
@@ -222,13 +223,13 @@
 | Coquimbo Noticias | 6887 |
 | Diario Cauquenes | 6887 |
 | Página 19 | 6886 |
+| La Batalla de Maipú | 6871 |
 | Universidad de los Lagos | 6851 |
-| La Batalla de Maipú | 6810 |
 | La Fontana | 6707 |
 | Ecosistemas | 6635 |
-| Enfoque Digital | 6560 |
-| Fast Check CL | 6481 |
-| Reporte Agrícola | 6373 |
+| Fast Check CL | 6523 |
+| Reporte Agrícola | 6509 |
+| Diario El Día | 6486 |
 | Colegio Médico de Chile | 6337 |
 | UTE USACH Noticias | 6332 |
 | UTE USACH Noticias | 6332 |
@@ -238,7 +239,6 @@
 | USM | 6170 |
 | Pichilemu News | 6077 |
 | Los Lagos al Día | 6044 |
-| Diario El Día | 6002 |
 | Valparaíso Noticias | 5903 |
 | La Opinión de Chiloé | 5858 |
 | SERNATUR | 5829 |
@@ -249,8 +249,8 @@
 | TV Canal 5 (Puerto Montt) | 5712 |
 | Disorder (magazine) | 5642 |
 | Sitio del Suceso | 5584 |
+| Iquique Hoy | 5470 |
 | Ministerio del Trabajo | 5424 |
-| Iquique Hoy | 5419 |
 | CR2 | 5350 |
 | Ñuble Digital | 5346 |
 | Ñuble Online | 5310 |
@@ -267,9 +267,9 @@
 | JUNJI | 4817 |
 | Malleco 7 | 4791 |
 | La Voz de Pucón | 4782 |
+| Norte Online | 4766 |
 | Radio FM Centro | 4733 |
 | De Mar a Cordillera TV | 4725 |
-| Norte Online | 4704 |
 | Chile Travel | 4559 |
 | Fresia Ahora | 4529 |
 | HDN | 4511 |
@@ -283,7 +283,7 @@
 | Los Ríos Noticias | 4059 |
 | SUBTEL | 3857 |
 | PanoramicAysén | 3840 |
-| Sala de Prensa | 3737 |
+| Sala de Prensa | 3745 |
 | Ministerio de Economía | 3726 |
 | Diario Aconcagua | 3659 |
 | El Ovallino | 3561 |
@@ -301,10 +301,10 @@
 | ANEF | 2604 |
 | Revista Ecociencias | 2586 |
 | Ministerio de Transportes y Telecomunicaciones | 2568 |
+| El Informador Chile | 2515 |
 | Factos | 2471 |
 | Aurora Noticias | 2424 |
 | El Tirapiedras | 2424 |
-| El Informador Chile | 2313 |
 | Curicaví Digital | 2297 |
 | Tomé al Día | 2257 |
 | Radio Santa Cruz | 2209 |
@@ -316,15 +316,15 @@
 | Consejo para la Transparencia | 2012 |
 | Espacio Público | 2000 |
 | Cruz Roja Chile | 1995 |
-| El Cóndor | 1935 |
+| Vértice TV (Puerto Montt) | 1984 |
+| El Cóndor | 1967 |
 | El Andacollino | 1932 |
-| Vértice TV (Puerto Montt) | 1912 |
 | El Capo de Provincia | 1856 |
 | Defensoría de la Niñez | 1830 |
 | CONAF | 1825 |
+| Zona Zero | 1781 |
 | Angol Noticias | 1740 |
 | MOP | 1716 |
-| Zona Zero | 1701 |
 | ACERA | 1655 |
 | La Tendencia | 1608 |
 | Diario Los Lagos | 1576 |
@@ -383,8 +383,8 @@
 | El Minuto | 742 |
 | Diario El Cautín | 732 |
 | SENAPRED | 726 |
+| Publimetro | 709 |
 | Agencia de Noticias | 703 |
-| Publimetro | 699 |
 | Vergara 240 | 669 |
 | Diario Estrategia | 605 |
 | Contrapoder Chile | 585 |
@@ -461,6 +461,7 @@
 | Alto La Dehesa | 23 |
 | Factchecking.cl | 14 |
 | Herejía | 14 |
+| Red Informativa | 14 |
 | Gobierno de Chile | 9 |
 | Uruguay | 8 |
 | Universidad Andrés Bello | 2 |
