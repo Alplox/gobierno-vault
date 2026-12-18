@@ -1839,13 +1839,14 @@
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
 - [2026/09/20260921-2 - 50 años del caso Letelier: informes desclasificados de la CIA y el FBI sobre Pinochet, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio](src/content/events/2026/09/20260921-2.md) — 13 fuentes
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
-- [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 15 fuentes
+- [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 45 fuentes
 - [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 34 fuentes
 - [2026/09/20260921-6 - DIPRES detecta $10.615 millones de sobregasto en compras públicas de 2022-2023: 28 organismos concentran el 91,2%](src/content/events/2026/09/20260921-6.md) — 18 fuentes
 - [2026/09/20260921-7 - El Hombre Pan cierra la primera Pampilla televisada: rutina elogiada por el municipio y criticada como «fome», con una broma sobre Gabriela Mistral](src/content/events/2026/09/20260921-7.md) — 9 fuentes
 - [2026/09/20260921-8 - Fiscalía acusa a seis exintegrantes del OS7 Aconcagua por sustraer droga incautada y reemplazarla por tierra](src/content/events/2026/09/20260921-8.md) — 6 fuentes
 - [2026/09/20260922-1 - Kast debuta ante la Asamblea General de la ONU: Chile está de vuelta, crítica al organismo y tres propuestas de reforma](src/content/events/2026/09/20260922-1.md) — 64 fuentes
 - [2026/09/20260922-10 - Justicia autoriza a Fran Maira a viajar a EE.UU. pese al arraigo nacional por el atropello de un motociclista, previa fianza de $2 millones](src/content/events/2026/09/20260922-10.md) — 5 fuentes
+- [2026/09/20260922-11 - Congreso busca sancionar a jefes de servicio por el gasto millonario en sumarios sin resolver tras el informe de Contraloría](src/content/events/2026/09/20260922-11.md) — 5 fuentes
 - [2026/09/20260922-2 - Cámara rechaza por un voto la reforma que ampliaba la detención para expulsiones: 88 a favor con quórum de 89](src/content/events/2026/09/20260922-2.md) — 6 fuentes
 - [2026/09/20260922-3 - Chile anuncia adhesión al Escudo de las Américas tras cita con Trump, en medio de una discrepancia sobre su condición previa](src/content/events/2026/09/20260922-3.md) — 122 fuentes
 - [2026/09/20260922-4 - MINVU abre línea inédita de $5.900 millones para centros comunitarios de culto: 143.800 UF del DS27 en medio del déficit habitacional](src/content/events/2026/09/20260922-4.md) — 16 fuentes
@@ -2351,6 +2352,7 @@
 - [2026/12/20261212-1 - Muere Leonardo Osses, excapitán de Carabineros condenado a 10 años por Operación Huracán, sin que la Corte de Valdivia resolviera su nulidad](src/content/events/2026/12/20261212-1.md) — 6 fuentes
 - [2026/12/20261213-1 - Carlos Peña cuestiona en El Mercurio la complacencia de los medios con el Gobierno de Kast en la columna 'Un presidente acunado'](src/content/events/2026/12/20261213-1.md) — 9 fuentes
 - [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
+- [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
 
 ## 2025
 
