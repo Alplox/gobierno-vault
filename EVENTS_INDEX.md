@@ -798,6 +798,7 @@
 - [2026/06/20260623-2 - El TC declara inconstitucionales cuatro disposiciones del proyecto Escuelas Protegidas, incluida la inhabilidad por gratuidad](src/content/events/2026/06/20260623-2.md) — 9 fuentes
 - [2026/06/20260624-1 - Senado aprueba por el minimo idea de legislar megarreforma](src/content/events/2026/06/20260624-1.md) — 3 fuentes
 - [2026/06/20260624-2 - Contraloría determina que Migraciones actuó ilegalmente en ingreso de niños haitianos y Thayer se defiende](src/content/events/2026/06/20260624-2.md) — 5 fuentes
+- [2026/06/20260624-3 - Anglo American y Codelco cierran el Plan Minero Conjunto Andina–Los Bronces: 2,7 millones de toneladas de cobre adicionales en 21 años](src/content/events/2026/06/20260624-3.md) — 17 fuentes
 - [2026/06/20260625-1 - Criticismo por alza del 20% en sueldos de seremis de Salud en medio de recortes](src/content/events/2026/06/20260625-1.md) — 7 fuentes
 - [2026/06/20260625-2 - Renuncia seremi de Agricultura de Arica Jorge Heiden tras positivo en test de drogas](src/content/events/2026/06/20260625-2.md) — 4 fuentes
 - [2026/06/20260625-3 - Kast protagoniza acalorada discusión con mujer y niño en Villarrica; detenida por órdenes de estafa](src/content/events/2026/06/20260625-3.md) — 12 fuentes
@@ -2359,13 +2360,13 @@
 - [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
 - [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 28 fuentes
 - [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 37 fuentes
-- [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 38 fuentes
+- [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 39 fuentes
 - [2026/12/20261217-2 - Rau deja el Ministerio del Trabajo por diferencias con Hacienda y Kast cita para el viernes su cuarto cambio de gabinete](src/content/events/2026/12/20261217-2.md) — 44 fuentes
-- [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 8 fuentes
+- [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 9 fuentes
 - [2026/12/20261218-2 - Agricultor de Peñaflor teme por sus lechugas y el GORE exige análisis de hortalizas regadas con el Mapocho](src/content/events/2026/12/20261218-2.md) — 9 fuentes
 - [2026/12/20261218-3 - Cuarto cambio de gabinete: Schalper a Trabajo, Rincón a Economía y Ramírez a Energía; Kast anuncia $550 mil millones para empleo](src/content/events/2026/12/20261218-3.md) — 31 fuentes
 - [2026/12/20261218-4 - El costo republicano del cambio de gabinete: chat interno contra Schalper y respaldo de Chile Vamos](src/content/events/2026/12/20261218-4.md) — 10 fuentes
-- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 39 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 55 fuentes
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 6 fuentes
 
 ## 2025
@@ -2549,7 +2550,7 @@
 - [2023/03/20230328-1 - Condenan a Sebastián Izquierdo a 598 días de presidio por lesiones en marchas del Rechazo; pena se da por cumplida](src/content/events/2023/03/20230328-1.md) — 6 fuentes
 - [2023/03/20230330-1 - Kast exige investigar la contratación del 'cuñado' de Giorgio Jackson en el MOP; Vicente Gutiérrez renuncia ante la ola de críticas](src/content/events/2023/03/20230330-1.md) — 5 fuentes
 - [2023/04/20230411-1 - Congreso aprueba la ley de 40 horas: la jornada laboral se reducirá gradualmente a 40 horas semanales](src/content/events/2023/04/20230411-1.md) — 2 fuentes
-- [2023/04/20230417-1 - Comité de Ministros aprueba Los Bronces Integrado: revierte el rechazo del SEA y autoriza US$3.500 millones en la cuenca del Mapocho](src/content/events/2023/04/20230417-1.md) — 10 fuentes
+- [2023/04/20230417-1 - Comité de Ministros aprueba Los Bronces Integrado: revierte el rechazo del SEA y autoriza US$3.500 millones en la cuenca del Mapocho](src/content/events/2023/04/20230417-1.md) — 11 fuentes
 - [2023/04/20230419-1 - Crisis migratoria en el norte: gobierno mantiene expulsiones y activa Ley de Infraestructura Crítica](src/content/events/2023/04/20230419-1.md) — 2 fuentes
 - [2023/05/20230507-1 - Elección de consejeros constitucionales: Republicanos arrasa y controlará el Consejo junto a Chile Vamos](src/content/events/2023/05/20230507-1.md) — 2 fuentes
 - [2023/05/20230508-1 - Luis Silva explica su relación con el Opus Dei tras ser la primera mayoría nacional y su hermano Sebastián lo califica de «Peligro Nacional»](src/content/events/2023/05/20230508-1.md) — 14 fuentes
