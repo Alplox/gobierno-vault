@@ -3,9 +3,9 @@
 > Este archivo se genera automáticamente con `pnpm run sitemaps-index`
 > Los datos crudos viven en `sitemaps/websites/<medio>/<año>.jsonl` y `sitemaps/youtube_channels/<slug>/<año>.jsonl` (una línea JSON por artículo/video).
 
-- **Última sincronización:** 18/12/2026, 19:18:05
+- **Última sincronización:** 19/12/2026, 16:03:36
 - **Medios registrados:** 568
-- **Artículos indexados:** 13.539.495
+- **Artículos indexados:** 13.539.566
 - **Canales de YouTube:** 30 (587.712 videos)
 
 ## Por medio
@@ -61,7 +61,7 @@
 | Chicureo Hoy | 49.133 |
 | La Hora | 48.828 |
 | La Unión | 48.566 |
-| MercoPress | 47.063 |
+| MercoPress | 47.134 |
 | Radio Activa | 46.472 |
 | Diario San José | 44.046 |
 | Diario USACH | 43.912 |

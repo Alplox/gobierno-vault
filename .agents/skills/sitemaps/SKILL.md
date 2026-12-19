@@ -328,6 +328,11 @@ Flags de `sitemaps-sync`: `--all`, `--list`, `--fresh`, `--no-cache`, `--limit N
 fecha, por el rango del XML cacheado: no tocan entradas antiguas. Son incompatibles con
 `--replace`, que sí reconstruye desde cero (úsalo solo para corregir fechas degradadas).
 
+`--incremental` omite **sin leer** el XML cacheado capturado antes del inicio del run (solo
+se re-parsea lo que expiró o se descargó en el run; un shard escrito por `expandIndex` en el
+mismo run se parsea igual). El `robots.txt` se cachea con piso de 7 días aunque `--stale` sea
+menor: cambia rara vez y el índice se revisa siempre.
+
 `sitemaps-backup`: `--compact` (default, lossless verificado por SHA-256), `--bin`/`--text`,
 `--chunk-size <MB>`, `--no-compact`, y para restaurar `--restore [src]` (auto-une las partes)
 o `--join [src]`. La cabecera usa rutas portables, nunca absolutas (filtrarían el nombre de

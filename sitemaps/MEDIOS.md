@@ -296,7 +296,7 @@
 | `maulehoy` | Maule Hoy | `maulehoy.cl/sitemap.xml` | includeRe | 22.073 | 7 |
 | `mediabanco` | Mediabanco | `mediabanco.com/wp-sitemap.xml` | includeRe | 108.454 | 13 |
 | `meganoticias` | Meganoticias | `www.meganoticias.cl/robots.txt` | includeRe | 439.250 | 16 |
-| `mercopress` | MercoPress | `es.mercopress.com/sitemap.xml` | includeRe | 47.063 | 14 |
+| `mercopress` | MercoPress | `es.mercopress.com/sitemap.xml` | includeRe | 47.134 | 14 |
 | `mestizos` | Mestizos Magazine | `www.mestizos.cl/sitemap.xml` | — | 8.639 | 9 |
 | `minrel` | Ministerio de Relaciones Exteriores | `minrel.gob.cl/minrel/site/sitemap_pags.xml` | — | 5.136 | 2 |
 | `mintrab` | Ministerio del Trabajo | `www.mintrab.gob.cl/sitemap_index.xml` | — | 5.424 | 17 |
