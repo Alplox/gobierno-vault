@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 324
+**Total tareas:** 325
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 279 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 280 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 15 · S: 296 · V: 13 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 15 · S: 297 · V: 13 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -306,6 +306,7 @@
 | S-2026-294 | ⬜ | 2026-12-14 | OS7 Aconcagua — desenlace judicial | Juicio oral contra seis exintegrantes del OS7 Aconcagua y un civil (evento `20260921-8`): registrar la audiencia de preparación, el auto de apertura del juicio oral, las defensas y los delitos acreditados o absoluciones, además de la querella de la defensa contra tres carabineros activos y el amparo por el disco duro. La acusación pide penas que superan 217 años en conjunto; rige la presunción de inocencia | `20260921-8` | Origen: <https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/09/21/reemplazaban-droga-por-tierra-las-pruebas-que-pesan-contra-exmiembros-del-os7-acusados-de-trafico.shtml> |
 | S-2026-295 | ⬜ | 2026-12-14 | Palena — director de Seguridad Pública | Formalización de Roberto Romero, director de Seguridad Pública de la Municipalidad de Palena, por conducción en estado de ebriedad (evento `20260919-12`): registrar si la audiencia se realizó, los delitos comunicados, las cautelares ratificadas o modificadas, el resultado del sumario municipal y cualquier sentencia. Las crónicas regionales sitúan la detención el sábado 19-sep y ADN consigna el domingo 20 | `20260919-12` | Origen: <https://www.adnradio.cl/2026/09/20/director-de-seguridad-publica-de-palena-es-detenido-por-conducir-en-estado-de-ebriedad-y-sin-documentos/> ; <https://www.biobiochile.cl/noticias/nacional/chile/2026/09/20/detienen-a-director-de-seguridad-de-palena-por-presunta-conduccion-en-estado-de-ebriedad.shtml> |
 | S-2026-296 | ⬜ | 2026-12-14 | Fundación Integra — ciberataque | Confirmar el robo de datos del ransomware WallStreet, la respuesta de la ANCI y el pago de remuneraciones de diciembre (evento `20261202-2`): registrar si Integra confirma la filtración y su alcance, si la ANCI abre investigación, si el pago se adelanta al 23-dic o se cumple el último día hábil, y si el sitio web se restablece. El grupo afirma haber publicado unos 96 GB (no confirmado) con documentos de trabajadores; no hay confirmación de datos de niños o apoderados | `20261202-2` | Origen: <https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html> ; <https://magnosecurity.com/ciberataque-fundacion-integra/> |
+| S-2026-297 | ⬜ | 2026-12-18 | SMA contra Anglo American Los Bronces (D-310-2026) | Descargos de Anglo American (15 días hábiles, ampliables a 22), resolución de término, arista penal del Ministerio Público y actuaciones del CDE y la Contraloría | `20261216-2` | Origen: <https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Manual de Carabineros / gas CS: quedó pendiente de verificar si el manual fue usado como referencia en las querellas ... | — | Origen: <https://example.com/pendiente-revisar> |
