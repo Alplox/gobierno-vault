@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 328
+**Total tareas:** 327
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 283 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 282 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 16 · S: 298 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 16 · S: 297 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -133,7 +133,6 @@
 | S-2026-082 | ⬜ | 2026-08-27 | Caso Gatica — cronología judicial 2026 (seguimient | Evidencia pública sobre un delito previo de Gatica: hasta los antecedentes públicos no existe sentencia ni resolución... | `20260108-1` `20260113-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-083 | ⬜ | 2026-08-27 | ACOT — fuentes revisadas 8-ago-2026 (tanda ~55 URL | Fuentes no integradas de la tanda (revisar si aportan ángulos nuevos): La Nación (San Bernardo) ya integrada; quedan ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-084 | ⬜ | 2026-08-27 | ACOT — fuentes revisadas 8-ago-2026 (tanda ~55 URL | Sesiones extraordinarias del Congreso (mencionado por presidente Cámara): verificar si se convocaron efectivamente tr... | — | Origen: <https://example.com/pendiente-revisar> |
-| S-2026-085 | ⬜ | 2026-08-27 | Ley Karin / 40 horas / reforma laboral — fuentes r | t13 1-jun-2026 y df/latercera/cnn 40 horas dic-2025: integradas en los eventos correspondientes; revisar si quedan án... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-086 | ⬜ | 2026-08-27 | Desafío 90 / paralelo Ley Bases — fuentes revisada | Afiche Partido Igualdad (picnob/Instagram): campaña opositora que compara la estrategia de Kast con la Ley Bases de M... | `20260529-1` | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-087 | ⬜ | 2026-08-27 | Desafío 90 / paralelo Ley Bases — fuentes revisada | Seguimiento del paralelo legislativo: si se acumulan datos sobre el fast track de la "Ley de Reconstrucción Nacional"... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2026-088 | ⬜ | 2026-08-27 | Tributación / estrategia de Kast — fuentes revisad | Empresaslogros y contapapaya: blogs divulgativos usados como fuentes de contexto tributario (no como fuente primaria ... | — | Origen: <https://example.com/pendiente-revisar> |

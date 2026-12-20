@@ -2386,14 +2386,14 @@
 - [2026/12/20261218-7 - Renuncias Kast contabiliza 64 autoridades salidas del Gobierno en nueve meses: 5 ministros, 9 subsecretarios, 47 seremis y 3 delegados](src/content/events/2026/12/20261218-7.md) — 10 fuentes
 - [2026/12/20261218-8 - Incendio forestal en La Cruz: alerta roja, evacuación SAE en la población 28 de Marzo y viviendas siniestradas](src/content/events/2026/12/20261218-8.md) — 16 fuentes
 - [2026/12/20261218-9 - TOP de Valparaíso condena a siete responsables del megaincendio: penas efectivas de hasta 38 años y un día](src/content/events/2026/12/20261218-9.md) — 22 fuentes
-- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 163 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 169 fuentes
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 - [2026/12/20261219-3 - Bono Extraordinario de Apoyo a la Niñez: $50 mil por niño del 80% del RSH y $100 mil con seis meses de cesantía](src/content/events/2026/12/20261219-3.md) — 11 fuentes
 - [2026/12/20261219-4 - Schalper aclara que los $550 mil millones serán un fondo y no solo subsidios, y reúne a expertos antes del paquete laboral](src/content/events/2026/12/20261219-4.md) — 8 fuentes
 - [2026/12/20261219-5 - Sauerbaum: el objetivo no es un número de expulsiones sino recuperar el control migratorio](src/content/events/2026/12/20261219-5.md) — 11 fuentes
-- [2026/12/20261220-1 - Schalper abre la revisión de la Ley de 40 Horas mientras el proyecto que flexibiliza la jornada avanza en la Cámara](src/content/events/2026/12/20261220-1.md) — 28 fuentes
+- [2026/12/20261220-1 - Schalper abre la revisión de la Ley de 40 Horas mientras el proyecto que flexibiliza la jornada avanza en la Cámara](src/content/events/2026/12/20261220-1.md) — 38 fuentes
 - [2026/12/20261220-2 - Pangal Andrade afirma que «Santiago está tomando agua envenenada» y el clip se amplifica en YouTube, Facebook y X](src/content/events/2026/12/20261220-2.md) — 4 fuentes
-- [2026/12/20261220-3 - Maisa Rojas defiende la aprobación de Los Bronces Integrado mientras la disputa se extiende al retiro de decretos ambientales y la reducción de metas de la DGA](src/content/events/2026/12/20261220-3.md) — 10 fuentes
+- [2026/12/20261220-3 - Maisa Rojas defiende la aprobación de Los Bronces Integrado mientras la disputa se extiende al retiro de decretos ambientales y la reducción de metas de la DGA](src/content/events/2026/12/20261220-3.md) — 12 fuentes
 
 ## 2025
 
@@ -2485,7 +2485,7 @@
 - [2025/12/20251203-3 - Jara y Kast protagonizan el debate ARCHI, el más cruzado de la campaña, con inédito protagonismo de sus barras](src/content/events/2025/12/20251203-3.md) — 1 fuente
 - [2025/12/20251204-1 - ENAP firma contratos por US$12.000 millones para abastecerse de crudo de Vaca Muerta por el Oleoducto Trasandino, el mayor acuerdo comercial de su historia](src/content/events/2025/12/20251204-1.md) — 11 fuentes
 - [2025/12/20251205-1 - Meza (Republicanos) respalda conmutar penas a reos terminales incluso a abusadores de menores y su partido y el Gobierno marcan distancia](src/content/events/2025/12/20251205-1.md) — 6 fuentes
-- [2025/12/20251209-1 - Jara y Kast protagonizan el debate ANATEL, el último cara a cara antes de la segunda vuelta](src/content/events/2025/12/20251209-1.md) — 6 fuentes
+- [2025/12/20251209-1 - Jara y Kast protagonizan el debate ANATEL, el último cara a cara antes de la segunda vuelta](src/content/events/2025/12/20251209-1.md) — 7 fuentes
 - [2025/12/20251210-1 - Kast arremete contra Boric en campaña: 'El miedo no es inventado' y pregunta si sacaría a su guagua a las 2 de la mañana a Plaza Brasil](src/content/events/2025/12/20251210-1.md) — 2 fuentes
 - [2025/12/20251210-2 - El enredo por las 40 horas: Kast asegura que no tocará derechos adquiridos tras la polémica por su propuesta para pymes](src/content/events/2025/12/20251210-2.md) — 9 fuentes
 - [2025/12/20251210-3 - Megaproyecto INNA: la polémica por el hidrógeno verde en Taltal y las posiciones de Jara y Kast frente a los cielos astronómicos](src/content/events/2025/12/20251210-3.md) — 5 fuentes

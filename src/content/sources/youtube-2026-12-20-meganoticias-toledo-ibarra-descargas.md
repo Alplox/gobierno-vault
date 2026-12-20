@@ -1,7 +1,7 @@
 ---
 tipo: video
 medio: YouTube
-titulo: "Ministra de Medio Ambiente detalla alerta sanitaria y paralización de Los Bronces tras derrame"
+titulo: "\"Hay un actuar negligente e irresponsable de la empresa\": Ministra del Medio Ambiente por derrames"
 autor: Meganoticias
 fecha: 2026-12-20
 url: https://www.youtube.com/watch?v=DPU4iTtRfsw
