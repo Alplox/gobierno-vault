@@ -1840,7 +1840,7 @@
 - [2026/09/20260920-5 - Padres de una estudiante que se quitó la vida demandan a la Superintendencia de Educación por falta de servicio en fiscalización de bullying](src/content/events/2026/09/20260920-5.md) — 8 fuentes
 - [2026/09/20260920-6 - El gobierno de Trump busca deportar a Virgilio Paz Romero, condenado por el atentado a Letelier, 50 años después](src/content/events/2026/09/20260920-6.md) — 5 fuentes
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
-- [2026/09/20260921-2 - 50 años del caso Letelier: informes desclasificados de la CIA y el FBI sobre Pinochet, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio](src/content/events/2026/09/20260921-2.md) — 13 fuentes
+- [2026/09/20260921-2 - 50 años del caso Letelier: informes desclasificados de la CIA y el FBI sobre Pinochet, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio](src/content/events/2026/09/20260921-2.md) — 23 fuentes
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
 - [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 45 fuentes
 - [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 34 fuentes
@@ -2231,6 +2231,7 @@
 - [2026/11/20261116-10 - Reportaje de CHV Noticias: parlamentarios rindieron $262 millones en combustible en tres meses](src/content/events/2026/11/20261116-10.md) — 8 fuentes
 - [2026/11/20261116-11 - Kast rinde homenaje a Ho Chi Minh en Hanói y responde que 'quien habló en ese momento era el candidato'](src/content/events/2026/11/20261116-11.md) — 11 fuentes
 - [2026/11/20261116-12 - Encuesta CCS: el 75% de los desempleados recorta compras y la mitad pidió dinero prestado, con solo 17% que siente esperanza](src/content/events/2026/11/20261116-12.md) — 7 fuentes
+- [2026/11/20261116-13 - El IND culpa a DG Medios por el deterioro de la cancha del Estadio Nacional y anuncia multas: el amistoso Chile-Colombia pasa al Monumental](src/content/events/2026/11/20261116-13.md) — 10 fuentes
 - [2026/11/20261116-2 - Arenas en Tolerancia Cero: 'el octubrismo fracasó, pero no desapareció', defiende el acuerdo con camioneros y niega conocer la ley antibarricadas 2.0](src/content/events/2026/11/20261116-2.md) — 15 fuentes
 - [2026/11/20261116-3 - Jiles anuncia el voto del PDG a favor de la AC contra Rabat y la comisión revisora queda con mayoría opositora](src/content/events/2026/11/20261116-3.md) — 6 fuentes
 - [2026/11/20261116-4 - Elección del fiscal regional de Valparaíso se suspende tras recurso de candidata excluida, en medio del cuestionamiento a Silvana Donoso](src/content/events/2026/11/20261116-4.md) — 8 fuentes
@@ -2331,6 +2332,7 @@
 - [2026/11/20261130-4 - La Cámara rechaza la acusación constitucional contra Rabat por dos votos y lo mantiene en el cargo](src/content/events/2026/11/20261130-4.md) — 11 fuentes
 - [2026/11/20261130-5 - PAES Regular 2026: 300.810 inscritos, la cifra más alta de su historia, rinden entre el 30-nov y el 2-dic](src/content/events/2026/11/20261130-5.md) — 6 fuentes
 - [2026/11/20261130-6 - Jara responsabiliza al neoliberalismo del desempleo de 10% y califica de «penca» al Gobierno de Kast](src/content/events/2026/11/20261130-6.md) — 6 fuentes
+- [2026/11/20261130-7 - Migraciones abre proceso sancionatorio contra DG Medios por 278 extranjeros sin permiso de trabajo en los conciertos de BTS](src/content/events/2026/11/20261130-7.md) — 13 fuentes
 - [2026/12/20261201-1 - Imacec de octubre cae 1,7% y encadena la cuarta contracción anual consecutiva](src/content/events/2026/12/20261201-1.md) — 12 fuentes
 - [2026/12/20261201-2 - Rosanna Costa presenta su renuncia al Banco Central y deja el cargo en febrero de 2027](src/content/events/2026/12/20261201-2.md) — 9 fuentes
 - [2026/12/20261201-3 - Encuesta CEP de diciembre: aprobación de Kast cae a 21% y desaprobación sube a 69%](src/content/events/2026/12/20261201-3.md) — 6 fuentes
@@ -2379,6 +2381,7 @@
 - [2026/12/20261217-4 - Calor extremo: SENAPRED declara alerta roja en Antofagasta, Atacama y Coquimbo, con máximas de hasta 37 °C](src/content/events/2026/12/20261217-4.md) — 7 fuentes
 - [2026/12/20261217-5 - Ñuñoa 360: gemelo digital con IA y más de 158 cámaras inicia marcha blanca](src/content/events/2026/12/20261217-5.md) — 8 fuentes
 - [2026/12/20261217-6 - Contraloría oficia a CONAF por campaña de prevención de incendios con video generado por IA](src/content/events/2026/12/20261217-6.md) — 9 fuentes
+- [2026/12/20261217-7 - Joseph Ramos responsabiliza a Quiroz del deterioro económico y pide un fuerte impulso fiscal](src/content/events/2026/12/20261217-7.md) — 6 fuentes
 - [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 10 fuentes
 - [2026/12/20261218-10 - Schalper anuncia la Oficina de Facilitación de Empleo (OFE) y responde en X a las críticas por trámites del SII](src/content/events/2026/12/20261218-10.md) — 13 fuentes
 - [2026/12/20261218-11 - Expulsión terrestre de 52 migrantes en buses eleva a 2.607 las expulsiones de 2026](src/content/events/2026/12/20261218-11.md) — 8 fuentes
@@ -2390,7 +2393,7 @@
 - [2026/12/20261218-7 - Renuncias Kast contabiliza 64 autoridades salidas del Gobierno en nueve meses: 5 ministros, 9 subsecretarios, 47 seremis y 3 delegados](src/content/events/2026/12/20261218-7.md) — 10 fuentes
 - [2026/12/20261218-8 - Incendio forestal en La Cruz: alerta roja, evacuación SAE en la población 28 de Marzo y viviendas siniestradas](src/content/events/2026/12/20261218-8.md) — 16 fuentes
 - [2026/12/20261218-9 - TOP de Valparaíso condena a siete responsables del megaincendio: penas efectivas de hasta 38 años y un día](src/content/events/2026/12/20261218-9.md) — 22 fuentes
-- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 173 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 178 fuentes
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 - [2026/12/20261219-3 - Bono Extraordinario de Apoyo a la Niñez: $50 mil por niño del 80% del RSH y $100 mil con seis meses de cesantía](src/content/events/2026/12/20261219-3.md) — 11 fuentes
 - [2026/12/20261219-4 - Schalper aclara que los $550 mil millones serán un fondo y no solo subsidios, y reúne a expertos antes del paquete laboral](src/content/events/2026/12/20261219-4.md) — 8 fuentes
@@ -2401,6 +2404,7 @@
 - [2026/12/20261220-4 - Talagante presenta el primer recurso de protección municipal contra Anglo American por los derrames al Mapocho](src/content/events/2026/12/20261220-4.md) — 6 fuentes
 - [2026/12/20261220-5 - Reportan aportes de Anglo American a Libertad y Desarrollo y el parentesco de Felipe Rau con la ministra Parot](src/content/events/2026/12/20261220-5.md) — 7 fuentes
 - [2026/12/20261220-6 - Toledo atribuye a Anglo American el "único responsable" de la crisis del Mapocho e Ibarra advierte eventuales penas de cárcel](src/content/events/2026/12/20261220-6.md) — 7 fuentes
+- [2026/12/20261220-7 - José De Gregorio responsabiliza a Quiroz del deterioro económico y califica de «disfuncional» al equipo económico](src/content/events/2026/12/20261220-7.md) — 6 fuentes
 
 ## 2025
 
@@ -2766,6 +2770,7 @@
 - [2019/05/20190516-1 - La Cámara aprueba la idea de legislar la reforma previsional tras el acuerdo por un ente público que administre el 4% adicional](src/content/events/2019/05/20190516-1.md) — 10 fuentes
 - [2019/05/20190520-1 - Johnny Olate, el estudiante de la UC que inventó la denuncia de abuso sexual contra el gremialista José Ignacio Palma, era seguidor del movimiento de José Antonio Kast](src/content/events/2019/05/20190520-1.md) — 5 fuentes
 - [2019/06/20190604-1 - La Cámara aprueba en general el proyecto de ley de cuotas de género para elecciones municipales y regionales](src/content/events/2019/06/20190604-1.md) — 5 fuentes
+- [2019/09/20190902-1 - Comisión de Trabajo aprueba el «corazón» del proyecto de 40 horas y lo despacha a la Sala](src/content/events/2019/09/20190902-1.md) — 11 fuentes
 - [2019/09/20190906-1 - Columna de Fernando Barros contra la COP25 y el financiamiento empresarial de la cumbre](src/content/events/2019/09/20190906-1.md) — 5 fuentes
 - [2019/09/20190909-1 - Gobierno, empresariado y parlamentarios se desmarcan de las críticas de Fernando Barros a la COP25](src/content/events/2019/09/20190909-1.md) — 5 fuentes
 - [2019/09/20190911-1 - Varela detalla financiamiento y logística de la COP25 y Barros reafirma sus críticas con apoyos privados](src/content/events/2019/09/20190911-1.md) — 7 fuentes
