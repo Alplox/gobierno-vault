@@ -528,3 +528,39 @@ body.gv-ego-expanded #gv-main-nav { visibility: hidden; }
 @media (max-width: 640px) {
   .gv-ego-widget.is-expanded { inset: 0.5rem; }
 }
+
+/* --- View Transitions entre páginas (ClientRouter de Base.astro) ----------
+   El navegador anima por defecto el crossfade y el morph de elementos
+   compartidos en 250ms ease: el título del evento "salta" del punto del clic
+   al encabezado del detalle. Aquí se separa el ritmo de la página (salida
+   corta, entrada más larga) y se le da al morph un recorrido con frenada
+   larga. Con prefers-reduced-motion: reduce, viewtransitions.css de Astro ya
+   apaga todas las animaciones con !important, así que este bloque no corre. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Elementos compartidos (títulos de evento/persona/tema): recorrido más
+     largo y desaceleración fuerte, sin rebote (el texto se deforma). */
+  ::view-transition-group(*) {
+    animation-duration: 420ms;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  /* Página: el documento anterior se desvanece rápido y el nuevo entra
+     desacelerando, con un solape corto para no parpadear a blanco. */
+  ::view-transition-old(root) {
+    animation: 180ms cubic-bezier(0.4, 0, 1, 1) both gv-vt-page-out;
+  }
+  ::view-transition-new(root) {
+    animation: 320ms cubic-bezier(0.16, 1, 0.3, 1) 30ms both gv-vt-page-in;
+  }
+  /* `*` también matchea el grupo raíz; misma especificidad, gana el orden:
+     el root no es un morph compartido y conserva el ritmo del crossfade. */
+  ::view-transition-group(root) {
+    animation-duration: 320ms;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+@keyframes gv-vt-page-out {
+  to { opacity: 0; }
+}
+@keyframes gv-vt-page-in {
+  from { opacity: 0; }
+}

@@ -2354,6 +2354,7 @@
 - [2026/12/20261210-1 - Kast almuerza con el CEP y aborda la crisis laboral, la reactivación y su agenda política con empresarios e investigadores](src/content/events/2026/12/20261210-1.md) — 6 fuentes
 - [2026/12/20261210-2 - Fontaine cifra en US$700-800 millones la pérdida de caja de las fundiciones de Codelco en 2026 y la FTC cuestiona su diagnóstico](src/content/events/2026/12/20261210-2.md) — 8 fuentes
 - [2026/12/20261210-3 - Retorno Maipo: la DGA dice que el proyecto de Aguas Andinas debe someterse a evaluación ambiental y Peñaflor alerta por su Reserva Natural Municipal](src/content/events/2026/12/20261210-3.md) — 19 fuentes
+- [2026/12/20261211-1 - La CCS estima en US$2.170 millones el sobrecosto de combustibles pagado por empresas y personas desde el bencinazo](src/content/events/2026/12/20261211-1.md) — 8 fuentes
 - [2026/12/20261212-1 - Muere Leonardo Osses, excapitán de Carabineros condenado a 10 años por Operación Huracán, sin que la Corte de Valdivia resolviera su nulidad](src/content/events/2026/12/20261212-1.md) — 6 fuentes
 - [2026/12/20261213-1 - Carlos Peña cuestiona en El Mercurio la complacencia de los medios con el Gobierno de Kast en la columna 'Un presidente acunado'](src/content/events/2026/12/20261213-1.md) — 9 fuentes
 - [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
@@ -2368,6 +2369,7 @@
 - [2026/12/20261217-4 - Calor extremo: SENAPRED declara alerta roja en Antofagasta, Atacama y Coquimbo, con máximas de hasta 37 °C](src/content/events/2026/12/20261217-4.md) — 7 fuentes
 - [2026/12/20261217-5 - Ñuñoa 360: gemelo digital con IA y más de 158 cámaras inicia marcha blanca](src/content/events/2026/12/20261217-5.md) — 8 fuentes
 - [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 10 fuentes
+- [2026/12/20261218-10 - Schalper anuncia la Oficina de Facilitación de Empleo (OFE) y responde en X a las críticas por trámites del SII](src/content/events/2026/12/20261218-10.md) — 13 fuentes
 - [2026/12/20261218-2 - Agricultor de Peñaflor teme por sus lechugas y el GORE exige análisis de hortalizas regadas con el Mapocho](src/content/events/2026/12/20261218-2.md) — 11 fuentes
 - [2026/12/20261218-3 - Cuarto cambio de gabinete: Schalper a Trabajo, Rincón a Economía y Ramírez a Energía; Kast anuncia $550 mil millones para empleo](src/content/events/2026/12/20261218-3.md) — 33 fuentes
 - [2026/12/20261218-4 - El costo republicano del cambio de gabinete: chat interno contra Schalper y respaldo de Chile Vamos](src/content/events/2026/12/20261218-4.md) — 10 fuentes
@@ -2375,7 +2377,8 @@
 - [2026/12/20261218-6 - Sismo de magnitud 7,2 frente a Hokkaido: el SHOA descarta un tsunami para las costas de Chile](src/content/events/2026/12/20261218-6.md) — 6 fuentes
 - [2026/12/20261218-7 - Renuncias Kast contabiliza 64 autoridades salidas del Gobierno en nueve meses: 5 ministros, 9 subsecretarios, 47 seremis y 3 delegados](src/content/events/2026/12/20261218-7.md) — 10 fuentes
 - [2026/12/20261218-8 - Incendio forestal en La Cruz: alerta roja, evacuación SAE en la población 28 de Marzo y viviendas siniestradas](src/content/events/2026/12/20261218-8.md) — 16 fuentes
-- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 98 fuentes
+- [2026/12/20261218-9 - TOP de Valparaíso condena a siete responsables del megaincendio: penas efectivas de hasta 38 años y un día](src/content/events/2026/12/20261218-9.md) — 22 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 106 fuentes
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 
 ## 2025
