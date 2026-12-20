@@ -1665,6 +1665,7 @@
 - [2026/09/20260907-15 - Trabajadores del Colegio Calasanz inician la primera huelga en 75 años y el Centro de Estudiantes llama a asistir a clases en apoyo](src/content/events/2026/09/20260907-15.md) — 6 fuentes
 - [2026/09/20260907-16 - Ana María Stuven gana el Premio Nacional de Historia 2026 y es la segunda mujer en obtenerlo](src/content/events/2026/09/20260907-16.md) — 7 fuentes
 - [2026/09/20260907-17 - Ataques con bombas molotov a la 54ª Comisaría y a la 6ª Compañía de Bomberos de Huechuraba](src/content/events/2026/09/20260907-17.md) — 18 fuentes
+- [2026/09/20260907-18 - Comisión de Seguridad Pública del Senado sesiona en San Bernardo: Valencia informa 22 alcaldes y 18 fiscales con protección y cambio de protocolo para causas por amenazas](src/content/events/2026/09/20260907-18.md) — 25 fuentes
 - [2026/09/20260907-2 - BioBio revela contrato de Eitan Bloch: $6,5 millones mensuales como asesor internacional de Kast en el Segundo Piso](src/content/events/2026/09/20260907-2.md) — 22 fuentes
 - [2026/09/20260907-3 - Partido Republicano atribuye a Kast el alza de la PGU a $250 mil que fijó la reforma previsional de Boric](src/content/events/2026/09/20260907-3.md) — 13 fuentes
 - [2026/09/20260907-4 - Fotos y registros migratorios exponen vínculos de Cerimedo con el entorno de Keiko Fujimori y líderes de la derecha regional](src/content/events/2026/09/20260907-4.md) — 8 fuentes
@@ -2334,7 +2335,7 @@
 - [2026/12/20261201-6 - Chile y EEUU firman tres acuerdos de seguridad: BITMAP biométrico y dos memorandos aduaneros](src/content/events/2026/12/20261201-6.md) — 8 fuentes
 - [2026/12/20261202-1 - Gobierno propone que la UAF suspenda 15 días transacciones sospechosas y la mixta aprueba el artículo primero por 9-1](src/content/events/2026/12/20261202-1.md) — 5 fuentes
 - [2026/12/20261202-2 - Ciberataque a Fundación Integra: incidente del 27-nov, filtración de WallStreet y alerta sindical por remuneraciones de diciembre](src/content/events/2026/12/20261202-2.md) — 8 fuentes
-- [2026/12/20261202-3 - Aguas Andinas paraliza seis plantas por manganeso en el Mapocho y la SMA ordena a Anglo American reducir descargas de Los Bronces](src/content/events/2026/12/20261202-3.md) — 11 fuentes
+- [2026/12/20261202-3 - Aguas Andinas paraliza seis plantas por manganeso en el Mapocho y la SMA ordena a Anglo American reducir descargas de Los Bronces](src/content/events/2026/12/20261202-3.md) — 14 fuentes
 - [2026/12/20261203-1 - El Ministerio de las Culturas desmiente a Jorge Baradit por la pensión de la viuda de Patricio Guzmán y la hija del cineasta contradice la versión oficial](src/content/events/2026/12/20261203-1.md) — 16 fuentes
 - [2026/12/20261203-2 - Juzgado de Garantía de Viña del Mar sobresee definitivamente la causa VIF contra Fidel Espinoza](src/content/events/2026/12/20261203-2.md) — 6 fuentes
 - [2026/12/20261203-3 - Patricio Maturana sale de prisión en libertad condicional tras cumplir la mitad de su condena por el caso Campillai](src/content/events/2026/12/20261203-3.md) — 15 fuentes
@@ -2360,7 +2361,7 @@
 - [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
 - [2026/12/20261215-2 - Doble ataque incendiario contra botillería y sandwichería en Macul: OS9 y Labocar buscan a los responsables](src/content/events/2026/12/20261215-2.md) — 5 fuentes
 - [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
-- [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 42 fuentes
+- [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 45 fuentes
 - [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 38 fuentes
 - [2026/12/20261216-4 - PDI detiene en Maipú a Óscar Cruz Basilio, señalado sucesor del líder de Los Pulpos](src/content/events/2026/12/20261216-4.md) — 6 fuentes
 - [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 44 fuentes
@@ -2765,6 +2766,7 @@
 - [2019/10/20191024-1 - Piñera anuncia proyecto para anular alza de luz y convoca a figuras públicas a La Moneda mientras artistas franceses critican represión](src/content/events/2019/10/20191024-1.md) — 3 fuentes
 - [2019/10/20191025-1 - Marcha del 25 de octubre: más de un millón de personas protagonizan la mayor manifestación de la historia de Chile](src/content/events/2019/10/20191025-1.md) — 4 fuentes
 - [2019/10/20191026-1 - Sochiof reporta 88 pacientes con trauma ocular severo por balines a una semana del estallido](src/content/events/2019/10/20191026-1.md) — 5 fuentes
+- [2019/10/20191027-1 - Miles de personas protagonizan la 'Marcha más Grande de la Quinta' de Viña del Mar a Valparaíso y denuncian represión de Carabineros](src/content/events/2019/10/20191027-1.md) — 22 fuentes
 - [2019/10/20191028-1 - Cambio de gabinete del 28 de octubre de 2019: Chadwick sale de Interior, entra Blumel y Piñera anuncia el fin del estado de emergencia](src/content/events/2019/10/20191028-1.md) — 4 fuentes
 - [2019/10/20191030-1 - Piñera anuncia la cancelación de la cumbre APEC y el traslado de la COP25 por el estallido social](src/content/events/2019/10/20191030-1.md) — 2 fuentes
 - [2019/10/20191030-2 - El Congreso aprueba el mecanismo de estabilización de tarifas eléctricas que congela la luz hasta 2021](src/content/events/2019/10/20191030-2.md) — 5 fuentes
