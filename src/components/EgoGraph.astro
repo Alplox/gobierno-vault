@@ -206,8 +206,8 @@ const fallbackPoints = fallbackNodes.map((n: any, i: number) => {
       <text x={fx} y={fy + 24} text-anchor="middle" fill="var(--color-base-content)" font-size="8" font-weight="600">{trunc(event.data.titulo, 32)}</text>
     </svg>
     {/* Tarjeta del nodo: overlay DENTRO del stage, no crece el widget ni empuja
-        la línea de tiempo. Un toque muestra título y «Abrir evento»; otro toque
-        en el mismo nodo navega. */}
+        la línea de tiempo. En táctil un toque muestra título y «Abrir evento»;
+        otro toque en el mismo nodo navega. Con ratón el clic navega directo. */}
     <div data-gv-ego-card class="gv-ego-card hidden rounded-lg border border-base-300 bg-base-100/95 px-2.5 py-2 shadow-md backdrop-blur-sm">
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
@@ -227,7 +227,7 @@ const fallbackPoints = fallbackNodes.map((n: any, i: number) => {
     </div>
   </div>
   <div data-gv-ego-tip class="gv-ego-tip pointer-events-none fixed z-50 hidden max-w-[15rem] rounded-lg border border-base-300 bg-base-100 px-2.5 py-1.5 text-xs text-base-content/80 shadow-lg"></div>
-  <p class="border-t border-base-300 px-3 py-1.5 text-[10px] text-base-content/80">Arrastra nodos · scroll para acercar · toca un nodo para ver su título. «Fecha» ordena por cronología.</p>
+  <p class="border-t border-base-300 px-3 py-1.5 text-[10px] text-base-content/80">Arrastra nodos · scroll para acercar · clic abre el evento (en táctil, toca para ver el título). «Fecha» ordena por cronología.</p>
   <script type="application/json" data-gv-ego-data set:html={JSON.stringify({ nodes, links, indirect, indirectLinks, colors: EDGE_COLORS })} />
 </div>
 

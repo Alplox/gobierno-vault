@@ -9,6 +9,6 @@ url: https://www.biobiochile.cl/noticias/nacional/chile/2026/10/16/conceden-libe
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261206233951/https://www.biobiochile.cl/noticias/nacional/chile/2026/10/16/conceden-libertad-condicional-a-patricio-maturanaexcarabinero-condenado-por-cegar-a-fabiola-campillai.shtml
-    fecha: 2026-12-09
+    fecha: "2026-12-09"
     snapshot: "20261206233951"
 ---

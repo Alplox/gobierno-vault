@@ -135,19 +135,19 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 
 > Generado por `pnpm run generate-index` (no editar a mano). Para el índice por evento ver `EVENTS_INDEX.md`.
 
-**Total de eventos:** 2352
+**Total de eventos:** 2409
 
-**Cobertura de fuentes:** 1890 de 2352 eventos con 3+ fuentes (462 requieren más fuentes para reducir sesgo)
+**Cobertura de fuentes:** 1947 de 2409 eventos con 3+ fuentes (462 requieren más fuentes para reducir sesgo)
 
 **Eventos por año:**
-- 2026: 1861
-- 2025: 111
+- 2026: 1905
+- 2025: 112
 - 2024: 48
-- 2023: 38
+- 2023: 41
 - 2022: 41
-- 2021: 26
+- 2021: 27
 - 2020: 58
-- 2019: 56
+- 2019: 64
 - 2018: 7
 - 2017: 2
 - 2016: 6
@@ -190,34 +190,34 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - 1921: 1
 
 **Temas más frecuentes (Top 10):**
-- Politica (837)
-- Justicia (678)
-- Economia (519)
-- Defensa y seguridad (379)
-- Gobierno y gestion presidencial (326)
-- Derechos humanos (320)
-- Administración pública (282)
-- Proceso legislativo (238)
-- Relaciones internacionales (211)
-- Finanzas publicas (197)
+- Politica (846)
+- Justicia (697)
+- Economia (533)
+- Defensa y seguridad (383)
+- Gobierno y gestion presidencial (343)
+- Derechos humanos (325)
+- Administración pública (284)
+- Proceso legislativo (242)
+- Relaciones internacionales (213)
+- Finanzas publicas (200)
 
 **Tipos de eventos más frecuentes (Top 10):**
-- accion (536)
-- declaracion (332)
-- investigacion (295)
-- resultado (210)
-- reaccion (210)
-- publicacion (195)
-- anuncio (162)
-- fallo_judicial (157)
+- accion (560)
+- declaracion (338)
+- investigacion (300)
+- resultado (215)
+- reaccion (213)
+- publicacion (200)
+- anuncio (165)
+- fallo_judicial (158)
 - entrevista (69)
-- votacion (54)
+- votacion (55)
 
 **Entidades registradas:**
-- Personas: 3132
-- Organizaciones: 1940
+- Personas: 3191
+- Organizaciones: 1995
 - Cifras: 46
-- Fuentes: 15451
+- Fuentes: 16515
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 

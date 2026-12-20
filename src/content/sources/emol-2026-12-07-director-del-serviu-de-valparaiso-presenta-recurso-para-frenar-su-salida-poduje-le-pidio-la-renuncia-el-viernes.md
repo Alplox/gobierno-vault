@@ -9,6 +9,6 @@ url: https://emol.com/noticias/Nacional/2026/12/07/1219277/serviu-valparaiso-ren
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261208015543/https://www.emol.com/noticias/Nacional/2026/12/07/1219277/serviu-valparaiso-renuncia-director-poduje.html
-    fecha: 2026-12-08
+    fecha: "2026-12-08"
     snapshot: "20261208015543"
 ---

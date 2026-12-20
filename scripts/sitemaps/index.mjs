@@ -41,26 +41,29 @@ async function loadCatalog() {
     for (const medio of readdirSync(root)) {
       const medioDir = join(root, medio);
       if (!statSync(medioDir).isDirectory() || medio.startsWith('.') || medio.startsWith('_')) continue;
+      const isYt = !!CHANNELS[medio];
       for (const file of readdirSync(medioDir)) {
         if (!/^\d{4}\.jsonl$/.test(file)) continue;
         const rl = createInterface({ input: createReadStream(join(medioDir, file), { encoding: 'utf8' }), crlfDelay: Infinity });
         for await (const line of rl) {
           if (!line.trim()) continue;
+          // Prensa: solo se cuentan artículos. sync escribe una línea JSON válida
+          // por URL, así que contar líneas evita parsear ~2.8GB de JSON.
+          if (!isYt) {
+            stats.total++;
+            stats.porMedio[medio] = (stats.porMedio[medio] ?? 0) + 1;
+            continue;
+          }
           let e;
           try { e = JSON.parse(line); } catch { continue; }
           stats.total++;
-          const isYt = !!CHANNELS[medio];
-          if (isYt) {
-            stats.totalVideos++;
-            stats.porCanal[medio] = (stats.porCanal[medio] ?? 0) + 1;
-            const y = (e.d || '').slice(0, 4);
-            if (/^\d{4}$/.test(y)) {
-              const r = stats.rangoCanal[medio] ??= { min: y, max: y };
-              if (y < r.min) r.min = y;
-              if (y > r.max) r.max = y;
-            }
-          } else {
-            stats.porMedio[medio] = (stats.porMedio[medio] ?? 0) + 1;
+          stats.totalVideos++;
+          stats.porCanal[medio] = (stats.porCanal[medio] ?? 0) + 1;
+          const y = (e.d || '').slice(0, 4);
+          if (/^\d{4}$/.test(y)) {
+            const r = stats.rangoCanal[medio] ??= { min: y, max: y };
+            if (y < r.min) r.min = y;
+            if (y > r.max) r.max = y;
           }
         }
       }

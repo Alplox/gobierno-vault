@@ -544,6 +544,7 @@
 - [2026/02/20260225-1 - Michelle Bachelet y Ricardo Lagos se excusan de asistir al cambio de mando; Eduardo Frei decidió estar presente](src/content/events/2026/02/20260225-1.md) — 1 fuente
 - [2026/02/20260226-1 - Transición se tensa: Kast emplaza a Boric a reunión ampliada por cable submarino chino](src/content/events/2026/02/20260226-1.md) — 3 fuentes
 - [2026/03/20260302-1 - Tribunal de Juicio Oral en lo Penal de Chillán condena a 5 años y un día a Víctor Ortiz Baeza por robar dos paquetes de galletas Carioca con un rifle de aire comprimido en Bulnes](src/content/events/2026/03/20260302-1.md) — 8 fuentes
+- [2026/03/20260302-2 - Reinician las obras de la segunda etapa del GAM tras casi ocho años detenidas](src/content/events/2026/03/20260302-2.md) — 7 fuentes
 - [2026/03/20260303-1 - Quiebre en la transición: Kast suspende el traspaso de mando tras tensa reunión con Boric por el cable submarino chino](src/content/events/2026/03/20260303-1.md) — 5 fuentes
 - [2026/03/20260303-2 - Defensa de Iturriaga Neumann pide en Colina devolverle su refrigerador en Punta Peuco por su insuficiencia renal](src/content/events/2026/03/20260303-2.md) — 7 fuentes
 - [2026/03/20260303-3 - CFR instruye que el gasto de representación equivale al 30% del sueldo base de la EUS y sigue vigente bajo el nuevo sistema de remuneraciones](src/content/events/2026/03/20260303-3.md) — 9 fuentes
@@ -579,7 +580,7 @@
 - [2026/03/20260317-1 - Senador Macaya comparte imagen generada con IA que muestra avances falsos de la zanja fronteriza](src/content/events/2026/03/20260317-1.md) — 5 fuentes
 - [2026/03/20260317-2 - Kast explica frase 'Chile se cae a pedazos' con graffitis, incidentes en aeropuerto y déficit educativo](src/content/events/2026/03/20260317-2.md) — 1 fuente
 - [2026/03/20260317-3 - Camioneros piden definiciones sobre el MEPCO ante Hacienda: la CNTC se reúne con Quiroz y la CNDC advierte un estrés de precios en la cadena logística](src/content/events/2026/03/20260317-3.md) — 6 fuentes
-- [2026/03/20260318-1 - Gobierno de Kast impulsa un 'reseteo': recortes a ministerios, retiro de 43 decretos de Medio Ambiente y de la negociación ramal](src/content/events/2026/03/20260318-1.md) — 7 fuentes
+- [2026/03/20260318-1 - Gobierno de Kast impulsa un 'reseteo': recortes a ministerios, retiro de 43 decretos de Medio Ambiente y de la negociación ramal](src/content/events/2026/03/20260318-1.md) — 10 fuentes
 - [2026/03/20260318-2 - Kast designa a Santa Cruz embajador ante la OCDE y Cruz-Coke asume Evopoli](src/content/events/2026/03/20260318-2.md) — 5 fuentes
 - [2026/03/20260319-1 - Gobierno envia urgencia legislativa para proyecto que castiga migracion irregular](src/content/events/2026/03/20260319-1.md) — 3 fuentes
 - [2026/03/20260319-2 - Gobierno pide la renuncia al superintendente de Educación Superior en medio de la formulación de cargos contra la USS](src/content/events/2026/03/20260319-2.md) — 11 fuentes
@@ -692,6 +693,7 @@
 - [2026/05/20260505-1 - CFA presenta dura crítica a la megarreforma y detecta nueve riesgos directos para las arcas fiscales](src/content/events/2026/05/20260505-1.md) — 1 fuente
 - [2026/05/20260506-1 - Renuncia seremi de Bienes Nacionales de Antofagasta](src/content/events/2026/05/20260506-1.md) — 2 fuentes
 - [2026/05/20260506-2 - Kast responde al informe del CFA y asegura que mantendrá la urgencia de la megarreforma](src/content/events/2026/05/20260506-2.md) — 3 fuentes
+- [2026/05/20260506-3 - Abucheos e interrupciones a Undurraga en el GAM: «Abucheen un poco más, si esto es lo que vienen a hacer»](src/content/events/2026/05/20260506-3.md) — 7 fuentes
 - [2026/05/20260507-1 - Comité de Ministros revierte el tercer rechazo ambiental y aprueba la planta de potasio NX Uno de Peine en el Salar de Atacama](src/content/events/2026/05/20260507-1.md) — 10 fuentes
 - [2026/05/20260508-1 - Dictan prisión preventiva a Joaquín Lavín León: la formalización por fraude al Fisco, tráfico de influencias y falsificación que lo llevó a Capitán Yáber](src/content/events/2026/05/20260508-1.md) — 4 fuentes
 - [2026/05/20260508-2 - Fiscalía presenta acusación contra el exalcalde de Puerto Montt Gervoy Paredes y pide pena de 14 años de cárcel por corrupción](src/content/events/2026/05/20260508-2.md) — 2 fuentes
@@ -796,6 +798,7 @@
 - [2026/06/20260623-2 - El TC declara inconstitucionales cuatro disposiciones del proyecto Escuelas Protegidas, incluida la inhabilidad por gratuidad](src/content/events/2026/06/20260623-2.md) — 9 fuentes
 - [2026/06/20260624-1 - Senado aprueba por el minimo idea de legislar megarreforma](src/content/events/2026/06/20260624-1.md) — 3 fuentes
 - [2026/06/20260624-2 - Contraloría determina que Migraciones actuó ilegalmente en ingreso de niños haitianos y Thayer se defiende](src/content/events/2026/06/20260624-2.md) — 5 fuentes
+- [2026/06/20260624-3 - Anglo American y Codelco cierran el Plan Minero Conjunto Andina–Los Bronces: 2,7 millones de toneladas de cobre adicionales en 21 años](src/content/events/2026/06/20260624-3.md) — 17 fuentes
 - [2026/06/20260625-1 - Criticismo por alza del 20% en sueldos de seremis de Salud en medio de recortes](src/content/events/2026/06/20260625-1.md) — 7 fuentes
 - [2026/06/20260625-2 - Renuncia seremi de Agricultura de Arica Jorge Heiden tras positivo en test de drogas](src/content/events/2026/06/20260625-2.md) — 4 fuentes
 - [2026/06/20260625-3 - Kast protagoniza acalorada discusión con mujer y niño en Villarrica; detenida por órdenes de estafa](src/content/events/2026/06/20260625-3.md) — 12 fuentes
@@ -1661,6 +1664,7 @@
 - [2026/09/20260907-14 - INE informa alzas de 7,8% en remuneraciones y 8,7% en costos laborales en julio: el índice real sube 4,1% y los costos completan doce meses por sobre los sueldos](src/content/events/2026/09/20260907-14.md) — 6 fuentes
 - [2026/09/20260907-15 - Trabajadores del Colegio Calasanz inician la primera huelga en 75 años y el Centro de Estudiantes llama a asistir a clases en apoyo](src/content/events/2026/09/20260907-15.md) — 6 fuentes
 - [2026/09/20260907-16 - Ana María Stuven gana el Premio Nacional de Historia 2026 y es la segunda mujer en obtenerlo](src/content/events/2026/09/20260907-16.md) — 7 fuentes
+- [2026/09/20260907-17 - Ataques con bombas molotov a la 54ª Comisaría y a la 6ª Compañía de Bomberos de Huechuraba](src/content/events/2026/09/20260907-17.md) — 18 fuentes
 - [2026/09/20260907-2 - BioBio revela contrato de Eitan Bloch: $6,5 millones mensuales como asesor internacional de Kast en el Segundo Piso](src/content/events/2026/09/20260907-2.md) — 22 fuentes
 - [2026/09/20260907-3 - Partido Republicano atribuye a Kast el alza de la PGU a $250 mil que fijó la reforma previsional de Boric](src/content/events/2026/09/20260907-3.md) — 13 fuentes
 - [2026/09/20260907-4 - Fotos y registros migratorios exponen vínculos de Cerimedo con el entorno de Keiko Fujimori y líderes de la derecha regional](src/content/events/2026/09/20260907-4.md) — 8 fuentes
@@ -1682,6 +1686,7 @@
 - [2026/09/20260908-19 - Desalojo del Patio 3 de la Macroferia de Talca: municipio y Delegación despejan el recinto y anuncian la demolición de estructuras irregulares](src/content/events/2026/09/20260908-19.md) — 10 fuentes
 - [2026/09/20260908-2 - Confesión a 18 años de la desaparición de Mariana Sepúlveda en Conchalí: vecino detenido, hallazgo óseo bajo su cama y control de detención con debate por prescripción](src/content/events/2026/09/20260908-2.md) — 9 fuentes
 - [2026/09/20260908-20 - Tricel rechaza por tres votos contra dos el requerimiento de destitución contra Claudio Orrego](src/content/events/2026/09/20260908-20.md) — 8 fuentes
+- [2026/09/20260908-21 - Ataque desde una moto a un auto estacionado en San Ramón deja un muerto y un herido en riesgo vital](src/content/events/2026/09/20260908-21.md) — 14 fuentes
 - [2026/09/20260908-3 - Cámara aprueba por 57 votos interpelar al canciller Francisco Pérez Mackenna el 28 de septiembre por Magallanes y la conducción de la política exterior](src/content/events/2026/09/20260908-3.md) — 17 fuentes
 - [2026/09/20260908-4 - PISA 2025: Chile anota su peor resultado en Matemática con 59% bajo el nivel básico y retrocede en Lectura](src/content/events/2026/09/20260908-4.md) — 6 fuentes
 - [2026/09/20260908-5 - IPC de agosto sube 0,6%, el doble de lo esperado, y lleva la inflación a 12 meses a 4,1% con la UF rumbo a $41.130](src/content/events/2026/09/20260908-5.md) — 8 fuentes
@@ -1813,6 +1818,7 @@
 - [2026/09/20260918-2 - Chomali pone el desempleo de 9,5% en el centro del Te Deum Ecuménico ante Kast](src/content/events/2026/09/20260918-2.md) — 18 fuentes
 - [2026/09/20260918-3 - Trabajador de 23 años de cocinería muere apuñalado en la Fonda Oficial de Rengo tras compartir alcohol con hombre venezolano en situación irregular; el municipio clausura el local](src/content/events/2026/09/20260918-3.md) — 5 fuentes
 - [2026/09/20260918-4 - Colisión frontal en la ruta T-206 Paillaco-Valdivia deja dos fallecidos y tres heridos en riesgo vital al inicio de Fiestas Patrias](src/content/events/2026/09/20260918-4.md) — 8 fuentes
+- [2026/09/20260918-5 - Suspenden el Te Deum y el desfile militar en Iquique y Alto Hospicio por un temporal de viento y arena](src/content/events/2026/09/20260918-5.md) — 6 fuentes
 - [2026/09/20260919-1 - Parada Militar 2026 en la elipse del Parque O'Higgins, primera encabezada por Kast y con debut de Gendarmería](src/content/events/2026/09/20260919-1.md) — 7 fuentes
 - [2026/09/20260919-10 - Reinauguran con desfile el monumento al general Baquedano en Plaza Baquedano tras la restauración de su plinto](src/content/events/2026/09/20260919-10.md) — 12 fuentes
 - [2026/09/20260919-11 - Hijo del suboficial Manuel Enrique Cisterna Badilla rompe medio siglo de silencio y cuestiona la versión oficial de suicidio](src/content/events/2026/09/20260919-11.md) — 5 fuentes
@@ -1834,13 +1840,14 @@
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
 - [2026/09/20260921-2 - 50 años del caso Letelier: informes desclasificados de la CIA y el FBI sobre Pinochet, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio](src/content/events/2026/09/20260921-2.md) — 13 fuentes
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
-- [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 5 fuentes
-- [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 5 fuentes
+- [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 45 fuentes
+- [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 34 fuentes
 - [2026/09/20260921-6 - DIPRES detecta $10.615 millones de sobregasto en compras públicas de 2022-2023: 28 organismos concentran el 91,2%](src/content/events/2026/09/20260921-6.md) — 18 fuentes
 - [2026/09/20260921-7 - El Hombre Pan cierra la primera Pampilla televisada: rutina elogiada por el municipio y criticada como «fome», con una broma sobre Gabriela Mistral](src/content/events/2026/09/20260921-7.md) — 9 fuentes
 - [2026/09/20260921-8 - Fiscalía acusa a seis exintegrantes del OS7 Aconcagua por sustraer droga incautada y reemplazarla por tierra](src/content/events/2026/09/20260921-8.md) — 6 fuentes
 - [2026/09/20260922-1 - Kast debuta ante la Asamblea General de la ONU: Chile está de vuelta, crítica al organismo y tres propuestas de reforma](src/content/events/2026/09/20260922-1.md) — 64 fuentes
 - [2026/09/20260922-10 - Justicia autoriza a Fran Maira a viajar a EE.UU. pese al arraigo nacional por el atropello de un motociclista, previa fianza de $2 millones](src/content/events/2026/09/20260922-10.md) — 5 fuentes
+- [2026/09/20260922-11 - Congreso busca sancionar a jefes de servicio por el gasto millonario en sumarios sin resolver tras el informe de Contraloría](src/content/events/2026/09/20260922-11.md) — 5 fuentes
 - [2026/09/20260922-2 - Cámara rechaza por un voto la reforma que ampliaba la detención para expulsiones: 88 a favor con quórum de 89](src/content/events/2026/09/20260922-2.md) — 6 fuentes
 - [2026/09/20260922-3 - Chile anuncia adhesión al Escudo de las Américas tras cita con Trump, en medio de una discrepancia sobre su condición previa](src/content/events/2026/09/20260922-3.md) — 122 fuentes
 - [2026/09/20260922-4 - MINVU abre línea inédita de $5.900 millones para centros comunitarios de culto: 143.800 UF del DS27 en medio del déficit habitacional](src/content/events/2026/09/20260922-4.md) — 16 fuentes
@@ -1902,6 +1909,7 @@
 - [2026/09/20260928-8 - Gobierno confirma la salida del director nacional del Sernac Andrés Herrera tras un sumario por acoso laboral](src/content/events/2026/09/20260928-8.md) — 8 fuentes
 - [2026/09/20260928-9 - Dominga: Andes Iron se desiste de sus recursos ante la Corte Suprema y el proyecto queda rechazado](src/content/events/2026/09/20260928-9.md) — 5 fuentes
 - [2026/09/20260929-1 - Kast firma proyecto que extiende bonos de combustibles hasta diciembre y capitaliza el Fogape](src/content/events/2026/09/20260929-1.md) — 18 fuentes
+- [2026/09/20260929-10 - Poduje pide disculpas por el atraso de dos años y medio en El Olivar y el Minvu entrega ocho viviendas](src/content/events/2026/09/20260929-10.md) — 5 fuentes
 - [2026/09/20260929-2 - Encuesta Chile Actual de Nodo XXI, 38,2% de quienes votaron por Kast en 2025 hoy cambiaría su voto](src/content/events/2026/09/20260929-2.md) — 10 fuentes
 - [2026/09/20260929-3 - Quiroz dice que el Presupuesto 2026 está lleno de errores y que el gasto 2027 crecerá sobre el 1% respecto del ejecutado, y Brito advierte recortes en regiones y programas](src/content/events/2026/09/20260929-3.md) — 25 fuentes
 - [2026/09/20260929-4 - Confusam inicia paro nacional de 48 horas por el per cápita de la atención primaria y marcha en Valparaíso ante el ingreso del Presupuesto 2027](src/content/events/2026/09/20260929-4.md) — 10 fuentes
@@ -1967,9 +1975,12 @@
 - [2026/10/20261005-4 - Quiroz abre la negociación del Presupuesto 2027: "Cálmensen, vamos a tener la discusión" y cada punto es negociable, pero sin mover el gasto total](src/content/events/2026/10/20261005-4.md) — 4 fuentes
 - [2026/10/20261005-5 - Presupuesto 2027 recorta 59% la línea climática NDC y deja a Escazú sin asignación en Medio Ambiente](src/content/events/2026/10/20261005-5.md) — 6 fuentes
 - [2026/10/20261005-6 - La resolución que contrató a Natalia Ducó como asesora senior en deportes fija honorarios brutos por $17,1 millones hasta diciembre](src/content/events/2026/10/20261005-6.md) — 7 fuentes
+- [2026/10/20261005-7 - Informe OCEC-UDP: informalidad de extranjeros sube a 30,8% y entre venezolanos salta a 34,4%](src/content/events/2026/10/20261005-7.md) — 5 fuentes
+- [2026/10/20261005-8 - El Líbero: SLEP Santiago Centro paga $87.353.887 mensuales a 41 funcionarios suspendidos por sumario, 90% heredados](src/content/events/2026/10/20261005-8.md) — 3 fuentes
 - [2026/10/20261006-1 - Kast promulga la ampliación de la flagrancia de 12 a 24 horas y emplaza a la izquierda tras el asesinato del sargento Urrea](src/content/events/2026/10/20261006-1.md) — 8 fuentes
 - [2026/10/20261006-10 - Fontaine responde oficio de la Cámara: renunció a la Fundación Ciudadanos en Acción en abril y no se inhabilitó en litio](src/content/events/2026/10/20261006-10.md) — 6 fuentes
 - [2026/10/20261006-11 - Subsidio Unificado al Empleo entra en vigencia con más de 70 mil postulaciones y un beneficio que fusiona tres subsidios](src/content/events/2026/10/20261006-11.md) — 6 fuentes
+- [2026/10/20261006-12 - Peritaje judicial concluye que las viviendas de El Olivar se construyeron conforme al proyecto aprobado por el Serviu](src/content/events/2026/10/20261006-12.md) — 6 fuentes
 - [2026/10/20261006-2 - Presupuesto 2027 abre fractura oficialista y recorta 86% de la Ley Cholito y el cierre de Prodemu](src/content/events/2026/10/20261006-2.md) — 13 fuentes
 - [2026/10/20261006-3 - Presupuesto 2027 inicia su discusión en el Congreso con petición de endeudamiento por US$25.000 millones y Quiroz rebajando el crecimiento a 0,7%](src/content/events/2026/10/20261006-3.md) — 13 fuentes
 - [2026/10/20261006-4 - Primer tropiezo del Presupuesto 2027: la Cuarta Subcomisión Mixta rechaza la rebaja de 12% al Servel](src/content/events/2026/10/20261006-4.md) — 6 fuentes
@@ -1980,6 +1991,7 @@
 - [2026/10/20261006-9 - Sesión especial de la Cámara por el Estrecho de Magallanes: siete resoluciones para reforzar la soberanía y revertir los recortes a Magallanes](src/content/events/2026/10/20261006-9.md) — 6 fuentes
 - [2026/10/20261007-1 - El Gobierno retira su reforma constitucional de seguridad y senadores ingresan una nueva propuesta: crimen organizado equiparado al terrorismo y estado de excepción preventivo](src/content/events/2026/10/20261007-1.md) — 7 fuentes
 - [2026/10/20261007-10 - INE informa alzas de 7,6% en remuneraciones y 8,3% en costos laborales en agosto: el índice real baja a 3,4% y los costos siguen creciendo por sobre los sueldos](src/content/events/2026/10/20261007-10.md) — 5 fuentes
+- [2026/10/20261007-11 - Funeral del sargento Jaime Urrea: ascenso póstumo, misa en Los Ángeles y cremación en San Pedro de la Paz](src/content/events/2026/10/20261007-11.md) — 12 fuentes
 - [2026/10/20261007-2 - Judd condiciona el apoyo de EEUU en el Estrecho de Magallanes a trabajar con Washington; Pérez responde que Chile defiende sola su soberanía y el Senado recalca que no está en discusión](src/content/events/2026/10/20261007-2.md) — 22 fuentes
 - [2026/10/20261007-3 - Presupuesto 2027 deja sin financiamiento al Instituto Chileno de Campos de Hielo y Cancillería responde que DIFROL concentrará los estudios](src/content/events/2026/10/20261007-3.md) — 12 fuentes
 - [2026/10/20261007-4 - Subtel presenta los ejes del Plan Nacional Digital 2026-2036: ruta hacia el 6G, apagón del 3G al fin del gobierno y reforma a la Ley General de Telecomunicaciones en marzo de 2027](src/content/events/2026/10/20261007-4.md) — 9 fuentes
@@ -2110,7 +2122,7 @@
 - [2026/10/20261029-15 - Revelan que la ministra Rosa Aguirre Carvajal pagó durante 17 años a una abogada externa para redactar proyectos de sentencia y la Corte de Valparaíso le pide un informe](src/content/events/2026/10/20261029-15.md) — 20 fuentes
 - [2026/10/20261029-2 - PDI detiene en Chillán a una mujer de 22 años por amenazas a Kast y el Juzgado de Garantía la deja libre sin cautelares](src/content/events/2026/10/20261029-2.md) — 21 fuentes
 - [2026/10/20261029-3 - Codelco despide a ocho ejecutivos y profesionales por las irregularidades en los registros de producción de 2024 y 2025](src/content/events/2026/10/20261029-3.md) — 7 fuentes
-- [2026/10/20261029-4 - INE: desempleo sube a 9,8% en el trimestre julio-septiembre y Chile supera el millón de desocupados](src/content/events/2026/10/20261029-4.md) — 54 fuentes
+- [2026/10/20261029-4 - INE: desempleo sube a 9,8% en el trimestre julio-septiembre y Chile supera el millón de desocupados](src/content/events/2026/10/20261029-4.md) — 59 fuentes
 - [2026/10/20261029-5 - ENAP anota utilidades de US$1.112 millones a septiembre, un alza de 119%, y arde la crítica al "impuesto encubierto" en los combustibles](src/content/events/2026/10/20261029-5.md) — 10 fuentes
 - [2026/10/20261029-6 - Tres advertencias a Rabat entre febrero y mayo por el costo político de rebajar condenas y alertas que no llegaron a Kast](src/content/events/2026/10/20261029-6.md) — 9 fuentes
 - [2026/10/20261029-7 - Partido Republicano blinda a Rabat y Vicente Bruna relativiza la responsabilidad política: “no siempre se tiene que hacer valer”](src/content/events/2026/10/20261029-7.md) — 6 fuentes
@@ -2261,10 +2273,11 @@
 - [2026/11/20261122-1 - Lincolao publica una columna en El Mercurio para defender el acuerdo con OpenAI y su diplomacia científico-tecnológica](src/content/events/2026/11/20261122-1.md) — 19 fuentes
 - [2026/11/20261122-2 - Criteria: aprobación de Kast sube cinco puntos al 23% y Rabat queda como el ministro peor evaluado](src/content/events/2026/11/20261122-2.md) — 7 fuentes
 - [2026/11/20261123-1 - La comisión revisora recibe 1.886 decretos de rebaja y Rabat envía a su defensa en lugar de comparecer](src/content/events/2026/11/20261123-1.md) — 17 fuentes
-- [2026/11/20261123-2 - Kast fija 100 días contra el desempleo en el décimo Consejo de Gabinete y Arenas detalla el plan en vocería](src/content/events/2026/11/20261123-2.md) — 24 fuentes
+- [2026/11/20261123-2 - Kast fija 100 días contra el desempleo en el décimo Consejo de Gabinete y Arenas detalla el plan en vocería](src/content/events/2026/11/20261123-2.md) — 26 fuentes
 - [2026/11/20261123-3 - Jiles afirma en Tolerancia Cero que los votos del PDG para la AC retrocedieron y que la decisión se define a último momento](src/content/events/2026/11/20261123-3.md) — 5 fuentes
 - [2026/11/20261123-4 - Estudio Nacional de Encuentro y Polarizaciones 2026: brecha política se mantiene y crece la disposición al diálogo](src/content/events/2026/11/20261123-4.md) — 5 fuentes
 - [2026/11/20261123-5 - Arenas se retracta del permiso a Argentina para el Danstar y traspasa las vocerías del tema a Cancillería](src/content/events/2026/11/20261123-5.md) — 6 fuentes
+- [2026/11/20261123-6 - Operación Ganadero: la PDI desarticula tres bandas de fraude tributario en ferias ganaderas del sur](src/content/events/2026/11/20261123-6.md) — 10 fuentes
 - [2026/11/20261124-1 - Bassa se retracta de la 'red internacional de pedofilia' y dice que 'me expliqué mal'](src/content/events/2026/11/20261124-1.md) — 6 fuentes
 - [2026/11/20261124-10 - La Tercera revela la nueva metodología del Interior para evaluar a delegados presidenciales y seremis](src/content/events/2026/11/20261124-10.md) — 10 fuentes
 - [2026/11/20261124-2 - Arenas descarta cambios en el gabinete: 'el desempleo va a estar igual' y defiende el diseño que le acomoda al Presidente](src/content/events/2026/11/20261124-2.md) — 5 fuentes
@@ -2286,12 +2299,13 @@
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
 - [2026/11/20261126-3 - CNC: ventas presenciales del comercio en la RM caen 1,5% en octubre y el gremio prevé un cierre 2026 en torno al estancamiento](src/content/events/2026/11/20261126-3.md) — 5 fuentes
-- [2026/11/20261126-4 - La Mesa del Sector Público y Asemuch marchan al Ministerio de Hacienda en la jornada nacional de movilización del 26 de noviembre](src/content/events/2026/11/20261126-4.md) — 8 fuentes
+- [2026/11/20261126-4 - La Mesa del Sector Público y Asemuch marchan al Ministerio de Hacienda en la jornada nacional de movilización del 26 de noviembre](src/content/events/2026/11/20261126-4.md) — 14 fuentes
 - [2026/11/20261126-5 - Campillai se querella contra el exalto mando de Carabineros por apremios ilegítimos por omisión en el 18-O](src/content/events/2026/11/20261126-5.md) — 8 fuentes
-- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 138 fuentes
+- [2026/11/20261127-1 - INE: desocupación sube a 10,0% en agosto-octubre y Chile registra dos dígitos por primera vez desde 2021](src/content/events/2026/11/20261127-1.md) — 142 fuentes
 - [2026/11/20261127-10 - Poduje reconoce evaluaciones negativas en cuatro regiones y adelanta cambios de seremis del Minvu](src/content/events/2026/11/20261127-10.md) — 6 fuentes
+- [2026/11/20261127-11 - Gobierno y Mesa del Sector Público cierran el reajuste 2027: 4,6% en dos cuotas, bonos de hasta $180.000 y 13 de 16 gremios firmantes](src/content/events/2026/11/20261127-11.md) — 44 fuentes
 - [2026/11/20261127-2 - Hacienda emite el Oficio Circular N° 26 sobre no renovación de contratas y la CUT exige rectificarlo en pleno reajuste del sector público](src/content/events/2026/11/20261127-2.md) — 18 fuentes
-- [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 15 fuentes
+- [2026/11/20261127-3 - La comisión revisora aprueba por 3-2 un informe favorable a la AC contra Rabat](src/content/events/2026/11/20261127-3.md) — 16 fuentes
 - [2026/11/20261127-4 - La UDI pide descontar sueldos a los docentes del paro y el Colegio de Profesores responde a dichos de Guillermo Ramírez](src/content/events/2026/11/20261127-4.md) — 6 fuentes
 - [2026/11/20261127-5 - Fiscalía Oriente abre investigación de oficio por la licencia médica de Zandra Parisi](src/content/events/2026/11/20261127-5.md) — 15 fuentes
 - [2026/11/20261127-6 - CMF: colocaciones bancarias aceleran a 2,03% pero utilidades caen 0,81% a octubre, con mora a la baja](src/content/events/2026/11/20261127-6.md) — 6 fuentes
@@ -2320,6 +2334,7 @@
 - [2026/12/20261201-6 - Chile y EEUU firman tres acuerdos de seguridad: BITMAP biométrico y dos memorandos aduaneros](src/content/events/2026/12/20261201-6.md) — 8 fuentes
 - [2026/12/20261202-1 - Gobierno propone que la UAF suspenda 15 días transacciones sospechosas y la mixta aprueba el artículo primero por 9-1](src/content/events/2026/12/20261202-1.md) — 5 fuentes
 - [2026/12/20261202-2 - Ciberataque a Fundación Integra: incidente del 27-nov, filtración de WallStreet y alerta sindical por remuneraciones de diciembre](src/content/events/2026/12/20261202-2.md) — 8 fuentes
+- [2026/12/20261202-3 - Aguas Andinas paraliza seis plantas por manganeso en el Mapocho y la SMA ordena a Anglo American reducir descargas de Los Bronces](src/content/events/2026/12/20261202-3.md) — 11 fuentes
 - [2026/12/20261203-1 - El Ministerio de las Culturas desmiente a Jorge Baradit por la pensión de la viuda de Patricio Guzmán y la hija del cineasta contradice la versión oficial](src/content/events/2026/12/20261203-1.md) — 16 fuentes
 - [2026/12/20261203-2 - Juzgado de Garantía de Viña del Mar sobresee definitivamente la causa VIF contra Fidel Espinoza](src/content/events/2026/12/20261203-2.md) — 6 fuentes
 - [2026/12/20261203-3 - Patricio Maturana sale de prisión en libertad condicional tras cumplir la mitad de su condena por el caso Campillai](src/content/events/2026/12/20261203-3.md) — 15 fuentes
@@ -2329,13 +2344,42 @@
 - [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 9 fuentes
 - [2026/12/20261204-4 - Cámara de Comercio de Santiago deja la CNC por diferencias de gobernanza, transparencia y representación](src/content/events/2026/12/20261204-4.md) — 6 fuentes
 - [2026/12/20261204-5 - MOP reformula cuatro concesiones para hacerlas financieramente viables y atraer inversionistas](src/content/events/2026/12/20261204-5.md) — 5 fuentes
+- [2026/12/20261204-6 - Gobierno ingresa indicación sustitutiva a la ley de IA: elimina categorías de riesgo y usos prohibidos y deja la fiscalización en leyes sectoriales](src/content/events/2026/12/20261204-6.md) — 9 fuentes
 - [2026/12/20261205-1 - Comités de vivienda protestan frente a La Moneda por la salida de Iván Poduje y piden su regreso](src/content/events/2026/12/20261205-1.md) — 6 fuentes
 - [2026/12/20261207-1 - CDE rechaza suspender el DS 68 de la OGUC en la protección de Ñuñoa y advierte un escenario de incertidumbre](src/content/events/2026/12/20261207-1.md) — 6 fuentes
 - [2026/12/20261207-2 - Banco Central: avisos laborales por internet caen 6,9% en noviembre y completan 13 meses de retrocesos](src/content/events/2026/12/20261207-2.md) — 5 fuentes
 - [2026/12/20261207-3 - Más de 200 representantes de comités de vivienda despiden a Poduje en el Minvu y marchan a La Moneda](src/content/events/2026/12/20261207-3.md) — 6 fuentes
 - [2026/12/20261209-1 - Kast oficializa a Guillermo Rolando en el Minvu y nombra a Gonzalo Arenas ministro de la Segegob](src/content/events/2026/12/20261209-1.md) — 10 fuentes
 - [2026/12/20261209-2 - Amplían la querella contra Andrés Chadwick por soborno e inducción a la violación de secreto tras la declaración de Hermosilla que lo sitúa como destinatario de la información de Guerra](src/content/events/2026/12/20261209-2.md) — 6 fuentes
+- [2026/12/20261210-1 - Kast almuerza con el CEP y aborda la crisis laboral, la reactivación y su agenda política con empresarios e investigadores](src/content/events/2026/12/20261210-1.md) — 6 fuentes
+- [2026/12/20261210-2 - Fontaine cifra en US$700-800 millones la pérdida de caja de las fundiciones de Codelco en 2026 y la FTC cuestiona su diagnóstico](src/content/events/2026/12/20261210-2.md) — 8 fuentes
+- [2026/12/20261210-3 - Retorno Maipo: la DGA dice que el proyecto de Aguas Andinas debe someterse a evaluación ambiental y Peñaflor alerta por su Reserva Natural Municipal](src/content/events/2026/12/20261210-3.md) — 19 fuentes
+- [2026/12/20261211-1 - La CCS estima en US$2.170 millones el sobrecosto de combustibles pagado por empresas y personas desde el bencinazo](src/content/events/2026/12/20261211-1.md) — 8 fuentes
 - [2026/12/20261212-1 - Muere Leonardo Osses, excapitán de Carabineros condenado a 10 años por Operación Huracán, sin que la Corte de Valdivia resolviera su nulidad](src/content/events/2026/12/20261212-1.md) — 6 fuentes
+- [2026/12/20261213-1 - Carlos Peña cuestiona en El Mercurio la complacencia de los medios con el Gobierno de Kast en la columna 'Un presidente acunado'](src/content/events/2026/12/20261213-1.md) — 9 fuentes
+- [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
+- [2026/12/20261215-2 - Doble ataque incendiario contra botillería y sandwichería en Macul: OS9 y Labocar buscan a los responsables](src/content/events/2026/12/20261215-2.md) — 5 fuentes
+- [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
+- [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 42 fuentes
+- [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 38 fuentes
+- [2026/12/20261216-4 - PDI detiene en Maipú a Óscar Cruz Basilio, señalado sucesor del líder de Los Pulpos](src/content/events/2026/12/20261216-4.md) — 6 fuentes
+- [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 44 fuentes
+- [2026/12/20261217-2 - Rau deja el Ministerio del Trabajo por diferencias con Hacienda y Kast cita para el viernes su cuarto cambio de gabinete](src/content/events/2026/12/20261217-2.md) — 44 fuentes
+- [2026/12/20261217-3 - Tornado en Puerto Montt: 81 viviendas afectadas, tres lesionados y alerta roja cinco horas después del impacto](src/content/events/2026/12/20261217-3.md) — 12 fuentes
+- [2026/12/20261217-4 - Calor extremo: SENAPRED declara alerta roja en Antofagasta, Atacama y Coquimbo, con máximas de hasta 37 °C](src/content/events/2026/12/20261217-4.md) — 7 fuentes
+- [2026/12/20261217-5 - Ñuñoa 360: gemelo digital con IA y más de 158 cámaras inicia marcha blanca](src/content/events/2026/12/20261217-5.md) — 8 fuentes
+- [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 10 fuentes
+- [2026/12/20261218-10 - Schalper anuncia la Oficina de Facilitación de Empleo (OFE) y responde en X a las críticas por trámites del SII](src/content/events/2026/12/20261218-10.md) — 13 fuentes
+- [2026/12/20261218-2 - Agricultor de Peñaflor teme por sus lechugas y el GORE exige análisis de hortalizas regadas con el Mapocho](src/content/events/2026/12/20261218-2.md) — 11 fuentes
+- [2026/12/20261218-3 - Cuarto cambio de gabinete: Schalper a Trabajo, Rincón a Economía y Ramírez a Energía; Kast anuncia $550 mil millones para empleo](src/content/events/2026/12/20261218-3.md) — 33 fuentes
+- [2026/12/20261218-4 - El costo republicano del cambio de gabinete: chat interno contra Schalper y respaldo de Chile Vamos](src/content/events/2026/12/20261218-4.md) — 10 fuentes
+- [2026/12/20261218-5 - Joven peruano muere baleado mientras atendía un minimarket en San Isidro con Santa Isabel](src/content/events/2026/12/20261218-5.md) — 6 fuentes
+- [2026/12/20261218-6 - Sismo de magnitud 7,2 frente a Hokkaido: el SHOA descarta un tsunami para las costas de Chile](src/content/events/2026/12/20261218-6.md) — 6 fuentes
+- [2026/12/20261218-7 - Renuncias Kast contabiliza 64 autoridades salidas del Gobierno en nueve meses: 5 ministros, 9 subsecretarios, 47 seremis y 3 delegados](src/content/events/2026/12/20261218-7.md) — 10 fuentes
+- [2026/12/20261218-8 - Incendio forestal en La Cruz: alerta roja, evacuación SAE en la población 28 de Marzo y viviendas siniestradas](src/content/events/2026/12/20261218-8.md) — 16 fuentes
+- [2026/12/20261218-9 - TOP de Valparaíso condena a siete responsables del megaincendio: penas efectivas de hasta 38 años y un día](src/content/events/2026/12/20261218-9.md) — 22 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 106 fuentes
+- [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 
 ## 2025
 
@@ -2390,6 +2434,7 @@
 - [2025/09/20250915-1 - Santa Cruz dice que ya no tiene 'dolor de guata' y destaca cambio de ánimo en la campaña de Matthei](src/content/events/2025/09/20250915-1.md) — 5 fuentes
 - [2025/09/20250917-1 - Funcionario municipal muerde y arranca parte de la oreja al alcalde de Melipeuco durante una celebración de Fiestas Patrias](src/content/events/2025/09/20250917-1.md) — 15 fuentes
 - [2025/09/20250923-1 - Boric presenta la candidatura de Bachelet a la Secretaría General de la ONU](src/content/events/2025/09/20250923-1.md) — 2 fuentes
+- [2025/09/20250926-1 - Kast propone «chao guías ambientales» y una abogada del CDA explica qué instrumentos del SEA busca eliminar](src/content/events/2025/09/20250926-1.md) — 7 fuentes
 - [2025/10/20251003-1 - CIPER revela chat donde la cuenta troll 'Neuroc' admite contacto frecuente con el community manager de Kast](src/content/events/2025/10/20251003-1.md) — 10 fuentes
 - [2025/10/20251017-1 - Fiscalía publica Informe Estadístico del Estallido Social: 30 fallecidos, 464 víctimas de trauma ocular y 35.146 delitos](src/content/events/2025/10/20251017-1.md) — 6 fuentes
 - [2025/10/20251018-1 - Vandalizan la Fuente Alemana del Parque Forestal un día después de su reinauguración y anuncian reja, restauración anual y querella](src/content/events/2025/10/20251018-1.md) — 7 fuentes
@@ -2517,6 +2562,7 @@
 - [2023/03/20230328-1 - Condenan a Sebastián Izquierdo a 598 días de presidio por lesiones en marchas del Rechazo; pena se da por cumplida](src/content/events/2023/03/20230328-1.md) — 6 fuentes
 - [2023/03/20230330-1 - Kast exige investigar la contratación del 'cuñado' de Giorgio Jackson en el MOP; Vicente Gutiérrez renuncia ante la ola de críticas](src/content/events/2023/03/20230330-1.md) — 5 fuentes
 - [2023/04/20230411-1 - Congreso aprueba la ley de 40 horas: la jornada laboral se reducirá gradualmente a 40 horas semanales](src/content/events/2023/04/20230411-1.md) — 2 fuentes
+- [2023/04/20230417-1 - Comité de Ministros aprueba Los Bronces Integrado: revierte el rechazo del SEA y autoriza US$3.500 millones en la cuenca del Mapocho](src/content/events/2023/04/20230417-1.md) — 14 fuentes
 - [2023/04/20230419-1 - Crisis migratoria en el norte: gobierno mantiene expulsiones y activa Ley de Infraestructura Crítica](src/content/events/2023/04/20230419-1.md) — 2 fuentes
 - [2023/05/20230507-1 - Elección de consejeros constitucionales: Republicanos arrasa y controlará el Consejo junto a Chile Vamos](src/content/events/2023/05/20230507-1.md) — 2 fuentes
 - [2023/05/20230508-1 - Luis Silva explica su relación con el Opus Dei tras ser la primera mayoría nacional y su hermano Sebastián lo califica de «Peligro Nacional»](src/content/events/2023/05/20230508-1.md) — 14 fuentes
@@ -2530,6 +2576,8 @@
 - [2023/07/20230731-1 - Condenan a carabineros de la 43° Comisaría de Peñalolén por apremios reiterados contra detenidos del estallido](src/content/events/2023/07/20230731-1.md) — 3 fuentes
 - [2023/08/20230822-1 - Suprema confirma 15 años contra exagentes DINA por secuestros y torturas en la Venda Sexy](src/content/events/2023/08/20230822-1.md) — 5 fuentes
 - [2023/09/20230904-1 - Condenan a 6 años y 2 días a dos carabineros de La Serena por golpear a un niño de 13 años y falsificar el parte](src/content/events/2023/09/20230904-1.md) — 3 fuentes
+- [2023/09/20230905-1 - A 50 años del golpe se reactiva el debate por Punta Peuco: oficialismo pide reconvertirlo y la Cámara solicita su cierre](src/content/events/2023/09/20230905-1.md) — 24 fuentes
+- [2023/09/20230906-1 - CIPER documenta la reunión secreta de dirigentes DC con la Junta Militar en 1973 y la solicitud de fondos a EE.UU. para su gira europea](src/content/events/2023/09/20230906-1.md) — 5 fuentes
 - [2023/09/20230907-1 - Boric y cuatro expresidentes firman el documento 'Compromiso: Por la democracia, siempre' por los 50 años del golpe](src/content/events/2023/09/20230907-1.md) — 5 fuentes
 - [2023/09/20230908-1 - Defensoría de la Niñez revela que 150 niños, niñas y adolescentes fueron ejecutados y 40 desaparecieron en dictadura](src/content/events/2023/09/20230908-1.md) — 5 fuentes
 - [2023/09/20230911-1 - CIPER documenta en los 'Papeles de la Dictadura' cómo el almirante Merino diseñó el cierre del régimen para conservar 'el principio de autoridad' militar sobre los civiles](src/content/events/2023/09/20230911-1.md) — 1 fuente
@@ -2596,6 +2644,7 @@
 - [2021/04/20210414-1 - Presidencia ordena compra de $35 millones en productos marinos para La Moneda y Cerro Castillo y niega que se compraran machas o erizos](src/content/events/2021/04/20210414-1.md) — 6 fuentes
 - [2021/05/20210515-1 - Elección de la Convención Constitucional: independientes y oposición dominan la asamblea que escribirá la nueva Constitución](src/content/events/2021/05/20210515-1.md) — 3 fuentes
 - [2021/05/20210517-1 - Caso San Ramón: Miguel Ángel Aguilera gana la reelección pese a que será formalizado por corrupción](src/content/events/2021/05/20210517-1.md) — 2 fuentes
+- [2021/07/20210704-1 - Instalación de la Convención Constitucional: Elisa Loncón asume la presidencia y Jaime Bassa la vicepresidencia](src/content/events/2021/07/20210704-1.md) — 36 fuentes
 - [2021/07/20210724-1 - CDE se querella contra la ex intendenta de Coquimbo Lucía Pinto por fraude al Fisco en compra de terrenos por $9.800 millones](src/content/events/2021/07/20210724-1.md) — 1 fuente
 - [2021/07/20210726-1 - Formalizan a Miguel Ángel Aguilera y decretan prisión preventiva: el exalcalde de San Ramón queda preso por corrupción](src/content/events/2021/07/20210726-1.md) — 5 fuentes
 - [2021/08/20210803-1 - Hacienda modifica los parámetros del Mepco y baja las bencinas entre $19 y $26 por litro](src/content/events/2021/08/20210803-1.md) — 5 fuentes
@@ -2686,6 +2735,7 @@
 - [2019/03/20190304-1 - La ministra Rutherford procesa al exjefe de finanzas del Ejército Jozo Santic Palomino por fraude al fisco](src/content/events/2019/03/20190304-1.md) — 2 fuentes
 - [2019/03/20190308-1 - Paro feminista del 8M 2019: una de las marchas más masivas del país y la polémica por la no participación de la ministra Plá](src/content/events/2019/03/20190308-1.md) — 2 fuentes
 - [2019/03/20190328-1 - Ministros de Piñera divididos ante la petición de separar el proyecto de reforma previsional](src/content/events/2019/03/20190328-1.md) — 2 fuentes
+- [2019/03/20190328-2 - Toma del Campus Oriente de la UC y desalojo de Fuerzas Especiales con 57 detenidas](src/content/events/2019/03/20190328-2.md) — 7 fuentes
 - [2019/03/20190329-1 - La Contraloría toma razón del plan de descontaminación de Concón, Quintero y Puchuncaví y entra en vigencia](src/content/events/2019/03/20190329-1.md) — 6 fuentes
 - [2019/04/20190402-1 - La exministra Javiera Blanco es sobreseída en el caso Gendarmería por fraude al fisco y nombramiento ilegal](src/content/events/2019/04/20190402-1.md) — 2 fuentes
 - [2019/04/20190402-2 - El Octavo Juzgado de Garantía sobresee a Pablo Longueira por delitos tributarios en el caso SQM; la Fiscalía apelará](src/content/events/2019/04/20190402-2.md) — 6 fuentes
@@ -2694,6 +2744,7 @@
 - [2019/05/20190513-1 - Comisión de Trabajo rechaza la idea de legislar la reforma previsional y el Gobierno apuesta a revertirlo en la Sala](src/content/events/2019/05/20190513-1.md) — 7 fuentes
 - [2019/05/20190516-1 - La Cámara aprueba la idea de legislar la reforma previsional tras el acuerdo por un ente público que administre el 4% adicional](src/content/events/2019/05/20190516-1.md) — 10 fuentes
 - [2019/05/20190520-1 - Johnny Olate, el estudiante de la UC que inventó la denuncia de abuso sexual contra el gremialista José Ignacio Palma, era seguidor del movimiento de José Antonio Kast](src/content/events/2019/05/20190520-1.md) — 5 fuentes
+- [2019/06/20190604-1 - La Cámara aprueba en general el proyecto de ley de cuotas de género para elecciones municipales y regionales](src/content/events/2019/06/20190604-1.md) — 5 fuentes
 - [2019/09/20190906-1 - Columna de Fernando Barros contra la COP25 y el financiamiento empresarial de la cumbre](src/content/events/2019/09/20190906-1.md) — 5 fuentes
 - [2019/09/20190909-1 - Gobierno, empresariado y parlamentarios se desmarcan de las críticas de Fernando Barros a la COP25](src/content/events/2019/09/20190909-1.md) — 5 fuentes
 - [2019/09/20190911-1 - Varela detalla financiamiento y logística de la COP25 y Barros reafirma sus críticas con apoyos privados](src/content/events/2019/09/20190911-1.md) — 7 fuentes
@@ -2704,7 +2755,10 @@
 - [2019/10/20191019-2 - 20 estaciones de Metro quemadas y 41 con daños: el recuento oficial de las jornadas de protesta del 18-O](src/content/events/2019/10/20191019-2.md) — 2 fuentes
 - [2019/10/20191020-1 - Video viral muestra a tres carabineros de Fuerzas Especiales aspirando una sustancia blanca en plena calle; Carabineros asegura que era Mentholatum contra los gases lacrimógenos](src/content/events/2019/10/20191020-1.md) — 12 fuentes
 - [2019/10/20191020-2 - Militar dispara y mata a Romario Veloz en los estacionamientos del Mall Plaza La Serena](src/content/events/2019/10/20191020-2.md) — 5 fuentes
+- [2019/10/20191020-3 - Incendios en saqueos del 20-oct-2019 dejan seis muertos: cinco en bodegas Kayser de Renca y uno en supermercado Líder de Matucana](src/content/events/2019/10/20191020-3.md) — 98 fuentes
+- [2019/10/20191021-1 - Muerte de Manuel Rebolledo Navarrete: infante de marina atropella a joven en Talcahuano durante el toque de queda](src/content/events/2019/10/20191021-1.md) — 29 fuentes
 - [2019/10/20191022-1 - INDH reporta 15 muertos, 1.420 detenidos y 84 heridos por armas de fuego; denuncia torturas y violencia sexual en comisarías durante el estallido social](src/content/events/2019/10/20191022-1.md) — 11 fuentes
+- [2019/10/20191022-2 - Muerte de Alex Núñez Sandoval: trabajador golpeado por Carabineros en Maipú durante el estallido social](src/content/events/2019/10/20191022-2.md) — 20 fuentes
 - [2019/10/20191023-1 - Carabineros golpean brutalmente a Mario Acuña en Buin durante el estallido social; condena de 12 años y 183 días ratificada en 2023](src/content/events/2019/10/20191023-1.md) — 11 fuentes
 - [2019/10/20191023-2 - Banco Central reduce tasa de interés a 1,75% y advierte que la crisis social tendrá efectos económicos significativos](src/content/events/2019/10/20191023-2.md) — 2 fuentes
 - [2019/10/20191023-3 - Más de 400 artistas exigen fin del estado de emergencia y el Partido Comunista trabaja en acusación constitucional a Piñera](src/content/events/2019/10/20191023-3.md) — 4 fuentes
@@ -2713,6 +2767,7 @@
 - [2019/10/20191026-1 - Sochiof reporta 88 pacientes con trauma ocular severo por balines a una semana del estallido](src/content/events/2019/10/20191026-1.md) — 5 fuentes
 - [2019/10/20191028-1 - Cambio de gabinete del 28 de octubre de 2019: Chadwick sale de Interior, entra Blumel y Piñera anuncia el fin del estado de emergencia](src/content/events/2019/10/20191028-1.md) — 4 fuentes
 - [2019/10/20191030-1 - Piñera anuncia la cancelación de la cumbre APEC y el traslado de la COP25 por el estallido social](src/content/events/2019/10/20191030-1.md) — 2 fuentes
+- [2019/10/20191030-2 - El Congreso aprueba el mecanismo de estabilización de tarifas eléctricas que congela la luz hasta 2021](src/content/events/2019/10/20191030-2.md) — 5 fuentes
 - [2019/11/20191112-1 - Manifestantes derriban con láseres un dron policial en Santiago, táctica difundida desde las protestas de Hong Kong](src/content/events/2019/11/20191112-1.md) — 1 fuente
 - [2019/11/20191112-2 - Huelga general del 12 de noviembre marca cuarta semana de protestas con masiva participación](src/content/events/2019/11/20191112-2.md) — 25 fuentes
 - [2019/11/20191113-1 - Audio filtrado del general Mario Rozas ante suboficiales — "A nadie voy a dar de baja por procedimiento policial, aunque me obliguen"](src/content/events/2019/11/20191113-1.md) — 7 fuentes
@@ -2731,7 +2786,9 @@
 - [2019/11/20191126-1 - Human Rights Watch publica informe sobre Chile y acuerdo constitucional sigue sin concretarse](src/content/events/2019/11/20191126-1.md) — 18 fuentes
 - [2019/11/20191126-2 - Saquean e incendian las oficinas del diario El Líder de San Antonio en pleno estallido social](src/content/events/2019/11/20191126-2.md) — 5 fuentes
 - [2019/11/20191129-1 - Réplica mundial de «Un violador en tu camino»: LASTESIS convoca y la performance se canta en Chile, Europa y América](src/content/events/2019/11/20191129-1.md) — 5 fuentes
+- [2019/12/20191211-1 - Contraloría toma razón y revoca el Premio Nacional de Ciencias de la Educación a Hugo Montes](src/content/events/2019/12/20191211-1.md) — 6 fuentes
 - [2019/12/20191212-1 - Cámara rechaza la acusación constitucional contra Piñera por las violaciones a los DD.HH. del estallido al acoger la 'cuestión previa' (79-73)](src/content/events/2019/12/20191212-1.md) — 4 fuentes
+- [2019/12/20191215-1 - Consulta ciudadana municipal del 15 de diciembre: 2.463.663 participantes y 92,2% por una nueva Constitución](src/content/events/2019/12/20191215-1.md) — 19 fuentes
 - [2019/12/20191220-1 - Jornada del 20 de diciembre de 2019 en Plaza de la Dignidad: copamiento policial y uso masivo de gas lacrimógeno](src/content/events/2019/12/20191220-1.md) — 5 fuentes
 - [2019/12/20191223-1 - Informe Anual 2019 del INDH: 'las más graves violaciones a los DD.HH. desde 1989' durante el estallido social](src/content/events/2019/12/20191223-1.md) — 2 fuentes
 - [2019/12/20191229-1 - Schalper afirma en Estado Nacional haber recopilado '44 videos falsos' sobre Carabineros y protagoniza lapsus 'candado chino'](src/content/events/2019/12/20191229-1.md) — 6 fuentes

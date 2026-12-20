@@ -68,7 +68,7 @@
  *   actualiza títulos solo si el nuevo es mejor; NUNCA borra entradas.
  */
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, openSync, closeSync, renameSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, openSync, closeSync, readSync, renameSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
@@ -79,6 +79,12 @@ const SITEMAPS_DIR = join(ROOT, 'sitemaps');
 const CACHE_DIR = join(SITEMAPS_DIR, '.cache');
 const MANIFEST_PATH = join(SITEMAPS_DIR, '_manifest.json');
 const MANIFEST_LOCK_PATH = `${MANIFEST_PATH}.lock`;
+
+// Instante de arranque del proceso. --incremental lo compara con el mtime del
+// caché: un XML capturado antes de este run ya está sincronizado y se omite sin
+// leerlo; uno escrito durante el run (expandIndex lo acaba de descargar) se
+// parsea igual.
+const RUN_STARTED_AT = Date.now();
 
 const COMMON_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
@@ -186,9 +192,16 @@ function sitemapUrlInWindow(u, since) {
 // de los primeros bloques ya es anterior a `since`, el archivo completo es
 // histórico y no vale la pena re-descargarlo (caso Yoast post-sitemapN,
 // Arc XP ?from=N y paginados Prontus, que no llevan fecha en la URL).
-function peekCachedMaxDate(cachePath, blocks = 50) {
+function peekCachedMaxDate(cachePath, blocks = 50, maxBytes = 256 * 1024) {
+  let fd;
   try {
-    const xml = readFileSync(cachePath, 'utf8');
+    // Solo interesan los primeros bloques: leer el XML completo (decenas de MB
+    // en medios grandes) era la mayor IO desperdiciada del resync. Un bloque
+    // cortado por el límite no matchea </url> y se ignora solo.
+    fd = openSync(cachePath, 'r');
+    const buf = Buffer.alloc(maxBytes);
+    const bytes = readSync(fd, buf, 0, maxBytes, 0);
+    const xml = buf.subarray(0, bytes).toString('utf8');
     const blockRe = /<url>([\s\S]*?)<\/url>/g;
     let n = 0;
     let m;
@@ -203,6 +216,8 @@ function peekCachedMaxDate(cachePath, blocks = 50) {
     return max;
   } catch {
     return null;
+  } finally {
+    if (fd !== undefined) try { closeSync(fd); } catch {}
   }
 }
 
@@ -340,12 +355,19 @@ async function updateManifest(mutate) {
 // ---------------------------------------------------------------------------
 // Fetch con caché en disco (evita re-descargar XML que no cambió)
 // ---------------------------------------------------------------------------
-async function fetchText(url, { cacheKey, cacheDir, staleHours = 24, fresh = false, noCache = false } = {}) {
+async function fetchText(url, { cacheKey, cacheDir, staleHours = 24, fresh = false, noCache = false, skipFreshBefore = 0 } = {}) {
   if (cacheKey && cacheDir && !fresh) {
     const cachedPath = join(cacheDir, `${cacheKey}.xml`);
     if (existsSync(cachedPath)) {
-      const ageMs = Date.now() - statSync(cachedPath).mtimeMs;
-      if (ageMs < staleHours * 3600_000) {
+      const mtimeMs = statSync(cachedPath).mtimeMs;
+      if (Date.now() - mtimeMs < staleHours * 3600_000) {
+        // skipFreshBefore (--incremental): un XML cacheado antes del inicio del
+        // run ya fue capturado en un sync previo → se omite SIN leerlo (ahorra
+        // IO sobre varios GB de caché). Escrito en este mismo run (mtime
+        // posterior) sí se parsea: expandIndex pudo acabar de descargarlo.
+        if (skipFreshBefore && mtimeMs < skipFreshBefore) {
+          return { ok: true, fromCache: true, skipped: true, cachedPath };
+        }
         return { ok: true, text: readFileSync(cachedPath, 'utf8'), fromCache: true, cachedPath };
       }
     }
@@ -582,8 +604,10 @@ function loadExistingJsonl(medioDir) {
 async function discoverSitemapUrls(medio, conf, { cacheDir, fresh, staleHours, noCache }) {
   const urls = new Set();
   if (conf.robots) {
+    // robots.txt cambia rara vez: piso de 7 días aunque --stale sea menor, para
+    // no re-descargarlo en cada resync diario (el índice sí se revisa siempre).
     const res = await fetchText(conf.robots, {
-      cacheKey: `${medio}-robots`, cacheDir, fresh, staleHours, noCache,
+      cacheKey: `${medio}-robots`, cacheDir, fresh, staleHours: Math.max(staleHours, 24 * 7), noCache,
     });
     if (res.ok) {
       for (const line of res.text.split('\n')) {
@@ -689,7 +713,8 @@ async function syncMedio(medio, conf, opts) {
       logWarn(`Sitemap inaccesible: ${u} (${res.status ?? 'error'})`);
     }
   }
-  const uniqueFlat = [...new Set(flat)];
+  const flatSet = new Set(flat);
+  const uniqueFlat = [...flatSet];
   logInfo(`${uniqueFlat.length} sitemap(s) a descargar`);
 
   // Modo merge (default): cargar lo existente para NO perder nada.
@@ -721,16 +746,18 @@ async function syncMedio(medio, conf, opts) {
         }
       }
     }
-    const res = await fetchText(u, { cacheKey: key, cacheDir, fresh, staleHours, noCache });
+    const res = await fetchText(u, {
+      cacheKey: key, cacheDir, fresh, staleHours, noCache,
+      // --incremental: omitir sin leer el XML ya capturado antes de este run.
+      skipFreshBefore: incremental && !fresh ? RUN_STARTED_AT : 0,
+    });
     if (!res.ok) {
       failed++;
       logWarn(`[${i + 1}/${uniqueFlat.length}] no descargable: ${u} (${res.status ?? res.error})`);
       continue;
     }
     if (res.fromCache) fromCache++;
-    // Incremental: un sub-sitemap servido desde caché fresco ya fue capturado
-    // en un sync anterior (solo expiran los que cambian, ej. news-sitemaps).
-    if (incremental && res.fromCache && !fresh) {
+    if (res.skipped) {
       logInfo(`[${i + 1}/${uniqueFlat.length}] omitido (caché, ya sincronizado): ${u.replace('https://', '')}`);
       continue;
     }
@@ -741,7 +768,7 @@ async function syncMedio(medio, conf, opts) {
           urlFiltered++;
           continue;
         }
-        if (!uniqueFlat.includes(sub)) uniqueFlat.push(sub);
+        if (!flatSet.has(sub)) { flatSet.add(sub); uniqueFlat.push(sub); }
       }
       continue;
     }

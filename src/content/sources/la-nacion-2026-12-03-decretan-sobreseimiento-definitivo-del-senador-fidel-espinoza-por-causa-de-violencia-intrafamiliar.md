@@ -8,6 +8,6 @@ url: https://lanacion.cl/decretan-sobreseimiento-definitivo-del-senador-fidel-es
 respaldos:
   - servicio: wayback
     url: https://web.archive.org/web/20261204222419/https://www.lanacion.cl/decretan-sobreseimiento-definitivo-del-senador-fidel-espinoza-por-causa-de-violencia-intrafamiliar/
-    fecha: 2026-12-08
+    fecha: "2026-12-08"
     snapshot: "20261204222419"
 ---

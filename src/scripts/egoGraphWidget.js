@@ -2,7 +2,8 @@
 // zoom, drag y vecinos resaltados como en Obsidian. El SVG radial del
 // componente se elimina del DOM al iniciar (nunca queda una copia debajo).
 // Las etiquetas son cortas; el título completo va en tooltip (hover/foco) y en
-// una tarjeta al tocar el nodo, porque en móvil no existe hover.
+// una tarjeta al tocar el nodo en táctil, porque ahí no existe hover. Con ratón
+// el clic abre el evento directo (ver wireNode).
 
 import {
   forceSimulation,
@@ -433,8 +434,14 @@ function init() {
           n.fx = null; n.fy = null;
         }
         if (!moved && n.url && n.kind !== 'center') {
-          if (pinnedId === n.id) navigate(n.url);
-          else {
+          // Ratón (modo PC): abre el evento directo al primer clic; el arrastre
+          // ya queda descartado por `moved`, así que mover nodos sigue igual.
+          // En táctil se conserva la tarjeta de dos pasos: un tap accidental
+          // navegaría fuera de la página.
+          if (ev?.pointerType === 'mouse' || pinnedId === n.id) {
+            hideTip();
+            navigate(n.url);
+          } else {
             pinnedId = n.id;
             showCard(n);
             highlight();
@@ -452,12 +459,11 @@ function init() {
     // El <a> nativo dispararía click incluso tras arrastrar: se anula siempre
     // y la navegación la decide el puntero (o Enter, para teclado).
     a.addEventListener('click', (e) => e.preventDefault());
+    // Teclado es siempre modo PC: Enter abre el evento directo.
     a.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter' && e.key !== ' ') return;
       e.preventDefault();
-      if (!n.url) return;
-      if (pinnedId === n.id) navigate(n.url);
-      else { pinnedId = n.id; showCard(n); highlight(); }
+      if (n.url) navigate(n.url);
     });
     a.addEventListener('pointerenter', (e) => { showTip(n, e.clientX, e.clientY); highlight(n.id); });
     a.addEventListener('pointermove', (e) => showTip(n, e.clientX, e.clientY));
