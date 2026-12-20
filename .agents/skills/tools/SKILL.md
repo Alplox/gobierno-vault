@@ -546,6 +546,11 @@ declaración de autoridad, análisis de experto, hilo de redes sociales) y se ne
 contenido específico que no está en cobertura de prensa escrita. Para extractos cortos de
 redes sociales, considerar también la sección de métodos de búsqueda de Reddit/Facebook.
 
+**Fecha del hecho vs fecha de prensa:** un video puede emitirse el día anterior a su
+cobertura escrita. Fija `fecha:` del evento con la metadata del video
+(`yt-dlp --print %(timestamp)s` en UTC, o `%(release_timestamp)s` de YouTube) convertida a
+hora de Chile, no con la fecha de los artículos que lo replican.
+
 ## Generador de fuentes (script)
 
 `pnpm run add-source -- <URL>` (o `pnpm run add-source` sin URL para modo interactivo) extrae
