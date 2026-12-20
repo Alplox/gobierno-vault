@@ -2357,17 +2357,25 @@
 - [2026/12/20261212-1 - Muere Leonardo Osses, excapitán de Carabineros condenado a 10 años por Operación Huracán, sin que la Corte de Valdivia resolviera su nulidad](src/content/events/2026/12/20261212-1.md) — 6 fuentes
 - [2026/12/20261213-1 - Carlos Peña cuestiona en El Mercurio la complacencia de los medios con el Gobierno de Kast en la columna 'Un presidente acunado'](src/content/events/2026/12/20261213-1.md) — 9 fuentes
 - [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
+- [2026/12/20261215-2 - Doble ataque incendiario contra botillería y sandwichería en Macul: OS9 y Labocar buscan a los responsables](src/content/events/2026/12/20261215-2.md) — 5 fuentes
 - [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
-- [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 38 fuentes
-- [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 37 fuentes
-- [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 40 fuentes
+- [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 42 fuentes
+- [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 38 fuentes
+- [2026/12/20261216-4 - PDI detiene en Maipú a Óscar Cruz Basilio, señalado sucesor del líder de Los Pulpos](src/content/events/2026/12/20261216-4.md) — 6 fuentes
+- [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 44 fuentes
 - [2026/12/20261217-2 - Rau deja el Ministerio del Trabajo por diferencias con Hacienda y Kast cita para el viernes su cuarto cambio de gabinete](src/content/events/2026/12/20261217-2.md) — 44 fuentes
-- [2026/12/20261217-3 - Tornado en Puerto Montt: 81 viviendas afectadas, tres lesionados y alerta roja cinco horas después del impacto](src/content/events/2026/12/20261217-3.md) — 10 fuentes
+- [2026/12/20261217-3 - Tornado en Puerto Montt: 81 viviendas afectadas, tres lesionados y alerta roja cinco horas después del impacto](src/content/events/2026/12/20261217-3.md) — 12 fuentes
+- [2026/12/20261217-4 - Calor extremo: SENAPRED declara alerta roja en Antofagasta, Atacama y Coquimbo, con máximas de hasta 37 °C](src/content/events/2026/12/20261217-4.md) — 7 fuentes
+- [2026/12/20261217-5 - Ñuñoa 360: gemelo digital con IA y más de 158 cámaras inicia marcha blanca](src/content/events/2026/12/20261217-5.md) — 8 fuentes
 - [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 10 fuentes
-- [2026/12/20261218-2 - Agricultor de Peñaflor teme por sus lechugas y el GORE exige análisis de hortalizas regadas con el Mapocho](src/content/events/2026/12/20261218-2.md) — 9 fuentes
-- [2026/12/20261218-3 - Cuarto cambio de gabinete: Schalper a Trabajo, Rincón a Economía y Ramírez a Energía; Kast anuncia $550 mil millones para empleo](src/content/events/2026/12/20261218-3.md) — 31 fuentes
+- [2026/12/20261218-2 - Agricultor de Peñaflor teme por sus lechugas y el GORE exige análisis de hortalizas regadas con el Mapocho](src/content/events/2026/12/20261218-2.md) — 11 fuentes
+- [2026/12/20261218-3 - Cuarto cambio de gabinete: Schalper a Trabajo, Rincón a Economía y Ramírez a Energía; Kast anuncia $550 mil millones para empleo](src/content/events/2026/12/20261218-3.md) — 33 fuentes
 - [2026/12/20261218-4 - El costo republicano del cambio de gabinete: chat interno contra Schalper y respaldo de Chile Vamos](src/content/events/2026/12/20261218-4.md) — 10 fuentes
-- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 67 fuentes
+- [2026/12/20261218-5 - Joven peruano muere baleado mientras atendía un minimarket en San Isidro con Santa Isabel](src/content/events/2026/12/20261218-5.md) — 6 fuentes
+- [2026/12/20261218-6 - Sismo de magnitud 7,2 frente a Hokkaido: el SHOA descarta un tsunami para las costas de Chile](src/content/events/2026/12/20261218-6.md) — 6 fuentes
+- [2026/12/20261218-7 - Renuncias Kast contabiliza 64 autoridades salidas del Gobierno en nueve meses: 5 ministros, 9 subsecretarios, 47 seremis y 3 delegados](src/content/events/2026/12/20261218-7.md) — 10 fuentes
+- [2026/12/20261218-8 - Incendio forestal en La Cruz: alerta roja, evacuación SAE en la población 28 de Marzo y viviendas siniestradas](src/content/events/2026/12/20261218-8.md) — 16 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 87 fuentes
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 
 ## 2025
