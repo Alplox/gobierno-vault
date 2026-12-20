@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 326
+**Total tareas:** 328
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 281 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 283 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 15 · S: 298 · V: 13 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 16 · S: 298 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | A-2026-012 | ⬜ | 2026-08-27 | Patrón "decir y aclarar" — dichos de Kast que el g | Ronda 16-ago (3ª tanda) — pendientes activos (eventos creados: 20260816-5 a 20260816-8, 20260815-5, 20260814-12 a 202... | `20260816-5` `20260816-8` `20260815-5` `20260814-12` `20260814-14` `20260813-7` | Origen: <https://example.com/pendiente-revisar> |
 | A-2026-013 | ⬜ | 2026-08-20 | Carabineros La Granja — detenciones por narcotráfi | Más fuentes adicionales: buscar cobertura en The Clinic, El Dínamo, Emol, La Tercera, Radio Agricultura u otros medio... | — | Origen: <https://example.com/pendiente-revisar> |
 | A-2026-014 | ⬜ | 2026-09-26 | Caso Cerimedo — seguimiento judicial | Denuncia viral "bots indios" 31-ago — atribución sin verificar (fenómeno ya en `20260831-5`, ampliar saga con prensa/fact-check) | `20260831-5` `20260831-2` `20260831-3` | Origen: <https://x.com/ElHiloCL/status/2094556435539718614> |
+| A-2026-015 | ⬜ | 2026-12-20 | Emergencia Mapocho-Los Bronces | Desenlaces pendientes al 20-dic-2026: visita inspectiva del ministro de Minería a la faena (20-dic, punto de prensa 12:00), reunión de Orrego con los alcaldes (21-dic), laboratorio de suelo y agua en predios agrícolas (23-dic) y eventual renovación de la paralización de 10 días del Segundo Tribunal Ambiental; ampliar `20261219-1` con cobertura verificable | `20261219-1` | Origen: <https://www.youtube.com/watch?v=pTTttM2SJ6E> ; <https://www.youtube.com/watch?v=DPU4iTtRfsw> |
 | A-TRANS-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Creación de Carabineros de Chile (1927) — evento histórico potencial: el Archivo Nacional documenta el DFL N°2.484 de... | — | Origen: <https://example.com/pendiente-revisar> |
 | A-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Juan Luis Ossa asume como nuevo director ejecutivo del CEP (6/7-ago): pendiente de verificar cobertura (El Mostrador ... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-2019-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Caso "pacos jalando" / Mentholatum — seguimiento: la investigación interna de Carabineros sobre el video del 20-oct-2... | — | Origen: <https://example.com/pendiente-revisar> |
@@ -337,5 +338,6 @@
 | V-2026-256 | ⬜ | 2026-09-19 | Verificación Chadwick decano USS | Afirmación X (@milenaeldan) de sueldo de US$26 millones como decano USS — sin corroborar; esperar resolución SES / formalización Guerra-Chadwick / prensa con liquidaciones | `20240923-1` `20260319-2` | Origen: <https://x.com/Oliva32V/status/2101236492676874634> |
 | V-2026-275 | ⬜ | 2026-10-29 | Caso Cerimedo — seguimiento judicial | Identificar a la mujer rubia del registro del foro CAF en Panamá (29-ene-2026) que circuló atribuida a Ximena Rincón | `20260124-1` | Origen: <https://x.com/ElHiloCL/status/2093913010880278632> |
 | V-2026-276 | 🟡 | 2026-11-26 | Rebajas de condena 2026 | Cifra de 276 rebajas "ordenadas por la Corte" en el gobierno de Boric (Moreno, 26-oct): sin respaldo oficial con ese desglose; el informe del Ministerio de Justicia del 11-nov contabiliza 308 decretos 2022-2026 (291 con orden judicial) sin separar por administración, y CIPER cuenta 126 fallos de la Suprema (111 favorables) | `20261023-5` `20261111-4` `20261021-1` | Origen: <https://www.t13.cl/noticia/politica/diputado-moreno-acusa-ministros-boric-rechazar-beneficios-agresores-sexuales-26-10-2026> ; <https://www.ciperchile.cl/2026/11/05/rabat-rechazo-al-menos-nueve-rebajas-de-penas-y-las-disputo-en-tribunales-en-seis-los-jueces-le-dieron-la-razon-y-no-otorgaron-el-beneficio/> |
+| V-2026-277 | ⬜ | 2026-12-20 | Precios de hortalizas tras el cierre de bocatomas | Verificar la anticipación de alza de verduras del hilo de r/chile del 20-dic con ODEPA, mercados mayoristas (Lo Valledor) o balances de la SNA; crear evento solo con dato de precios medido y no usar el hilo como prueba | `20261219-1` | Origen: <https://old.reddit.com/r/chile/comments/1ypcdha/se_aproxima_el_alza_en_valor_de_las_verduras/> |
 
 *Estados: ⬜ pendiente, 🟡 parcial. Al cerrar, la fila se elimina del YYYY.md (como PENDIENTES) y el hecho queda en EVENTS_INDEX.md + git log.*

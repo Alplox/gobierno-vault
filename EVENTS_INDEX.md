@@ -553,7 +553,7 @@
 - [2026/03/20260304-2 - El Senado aprueba en general 23-22 el proyecto de cumplimiento alternativo de penas para reos mayores o enfermos, que podría alcanzar a Punta Peuco](src/content/events/2026/03/20260304-2.md) — 7 fuentes
 - [2026/03/20260305-1 - Contraloría detecta que Camila Vallejo usó el auto fiscal con fines político-partidistas; Segegob asegura que envió antecedentes para subsanar](src/content/events/2026/03/20260305-1.md) — 4 fuentes
 - [2026/03/20260305-2 - Codelco y Microsoft firman un memorando de IA, analítica avanzada y ciberseguridad para la minería](src/content/events/2026/03/20260305-2.md) — 7 fuentes
-- [2026/03/20260305-3 - Mekorot deja el Biobío sin entregar el plan hídrico: Contraloría audita un contrato de USD 329 mil denunciado por falta de licitación](src/content/events/2026/03/20260305-3.md) — 6 fuentes
+- [2026/03/20260305-3 - Mekorot deja el Biobío sin entregar el plan hídrico: Contraloría audita un contrato de USD 329 mil denunciado por falta de licitación](src/content/events/2026/03/20260305-3.md) — 10 fuentes
 - [2026/03/20260307-1 - Kast participa en la cumbre política del Escudo de las Américas en Miami; Trump anuncia una coalición militar](src/content/events/2026/03/20260307-1.md) — 18 fuentes
 - [2026/03/20260308-1 - La Tercera publica análisis sobre cómo cambió el lenguaje del gobierno de Boric en cuatro años](src/content/events/2026/03/20260308-1.md) — 2 fuentes
 - [2026/03/20260309-1 - SERMIG Reporte 5: denuncias por paso no habilitado caen 48,3% desde el peak de 2021 y 33,8% en 2024](src/content/events/2026/03/20260309-1.md) — 3 fuentes
@@ -2315,6 +2315,7 @@
 - [2026/11/20261127-8 - Diputado Kast Adriasola compara el desempleo con un asado y desata críticas y burlas en redes](src/content/events/2026/11/20261127-8.md) — 17 fuentes
 - [2026/11/20261127-9 - Kast inaugura la centésima SAGO FISUR: promete no subir el impuesto pyme y llama a ordenar el Estado](src/content/events/2026/11/20261127-9.md) — 11 fuentes
 - [2026/11/20261128-1 - RN propone prohibir grabaciones para redes y transmisiones en vivo desde la Sala de la Cámara](src/content/events/2026/11/20261128-1.md) — 7 fuentes
+- [2026/11/20261128-2 - Matamala publica «Cero a la izquierda»: las oposiciones no capitalizan la impopularidad del Gobierno y «solo se dividen»](src/content/events/2026/11/20261128-2.md) — 3 fuentes
 - [2026/11/20261129-1 - Frei evita evaluar al Gobierno de Kast desde Puerto Montt y califica los últimos diez años como «muy flojos»](src/content/events/2026/11/20261129-1.md) — 6 fuentes
 - [2026/11/20261129-2 - Violento portonazo frente a la futura casa de Gabriel Boric en San Miguel: vecinos denuncian robos diarios](src/content/events/2026/11/20261129-2.md) — 9 fuentes
 - [2026/11/20261129-3 - Quiroz matiza el plazo de 100 días y pone la judicialización del despido en la agenda laboral; Rau descarta reformar la indemnización](src/content/events/2026/11/20261129-3.md) — 23 fuentes
@@ -2356,9 +2357,13 @@
 - [2026/12/20261210-1 - Kast almuerza con el CEP y aborda la crisis laboral, la reactivación y su agenda política con empresarios e investigadores](src/content/events/2026/12/20261210-1.md) — 6 fuentes
 - [2026/12/20261210-2 - Fontaine cifra en US$700-800 millones la pérdida de caja de las fundiciones de Codelco en 2026 y la FTC cuestiona su diagnóstico](src/content/events/2026/12/20261210-2.md) — 8 fuentes
 - [2026/12/20261210-3 - Retorno Maipo: la DGA dice que el proyecto de Aguas Andinas debe someterse a evaluación ambiental y Peñaflor alerta por su Reserva Natural Municipal](src/content/events/2026/12/20261210-3.md) — 19 fuentes
+- [2026/12/20261210-4 - Olavarría emplaza a Vodanovic por falta de apoyo municipal en la búsqueda de Benjamín Galdámez](src/content/events/2026/12/20261210-4.md) — 8 fuentes
 - [2026/12/20261211-1 - La CCS estima en US$2.170 millones el sobrecosto de combustibles pagado por empresas y personas desde el bencinazo](src/content/events/2026/12/20261211-1.md) — 8 fuentes
+- [2026/12/20261211-2 - Romero adelanta un sistema impositivo para pymes similar al de segunda categoría](src/content/events/2026/12/20261211-2.md) — 7 fuentes
 - [2026/12/20261212-1 - Muere Leonardo Osses, excapitán de Carabineros condenado a 10 años por Operación Huracán, sin que la Corte de Valdivia resolviera su nulidad](src/content/events/2026/12/20261212-1.md) — 6 fuentes
 - [2026/12/20261213-1 - Carlos Peña cuestiona en El Mercurio la complacencia de los medios con el Gobierno de Kast en la columna 'Un presidente acunado'](src/content/events/2026/12/20261213-1.md) — 9 fuentes
+- [2026/12/20261214-1 - Miguel Becker propone revertir las 40 horas y volver a la jornada de 45 horas por el desempleo](src/content/events/2026/12/20261214-1.md) — 10 fuentes
+- [2026/12/20261214-2 - Kast pide unidad en el cónclave de Cerro Castillo y el oficialismo choca por formalizar una coalición](src/content/events/2026/12/20261214-2.md) — 6 fuentes
 - [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
 - [2026/12/20261215-2 - Doble ataque incendiario contra botillería y sandwichería en Macul: OS9 y Labocar buscan a los responsables](src/content/events/2026/12/20261215-2.md) — 5 fuentes
 - [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
@@ -2372,6 +2377,7 @@
 - [2026/12/20261217-5 - Ñuñoa 360: gemelo digital con IA y más de 158 cámaras inicia marcha blanca](src/content/events/2026/12/20261217-5.md) — 8 fuentes
 - [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 10 fuentes
 - [2026/12/20261218-10 - Schalper anuncia la Oficina de Facilitación de Empleo (OFE) y responde en X a las críticas por trámites del SII](src/content/events/2026/12/20261218-10.md) — 13 fuentes
+- [2026/12/20261218-11 - Expulsión terrestre de 52 migrantes en buses eleva a 2.607 las expulsiones de 2026](src/content/events/2026/12/20261218-11.md) — 8 fuentes
 - [2026/12/20261218-2 - Agricultor de Peñaflor teme por sus lechugas y el GORE exige análisis de hortalizas regadas con el Mapocho](src/content/events/2026/12/20261218-2.md) — 11 fuentes
 - [2026/12/20261218-3 - Cuarto cambio de gabinete: Schalper a Trabajo, Rincón a Economía y Ramírez a Energía; Kast anuncia $550 mil millones para empleo](src/content/events/2026/12/20261218-3.md) — 68 fuentes
 - [2026/12/20261218-4 - El costo republicano del cambio de gabinete: chat interno contra Schalper y respaldo de Chile Vamos](src/content/events/2026/12/20261218-4.md) — 11 fuentes
@@ -2384,7 +2390,8 @@
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 - [2026/12/20261219-3 - Bono Extraordinario de Apoyo a la Niñez: $50 mil por niño del 80% del RSH y $100 mil con seis meses de cesantía](src/content/events/2026/12/20261219-3.md) — 11 fuentes
 - [2026/12/20261219-4 - Schalper aclara que los $550 mil millones serán un fondo y no solo subsidios, y reúne a expertos antes del paquete laboral](src/content/events/2026/12/20261219-4.md) — 8 fuentes
-- [2026/12/20261220-1 - Schalper abre la revisión de la Ley de 40 Horas mientras el proyecto que flexibiliza la jornada avanza en la Cámara](src/content/events/2026/12/20261220-1.md) — 11 fuentes
+- [2026/12/20261219-5 - Sauerbaum: el objetivo no es un número de expulsiones sino recuperar el control migratorio](src/content/events/2026/12/20261219-5.md) — 11 fuentes
+- [2026/12/20261220-1 - Schalper abre la revisión de la Ley de 40 Horas mientras el proyecto que flexibiliza la jornada avanza en la Cámara](src/content/events/2026/12/20261220-1.md) — 28 fuentes
 - [2026/12/20261220-2 - Pangal Andrade afirma que «Santiago está tomando agua envenenada» y el clip se amplifica en YouTube, Facebook y X](src/content/events/2026/12/20261220-2.md) — 4 fuentes
 - [2026/12/20261220-3 - Maisa Rojas defiende la aprobación de Los Bronces Integrado mientras la disputa se extiende al retiro de decretos ambientales y la reducción de metas de la DGA](src/content/events/2026/12/20261220-3.md) — 9 fuentes
 
