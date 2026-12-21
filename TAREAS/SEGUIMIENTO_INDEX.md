@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 327
+**Total tareas:** 329
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 282 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 284 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 16 · S: 297 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 16 · S: 299 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -308,6 +308,8 @@
 | S-2026-296 | ⬜ | 2026-12-14 | Fundación Integra — ciberataque | Confirmar el robo de datos del ransomware WallStreet, la respuesta de la ANCI y el pago de remuneraciones de diciembre (evento `20261202-2`): registrar si Integra confirma la filtración y su alcance, si la ANCI abre investigación, si el pago se adelanta al 23-dic o se cumple el último día hábil, y si el sitio web se restablece. El grupo afirma haber publicado unos 96 GB (no confirmado) con documentos de trabajadores; no hay confirmación de datos de niños o apoderados | `20261202-2` | Origen: <https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html> ; <https://magnosecurity.com/ciberataque-fundacion-integra/> |
 | S-2026-297 | ⬜ | 2026-12-18 | SMA contra Anglo American Los Bronces (D-310-2026) | Descargos de Anglo American (15 días hábiles, ampliables a 22), resolución de término, arista penal del Ministerio Público y actuaciones del CDE y la Contraloría | `20261216-2` | Origen: <https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797> |
 | S-2026-298 | 🟡 | 2026-12-19 | Preslex (Peralillo) | Resolución del sumario sanitario y de la prohibición de funcionamiento; resultado de las cuatro demandas de la empresa de áridos contra Miguel Littin (estado al 19-dic-2026 en `20261219-2`) | `20261219-2` | Origen: <https://www.t13.cl/noticia/nacional/piden-saque-video-cineasta-miguel-littin-enfrenta-recurso-judicial-tras-denunci-18-12-2026> |
+| S-2026-300 | 🟡 | 2026-12-21 | Emergencia Mapocho-Los Bronces | Decisión del Minsal sobre el levantamiento de la prohibición de riego y resultados de laboratorio de suelo y agua en predios agrícolas (23-dic): Campos dice que «no hay daño» al 21-dic pero que puede cambiar; registrar la resolución, los parámetros medidos y la respuesta a los agricultores que reportan pérdidas | `20261220-4` `20261219-1` | Origen: <https://www.t13.cl/noticia/nacional/ministro-campos-por-emergencia-agricola-tras-descargas-rio-mapocho-no-hay-dano-21-12-2026> ; <https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/ministro-campos-si-hay-dano-la-empresa-responsable-debe-responder-y-se-llama-anglo-american.shtml> |
+| S-2026-301 | 🟡 | 2026-12-21 | Emergencia Mapocho-Los Bronces | Mesa de expertos del Ministerio de Minería: primera reunión fijada para el mediodía del 21-dic con Codelco, Antofagasta Minerals, Collahuasi, Sonami, USACH y U. de Chile; al cierre no se localizaron acta ni conclusiones públicas. Registrar participantes efectivos, medidas propuestas y su adopción | `20261219-1` | Origen: <https://www.sernageomin.cl/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos/> ; <https://www.latercera.com/nacional/noticia/autoridades-aumentan-presion-sobre-los-bronces-por-contaminacion-del-rio-mapocho/> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Manual de Carabineros / gas CS: quedó pendiente de verificar si el manual fue usado como referencia en las querellas ... | — | Origen: <https://example.com/pendiente-revisar> |

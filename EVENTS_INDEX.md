@@ -1829,7 +1829,7 @@
 - [2026/09/20260919-3 - El Ciudadano compila balances internacionales de los seis meses de Kast: desempleo de 9,5%, inflación de 4,1% y recorte del crecimiento a 0,25%-0,75%](src/content/events/2026/09/20260919-3.md) — 9 fuentes
 - [2026/09/20260919-4 - Paul Vásquez El Flaco es pifiado en La Pampilla de Coquimbo tras aludir a Kast y abandona el escenario antes de terminar](src/content/events/2026/09/20260919-4.md) — 11 fuentes
 - [2026/09/20260919-5 - Los Viking's 5 responden a las críticas por cantar en el cierre de campaña de Kast: trabajo por plata, sin militancia](src/content/events/2026/09/20260919-5.md) — 6 fuentes
-- [2026/09/20260919-6 - Bachelet baja su candidatura a la Secretaría General de la ONU tras un tercer sondeo adverso del Consejo de Seguridad](src/content/events/2026/09/20260919-6.md) — 27 fuentes
+- [2026/09/20260919-6 - Bachelet baja su candidatura a la Secretaría General de la ONU tras un tercer sondeo adverso del Consejo de Seguridad](src/content/events/2026/09/20260919-6.md) — 37 fuentes
 - [2026/09/20260919-7 - Davor Gjuranovic califica al aire la Parada Militar 2026 como una de las mejores del siglo y responde a las críticas en redes](src/content/events/2026/09/20260919-7.md) — 8 fuentes
 - [2026/09/20260919-8 - Mosca se posó en la cabeza de Kast durante la entrega de medallas en la Parada Militar 2026 y se volvió viral con publicidad de Tanax](src/content/events/2026/09/20260919-8.md) — 9 fuentes
 - [2026/09/20260919-9 - Familiares con cupo y adherentes de Kast denuncian que no pudieron ingresar a las galerías de la Parada Militar 2026](src/content/events/2026/09/20260919-9.md) — 11 fuentes
@@ -2394,7 +2394,7 @@
 - [2026/12/20261218-7 - Renuncias Kast contabiliza 64 autoridades salidas del Gobierno en nueve meses: 5 ministros, 9 subsecretarios, 47 seremis y 3 delegados](src/content/events/2026/12/20261218-7.md) — 10 fuentes
 - [2026/12/20261218-8 - Incendio forestal en La Cruz: alerta roja, evacuación SAE en la población 28 de Marzo y viviendas siniestradas](src/content/events/2026/12/20261218-8.md) — 16 fuentes
 - [2026/12/20261218-9 - TOP de Valparaíso condena a siete responsables del megaincendio: penas efectivas de hasta 38 años y un día](src/content/events/2026/12/20261218-9.md) — 22 fuentes
-- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 181 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 192 fuentes
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 - [2026/12/20261219-3 - Bono Extraordinario de Apoyo a la Niñez: $50 mil por niño del 80% del RSH y $100 mil con seis meses de cesantía](src/content/events/2026/12/20261219-3.md) — 11 fuentes
 - [2026/12/20261219-4 - Schalper aclara que los $550 mil millones serán un fondo y no solo subsidios, y reúne a expertos antes del paquete laboral](src/content/events/2026/12/20261219-4.md) — 8 fuentes
@@ -2402,14 +2402,16 @@
 - [2026/12/20261220-1 - Schalper abre la revisión de la Ley de 40 Horas mientras el proyecto que flexibiliza la jornada avanza en la Cámara](src/content/events/2026/12/20261220-1.md) — 38 fuentes
 - [2026/12/20261220-2 - Pangal Andrade afirma que «Santiago está tomando agua envenenada» y el clip se amplifica en YouTube, Facebook y X](src/content/events/2026/12/20261220-2.md) — 4 fuentes
 - [2026/12/20261220-3 - Maisa Rojas defiende la aprobación de Los Bronces Integrado mientras la disputa se extiende al retiro de decretos ambientales y la reducción de metas de la DGA](src/content/events/2026/12/20261220-3.md) — 12 fuentes
-- [2026/12/20261220-4 - Talagante presenta el primer recurso de protección municipal contra Anglo American por los derrames al Mapocho](src/content/events/2026/12/20261220-4.md) — 6 fuentes
+- [2026/12/20261220-4 - Talagante presenta recurso de protección contra Anglo American y advierte pérdida total de siembras por el Mapocho](src/content/events/2026/12/20261220-4.md) — 17 fuentes
 - [2026/12/20261220-5 - Reportan aportes de Anglo American a Libertad y Desarrollo y el parentesco de Felipe Rau con la ministra Parot](src/content/events/2026/12/20261220-5.md) — 7 fuentes
 - [2026/12/20261220-6 - Toledo atribuye a Anglo American el "único responsable" de la crisis del Mapocho e Ibarra advierte eventuales penas de cárcel](src/content/events/2026/12/20261220-6.md) — 7 fuentes
 - [2026/12/20261220-7 - José De Gregorio responsabiliza a Quiroz del deterioro económico y califica de «disfuncional» al equipo económico](src/content/events/2026/12/20261220-7.md) — 6 fuentes
 - [2026/12/20261220-8 - Ministros quedan en silencio ante pregunta por los derrames y el Gobierno asegura que el agua potable y los alimentos son seguros](src/content/events/2026/12/20261220-8.md) — 30 fuentes
+- [2026/12/20261220-9 - 41 alcaldes de la RM exigen extender la paralización de Los Bronces y revisar sus permisos ambientales](src/content/events/2026/12/20261220-9.md) — 7 fuentes
 - [2026/12/20261221-1 - Quiroz anticipa que la crisis de Los Bronces restará 0,2 a 0,3 puntos al PIB en diciembre y enero y dice que Anglo deberá responder si hubo «acciones temerarias»](src/content/events/2026/12/20261221-1.md) — 5 fuentes
 - [2026/12/20261221-2 - Anglo American informa que Los Bronces detuvo por completo las descargas al estero San Francisco y su CEO global promete una investigación](src/content/events/2026/12/20261221-2.md) — 12 fuentes
 - [2026/12/20261221-3 - Kast anuncia fuerza de tarea con mineras, exige a Anglo American responder personalmente y pide al CDE acciones judiciales](src/content/events/2026/12/20261221-3.md) — 10 fuentes
+- [2026/12/20261221-4 - Bancadas del PS y el PC presentan denuncias penales por los derrames de Los Bronces e impulsan una comisión investigadora](src/content/events/2026/12/20261221-4.md) — 5 fuentes
 
 ## 2025
 
@@ -2543,6 +2545,7 @@
 - [2024/05/20240508-2 - SERMIG Reporte 2: estadísticas 2014-jun 2023 sistematizan primera década de registros](src/content/events/2024/05/20240508-2.md) — 2 fuentes
 - [2024/05/20240510-1 - Pacogate: condena a 28 carabineros por fraude al fisco](src/content/events/2024/05/20240510-1.md) — 3 fuentes
 - [2024/05/20240513-1 - Paro indefinido de camioneros en el norte grande: nueve puntos por seguridad, cierre de fronteras y Estado de Excepción](src/content/events/2024/05/20240513-1.md) — 8 fuentes
+- [2024/05/20240524-1 - Primeros imputados por el megaincendio de Valparaíso: bombero y exbrigadista de CONAF en prisión preventiva](src/content/events/2024/05/20240524-1.md) — 13 fuentes
 - [2024/06/20240601-1 - Tercera Cuenta Pública de Boric: 61 propuestas, aborto legal, mayor presupuesto de seguridad en ocho años y sociedad de cuidados](src/content/events/2024/06/20240601-1.md) — 10 fuentes
 - [2024/06/20240609-1 - Primarias municipales y de gobernadores 2024: baja participación marca la jornada electoral](src/content/events/2024/06/20240609-1.md) — 2 fuentes
 - [2024/07/20240712-1 - Coeva de la Región Metropolitana aprueba el data center de Amazon en Huechuraba tras un proceso con 57 observaciones ciudadanas](src/content/events/2024/07/20240712-1.md) — 9 fuentes
