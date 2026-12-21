@@ -455,10 +455,18 @@ puede obtener por otros medios.
 - **Requisito:** Python 3 + pytesseract + Tesseract OCR instalado:
   ```bash
   pip install --user pytesseract Pillow
-  # Windows: descargar de <https://github.com/UB-Mannheim/tesseract/wiki>
+  # Windows: winget install UB-Mannheim.TesseractOCR  (o <https://github.com/UB-Mannheim/tesseract/wiki>)
   # Linux: sudo apt install tesseract-ocr tesseract-ocr-spa
   # macOS: brew install tesseract tesseract-lang
-  ```- **Uso típico:** Cuando un artículo contiene información en imagen (tabla, gráfico, screenshot
+  ```
+- **Windows, detalles del instalador:** el .exe queda en `C:\Program Files\Tesseract-OCR` pero
+  el instalador no siempre lo agrega al PATH ni permite escribir en su `tessdata` sin admin.
+  El script ya lo resuelve: detecta el .exe en esa ruta y, si existe `%LOCALAPPDATA%\tessdata`,
+  lo usa vía `TESSDATA_PREFIX`. El paquete de winget instala solo `eng`/`osd`: para español,
+  descargar `spa.traineddata` de <https://github.com/tesseract-ocr/tessdata> a
+  `%LOCALAPPDATA%\tessdata` (junto a una copia de `eng`/`osd`) y `setx TESSDATA_PREFIX` a esa carpeta.
+- **Alternativa sin Tesseract en Windows:** `pnpm run pdf-ocr` usa el motor OCR nativo de
+  Windows (winsdk) y funciona también cuando Program Files no es escribible.- **Uso típico:** Cuando un artículo contiene información en imagen (tabla, gráfico, screenshot
   de red social) que no se puede obtener por los mirrors de texto.
 
 **OCR de PDFs con texto en imagen:** `pnpm run pdf-ocr -- <archivo.pdf> [--out salida.md]`
