@@ -2376,6 +2376,8 @@
 - [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 47 fuentes
 - [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 43 fuentes
 - [2026/12/20261216-4 - PDI detiene en Maipú a Óscar Cruz Basilio, señalado sucesor del líder de Los Pulpos](src/content/events/2026/12/20261216-4.md) — 6 fuentes
+- [2026/12/20261216-5 - PDI allana el Minvu, el Serviu y la Seremi de Valparaíso por investigación de fraude al Fisco contra Iván Poduje](src/content/events/2026/12/20261216-5.md) — 9 fuentes
+- [2026/12/20261216-6 - Corte de Apelaciones de Santiago anula por unanimidad el juicio del caso SQM y ordena repetirlo contra los ocho acusados](src/content/events/2026/12/20261216-6.md) — 5 fuentes
 - [2026/12/20261217-1 - GORE, municipios y alcaldesas presionan por el Mapocho: manganeso 94 veces sobre el límite para riego, querella contra Anglo American y solicitud de alerta sanitaria](src/content/events/2026/12/20261217-1.md) — 47 fuentes
 - [2026/12/20261217-2 - Rau deja el Ministerio del Trabajo por diferencias con Hacienda y Kast cita para el viernes su cuarto cambio de gabinete](src/content/events/2026/12/20261217-2.md) — 45 fuentes
 - [2026/12/20261217-3 - Tornado en Puerto Montt: 81 viviendas afectadas, tres lesionados y alerta roja cinco horas después del impacto](src/content/events/2026/12/20261217-3.md) — 12 fuentes
@@ -2415,6 +2417,8 @@
 - [2026/12/20261221-5 - Protestas por el Mapocho frente al Ministerio del Medio Ambiente terminan con incidentes, lanzagases y detenidos](src/content/events/2026/12/20261221-5.md) — 8 fuentes
 - [2026/12/20261221-6 - Orrego y 18 alcaldes exigen al Gobierno intervenir Los Bronces y anuncian acciones legales colectivas](src/content/events/2026/12/20261221-6.md) — 6 fuentes
 - [2026/12/20261221-7 - En r/chile comparten un video de diciembre de 2025 sobre el Mapocho y el hilo debate la contaminación histórica del río](src/content/events/2026/12/20261221-7.md) — 8 fuentes
+- [2026/12/20261221-8 - Rincón defiende la gestión del Gobierno por Los Bronces y Schönhaut responde que el permiso incumplido es de 2007 y no de 2023](src/content/events/2026/12/20261221-8.md) — 18 fuentes
+- [2026/12/20261221-9 - ANEF y FENATRAMA denuncian recortes y desvinculaciones en la institucionalidad ambiental en plena crisis por Los Bronces](src/content/events/2026/12/20261221-9.md) — 10 fuentes
 
 ## 2025
 
