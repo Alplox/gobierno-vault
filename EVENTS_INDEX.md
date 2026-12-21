@@ -2394,7 +2394,7 @@
 - [2026/12/20261218-7 - Renuncias Kast contabiliza 64 autoridades salidas del Gobierno en nueve meses: 5 ministros, 9 subsecretarios, 47 seremis y 3 delegados](src/content/events/2026/12/20261218-7.md) — 10 fuentes
 - [2026/12/20261218-8 - Incendio forestal en La Cruz: alerta roja, evacuación SAE en la población 28 de Marzo y viviendas siniestradas](src/content/events/2026/12/20261218-8.md) — 16 fuentes
 - [2026/12/20261218-9 - TOP de Valparaíso condena a siete responsables del megaincendio: penas efectivas de hasta 38 años y un día](src/content/events/2026/12/20261218-9.md) — 22 fuentes
-- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 178 fuentes
+- [2026/12/20261219-1 - Nuevo derrame en Los Bronces: SMA ordena paralizar la faena por 10 días y la Seremi de Salud declara alerta sanitaria en la RM](src/content/events/2026/12/20261219-1.md) — 181 fuentes
 - [2026/12/20261219-2 - Littin denuncia residuos hospitalarios en el Tinguiririca: Seremi prohíbe funcionar a Preslex y el cineasta enfrenta acciones judiciales](src/content/events/2026/12/20261219-2.md) — 7 fuentes
 - [2026/12/20261219-3 - Bono Extraordinario de Apoyo a la Niñez: $50 mil por niño del 80% del RSH y $100 mil con seis meses de cesantía](src/content/events/2026/12/20261219-3.md) — 11 fuentes
 - [2026/12/20261219-4 - Schalper aclara que los $550 mil millones serán un fondo y no solo subsidios, y reúne a expertos antes del paquete laboral](src/content/events/2026/12/20261219-4.md) — 8 fuentes
@@ -2406,6 +2406,10 @@
 - [2026/12/20261220-5 - Reportan aportes de Anglo American a Libertad y Desarrollo y el parentesco de Felipe Rau con la ministra Parot](src/content/events/2026/12/20261220-5.md) — 7 fuentes
 - [2026/12/20261220-6 - Toledo atribuye a Anglo American el "único responsable" de la crisis del Mapocho e Ibarra advierte eventuales penas de cárcel](src/content/events/2026/12/20261220-6.md) — 7 fuentes
 - [2026/12/20261220-7 - José De Gregorio responsabiliza a Quiroz del deterioro económico y califica de «disfuncional» al equipo económico](src/content/events/2026/12/20261220-7.md) — 6 fuentes
+- [2026/12/20261220-8 - Ministros quedan en silencio ante pregunta por los derrames y el Gobierno asegura que el agua potable y los alimentos son seguros](src/content/events/2026/12/20261220-8.md) — 30 fuentes
+- [2026/12/20261221-1 - Quiroz anticipa que la crisis de Los Bronces restará 0,2 a 0,3 puntos al PIB en diciembre y enero y dice que Anglo deberá responder si hubo «acciones temerarias»](src/content/events/2026/12/20261221-1.md) — 5 fuentes
+- [2026/12/20261221-2 - Anglo American informa que Los Bronces detuvo por completo las descargas al estero San Francisco y su CEO global promete una investigación](src/content/events/2026/12/20261221-2.md) — 12 fuentes
+- [2026/12/20261221-3 - Kast anuncia fuerza de tarea con mineras, exige a Anglo American responder personalmente y pide al CDE acciones judiciales](src/content/events/2026/12/20261221-3.md) — 10 fuentes
 
 ## 2025
 
