@@ -1840,7 +1840,7 @@
 - [2026/09/20260920-5 - Padres de una estudiante que se quitó la vida demandan a la Superintendencia de Educación por falta de servicio en fiscalización de bullying](src/content/events/2026/09/20260920-5.md) — 8 fuentes
 - [2026/09/20260920-6 - El gobierno de Trump busca deportar a Virgilio Paz Romero, condenado por el atentado a Letelier, 50 años después](src/content/events/2026/09/20260920-6.md) — 5 fuentes
 - [2026/09/20260921-1 - El TOP de Cañete condena a 18 de los 19 acusados por el ataque al molino Grollmus y las penas suman más de mil años](src/content/events/2026/09/20260921-1.md) — 5 fuentes
-- [2026/09/20260921-2 - 50 años del caso Letelier: informes desclasificados de la CIA y el FBI sobre Pinochet, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio](src/content/events/2026/09/20260921-2.md) — 23 fuentes
+- [2026/09/20260921-2 - 50 años del caso Letelier: informes desclasificados de la CIA y el FBI sobre Pinochet, homenajes de Cancillería y rechazo del oficialismo a un minuto de silencio](src/content/events/2026/09/20260921-2.md) — 29 fuentes
 - [2026/09/20260921-3 - Balance final de Fiestas Patrias: 20 fallecidos en 334 siniestros viales, 385 detenidos y 16 homicidios](src/content/events/2026/09/20260921-3.md) — 15 fuentes
 - [2026/09/20260921-4 - Contraloría detecta a 485 funcionarios suspendidos en sumarios que siguen recibiendo sueldo: 30 llevan más de tres años](src/content/events/2026/09/20260921-4.md) — 45 fuentes
 - [2026/09/20260921-5 - Gobierno lanza 90 agentes antievasión en buses RED y el índice del DTPM sitúa la evasión en 37,4% en el primer semestre](src/content/events/2026/09/20260921-5.md) — 34 fuentes
@@ -2362,6 +2362,7 @@
 - [2026/12/20261210-2 - Fontaine cifra en US$700-800 millones la pérdida de caja de las fundiciones de Codelco en 2026 y la FTC cuestiona su diagnóstico](src/content/events/2026/12/20261210-2.md) — 8 fuentes
 - [2026/12/20261210-3 - Retorno Maipo: la DGA dice que el proyecto de Aguas Andinas debe someterse a evaluación ambiental y Peñaflor alerta por su Reserva Natural Municipal](src/content/events/2026/12/20261210-3.md) — 19 fuentes
 - [2026/12/20261210-4 - Olavarría emplaza a Vodanovic por falta de apoyo municipal en la búsqueda de Benjamín Galdámez](src/content/events/2026/12/20261210-4.md) — 8 fuentes
+- [2026/12/20261210-5 - El Sosneado: Grupo Broda y Varsavsky toman 328.400 hectáreas en la frontera y la participación de Thiel sigue sin confirmarse](src/content/events/2026/12/20261210-5.md) — 17 fuentes
 - [2026/12/20261211-1 - La CCS estima en US$2.170 millones el sobrecosto de combustibles pagado por empresas y personas desde el bencinazo](src/content/events/2026/12/20261211-1.md) — 8 fuentes
 - [2026/12/20261211-2 - Romero adelanta un sistema impositivo para pymes similar al de segunda categoría](src/content/events/2026/12/20261211-2.md) — 7 fuentes
 - [2026/12/20261211-3 - Kast ingresa veto a la Ley de Incendios: modifica 27 artículos, suma 18 y reduce multas por incumplir la prevención](src/content/events/2026/12/20261211-3.md) — 15 fuentes
