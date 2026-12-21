@@ -20,6 +20,8 @@ Formato JSONL, una línea por artículo:
 
 `s:"news"` = título real del news-sitemap · `s:"slug"` = título aproximado derivado de la URL.
 
+Los archivos se llaman `AAAA.jsonl` (anual) o `AAAA-MM.jsonl` (shard mensual; un año usa uno u otro, ver «Espacio en disco, shards e índice»).
+
 > **Handoff:** si cambias `MEDIA` en `scripts/sitemaps/media.mjs`, `CHANNELS` en
 > `scripts/sitemaps/channels.mjs`, las rutas en `scripts/sitemaps/paths.mjs`, el formato JSONL o
 > `scripts/sitemaps/{sync,index,backup,watchlist,youtube}.mjs`, actualiza este skill en la misma sesión.
@@ -32,8 +34,8 @@ Formato JSONL, una línea por artículo:
 `sitemaps/MEDIOS.md` (tabla completa por medio) y la sección de stats de `README.md`.
 Si clonás el repo, regenerá con `pnpm run sitemaps-sync -- <medio>`.
 
-Excepción opcional: el snapshot público `.gvault` comprimido con Brotli (~94MB) se puede
-publicar partido con `--chunk-size 45` (~28MB por parte, bajo el límite blando de 50MB de
+Excepción opcional: el snapshot público `.gvault` comprimido con Brotli se puede
+publicar partido con `--chunk-size 45` (bajo el límite blando de 50MB de
 GitHub) y restaurarse con `sitemaps-backup --restore`.
 
 Ojo si trabajás en un clon o worktree: como los JSONL no están en git, los generadores
@@ -318,6 +320,8 @@ en `references/medios.md` — cargalo al trabajar con un medio concreto.
 | `pnpm run sitemaps-watchlist` | Regenera `TAREAS/tareas_sitemap.md` con el estado de cada sitio (✅ catálogo / 🟡 en uso / 🔒 sin sitemap / ⬜ pendiente) |
 | `pnpm run sitemaps-probe -- <dominio>...` | Sondea candidatos y avisa si el dominio ya está catalogado o ya fue descartado (ver alta de medio) |
 | `pnpm run sitemaps-backup` | Empaqueta el catálogo en `.gvault` (Brotli, compacto lossless) |
+| `pnpm run sitemaps-cache` | Estadísticas del caché XML; `--prune --days N [--max-mb N] [--apply]` poda lo viejo (dry-run por defecto) |
+| `pnpm run sitemaps-shard -- --medio <slug> [--min-mb N] [--apply]` | Parte un `AAAA.jsonl` grande en shards mensuales `AAAA-MM.jsonl` (verificado; dry-run por defecto) |
 | `pnpm run news-search -- "<query>"` | RSS de Google News: resuelve IDs cifrados por batchexecute, luego título contra catálogo/vault; `--window` rompe el techo de 100 |
 
 Flags de `sitemaps-sync`: `--all`, `--list`, `--fresh`, `--no-cache`, `--limit N`,
@@ -347,6 +351,15 @@ pisan el manifest.
 / `CATALOG_MEDIO_NAMES` de `scripts/extract/add-source.mjs` derivan solos de `MEDIA` vía
 `mediaHosts()`. Si un dominio queda compartido con otro slug, fijar preferencia en
 `CATALOG_HOST_OVERRIDES`; si el slug reemplaza a uno con datos, el viejo va a `*_LEGACY`.
+
+---
+
+## Espacio en disco, shards e índice
+
+- **Caché XML (`.cache/`)**: es la carpeta más pesada y crece sin límite. No entra al `.gvault` y el JSONL ya guarda lo parseado, así que podar no pierde evidencia: solo obliga a re-descargar esos XML en un resync histórico. `pnpm run sitemaps-cache` muestra el desglose por antigüedad; `-- --prune --days 30` es dry-run y `--apply` borra. Conservar 30 días deja solo lo reciente y libera varios GB.
+- **Shards mensuales**: `AAAA-MM.jsonl` para años gigantes. Todo lector usa `scripts/sitemaps/jsonl.mjs` (`listJsonlFiles`, `shardedYears`, `bucketKeyFor`) y **nunca** hardcodea `${año}.jsonl`. Un año está en un formato o en el otro, nunca en ambos: `sitemaps-shard` escribe temporales, verifica el total de líneas y solo entonces renombra y borra el anual. Con los tamaños actuales ningún archivo supera el umbral (default 50 MB), así que está disponible pero inactivo; `rg` no necesita cambios porque busca por contenido.
+- **`sitemaps/INDEX.jsonl`** (gitignored, lo genera `sitemaps-index`): una línea por archivo con `{p,m,k,n,b,min,max,nt}` (ruta, medio, prensa/yt, líneas, bytes, fecha mínima/máxima, cantidad de títulos). Sirve para elegir qué archivo escanear por medio o ventana de fechas sin abrir el catálogo completo.
+- **Formato de URL**: el JSONL vivo guarda la URL completa a propósito (la interfaz de búsqueda es `rg`). Guardar solo el path tras una base por archivo ahorra ~25 bytes/línea, pero rompe la autosuficiencia de cada línea y es poco frente al caché; el backup `.gvault` ya aplica esa compactación.
 
 ---
 

@@ -14,6 +14,8 @@
     "sitemaps-resync": "node scripts/sitemaps/resync.mjs",
     "sitemaps-watchlist": "node scripts/sitemaps/watchlist.mjs",
     "sitemaps-probe": "node .agents/skills/sitemaps/scripts/probe-sitemap.mjs",
+    "sitemaps-cache": "node scripts/sitemaps/cache.mjs",
+    "sitemaps-shard": "node scripts/sitemaps/shard.mjs",
     "news-search": "node scripts/sitemaps/news-search.mjs",
     "search": "node scripts/search/search.mjs",
     "add-sources": "node scripts/extract/add-sources-batch.mjs",

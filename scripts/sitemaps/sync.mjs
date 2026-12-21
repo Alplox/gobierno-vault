@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * sitemaps/sync.mjs — Sincroniza el catálogo de artículos de prensa
- * (`sitemaps/websites/<medio>/<año>.jsonl`) a partir de los sitemaps de cada medio.
+ * (`sitemaps/websites/<medio>/<año>.jsonl` o `<año>-<mes>.jsonl` si el año está
+ * partido en shards) a partir de los sitemaps de cada medio.
  *
  * Pipeline: robots.txt → sitemap_index.xml → sub-sitemaps → parseo de <url>
  * (loc, lastmod, news:title, news:publication_date) → dedupe por URL →
@@ -68,7 +69,7 @@
  *   actualiza títulos solo si el nuevo es mejor; NUNCA borra entradas.
  */
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, openSync, closeSync, readSync, renameSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync, readdirSync, statSync, openSync, closeSync, readSync, renameSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
@@ -101,6 +102,7 @@ import { CHANNELS } from './channels.mjs';
 // por XML — ver youtube.mjs. sync.mjs solo delega y comparte flags/manifest.
 import { isYoutubeConf, syncCanalYoutube, exactifyDates } from './youtube.mjs';
 import { medioDir } from './paths.mjs';
+import { listJsonlFiles, shardedYears, bucketKeyFor } from './jsonl.mjs';
 
 // Registro unificado para el CLI. La colisión de slugs se valida en main():
 // un slug no puede estar en MEDIA y CHANNELS a la vez.
@@ -576,15 +578,22 @@ function titleQuality(e) {
   return 0;
 }
 
-// Carga los JSONL existentes de un medio: { año: Map<url, entry> }.
-function loadExistingJsonl(medioDir) {
+// Carga los JSONL existentes de un medio: { claveArchivo: Map<url, entry> },
+// donde la clave es el año (`2026`) o el shard mensual (`2026-09`).
+// Con `minYear` (ventana --since) se omiten los archivos de años anteriores:
+// sus entradas no se tocan en modo merge y parsear cientos de MB para nada era
+// el mayor costo del resync diario.
+function loadExistingJsonl(medioDir, { minYear = null } = {}) {
   const years = {};
-  if (!existsSync(medioDir)) return years;
-  for (const f of readdirSync(medioDir)) {
-    if (!/^\d{4}\.jsonl$/.test(f)) continue;
-    const year = f.slice(0, 4);
+  let skippedFiles = 0;
+  if (!existsSync(medioDir)) return { years, skippedFiles };
+  for (const f of listJsonlFiles(medioDir)) {
+    if (minYear && f.year < minYear) {
+      skippedFiles++;
+      continue;
+    }
     const map = new Map();
-    for (const line of readFileSync(join(medioDir, f), 'utf8').split('\n')) {
+    for (const line of readFileSync(join(medioDir, f.name), 'utf8').split('\n')) {
       if (!line.trim()) continue;
       try {
         const e = JSON.parse(line);
@@ -593,9 +602,29 @@ function loadExistingJsonl(medioDir) {
         /* línea corrupta: se ignora */
       }
     }
-    years[year] = map;
+    years[f.name.slice(0, -'.jsonl'.length)] = map;
   }
-  return years;
+  return { years, skippedFiles };
+}
+
+// Fecha de la última entrada de un JSONL sin leerlo completo (solo la cola).
+function lastJsonlDate(file) {
+  try {
+    const size = statSync(file).size;
+    if (!size) return null;
+    const len = Math.min(size, 64 * 1024);
+    const fd = openSync(file, 'r');
+    const buf = Buffer.alloc(len);
+    try {
+      readSync(fd, buf, 0, len, size - len);
+    } finally {
+      closeSync(fd);
+    }
+    const last = buf.toString('utf8').split('\n').filter(Boolean).at(-1);
+    return last ? (JSON.parse(last).d ?? null) : null;
+  } catch {
+    return null;
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -720,11 +749,18 @@ async function syncMedio(medio, conf, opts) {
   // Modo merge (default): cargar lo existente para NO perder nada.
   const dir = medioDir(medio);
   mkdirSync(dir, { recursive: true });
-  const years = replace ? {} : loadExistingJsonl(dir);
+  // Años ya partidos en shards mensuales: las entradas nuevas de ese año van
+  // al archivo del mes, no al anual.
+  const sharded = shardedYears(dir);
+  const { years, skippedFiles } = replace
+    ? { years: {}, skippedFiles: 0 }
+    : loadExistingJsonl(dir, { minYear: since ? since.slice(0, 4) : null });
   let added = 0;      // URLs nuevas
   let upgraded = 0;   // títulos mejorados (news > slug > ninguno)
   let kept = 0;       // entradas existentes sin cambios
-  const dirty = new Set(); // años con cambios (solo se reescriben estos)
+  const dirty = new Set(); // archivos con cambios (solo se reescriben estos)
+  const addedByBucket = new Map(); // entradas nuevas por archivo (para append-only)
+  const rewriteNeeded = new Set(); // archivos con upgrades/correcciones: reescritura completa
   const seen = new Set(); // URLs vistas en este run (dedupe del parse y --limit)
   let fromCache = 0;
 
@@ -812,13 +848,15 @@ async function syncMedio(medio, conf, opts) {
         ...(e.newsTitle ? { t: e.newsTitle, s: 'news' } : {}),
         ...(tSlug ? { t: tSlug, s: 'slug' } : {}),
       };
-      const year = fecha.slice(0, 4);
-      const map = years[year] ??= new Map();
+      const bucket = bucketKeyFor(fecha, sharded);
+      const map = years[bucket] ??= new Map();
       const prev = map.get(e.loc);
       if (!prev) {
         map.set(e.loc, entry);
         added++;
-        dirty.add(year);
+        dirty.add(bucket);
+        if (!addedByBucket.has(bucket)) addedByBucket.set(bucket, []);
+        addedByBucket.get(bucket).push(entry);
       } else if (titleQuality(entry) > titleQuality(prev) ||
                  // Medios con dateFromSitemapPath (CNN): el lastmod puede ser
                  // la fecha de regeneración (falsa); si la fecha derivada del
@@ -835,7 +873,8 @@ async function syncMedio(medio, conf, opts) {
         // en sitemap_news.xml con título real).
         map.set(e.loc, entry);
         upgraded++;
-        dirty.add(year);
+        dirty.add(bucket);
+        rewriteNeeded.add(bucket);
       } else {
         kept++;
       }
@@ -850,30 +889,51 @@ async function syncMedio(medio, conf, opts) {
     }
   }
 
-  // Escribir solo los años con cambios (o todos en --replace)
-  const yearKeys = replace ? Object.keys(years) : [...dirty];
+  // Escribir solo los archivos con cambios (o todos en --replace).
+  // Append-only: si al archivo solo llegaron URLs nuevas y quedan al final del
+  // orden por fecha, se anexan en vez de reescribir el archivo completo.
+  // Cualquier upgrade/corrección fuerza reescritura.
+  const bucketKeys = replace ? Object.keys(years) : [...dirty];
   let written = 0;
-  for (const year of yearKeys.sort((a, b) => b.localeCompare(a))) {
-    const list = [...years[year].values()].sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : a.u.localeCompare(b.u)));
-    const file = join(dir, `${year}.jsonl`);
+  let appended = 0;
+  for (const bucket of bucketKeys.sort((a, b) => b.localeCompare(a))) {
+    const map = years[bucket];
+    if (!map) continue;
+    const file = join(dir, `${bucket}.jsonl`);
+    const additions = (addedByBucket.get(bucket) ?? [])
+      .slice()
+      .sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : a.u.localeCompare(b.u)));
+    if (!replace && !rewriteNeeded.has(bucket) && additions.length && existsSync(file)) {
+      const last = lastJsonlDate(file);
+      if (!last || additions[0].d >= last) {
+        appendFileSync(file, additions.map((e) => JSON.stringify(e)).join('\n') + '\n', 'utf8');
+        appended++;
+        continue;
+      }
+    }
+    const list = [...map.values()].sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : a.u.localeCompare(b.u)));
     const lines = list.map((e) => JSON.stringify(e));
     writeFileSync(file, lines.join('\n') + (lines.length ? '\n' : ''), 'utf8');
     written += lines.length;
   }
-  // En --replace: limpiar archivos de años que ya no tienen entradas.
+  // En --replace: borrar archivos que ya no tienen entradas.
   // (En modo merge esto NUNCA ocurre: lo que no se re-parsea se conserva.)
   if (replace && existsSync(dir)) {
-    for (const f of readdirSync(dir)) {
-      if (/^\d{4}\.jsonl$/.test(f) && !years[f.slice(0, 4)]) {
-        writeFileSync(join(dir, f), '', 'utf8');
+    for (const f of listJsonlFiles(dir)) {
+      if (!years[f.name.slice(0, -'.jsonl'.length)]) {
+        rmSync(join(dir, f.name), { force: true });
       }
     }
   }
 
   const total = Object.values(years).reduce((acc, m) => acc + m.size, 0);
-  logOk(`${conf.nombre}: ${total} artículos totales (+${added} nuevos, ${upgraded} títulos mejorados, ${kept} sin cambios; ${fromCache} desde caché)`);
+  const partial = skippedFiles > 0;
+  logOk(`${conf.nombre}: ${total} artículos ${partial ? 'en la ventana' : 'totales'} (+${added} nuevos, ${upgraded} títulos mejorados, ${kept} sin cambios; ${fromCache} desde caché)`);
+  if (written || appended) {
+    logInfo(`   └ escritura: ${appended} archivo(s) anexados, ${written} línea(s) reescritas`);
+  }
   if (since) {
-    logOk(`   └ ventana --since ${since}: ${urlFiltered} sub-sitemap(s) históricos filtrados por URL, ${cacheFiltered} omitidos por caché, ${entriesFiltered} entradas fuera de ventana no tocadas`);
+    logOk(`   └ ventana --since ${since}: ${urlFiltered} sub-sitemap(s) históricos filtrados por URL, ${cacheFiltered} omitidos por caché, ${entriesFiltered} entradas fuera de ventana no tocadas${partial ? `, ${skippedFiles} archivo(s) de años anteriores no cargados` : ''}`);
   }
   if (failed > 0) {
     logWarn(`   └ ${failed} endpoint(s) fallaron; ultima_sync no avanzará para ${conf.nombre}.`);
@@ -881,7 +941,19 @@ async function syncMedio(medio, conf, opts) {
   if (limit) {
     logWarn(`   └ --limit ${limit} puede truncar el recorrido; ultima_sync no avanzará para ${conf.nombre}.`);
   }
-  return { medio, nombre: conf.nombre, urls: total, added, upgraded, kept, fromCache, failed, complete: failed === 0 && !limit, years: Object.keys(years).length };
+  return {
+    medio,
+    nombre: conf.nombre,
+    urls: total,
+    added,
+    upgraded,
+    kept,
+    fromCache,
+    failed,
+    complete: failed === 0 && !limit,
+    partial,
+    years: new Set(Object.keys(years).map((k) => k.slice(0, 4))).size,
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -1026,7 +1098,12 @@ async function main() {
       m.medios[t] = {
         nombre: REGISTRY[t].nombre,
         ultima_sync: complete && !r.exact ? now : (previous.ultima_sync ?? null),
-        articulos: r.urls ?? previous.articulos ?? 0,
+        // Con ventana --since solo se cargaron los años recientes: el total
+        // histórico del manifest se conserva y solo se le suman las URLs nuevas
+        // (merge nunca borra), en vez de pisarlo con el conteo parcial.
+        articulos: r.partial
+          ? (previous.articulos != null ? previous.articulos + (r.added ?? 0) : r.urls ?? 0)
+          : (r.urls ?? previous.articulos ?? 0),
         nuevos: r.added ?? 0,
         años: r.years ?? previous.años ?? 0,
       };

@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 import { MEDIA } from './media.mjs';
 import { CHANNELS } from './channels.mjs';
 import { WEBSITES_DIR, CHANNELS_DIR } from './paths.mjs';
+import { listJsonlFiles } from './jsonl.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '../..');
@@ -34,7 +35,7 @@ function readManifest() {
 // Procesa los JSONL en streaming y devuelve solo agregados (no los items),
 // para evitar cargar ~13M objetos en memoria (OOM).
 async function loadCatalog() {
-  const stats = { total: 0, totalVideos: 0, porMedio: {}, porCanal: {}, rangoCanal: {} };
+  const stats = { total: 0, totalVideos: 0, porMedio: {}, porCanal: {}, rangoCanal: {}, index: [] };
   if (!existsSync(SITEMAPS_DIR)) return stats;
   for (const root of [WEBSITES_DIR, CHANNELS_DIR]) {
     if (!existsSync(root)) continue;
@@ -42,11 +43,18 @@ async function loadCatalog() {
       const medioDir = join(root, medio);
       if (!statSync(medioDir).isDirectory() || medio.startsWith('.') || medio.startsWith('_')) continue;
       const isYt = !!CHANNELS[medio];
-      for (const file of readdirSync(medioDir)) {
-        if (!/^\d{4}\.jsonl$/.test(file)) continue;
-        const rl = createInterface({ input: createReadStream(join(medioDir, file), { encoding: 'utf8' }), crlfDelay: Infinity });
+      for (const file of listJsonlFiles(medioDir)) {
+        let n = 0, nt = 0, min = null, max = null;
+        const rl = createInterface({ input: createReadStream(join(medioDir, file.name), { encoding: 'utf8' }), crlfDelay: Infinity });
         for await (const line of rl) {
           if (!line.trim()) continue;
+          n++;
+          const dm = line.match(/"d":"(\d{4}-\d{2}-\d{2})"/);
+          if (dm) {
+            if (!min || dm[1] < min) min = dm[1];
+            if (!max || dm[1] > max) max = dm[1];
+          }
+          if (/"t":/.test(line)) nt++;
           // Prensa: solo se cuentan artículos. sync escribe una línea JSON válida
           // por URL, así que contar líneas evita parsear ~2.8GB de JSON.
           if (!isYt) {
@@ -66,6 +74,16 @@ async function loadCatalog() {
             if (y > r.max) r.max = y;
           }
         }
+        stats.index.push({
+          p: `${root === WEBSITES_DIR ? 'websites' : 'youtube_channels'}/${medio}/${file.name}`,
+          m: medio,
+          k: isYt ? 'yt' : 'prensa',
+          n,
+          b: statSync(join(medioDir, file.name)).size,
+          min,
+          max,
+          nt,
+        });
       }
     }
   }
@@ -178,3 +196,12 @@ console.log(`✔ sitemaps/README.md generado: ${stats.total.toLocaleString('es-E
 const mediosMd = buildMediosMd(manifest);
 writeFileSync(MEDIOS_OUT, mediosMd, 'utf8');
 console.log(`✔ sitemaps/MEDIOS.md generado: ${Object.keys(MEDIA).length} slugs`);
+
+// Índice por archivo (gitignored, como los JSONL): permite elegir qué escanear
+// por medio/año/rango de fechas sin abrir el catálogo completo.
+const INDEX_OUT = join(SITEMAPS_DIR, 'INDEX.jsonl');
+const indexLines = stats.index
+  .sort((a, b) => a.p.localeCompare(b.p))
+  .map((e) => JSON.stringify(e));
+writeFileSync(INDEX_OUT, indexLines.join('\n') + (indexLines.length ? '\n' : ''), 'utf8');
+console.log(`✔ sitemaps/INDEX.jsonl generado: ${indexLines.length} archivo(s)`);

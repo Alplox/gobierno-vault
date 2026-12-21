@@ -24,6 +24,7 @@ import { fileURLToPath } from 'node:url';
 import { normalizeUrlForMatch } from '../extract/add-source.mjs';
 import { MEDIA } from './media.mjs';
 import { medioDir } from './paths.mjs';
+import { listJsonlFiles } from './jsonl.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SOURCES_DIR = join(ROOT, 'src', 'content', 'sources');
@@ -174,24 +175,24 @@ function catalogEntries(slug, years) {
   const out = [];
   const dir = medioDir(slug);
   if (!existsSync(dir)) return out;
-  for (const y of years) {
-    const key = `${slug}/${y}`;
+  const wanted = new Set(years);
+  for (const file of listJsonlFiles(dir)) {
+    if (!wanted.has(file.year)) continue;
+    const key = `${slug}/${file.name}`;
     if (!catalogCache.has(key)) {
-      const f = join(dir, `${y}.jsonl`);
       const arr = [];
-      if (existsSync(f)) {
-        for (const line of readFileSync(f, 'utf8').split('\n')) {
-          if (!line.trim()) continue;
-          try {
-            const e = JSON.parse(line);
-            if (e.u) arr.push({ u: e.u, t: normTitle(e.t || ''), news: e.s === 'news' });
-          } catch { /* línea mala */ }
-        }
+      for (const line of readFileSync(join(dir, file.name), 'utf8').split('\n')) {
+        if (!line.trim()) continue;
+        try {
+          const e = JSON.parse(line);
+          if (e.u) arr.push({ u: e.u, t: normTitle(e.t || ''), news: e.s === 'news' });
+        } catch { /* línea mala */ }
       }
       catalogCache.set(key, arr);
-    }      // push(...) con spread explota (stack overflow) en JSONL grandes;
-      // loop plano en su lugar.
-      for (const e of catalogCache.get(key)) out.push(e);
+    }
+    // push(...) con spread explota (stack overflow) en JSONL grandes;
+    // loop plano en su lugar.
+    for (const e of catalogCache.get(key)) out.push(e);
   }
   return out;
 }

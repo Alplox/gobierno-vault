@@ -31,6 +31,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { MEDIA } from '../sitemaps/media.mjs';
+import { listJsonlFiles } from '../sitemaps/jsonl.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const WEBSITES_DIR = join(ROOT, 'sitemaps', 'websites');
@@ -167,12 +168,12 @@ function yearsOf(dates) {
 
 function readCatalogEntries(dir, years) {
   const out = [];
-  for (const y of years) {
-    const f = join(dir, `${y}.jsonl`);
-    if (!existsSync(f)) continue;
+  const wanted = new Set(years);
+  for (const file of listJsonlFiles(dir)) {
+    if (!wanted.has(file.year)) continue;
     let raw;
     try {
-      raw = readFileSync(f, 'utf8');
+      raw = readFileSync(join(dir, file.name), 'utf8');
     } catch {
       continue;
     }

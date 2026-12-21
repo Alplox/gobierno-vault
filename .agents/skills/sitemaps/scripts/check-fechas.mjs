@@ -30,6 +30,7 @@ import fs from 'node:fs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '..');
 const { MEDIA } = await import(pathToFileURL(join(ROOT, 'scripts/sitemaps/media.mjs')).href);
 const { medioDir } = await import(pathToFileURL(join(ROOT, 'scripts/sitemaps/paths.mjs')).href);
+const { JSONL_RE } = await import(pathToFileURL(join(ROOT, 'scripts/sitemaps/jsonl.mjs')).href);
 const pedidos = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const conLocDate = Object.entries(MEDIA).filter(([slug, c]) => c.locDateRe && (!pedidos.length || pedidos.includes(slug)));
 const soloConCatalogo = process.argv.includes('--solo-con-catalogo');
@@ -51,7 +52,7 @@ for (const [slug, cfg] of conLocDate) {
   }
   let total = 0, ok = 0, sinPath = 0;
   const ejemplos = [];
-  for (const f of fs.readdirSync(dir).filter((x) => /^\d{4}\.jsonl$/.test(x))) {
+  for (const f of fs.readdirSync(dir).filter((x) => JSONL_RE.test(x))) {
     for (const line of fs.readFileSync(join(dir, f), 'utf8').split('\n').filter(Boolean)) {
       const e = JSON.parse(line);
       const m = e.u.match(cfg.locDateRe);

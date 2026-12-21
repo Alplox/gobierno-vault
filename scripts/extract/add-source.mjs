@@ -41,6 +41,7 @@ import { stdin as input, stdout as output } from 'node:process';
 import YAML from 'yaml';
 import { MEDIA, mediaHosts } from '../sitemaps/media.mjs';
 import { medioDir } from '../sitemaps/paths.mjs';
+import { listJsonlFiles } from '../sitemaps/jsonl.mjs';
 import { archiveOne } from '../archive/archive-sources.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -399,10 +400,9 @@ function yearFromUrl(url) {
 
 // Archivos de un medio del catálogo, del año más reciente al más antiguo.
 function catalogFilesFor(medio) {
-  const dir = medioDir(medio);
-  if (!existsSync(dir)) return [];
-  return readdirSync(dir)
-    .filter((f) => /^\d{4}\.jsonl$/.test(f))
+  // Acepta archivos anuales y shards mensuales (sitemaps-shard).
+  return listJsonlFiles(medioDir(medio))
+    .map((f) => f.name)
     .sort((a, b) => b.localeCompare(a));
 }
 
