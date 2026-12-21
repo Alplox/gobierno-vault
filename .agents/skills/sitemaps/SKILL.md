@@ -382,9 +382,9 @@ los tres métodos iniciales y recuperada con búsqueda de navegador/Firecrawl):
   y consultar por monto/modus/lugar, no por el nombre propio del imputado (los titulares
   policiales casi nunca lo nombran; la query por nombre devuelve 0 aunque la nota exista).
 - **El websearch genérico no respeta `site:` ni `OR`** (devuelve ruido semántico, p. ej.
-  «Santiago» de República Dominicana): escalar a Firecrawl search con `includeDomains` o a
-  DuckDuckGo HTML/lite con `site:` antes de declarar «sin cobertura» y dejar un hecho en
-  `TAREAS/` por falta de fuentes.
+  «Santiago» de República Dominicana): escalar a `pnpm run search -- "<titular>" --site <dominio>`
+  (o Firecrawl search con `includeDomains`, o DuckDuckGo HTML/lite con `site:`) antes de
+  declarar «sin cobertura» y dejar un hecho en `TAREAS/` por falta de fuentes.
 
 El catálogo da URL + fecha (+ título real en los news-sitemaps recientes), **no el cuerpo**:
 después del match hay que leer la URL. Si el término no aparece o el medio no está, recién

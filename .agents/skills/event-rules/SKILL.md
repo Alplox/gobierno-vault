@@ -54,6 +54,18 @@ Sí válido: preposición o cargo que NO está en el nombre (`del [[organization
 - **Fuente directa primero:** antes de prensa privada, intenta la fuente gubernamental que genera el dato (Presidencia, ministerio, BCN, Cámara/Senado, servicio). Ver `.agents/skills/fuentes-gubernamentales/SKILL.md` — tablas por ministerio/servicio/legislativo con URLs y notas de uso.
 - **URLs bare (MD034):** en prosa Markdown los URLs sueltos van envueltos `<https://...>` (los de `[](...)` y `<...>` quedan como están). En frontmatter YAML **sin** `<>` (`fuente: <https://...>` — rompe `validate`). Fix en lote idempotente: `node scripts/validate/fix-md034.mjs` (salta frontmatter y code blocks).
 
+## Barrido antes de cerrar la búsqueda (regla de parada)
+
+"5 fuentes de medios distintos" es piso, no meta. Antes de dar por cerrada la búsqueda de un evento, correr este barrido y reportar en el resumen al usuario qué devolvió cada paso (el evento no lleva meta-notas, regla 13):
+
+1. **Catálogo de sitemaps** (prensa ya catalogada): `rg -i --no-heading -uu -g '*.jsonl' '<términos>' sitemaps` o `sitemaps/websites/<medio>/`. Sin `-uu` devuelve 0 en silencio.
+2. **`news-search`** (prensa no catalogada o reciente): `pnpm run news-search -- "<query>" --from AAAA-MM-DD --to AAAA-MM-DD --window 3d`. Sin ventana solo ve ~2 días; un `[SIN RESOLVER]` no es ausencia de cobertura.
+3. **Buscador general**: `pnpm run search -- "<titular o términos>" --limit 15`, y `--site <medio>` cuando el medio no tiene sitemap. Es el escalón cuando el `websearch` del agente no respeta `site:`/`OR`.
+4. **Redes**: `pnpm run search -- "<tema>" --platform reddit,x,instagram,tiktok,threads,facebook,telegram --limit 30` para descubrir; `pnpm run social-search -- "<tema>"` para Reddit/X/YouTube si last30days está instalado; `pnpm run social-fetch -- <URL>` para leer el post. Un post de red social nunca es fuente única de un hecho.
+5. **Fuente gubernamental directa** (si el hecho la tiene): Presidencia, ministerio, BCN, Cámara/Senado, servicio. Ver `fuentes-gubernamentales`.
+
+Cierre: cada candidato descartado del barrido debe tener un motivo de la lista cerrada de abajo, verificado con fetch del cuerpo. `pnpm run validate` avisa (⚠, no error) cuántos eventos citan <5 fuentes distintas: es una señal para revisar, no un bloqueo.
+
 ## Máximo de fuentes — agotar antes de descartar
 
 5 fuentes de medios distintos es el **mínimo, no el techo**. Ante un evento con cobertura amplia, agregar TODAS las que coincidan con el body. La redundancia NO es motivo de descarte: cada fuente extra es (1) una opción más para validar datos y (2) un punto de vista más para el carácter objetivo del hecho. **El estado por defecto de todo candidato del catálogo es INCLUIR**; se excluye solo por un motivo de la lista cerrada de abajo, verificado con fetch previo. Llegar a 5 no cierra la búsqueda.

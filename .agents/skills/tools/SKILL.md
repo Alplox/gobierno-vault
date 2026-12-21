@@ -584,4 +584,16 @@ en `src/content/sources/<id>.md`, junto con el ID `medio-YYYY-MM-DD-slug` y el w
   respuestas por pipe de forma fiable; para tandas, genera el bloque sin `--append` o crea el
   `.md` a mano con datos ya verificados por `fetch-content` (revisar `medio`/`fecha`/`autor` igual).
 - Siempre imprime la URL del articulo original (nunca el mirror), y avisa si el ID ya existe.
+
+**Alta en lote:** `pnpm run add-sources -- --from tmp/urls.txt [--tipo redes] [--medio <nombre>] [--dry-run] [--json] [--archive]` (`scripts/extract/add-sources-batch.mjs`) reutiliza las primitivas de `add-source` sin preguntas: deduplica contra las fuentes existentes, infiere el medio por catálogo/dominio, escribe `src/content/sources/<id>.md` y por defecto **difiere** el snapshot (imprime `pnpm run archive-new -- --apply` al final; `--archive` lo hace en la misma corrida). Revisar igual `medio`/`fecha`/`autor` antes de citar.
+
+## Búsqueda web general (script)
+
+`pnpm run search -- "<query>" [--site <dominio>]... [--platform reddit,x,instagram,tiktok,threads,facebook,telegram,youtube,bluesky,mastodon] [--engine ddg|searxng|youtube] [--limit N] [--json]` (`scripts/search/search.mjs`) es el descubrimiento general del vault, sin API key:
+
+- `ddg` (default): DuckDuckGo HTML; puede responder 403/anomaly por rate limit.
+- `searxng`: usa `GV_SEARXNG_URL` (instancia con `format=json` habilitado) y agrega varios motores.
+- `youtube`: `yt-dlp "ytsearchN:<query>"` (búsqueda nativa de YouTube).
+- `--site` es repetible; `--platform` expande a `site:<dominio>` por plataforma (las que no tienen backend propio: Instagram, TikTok, Threads, Facebook, Telegram, Bluesky, Mastodon).
+- Solo descubre (título/URL/snippet): no escribe fuentes ni eventos. La URL encontrada se lee con `fetch-content` o `social-fetch`.
 - Revisar siempre `medio`/`fecha`/`autor` del bloque generado antes de usar el wikilink: el mapeo por dominio falla con medios nuevos (`medio: ""`, caso sep-2026 `mediainfo.cl`/`quintavisionahora.cl`) y puede errar el medio (`eldinamo.cl` → La Segunda, `biobiochile.cl` → X (Twitter)), heredar una fecha falsa de migración (`radioagricultura.cl` → 2024-05-31; verificado nov-2026 contra un artículo con `/20250730/` en la URL y `Published Time` 30-jul-2025) o dejar `fecha: "null"` y filenames `*-null-*`; también limpiar entidades HTML en `titulo` (`&raquo;`, `&#36;` → `$`) y renombrar el `.md` al formato `medio-YYYY-MM-DD-slug` si el ID salió genérico.

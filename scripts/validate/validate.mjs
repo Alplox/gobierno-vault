@@ -476,6 +476,7 @@ for (const d of sectoresDupes) {
   errors++;
 }
 
+const eventosBajoMinimo = [];
 for (const file of allFiles) {
   const content = readFileSync(file, 'utf8');
   const eventId = eventIdFromPath(file);
@@ -574,6 +575,16 @@ for (const file of allFiles) {
     }
   }
 
+  // Mínimo editorial de 5 fuentes de medios distintos: las fuentes viven en el
+  // body (wikilinks), así que no lo puede exigir el esquema. Se acumula y se
+  // reporta agregado al final: aviso, no error (hay backlog histórico).
+  const fuentesCitadas = new Set(
+    [...noCode.matchAll(/\[\[(?:sources?)\/([A-Za-z0-9_.-]+)/g)].map((m) => m[1]),
+  );
+  if (fuentesCitadas.size < 5) {
+    eventosBajoMinimo.push({ eventId, n: fuentesCitadas.size, year: eventId.slice(0, 4) });
+  }
+
   // Regla AGENTS.md n.º 8: toda mención de una persona en el body debe llevar
   // [[people/id]] — no solo la primera. Replica la misma lógica que el fixer
   // (scripts/proseNames.mjs); si queda alguna mención reemplazable es un error
@@ -662,6 +673,17 @@ for (const file of allFiles) {
       }
     }
   }
+}
+
+// Mínimo de fuentes: un solo aviso agregado, nunca una línea por evento.
+if (eventosBajoMinimo.length) {
+  const porAnio = {};
+  for (const e of eventosBajoMinimo) porAnio[e.year] = (porAnio[e.year] || 0) + 1;
+  const anios = Object.entries(porAnio).sort().map(([y, n]) => `${y}: ${n}`).join(', ');
+  const ejemplos = eventosBajoMinimo.slice(0, 10).map((e) => `${e.eventId} (${e.n})`).join(', ');
+  console.warn(`⚠ ${eventosBajoMinimo.length} evento(s) con menos de 5 fuentes distintas citadas (${anios})`);
+  console.warn(`  ejemplos: ${ejemplos}${eventosBajoMinimo.length > 10 ? ' …' : ''}`);
+  console.warn('  Antes de cerrar una búsqueda: .agents/skills/event-rules/SKILL.md → "Barrido antes de cerrar la búsqueda".');
 }
 
 // Anti-duplicados: aviso informativo, NO cuenta como error (rompería el build

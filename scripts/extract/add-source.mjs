@@ -58,17 +58,32 @@ const COMMON_UA =
 // ---------------------------------------------------------------------------
 // Herramientas de terminal
 // ---------------------------------------------------------------------------
-let rl = readline.createInterface({ input, output });
+let rl = null;
 let stdinEnded = false;
-// Si el stdin llega a EOF (entrada piped que se agota), las preguntas
-// restantes devuelven el default en vez de colgarse o reventar con
+// readline se crea en la primera pregunta: importar este módulo desde otro
+// script (batch de fuentes, news-search) no debe abrir stdin ni mantener vivo
+// el proceso. Si el stdin llega a EOF (entrada piped que se agota), las
+// preguntas restantes devuelven el default en vez de colgarse o reventar con
 // ERR_USE_AFTER_CLOSE. En uso interactivo (terminal) esto no ocurre.
-rl.on('close', () => { stdinEnded = true; });
+function getRl() {
+  if (!rl) {
+    rl = readline.createInterface({ input, output });
+    rl.on('close', () => { stdinEnded = true; });
+  }
+  return rl;
+}
+
+function closeRl() {
+  if (rl) {
+    rl.close();
+    rl = null;
+  }
+}
 
 async function ask(question, defaultValue) {
   if (stdinEnded) return defaultValue !== undefined ? String(defaultValue) : '';
   const suffix = defaultValue !== undefined ? ` [${defaultValue}]` : '';
-  const answer = (await rl.question(`${question}${suffix}: `)).trim();
+  const answer = (await getRl().question(`${question}${suffix}: `)).trim();
   return answer === '' && defaultValue !== undefined ? String(defaultValue) : answer;
 }
 
@@ -577,12 +592,12 @@ async function main() {
   if (flags.has('--search')) {
     if (!catalogExists()) {
       logErr('No existe el catálogo sitemaps/. Corre primero: pnpm run sitemaps-sync -- <medio>');
-      rl.close();
+      closeRl();
       process.exit(1);
     }
     catalogHit = await catalogSearchAndPick(searchQuery, fechaFilter, medioFilter);
     if (!catalogHit) {
-      rl.close();
+      closeRl();
       process.exit(0);
     }
     url = catalogHit.entry.u;
@@ -591,7 +606,7 @@ async function main() {
     url = await ask('Pega la URL del articulo');
     if (!url) {
       logErr('No se ingreso ninguna URL.');
-      rl.close();
+      closeRl();
       process.exit(1);
     }
   }
@@ -607,13 +622,13 @@ async function main() {
     parsed = new URL(url);
   } catch {
     logErr(`URL invalida: ${url}`);
-    rl.close();
+    closeRl();
     process.exit(1);
   }
   const host = hostnameOf(url);
   if (!host) {
     logErr('No se pudo determinar el dominio de la URL.');
-    rl.close();
+    closeRl();
     process.exit(1);
   }
 
@@ -794,7 +809,7 @@ async function main() {
     logInfo('O crea el archivo manualmente con el frontmatter de arriba.');
   }
 
-  rl.close();
+  closeRl();
 }
 
 // Guard: solo ejecuta el flujo principal si se corre directo (no al importar),
@@ -807,7 +822,7 @@ const isMain =
 if (isMain) {
   main().catch((err) => {
     console.error(err);
-    rl.close();
+    closeRl();
     process.exit(1);
   });
 }
@@ -818,6 +833,15 @@ export {
   catalogSearchAndPick,
   buildBlock,
   catalogExists,
+  buildDomainMedioMap,
+  fetchText,
+  extractHtmlTitle,
+  extractHtmlAuthor,
+  extractHtmlDate,
+  extractJina,
+  hostnameOf,
+  slugify,
+  parseDate,
   CATALOG_MEDIO_BY_DOMAIN,
   CATALOG_MEDIO_NAMES,
 };
