@@ -35,4 +35,12 @@ notas: Cofundador de PayPal y Palantir Technologies. Inversionista en IA, datos
   protesta anunciada por el papel de Palantir con las IDF
   [[sources/wired-2026-06-16-dialog-leak]]
   [[sources/breakingnews-2026-07-03-powerscourt-retiro-cancelado]].
+
+  En diciembre de 2026 se conoció la compra de la estancia mendocina El
+  Sosneado por un grupo que incluye a empresarios del Grupo Broda y a Martín
+  Varsavsky; los abogados de Birkdale Emprendimientos, sociedad vinculada a la
+  mansión donde se instaló Thiel en Buenos Aires, integran el directorio de las
+  sociedades compradoras. No está acreditada la participación accionaria de
+  Thiel, que ni confirmó ni desmintió cuando fue consultado por el Financial
+  Times (evento 20261210-5).
 ---

@@ -18,6 +18,24 @@ description: Reacciones comunitarias y verificación de imágenes/audios virales
 5. Si una afirmacion viral requiere validacion y no se resuelve, registrarla en `TAREAS/` (⬜ pendiente) en lugar del body.
 6. **Toda fuente de redes sociales debe declarar su ROL en el evento**: nunca se agrega "porque si". Al citar un post/hilo/comentario complementario, la nota de `src/content/sources/*.md` debe explicar que aporta y el body lo muestra con el contenido mismo (voces, puntaje, framing). Roles validos como criterio de evaluación —no como etiqueta literal en prosa (no escribir `(rol c)` ni `como complemento (rol X)` en el evento): (a) **permite verificar/validar un dato** que el post plantea (verificado contra BCN/SUSESO/tribunales/prensa — ej. los datos historicos del hilo de niñez); (b) **plantea un punto que la prensa no cubre** (ej. la cita del articulo 1° de la Constitucion en el debate del plan de seguridad, que los noticieros no mencionaron); (c) **documenta la reaccion ciudadana / opinion publica** con voces variadas de plataformas distintas; (d) **muestra la viralizacion de un tema** y su framing; (e) **aporta un desglose/analisis que la cobertura de prensa no detallaba** (ej. el desglose de cuenta propia de CLAPES UC difundido por Merken). Si un post no cumple ninguno de estos roles —o repite exactamente lo que ya cubre la prensa sin anadir nada—, NO agregarlo como fuente, **pero nunca justificar la exclusión con un párrafo meta-editorial en el body** (`No se agregan como fuentes...`, `complementarios por definición`, `Matiz sobre sesgo`). La justificación va al resumen entregado al usuario (él redacta el commit — el agente nunca commitea), no al evento (ver `content-model.md` → Prohibido contenido meta-editorial y `event-rules.md:13`).
 
+### Formato de reacciones comunitarias: lista de citas, sin síntesis
+
+Cada comentario se registra como un ítem de lista con su texto literal y su atribución:
+
+```markdown
+- «texto exacto del comentario» (u/usuario, 31 puntos).
+  - «respuesta exacta» (u/otro, 9 puntos, respuesta).
+```
+
+- **Sin narrativa entre comentarios.** No intercalar frases que interpreten, agrupen o reformulen el conjunto («los comentarios se burlaron de…», «en general rechazaron…», «discutieron la apatía más que la emergencia»). La frase de entrada, si existe, solo identifica plataforma, hilo o post y entrega la fuente; nunca caracteriza las opiniones.
+- **Sin resumen conjunto.** No reemplazar varios comentarios por una paráfrasis ni presentar una síntesis propia como si fuera el contenido del hilo. Si se quiere reducir, se eligen menos comentarios completos, nunca se recortan ni se funden.
+- **Texto intacto.** Se conservan ortografía, mayúsculas, puntuación, errores y emojis. No se corrigen ni se normalizan.
+- **Íntegros.** Nada de `[...]`, elipsis agregadas o cortes. Si el comentario es largo o multilínea, va completo como blockquote bajo su ítem; si no cabe, se elige otro comentario completo.
+- **Jerarquía real.** Las respuestas se anidan bajo el comentario al que responden y se marcan como respuesta; no se mezclan en una sola cita ni se atribuyen al autor del post.
+- **Autor del post separado.** La opinión del autor del hilo se registra aparte de los comentarios.
+- **Métricas tal cual.** Puntos, me gusta o vistas se copian de la captura con su fecha o momento de captura; no se estiman ni se omiten si estaban disponibles.
+- **Criterio de orden explícito.** Si se ordena, se dice (por puntaje, por fecha) y se aplica uniforme; no se reordena para construir un arco.
+
 ### Qué hacer cuando el usuario entrega clippings de Reddit/X/Facebook para verificar
 
 Si la tarea trae clippings de redes (ej. hilos de r/chile/r/RepublicadeChile con comentarios y puntajes) para "verificar y agregar a eventos", no basta con decir "ya cubierto por prensa, no se agrega":
