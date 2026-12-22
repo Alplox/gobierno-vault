@@ -152,8 +152,9 @@ const WHITELIST_MEDIOS_LIST = [
   'Imgur',
   // Espejo de posts de X: conserva el texto de posts eliminados cuando el original ya no existe
   'Collector (espejo de posts de X)',
-  // Subreddits distintos de r/chile: el org `reddit` es específico de r/chile;
-  // los demás subreddits quedan como plataforma complementaria en la lista blanca.
+  // Subreddits sin ficha propia: `reddit` es la plataforma y cada subreddit
+  // documentado tiene su org (reddit_chile, reddit_republicadechile…); el resto
+  // queda como emisor complementario en la lista blanca.
   'Reddit (r/DataHoarder)',
   'Reddit r/iamatotalpieceofshit',
   'Towards Data Science (Medium)',
