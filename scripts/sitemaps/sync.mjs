@@ -102,7 +102,7 @@ import { CHANNELS } from './channels.mjs';
 // por XML — ver youtube.mjs. sync.mjs solo delega y comparte flags/manifest.
 import { isYoutubeConf, syncCanalYoutube, exactifyDates } from './youtube.mjs';
 import { medioDir } from './paths.mjs';
-import { listJsonlFiles, shardedYears, bucketKeyFor } from './jsonl.mjs';
+import { listJsonlFiles, shardedYears, bucketKeyFor, titleFromSlugPath, writeFileAtomic } from './jsonl.mjs';
 
 // Registro unificado para el CLI. La colisión de slugs se valida en main():
 // un slug no puede estar en MEDIA y CHANNELS a la vez.
@@ -475,7 +475,25 @@ async function fetchWithCrawlee(url, attempts = 3) {
 // ---------------------------------------------------------------------------
 // Parseo de XML con regex (sin dependencias, patrón del proyecto)
 // ---------------------------------------------------------------------------
-function extractPairs(xml, { pathDate = null, locDateRe = null, forceHttps = false } = {}) {
+
+// Resuelve un <loc> relativo contra la URL del sitemap que lo declara.
+// Muchos sitios publican locs inválidos (`/actualidad`, `nota.html`); sin
+// resolverlos quedan inutilizables para búsqueda y fetch.
+function resolveLoc(value, baseUrl) {
+  const v = String(value ?? '').trim();
+  if (/^https?:\/\//i.test(v)) return v;
+  if (baseUrl && /^(?:\/|\.{1,2}\/|\?)/.test(v)) {
+    try { return new URL(v, baseUrl).href; } catch { /* sigue abajo */ }
+  }
+  // Host sin esquema (`dominio.com/sitemap.xml`), caso ya documentado.
+  if (/^[a-z0-9.-]+\.[a-z]{2,}(?:\/|$)/i.test(v)) return `https://${v}`;
+  if (baseUrl) {
+    try { return new URL(v, baseUrl).href; } catch { /* se conserva crudo */ }
+  }
+  return v;
+}
+
+function extractPairs(xml, { pathDate = null, locDateRe = null, forceHttps = false, baseUrl = null } = {}) {
   // Devuelve [{loc, lastmod, newsTitle, newsDate, locDate}] por bloque <url>...</url>
   // pathDate: fecha derivada del nombre del sub-sitemap (YYYY-MM-01) para
   // medios cuyo <lastmod> es la fecha de regeneración y no la del artículo
@@ -497,7 +515,7 @@ function extractPairs(xml, { pathDate = null, locDateRe = null, forceHttps = fal
     let loc = block.match(/<loc>([\s\S]*?)<\/loc>/i)?.[1]?.trim();
     if (!loc) continue;
     // AIOSEO (ej. El Regionalista) envuelve los <loc> de artículos en CDATA.
-    loc = stripCdata(loc);
+    loc = resolveLoc(stripCdata(loc), baseUrl);
     if (forceHttps && /^http:\/\//i.test(loc)) loc = `https://${loc.slice(7)}`;
     const lastmod = block.match(/<lastmod>([\s\S]*?)<\/lastmod>/i)?.[1]?.trim() || null;
     // El prefijo del namespace news varía por medio: `<news:title>` (estándar,
@@ -517,7 +535,7 @@ function extractPairs(xml, { pathDate = null, locDateRe = null, forceHttps = fal
   return out;
 }
 
-function extractSitemapIndexLocs(xml) {
+function extractSitemapIndexLocs(xml, baseUrl = null) {
   // Devuelve las URLs de los sub-sitemaps de un sitemap index.
   // Se decodifican entidades XML (`&amp;` → `&`): Arc XP (La Tercera, ADN)
   // pagina sus sub-sitemaps con `?outputType=xml&amp;from=100`, que sin
@@ -529,11 +547,8 @@ function extractSitemapIndexLocs(xml) {
   const re = /<loc>([\s\S]*?)<\/loc>/g;
   let m;
   while ((m = re.exec(xml)) !== null) {
-    const raw = m[1].trim();
-    const cleaned = stripCdata(raw).replace(/^\s+|\s+$/g, '');
-    // Algunos sitemaps (ej. Chile País Minero) omiten el protocolo dentro
-    // del CDATA (`<![CDATA[dominio.com/post-sitemap.xml]]>`): se normaliza.
-    out.push(decodeEntities(/^https?:\/\//i.test(cleaned) ? cleaned : `https://${cleaned}`));
+    // Relativos contra el index que los declara; hosts sin esquema → https.
+    out.push(decodeEntities(resolveLoc(stripCdata(m[1]).trim(), baseUrl)));
   }
   return out;
 }
@@ -553,19 +568,12 @@ const ENGLISH_NOISE = new Set([
 // Título aproximado desde el slug de la URL (para post-sitemaps sin título).
 function titleFromSlug(url) {
   try {
-    const path = new URL(url).pathname;
-    const last = path.split('/').filter(Boolean).pop() || '';
-    const withoutExt = last.replace(/\.s?html?$/i, '').replace(/\.\d+$/, '');
-    const words = withoutExt
-      .split(/[-_]+/)
-      .filter((w) => !/^\d{4,}$/.test(w) && !/^\d{1,2}\/\d{1,2}$/.test(w))
-      .join(' ');
+    const last = new URL(url).pathname.split('/').filter(Boolean).pop() || '';
+    const title = titleFromSlugPath(last);
+    if (!title) return null;
     // P4: descartar slugs con alto contenido de palabras inglesas (plantillas demo)
-    const tokens = words.split(' ');
-    const englishHits = tokens.filter((w) => ENGLISH_NOISE.has(w)).length;
-    if (englishHits >= 3) return null;
-    if (words.length < 4) return null;
-    return words.charAt(0).toUpperCase() + words.slice(1);
+    const englishHits = title.split(' ').filter((w) => ENGLISH_NOISE.has(w.toLowerCase())).length;
+    return englishHits >= 3 ? null : title;
   } catch {
     return null;
   }
@@ -659,7 +667,7 @@ async function expandIndex(url, { cacheDir, fresh, staleHours, noCache }) {
   const res = await fetchText(url, { cacheKey: key, cacheDir, fresh, staleHours, noCache });
   if (!res.ok) return { ok: false, status: res.status };
   if (/<sitemapindex[\s>]/i.test(res.text)) {
-    const subs = extractSitemapIndexLocs(res.text);
+    const subs = extractSitemapIndexLocs(res.text, url);
     logInfo(`index ${url.replace('https://', '')}: ${subs.length} sub-sitemap(s)`);
     return { ok: true, isIndex: true, urls: subs, fromCache: res.fromCache };
   }
@@ -799,7 +807,7 @@ async function syncMedio(medio, conf, opts) {
     }
     if (/<sitemapindex[\s>]/i.test(res.text)) {
       // Doble nivel (index dentro de index): expandir recursivamente
-      for (const sub of extractSitemapIndexLocs(res.text).map(fixProto)) {
+      for (const sub of extractSitemapIndexLocs(res.text, u).map(fixProto)) {
         if (since && sitemapUrlInWindow(sub, sinceObj) === false) {
           urlFiltered++;
           continue;
@@ -811,7 +819,7 @@ async function syncMedio(medio, conf, opts) {
     // Fecha de fallback desde el path del sub-sitemap (ej. CNN: YYYY/MM).
     const mm = conf.dateFromSitemapPath?.exec(u);
     const pathDate = mm ? `${mm[1]}-${mm[2]}-01` : null;
-    const batch = extractPairs(res.text, { pathDate, locDateRe: conf.locDateRe, forceHttps: conf.forceHttps });
+    const batch = extractPairs(res.text, { pathDate, locDateRe: conf.locDateRe, forceHttps: conf.forceHttps, baseUrl: u });
     for (const e of batch) {
       // Filtro por URL individual (urlRe por medio): sitios cuyo sitemap mezcla
       // artículos con secciones/páginas estáticas (ej. Senado: solo
@@ -846,7 +854,9 @@ async function syncMedio(medio, conf, opts) {
         u: e.loc,
         d: fecha,
         ...(e.newsTitle ? { t: e.newsTitle, s: 'news' } : {}),
-        ...(tSlug ? { t: tSlug, s: 'slug' } : {}),
+        // `t` se omite cuando es derivable del slug: se reconstruye al leer
+        // con entryTitle() de jsonl.mjs (ahorra ~900 MB en el catálogo).
+        ...(tSlug ? { s: 'slug' } : {}),
       };
       const bucket = bucketKeyFor(fecha, sharded);
       const map = years[bucket] ??= new Map();
@@ -913,7 +923,7 @@ async function syncMedio(medio, conf, opts) {
     }
     const list = [...map.values()].sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : a.u.localeCompare(b.u)));
     const lines = list.map((e) => JSON.stringify(e));
-    writeFileSync(file, lines.join('\n') + (lines.length ? '\n' : ''), 'utf8');
+    writeFileAtomic(file, lines.join('\n') + (lines.length ? '\n' : ''));
     written += lines.length;
   }
   // En --replace: borrar archivos que ya no tienen entradas.
@@ -1105,7 +1115,8 @@ async function main() {
           ? (previous.articulos != null ? previous.articulos + (r.added ?? 0) : r.urls ?? 0)
           : (r.urls ?? previous.articulos ?? 0),
         nuevos: r.added ?? 0,
-        años: r.years ?? previous.años ?? 0,
+        // Igual que articulos: un run con ventana no conoce los años históricos.
+        años: r.partial ? (previous.años ?? r.years ?? 0) : (r.years ?? previous.años ?? 0),
       };
       m.actualizado = now;
     });

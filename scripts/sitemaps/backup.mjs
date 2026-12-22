@@ -47,8 +47,10 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname, isAbsolute, normalize, relative, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { brotliCompressSync, brotliDecompressSync, constants as Z } from 'node:zlib';
+import { createBrotliCompress, brotliDecompressSync, constants as Z } from 'node:zlib';
+import { once } from 'node:events';
 import { MAGIC, sha256 } from '../lib/gvault-util.mjs';
+import { titleFromSlugPath } from './jsonl.mjs';
 
 // Guard: solo ejecuta main() cuando se corre directo (permite importar las
 // funciones de compactación desde tests/otros scripts).
@@ -62,12 +64,14 @@ const ROOT = join(__dirname, '../..');
 const SITEMAPS_DIR = join(ROOT, 'sitemaps');
 const DEFAULT_OUT = join(SITEMAPS_DIR, 'sitemaps.gvault');
 
-const EXCLUDE = new Set(['.cache', 'sitemaps.gvault', 'sitemaps.gvault.part1', 'sitemaps.gvault.part2', 'sitemaps.gvault.part3', 'sitemaps.gvault.part4', 'sitemaps.gvault.part5', 'sitemaps.gvault.part6', 'sitemaps.gvault.part7', 'sitemaps.gvault.part8', 'sitemaps.gvault.part9', 'sitemaps.gvault.part10', 'sitemaps.gvault.part11', 'sitemaps.gvault.part12', 'sitemaps.gvault.part13', 'sitemaps.gvault.part14', 'sitemaps.gvault.part15', 'sitemaps.gvault.part16']);
+// .cache no es evidencia y INDEX.jsonl es derivado (y no es un JSONL de
+// entradas: compactarlo lo vaciaría y rompería la verificación SHA del restore).
+const EXCLUDE = new Set(['.cache', 'INDEX.jsonl']);
 
-// ¿Es un nombre de parte del snapshot (sitemaps.gvault.partN)? Se excluye del
-// empaquetado para que un backup no se empaquete a sí mismo.
-function isChunkPart(name) {
-  return /^sitemaps\.gvault\.part\d+$/.test(name);
+// Un backup nunca se empaqueta a sí mismo, sin importar cuántas partes tenga
+// ni el nombre de salida usado con --out.
+function isBackupArtifact(name) {
+  return /\.gvault(?:\.part\d+)?$/.test(name);
 }
 
 // Marcador de modo binario en el METADATA: el payload Brotli va como bytes
@@ -230,44 +234,93 @@ function assertInside(base, dest) {
   }
 }
 
-// Recoge los archivos de la carpeta. Con `compact`, los .jsonl se transforman
-// a formato compacto ANTES de comprimir; el resto de archivos (README, manifest)
-// se guardan tal cual. Retorna los archivos como BUFFERS (no base64) más un
-// índice con la posición de cada uno en el blob final, y el manifest con el
-// SHA-256 del JSONL ORIGINAL (para verificar la reconstrucción byte-idéntica).
-//
-// Motivo del diseño binario (v3): el catálogo completo pesa cientos de MB en
-// JSONL; serializarlo como base64 dentro de un único JSON.stringify superaba el
-// límite de string de V8 (~536M caracteres) con `RangeError: Invalid string
-// length`. El payload ahora es un header JSON pequeño + blob de bytes crudos.
-function collectFiles(dir, compact) {
-  const files = [];
+// Lista los archivos a empaquetar (orden estable: el índice y el blob deben
+// recorrer la misma secuencia en las dos pasadas del streaming).
+function listFiles(dir) {
+  const out = [];
+  function walk(abs, rel) {
+    for (const name of readdirSync(abs)) {
+      if (EXCLUDE.has(name) || isBackupArtifact(name)) continue;
+      const p = join(abs, name);
+      const r = rel ? `${rel}/${name}` : name;
+      if (statSync(p).isDirectory()) walk(p, r);
+      else out.push({ abs: p, rel: r });
+    }
+  }
+  walk(dir, '');
+  return out.sort((a, b) => a.rel.localeCompare(b.rel));
+}
+
+// Primera pasada: índice (offset/largo en el blob) + manifest con el SHA-256
+// del archivo ORIGINAL, sin retener ningún contenido en memoria.
+function scanFiles(srcDir, compact) {
   const index = [];
   const manifest = [];
   const compactPaths = [];
   let offset = 0;
-  function walk(abs, rel) {
-    for (const name of readdirSync(abs)) {
-      if (EXCLUDE.has(name) || isChunkPart(name)) continue;
-      const p = join(abs, name);
-      const r = rel ? `${rel}/${name}` : name;
-      if (statSync(p).isDirectory()) {
-        walk(p, r);
-      } else {
-        const buf = readFileSync(p);
-        const isJsonl = r.endsWith('.jsonl');
-        const compacted = compact && isJsonl ? compactEncodeFile(buf) : null;
-        const stored = compacted ? compacted.buf : buf;
-        files.push(stored);
-        index.push({ path: r, off: offset, len: stored.length, compact: !!compacted });
-        if (compacted) compactPaths.push(r);
-        manifest.push({ path: r, sha256: sha256(buf), b64: false, bytes: buf.length });
-        offset += stored.length;
-      }
-    }
+  for (const { abs, rel } of listFiles(srcDir)) {
+    const buf = readFileSync(abs);
+    const compacted = compact && rel.endsWith('.jsonl') ? compactEncodeFile(buf) : null;
+    index.push({ path: rel, off: offset, len: compacted ? compacted.buf.length : buf.length, compact: !!compacted });
+    if (compacted) compactPaths.push(rel);
+    manifest.push({ path: rel, sha256: sha256(buf), b64: false, bytes: buf.length });
+    offset += index.at(-1).len;
   }
-  walk(dir, '');
-  return { files, index, manifest, compactPaths };
+  return { index, manifest, compactPaths };
+}
+
+// Escribe en el stream respetando backpressure.
+async function writeChunk(stream, buf) {
+  if (stream.write(buf)) return;
+  await once(stream, 'drain');
+}
+
+// Comprime por streaming: el catálogo nunca se concatena completo en memoria.
+// La salida comprimida sí se acumula (cientos de MB, no GB) porque writeGvault
+// la necesita para partirla en trozos.
+//
+// Motivo del diseño binario (v3): el catálogo completo pesa cientos de MB en
+// JSONL; serializarlo como base64 dentro de un único JSON.stringify superaba el
+// límite de string de V8 (~536M caracteres) con `RangeError: Invalid string
+// length`. El payload es un header JSON pequeño + blob de bytes crudos.
+async function buildPayload(srcDir = SITEMAPS_DIR, quality = 7, compact = true) {
+  const { index, manifest, compactPaths } = scanFiles(srcDir, compact);
+  const header = Buffer.from(JSON.stringify({
+    kind: 'sitemaps',
+    version: 3,
+    compact: true,
+    compactPaths,
+    created: new Date().toISOString(),
+    files: index,
+    manifest,
+  }) + '\n', 'utf8');
+
+  const chunks = [];
+  const brotli = createBrotliCompress({ params: { [Z.BROTLI_PARAM_QUALITY]: quality } });
+  brotli.on('data', (chunk) => chunks.push(chunk));
+  const ended = once(brotli, 'end');
+
+  await writeChunk(brotli, header);
+  for (const { abs, rel } of listFiles(srcDir)) {
+    const buf = readFileSync(abs);
+    const stored = compact && rel.endsWith('.jsonl') ? compactEncodeFile(buf).buf : buf;
+    await writeChunk(brotli, stored);
+  }
+  brotli.end();
+  await ended;
+
+  const compressed = Buffer.concat(chunks);
+  const rawBytes = manifest.reduce((acc, e) => acc + e.bytes, 0);
+  const meta = {
+    version: 3,
+    kind: 'sitemaps',
+    created: new Date().toISOString(),
+    fileCount: manifest.length,
+    plaintextBytes: rawBytes,
+    compressedBytes: compressed.length,
+    sha256: sha256(compressed),
+  };
+  return { compressed, meta };
 }
 
 // ---------------------------------------------------------------------------
@@ -282,6 +335,8 @@ function collectFiles(dir, compact) {
 // Tipos:
 //   s  → entrada slug con título idéntico al derivado del slug; el título NO
 //        se guarda (se reconstruye al restaurar).
+//   S  → entrada slug SIN campo título en el JSONL (t derivable omitido por
+//        sitemaps-repair); se restaura sin `t`, byte-idéntico.
 //   t  → entrada slug con título NO derivable; el título se guarda.
 //   n  → entrada news con título; el título se guarda tal cual.
 //   x  → entrada SIN título ni tipo (solo u+d); se guarda sin más.
@@ -292,19 +347,6 @@ function collectFiles(dir, compact) {
 //
 // El restore reconstruye el JSONL byte-idéntico (verificado por SHA-256).
 const COMPACT_MAGIC = '#GVCOMPACT';
-
-// Título derivado de un slug — debe replicar EXACTAmente `titleFromSlug` de
-// sitemaps/sync.mjs (excepto el filtro ENGLISH_NOISE, que solo se aplica al
-// crear entradas, no al reconstruirlas).
-function titleFromSlugPath(lastSegment) {
-  const withoutExt = String(lastSegment || '').replace(/\.s?html?$/i, '').replace(/\.\d+$/, '');
-  const words = withoutExt
-    .split(/[-_]+/)
-    .filter((w) => !/^\d{4,}$/.test(w) && !/^\d{1,2}\/\d{1,2}$/.test(w))
-    .join(' ');
-  if (words.length < 4) return null;
-  return words.charAt(0).toUpperCase() + words.slice(1);
-}
 
 // Codifica un JSONL completo a texto compacto. Retorna { text, baseMap }.
 function compactEncode(jsonlText) {
@@ -338,6 +380,12 @@ function compactEncode(jsonlText) {
     }
     const d = e.d ?? '';
     const t = typeof e.t === 'string' ? e.t : '';
+    // S: slug sin `t` guardado (título derivable omitido por sitemaps-repair).
+    // Se restaura sin el campo, en el mismo orden de claves.
+    if (e.s === 'slug' && typeof e.t !== 'string' && hasPath) {
+      lines.push('S\t' + baseKey + '\t' + path + '\t' + d);
+      continue;
+    }
     // x: sin título (solo u+d) o sin path (dominio raíz): se guarda la URL
     // completa tal cual, sin normalizar ni añadir campos que no existían.
     if (typeof e.t !== 'string' || !hasPath) {
@@ -399,6 +447,13 @@ function compactDecode(text) {
       out.push('{"u":' + JSON.stringify(urlX) + ',"d":' + JSON.stringify(dX) + '}');
       continue;
     }
+    if (kind === 'S') {
+      const baseS = bases.get(parts[1]) ?? '';
+      const pathS = parts[2] ?? '';
+      const dS = parts[3] ?? '';
+      out.push('{"u":' + JSON.stringify(baseS + pathS) + ',"d":' + JSON.stringify(dS) + ',"s":' + JSON.stringify('slug') + '}');
+      continue;
+    }
     const base = bases.get(parts[1]) ?? '';
     const path = parts[2] ?? '';
     const d = parts[3] ?? '';
@@ -453,37 +508,6 @@ function compactDecodeFile(buf) {
   }
   const jsonl = compactDecode(text);
   return Buffer.from(endsNl ? jsonl : jsonl.replace(/\n$/, ''), 'utf8');
-}
-
-function buildPayload(srcDir = SITEMAPS_DIR, quality = 7, compact = true) {
-  const { files, index, manifest, compactPaths } = collectFiles(srcDir, compact);
-  // Header JSON pequeño (índice + manifest) + blob binario con todos los
-  // archivos concatenados. El header nunca crece con el contenido: solo el
-  // blob lo hace, y los Buffers de Node no tienen el límite de string de V8.
-  const header = Buffer.from(JSON.stringify({
-    kind: 'sitemaps',
-    version: 3,
-    compact: true,
-    compactPaths,
-    created: new Date().toISOString(),
-    files: index,
-    manifest,
-  }) + '\n', 'utf8');
-  const payload = Buffer.concat([header, ...files]);
-  const compressed = brotliCompressSync(payload, {
-    params: { [Z.BROTLI_PARAM_QUALITY]: quality },
-  });
-  const rawBytes = manifest.reduce((acc, e) => acc + e.bytes, 0);
-  const meta = {
-    version: 3,
-    kind: 'sitemaps',
-    created: new Date().toISOString(),
-    fileCount: manifest.length,
-    plaintextBytes: rawBytes,
-    compressedBytes: compressed.length,
-    sha256: sha256(compressed),
-  };
-  return { compressed, meta };
 }
 
 function restoreFromGvault(path, destDir = SITEMAPS_DIR) {
@@ -555,7 +579,7 @@ function restoreFromGvault(path, destDir = SITEMAPS_DIR) {
     (compactSet.size ? ` (${compactSet.size} reconstruidos del formato compacto)` : ''));
 }
 
-function main() {
+async function main() {
   const args = process.argv.slice(2);
   if (args.includes('--restore')) {
     const idx = args.indexOf('--restore');
@@ -616,7 +640,7 @@ function main() {
     console.error(`❌ No existe la carpeta ${srcDir}. Sincroniza primero: pnpm run sitemaps-sync -- <medio>`);
     process.exit(1);
   }
-  const { compressed, meta: baseMeta } = buildPayload(srcDir, quality, compact);
+  const { compressed, meta: baseMeta } = await buildPayload(srcDir, quality, compact);
   const meta = { ...baseMeta, enc: binary ? BIN_MARKER : undefined };
   const infoFor = (m) => [
     '='.repeat(50),
@@ -660,7 +684,10 @@ function main() {
 }
 
 if (isMain) {
-  main();
+  main().catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
 }
 
 export { compactEncode, compactDecode, compactEncodeFile, compactDecodeFile };

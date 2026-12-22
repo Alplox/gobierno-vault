@@ -32,7 +32,7 @@ Base de conocimiento estática sobre eventos de gobierno en Chile. Astro 7 + Tai
 - `src/lib/` — `registry.ts`, `queries.ts`, `extractEntities.ts`, `remarkWikiLinks.mjs`, `cabinet.ts`, etc.
 - `src/components/` / `src/pages/` / `src/layouts/` — UI y rutas (`/`, `/events`, `/people`, `/gabinete`, `/sueldos`, `/llm.txt`).
 - `.agents/skills/*/SKILL.md` — guías modulares por dominio (contenido, reglas, frontend, datos, build, gabinete, sitemaps, fuentes gubernamentales, redes, backup, tools).
-- `sitemaps/` — `*.jsonl` (gitignored), `.cache/` (XML), `_manifest.json`, `README.md`, `MEDIOS.md`.
+- `sitemaps/` — `*.jsonl` (gitignored), `.cache/` (XML), `_manifest.json`, `README.md`.
 - `scripts/` — `validate/validate.mjs` + `generate/` + `sitemaps/sync.mjs` + `extract/add-source.mjs` + `backup/backup.mjs` + `lib/` (ver `scripts/README.md`).
 - `TAREAS/` — pendientes `PENDIENTES/YYYY.md` + `SEGUIMIENTO/YYYY.md` y `SEGUIMIENTO_INDEX.md` (anti recency bias).
 
@@ -49,8 +49,8 @@ Usa **pnpm** (no npm). `pnpm install` primero.
 - `pnpm run add-source -- <URL>` — genera `src/content/sources/<id>.md` (flags: `--append` crea `.md` sin colisión, `--catalog-only`, `--search <texto>` con `--medio`/`--fecha`).
 - `pnpm run sitemaps-sync -- <medio>` — sincroniza catálogo desde sitemaps públicos.
 - `pnpm run sitemaps-resync` — merge incremental diario + regenera índice y backup.
-- `pnpm run sitemaps-index` — regenera `sitemaps/README.md` + `sitemaps/MEDIOS.md` (tablas para editores).
-- `pnpm run sitemaps-backup` — empaqueta `sitemaps/sitemaps.gvault` (compacto lossless + Brotli, ~357MB → ~56MB; `--chunk-size 45` parte en `part1/2`).
+- `pnpm run sitemaps-index` — regenera `sitemaps/README.md` (resumen + tabla por medio) e `INDEX.jsonl`.
+- `pnpm run sitemaps-backup` — empaqueta `sitemaps/sitemaps.gvault` (compacto lossless + Brotli; `--chunk-size 45` lo parte en `part1/2`).
 - `pnpm run backup` — respaldo `.light.gvault` en `public/backup/` (commiteado).
 - `pnpm run verify -- <archivo.gvault>` / `pnpm run restore -- <archivo.gvault> --dest <ruta>` — verifica/restaura.
 - `node scripts/validate/validate-fuentes.mjs` — valida URLs de `.agents/skills/fuentes-gubernamentales/SKILL.md`.
@@ -119,7 +119,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 1. Revisa `AGENTS.md` y `.agents/skills/content-model/SKILL.md#plantilla-copiable`.
 2. Crea `src/content/events/YYYY/MM/YYYYMMDD-N.md` (N secuencial) copiando plantilla de `content-model`.
 3. Agrega entidades/fuentes/temas en `src/content/people|organizations|cifras|topics|sources/*.md` o `src/data/colectivos.yaml|sectores.yaml` si faltan.
-4. Consulta `sitemaps/MEDIOS.md` y `rg -uu` antes de buscar en web; prioriza fuente oficial.
+4. Consulta `sitemaps/README.md` y `rg -uu` antes de buscar en web; prioriza fuente oficial.
 5. Ejecuta `pnpm run validate` y `pnpm run build` antes de PR.
 
 ## Recursos adicionales
@@ -128,7 +128,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - `AGENTS.md` — flujo interno y reglas.
 - `EVENTS_INDEX.md` — índice auto-generado (y `README.md` › Estadísticas del vault).
 - `.agents/skills/` — guías modulares.
-- `sitemaps/README.md` / `MEDIOS.md` — catálogo para editores.
+- `sitemaps/README.md` — catálogo para editores (resumen, tabla por medio y canales).
 
 <!-- AUTO-GENERATED:ESTADISTICAS:START -->
 ## Estadísticas del vault

@@ -41,7 +41,7 @@ import { stdin as input, stdout as output } from 'node:process';
 import YAML from 'yaml';
 import { MEDIA, mediaHosts } from '../sitemaps/media.mjs';
 import { medioDir } from '../sitemaps/paths.mjs';
-import { listJsonlFiles } from '../sitemaps/jsonl.mjs';
+import { listJsonlFiles, readCatalogIndex, entryTitle } from '../sitemaps/jsonl.mjs';
 import { archiveOne } from '../archive/archive-sources.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -368,6 +368,16 @@ function catalogExists() {
   return existsSync(CATALOG_DIR);
 }
 
+// Índice por archivo (sitemaps-index → INDEX.jsonl). Es solo un prefiltro:
+// los archivos que no están en el índice se escanean igual, nunca se descartan.
+let catalogIndexCache;
+function catalogMeta(medio, file) {
+  if (catalogIndexCache === undefined) {
+    catalogIndexCache = readCatalogIndex(join(CATALOG_DIR, 'INDEX.jsonl'));
+  }
+  return catalogIndexCache?.get(`websites/${medio}/${file}`) ?? null;
+}
+
 function catalogMedioForHost(host) {
   return CATALOG_MEDIO_BY_DOMAIN[host] || null;
 }
@@ -420,7 +430,16 @@ function lookupCatalogUrl(url) {
     if (pathCore) pathCoreRe = new RegExp(escapeRegExp(pathCore), 'i');
   } catch { /* sin pathCore */ }
   const yearHint = yearFromUrl(url);
-  const files = catalogFilesFor(medio);
+  // INDEX.jsonl acota qué archivos pueden contener la URL; lo ausente del
+  // índice se escanea igual (el índice puede estar atrasado).
+  const files = catalogFilesFor(medio).filter((f) => {
+    const meta = catalogMeta(medio, f);
+    if (!meta) return true;
+    if (meta.n === 0) return false;
+    if (yearHint && meta.min && meta.max
+      && (yearHint < meta.min.slice(0, 4) || yearHint > meta.max.slice(0, 4))) return false;
+    return true;
+  });
   const ordered = yearHint
     ? files.filter((f) => f.startsWith(yearHint)).concat(files.filter((f) => !f.startsWith(yearHint)))
     : files;
@@ -471,6 +490,9 @@ async function catalogSearchAndPick(query, fechaFilter, medioFilter) {
       if (results.length >= MAX_RESULTS) break;
       const year = f.slice(0, 4);
       if (fechaFilter && year !== fechaFilter.slice(0, 4)) continue;
+      const meta = catalogMeta(medio, f);
+      if (meta && fechaFilter && meta.min && meta.max
+        && (meta.min > fechaFilter || meta.max < fechaFilter)) continue;
       let raw;
       try {
         raw = readFileSync(join(medioDir(medio), f), 'utf8');
@@ -484,7 +506,7 @@ async function catalogSearchAndPick(query, fechaFilter, medioFilter) {
           const e = JSON.parse(line);
           if (fechaFilter && e.d !== fechaFilter) continue;
           if (q) {
-            const haystack = `${e.t ?? ''} ${e.u} ${e.d}`
+            const haystack = `${entryTitle(e)} ${e.u} ${e.d}`
               .toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
             if (!haystack.includes(q)) continue;
           }
@@ -502,7 +524,7 @@ async function catalogSearchAndPick(query, fechaFilter, medioFilter) {
   logOk(`${results.length} resultado(s) en el catálogo de sitemaps:`);
   results.forEach((r, i) => {
     const nombre = CATALOG_MEDIO_NAMES[r.medio] ?? r.medio;
-    const titulo = r.entry.t ? ` — ${r.entry.t}` : '';
+    const titulo = entryTitle(r.entry) ? ` — ${entryTitle(r.entry)}` : '';
     console.log(`  [${String(i + 1).padStart(2)}] ${r.entry.d} | ${nombre}${titulo}`);
     console.log(`        ${r.entry.u}`);
   });

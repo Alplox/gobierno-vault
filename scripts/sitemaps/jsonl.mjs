@@ -12,7 +12,7 @@
  * migración borra el anual después de verificar los mensuales. Los lectores
  * deben usar siempre estas funciones y nunca hardcodear `${año}.jsonl`.
  */
-import { readdirSync, readFileSync, existsSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync, renameSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 export const JSONL_RE = /^(\d{4})(?:-(\d{2}))?\.jsonl$/;
@@ -44,6 +44,67 @@ export function bucketKeyFor(date, sharded) {
   const value = String(date ?? '');
   const year = value.slice(0, 4);
   return sharded.has(year) ? `${year}-${value.slice(5, 7)}` : year;
+}
+
+/**
+ * Título aproximado desde el último segmento del path. Es la ÚNICA
+ * implementación: la usan sync (para decidir si guarda `t`), backup (para no
+ * guardarlo dos veces) y los lectores (para reconstruirlo si no está).
+ */
+export function titleFromSlugPath(lastSegment) {
+  const withoutExt = String(lastSegment || '').replace(/\.s?html?$/i, '').replace(/\.\d+$/, '');
+  const words = withoutExt
+    .split(/[-_]+/)
+    .filter((w) => !/^\d{4,}$/.test(w) && !/^\d{1,2}\/\d{1,2}$/.test(w))
+    .join(' ');
+  if (words.length < 4) return null;
+  return words.charAt(0).toUpperCase() + words.slice(1);
+}
+
+/** Título derivable del slug de una URL (o null). */
+export function deriveSlugTitle(url) {
+  try {
+    const last = new URL(url).pathname.split('/').filter(Boolean).pop() || '';
+    return titleFromSlugPath(last);
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Título efectivo de una entrada: el guardado o, para `s:"slug"`, el derivado
+ * de la URL. Los JSONL nuevos omiten `t` cuando es derivable (ver
+ * `sitemaps-repair`), así que todo consumidor debe usar esto y no `e.t`.
+ */
+export function entryTitle(e) {
+  if (typeof e?.t === 'string' && e.t) return e.t;
+  if (e?.s === 'slug') return deriveSlugTitle(e.u) ?? '';
+  return '';
+}
+
+/** Escritura atómica: un corte a mitad no deja el JSONL truncado. */
+export function writeFileAtomic(file, data) {
+  const temp = `${file}.${process.pid}.${Date.now()}.tmp`;
+  writeFileSync(temp, data, 'utf8');
+  renameSync(temp, file);
+}
+
+/**
+ * Lee `sitemaps/INDEX.jsonl` (lo genera sitemaps-index) como Map keyed por la
+ * ruta relativa `websites/<medio>/<archivo>.jsonl`. Devuelve null si no existe:
+ * los consumidores deben caer al escaneo normal, nunca asumir que está.
+ */
+export function readCatalogIndex(indexFile) {
+  if (!existsSync(indexFile)) return null;
+  const map = new Map();
+  for (const line of readFileSync(indexFile, 'utf8').split('\n')) {
+    if (!line.trim()) continue;
+    try {
+      const e = JSON.parse(line);
+      if (e?.p) map.set(String(e.p).replace(/\\/g, '/'), e);
+    } catch { /* línea mala */ }
+  }
+  return map;
 }
 
 /** Itera las entradas de todos los archivos (opcionalmente filtrado por años). */

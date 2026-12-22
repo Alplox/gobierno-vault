@@ -16,6 +16,7 @@
     "sitemaps-probe": "node .agents/skills/sitemaps/scripts/probe-sitemap.mjs",
     "sitemaps-cache": "node scripts/sitemaps/cache.mjs",
     "sitemaps-shard": "node scripts/sitemaps/shard.mjs",
+    "sitemaps-repair": "node scripts/sitemaps/repair.mjs",
     "news-search": "node scripts/sitemaps/news-search.mjs",
     "search": "node scripts/search/search.mjs",
     "add-sources": "node scripts/extract/add-sources-batch.mjs",

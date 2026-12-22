@@ -35,7 +35,7 @@ function readManifest() {
 // Procesa los JSONL en streaming y devuelve solo agregados (no los items),
 // para evitar cargar ~13M objetos en memoria (OOM).
 async function loadCatalog() {
-  const stats = { total: 0, totalVideos: 0, porMedio: {}, porCanal: {}, rangoCanal: {}, index: [] };
+  const stats = { total: 0, totalVideos: 0, porMedio: {}, porCanal: {}, rangoCanal: {}, aniosMedio: {}, index: [] };
   if (!existsSync(SITEMAPS_DIR)) return stats;
   for (const root of [WEBSITES_DIR, CHANNELS_DIR]) {
     if (!existsSync(root)) continue;
@@ -44,6 +44,7 @@ async function loadCatalog() {
       if (!statSync(medioDir).isDirectory() || medio.startsWith('.') || medio.startsWith('_')) continue;
       const isYt = !!CHANNELS[medio];
       for (const file of listJsonlFiles(medioDir)) {
+        if (!isYt) (stats.aniosMedio[medio] ??= new Set()).add(file.year);
         let n = 0, nt = 0, min = null, max = null;
         const rl = createInterface({ input: createReadStream(join(medioDir, file.name), { encoding: 'utf8' }), crlfDelay: Infinity });
         for await (const line of rl) {
@@ -90,70 +91,30 @@ async function loadCatalog() {
   return stats;
 }
 
-function nombreDe(medio, manifest) {
-  return MEDIA[medio]?.nombre ?? CHANNELS[medio]?.nombre ?? manifest.medios?.[medio]?.nombre ?? medio;
-}
+const fmtNum = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
+// Un solo archivo para editores: resumen + tabla completa por medio + canales.
+// Los conteos salen del disco y caen al manifest cuando el medio no tiene JSONL.
 function buildMarkdown(stats, manifest) {
   const l = [];
   l.push('# Catálogo de Sitemaps');
   l.push('');
   l.push('> Este archivo se genera automáticamente con `pnpm run sitemaps-index`');
-  l.push('> Los datos crudos viven en `sitemaps/websites/<medio>/<año>.jsonl` y `sitemaps/youtube_channels/<slug>/<año>.jsonl` (una línea JSON por artículo/video).');
+  l.push('> Los datos crudos viven en `sitemaps/websites/<medio>/<año>[-<mes>].jsonl` y `sitemaps/youtube_channels/<slug>/<año>.jsonl` (una línea JSON por artículo/video).');
   l.push('');
 
   const actualizado = manifest.actualizado;
-  const totalMedios = Object.keys(manifest.medios ?? {}).length;
   const totalCanales = Object.keys(CHANNELS).length;
-  const totalVideos = stats.totalVideos;
   l.push(`- **Última sincronización:** ${actualizado ? new Date(actualizado).toLocaleString('es-ES') : 'pendiente'}`);
-  l.push(`- **Medios registrados:** ${totalMedios}`);
-  l.push(`- **Artículos indexados:** ${stats.total.toLocaleString('es-ES')}`);
-  l.push(`- **Canales de YouTube:** ${totalCanales} (${totalVideos.toLocaleString('es-ES')} videos)`);
+  l.push(`- **Medios en el registro:** ${Object.keys(MEDIA).length} de prensa + ${totalCanales} canales de YouTube`);
+  l.push(`- **Entradas indexadas:** ${fmtNum(stats.total)} (${fmtNum(stats.total - stats.totalVideos)} de prensa + ${fmtNum(stats.totalVideos)} videos)`);
   l.push('');
 
-  const porMedio = stats.porMedio;
-  const porCanal = stats.porCanal;
-  const rangoCanal = stats.rangoCanal;
-  if (Object.keys(porMedio).length) {
-    l.push('## Por medio');
-    l.push('');
-    l.push('| Medio | Artículos |');
-    l.push('| --- | --- |');
-    for (const [medio, n] of Object.entries(porMedio).sort((a, b) => b[1] - a[1])) {
-      l.push(`| ${nombreDe(medio, manifest)} | ${n.toLocaleString('es-ES')} |`);
-    }
-    l.push('');
-  }
-  if (Object.keys(porCanal).length) {
-    l.push('## Canales de YouTube');
-    l.push('');
-    l.push('| Canal | Videos | Años |');
-    l.push('| --- | --- | --- |');
-    for (const [medio, n] of Object.entries(porCanal).sort((a, b) => b[1] - a[1])) {
-      const r = rangoCanal[medio];
-      const años = r ? (r.min === r.max ? r.min : `${r.min}–${r.max}`) : '—';
-      l.push(`| ${nombreDe(medio, manifest)} | ${n.toLocaleString('es-ES')} | ${años} |`);
-    }
-    l.push('');
-  }
-
-  return l.join('\n');
-}
-
-const MEDIOS_OUT = join(SITEMAPS_DIR, 'MEDIOS.md');
-
-function buildMediosMd(manifest) {
-  const l = [];
-  l.push('# Medios registrados');
+  l.push('## Prensa');
   l.push('');
-  l.push('> Generado por `pnpm run sitemaps-index` desde `scripts/sitemaps/media.mjs:MEDIA` + `scripts/sitemaps/channels.mjs:CHANNELS` + `sitemaps/_manifest.json`. No editar a mano.');
-  l.push('> Para el resumen por conteo ver `sitemaps/README.md`; el nombre y el total salen del registro y del disco, y `_manifest.json` aporta solo el estado de sync.');
-  l.push('');
-  l.push('| Slug | Nombre | Sitemap(s) | Filtro | Artículos | Años |');
+  l.push('| Slug | Medio | Sitemap(s) | Filtro | Artículos | Años |');
   l.push('| --- | --- | --- | --- | --- | --- |');
-  const slugs = Object.keys(MEDIA).sort((a, b) => a.localeCompare(b));
-  for (const slug of slugs) {
+  for (const slug of Object.keys(MEDIA).sort()) {
     const conf = MEDIA[slug];
     const estado = manifest.medios?.[slug];
     const urls = [
@@ -163,11 +124,18 @@ function buildMediosMd(manifest) {
     ];
     const sitemaps = urls.map((u) => u.replace(/^https?:\/\//, '')).join(', ');
     const filtro = conf.includeRe ? 'includeRe' : conf.articleOnly ? 'articleOnly (Yoast)' : '—';
-    const articulos = estado?.articulos != null ? String(estado.articulos).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : '—';
-    const años = estado?.años != null ? estado.años : '—';
+    const exacto = stats.porMedio[slug];
+    const articulos = exacto != null
+      ? fmtNum(exacto)
+      : (estado?.articulos != null ? `~${fmtNum(estado.articulos)}` : '—');
+    // Años reales del disco si hay JSONL local; si no, el manifest.
+    const años = stats.aniosMedio[slug]?.size ?? estado?.años ?? '—';
     l.push(`| \`${slug}\` | ${conf.nombre} | \`${sitemaps}\` | ${filtro} | ${articulos} | ${años} |`);
   }
   l.push('');
+  l.push('`~N` = conteo del `_manifest.json` (ese medio no tiene JSONL local en este checkout).');
+  l.push('');
+
   l.push('## Canales de YouTube');
   l.push('');
   l.push('> Sincronizados con yt-dlp (`scripts/sitemaps/youtube.mjs`), no con sitemaps XML.');
@@ -178,24 +146,38 @@ function buildMediosMd(manifest) {
   for (const slug of Object.keys(CHANNELS).sort()) {
     const conf = CHANNELS[slug];
     const estado = manifest.medios?.[slug];
-    const videos = estado?.articulos != null ? String(estado.articulos).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : '—';
-    const anos = estado?.años != null ? estado.años : '—';
-    l.push(`| \`${slug}\` | ${conf.nombre} | \`${conf.channel}\` | ${conf.tab ?? 'videos'} | ${videos} | ${anos} |`);
+    const exacto = stats.porCanal[slug];
+    const videos = exacto != null
+      ? fmtNum(exacto)
+      : (estado?.articulos != null ? `~${fmtNum(estado.articulos)}` : '—');
+    const r = stats.rangoCanal[slug];
+    const años = r ? (r.min === r.max ? r.min : `${r.min}–${r.max}`) : (estado?.años ?? '—');
+    l.push(`| \`${slug}\` | ${conf.nombre} | \`${conf.channel}\` | ${conf.tab ?? 'videos'} | ${videos} | ${años} |`);
   }
   l.push('');
   l.push('Nota: los JSONL no se commitean (regenerables); el estado vive en `_manifest.json`.');
-  l.push('');
   return l.join('\n');
+}
+
+// Guard: en un clon o worktree sin JSONL (no están commiteados) este script
+// reescribiría README.md/INDEX.jsonl con totales en cero, sin error.
+const hasCatalogData = existsSync(WEBSITES_DIR) && readdirSync(WEBSITES_DIR).some((m) => {
+  try {
+    return statSync(join(WEBSITES_DIR, m)).isDirectory() && listJsonlFiles(join(WEBSITES_DIR, m)).length > 0;
+  } catch {
+    return false;
+  }
+});
+if (Object.keys(MEDIA).length > 0 && !hasCatalogData) {
+  console.error('✖ No hay JSONL de prensa en sitemaps/websites/: aborto para no sobrescribir README.md/INDEX.jsonl con totales en cero (clon o worktree sin catálogo). Sincroniza primero: pnpm run sitemaps-sync -- <medio>');
+  process.exit(1);
 }
 
 const stats = await loadCatalog();
 const manifest = readManifest();
 const md = buildMarkdown(stats, manifest);
 writeFileSync(OUT, md, 'utf8');
-console.log(`✔ sitemaps/README.md generado: ${stats.total.toLocaleString('es-ES')} artículos`);
-const mediosMd = buildMediosMd(manifest);
-writeFileSync(MEDIOS_OUT, mediosMd, 'utf8');
-console.log(`✔ sitemaps/MEDIOS.md generado: ${Object.keys(MEDIA).length} slugs`);
+console.log(`✔ sitemaps/README.md generado: ${stats.total.toLocaleString('es-ES')} entradas`);
 
 // Índice por archivo (gitignored, como los JSONL): permite elegir qué escanear
 // por medio/año/rango de fechas sin abrir el catálogo completo.

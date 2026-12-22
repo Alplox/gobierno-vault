@@ -31,10 +31,12 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { MEDIA } from '../sitemaps/media.mjs';
-import { listJsonlFiles } from '../sitemaps/jsonl.mjs';
+import { listJsonlFiles, readCatalogIndex, entryTitle } from '../sitemaps/jsonl.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const WEBSITES_DIR = join(ROOT, 'sitemaps', 'websites');
+// Prefiltro por archivo (puede no existir: entonces se escanea todo).
+const CATALOG_INDEX = readCatalogIndex(join(ROOT, 'sitemaps', 'INDEX.jsonl'));
 const EVENTS_DIR = join(ROOT, 'src', 'content', 'events');
 const SOURCES_DIR = join(ROOT, 'src', 'content', 'sources');
 const EVENTS_INDEX = join(ROOT, 'EVENTS_INDEX.md');
@@ -166,11 +168,16 @@ function yearsOf(dates) {
   return [...new Set(dates.map((d) => d.slice(0, 4)))];
 }
 
-function readCatalogEntries(dir, years) {
+function readCatalogEntries(dir, years, { slug = null, from = null, to = null } = {}) {
   const out = [];
   const wanted = new Set(years);
   for (const file of listJsonlFiles(dir)) {
     if (!wanted.has(file.year)) continue;
+    if (slug && CATALOG_INDEX && (from || to)) {
+      const meta = CATALOG_INDEX.get(`websites/${slug}/${file.name}`);
+      if (meta && meta.min && meta.max
+        && ((from && meta.max < from) || (to && meta.min > to))) continue;
+    }
     let raw;
     try {
       raw = readFileSync(join(dir, file.name), 'utf8');
@@ -220,7 +227,7 @@ function scanPress(dates, years, opts = {}) {
       totalDirs++;
       let entries;
       try {
-        entries = readCatalogEntries(join(WEBSITES_DIR, slug), years);
+        entries = readCatalogEntries(join(WEBSITES_DIR, slug), years, { slug, from: dates[0], to: dates.at(-1) });
       } catch {
         continue;
       }
@@ -235,7 +242,7 @@ function scanPress(dates, years, opts = {}) {
         } catch {
           /* url rara */
         }
-        raw.push({ slug, url: e.u, fecha: e.d, title: e.t || '', pathname, host });
+        raw.push({ slug, url: e.u, fecha: e.d, title: entryTitle(e), pathname, host });
       }
     }
   }
@@ -427,7 +434,7 @@ function officialCatalogStatus(dates, years) {
   for (const slug of slugs) {
     const dir = join(WEBSITES_DIR, slug);
     if (!existsSync(dir)) continue;
-    for (const e of readCatalogEntries(dir, years)) {
+    for (const e of readCatalogEntries(dir, years, { slug, from: dates[0], to: dates.at(-1) })) {
       if (!e.d) continue;
       entries++;
       if (e.d > last) last = e.d;

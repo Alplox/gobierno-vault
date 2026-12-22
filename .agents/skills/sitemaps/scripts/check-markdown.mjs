@@ -5,14 +5,14 @@
 //   MD012 dos líneas en blanco seguidas
 // Ignora lo que está dentro de un span de código o de un enlace [texto](url).
 // Uso: node .agents/skills/sitemaps/scripts/check-markdown.mjs [<archivo.md>...]
-//      (sin argumentos revisa TAREAS/tareas_sitemap.md, sitemaps/MEDIOS.md,
-//       sitemaps/README.md). Sale con código ≠ 0 si algo falla.
+//      (sin argumentos revisa TAREAS/tareas_sitemap.md y sitemaps/README.md).
+//      Sale con código ≠ 0 si algo falla.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 // scripts/ → sitemaps/ → skills/ → .agents/ → raíz del repo (4 niveles).
 const RAIZ = fileURLToPath(new URL('../../../../', import.meta.url));
-const porDefecto = ['TAREAS/tareas_sitemap.md', 'sitemaps/MEDIOS.md', 'sitemaps/README.md'];
+const porDefecto = ['TAREAS/tareas_sitemap.md', 'sitemaps/README.md'];
 const archivos = process.argv.slice(2).length ? process.argv.slice(2) : porDefecto;
 let total = 0;
 

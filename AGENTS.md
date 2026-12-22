@@ -28,7 +28,7 @@ src/
   components/  EventCard, FilterBar, Timeline, SourceRef, RelationBadge, Person{ActivityChart,Network,StatTiles,TopicMix,CargoTimeline,QuoteItem,EventFilters}
   layouts/Base.astro   layout unico (nav + slot + footer + CSS global)
   pages/  /, /events, /events/[year]/[id], /people, /organizations, /sources, /topics, /stats, /admin, /llm.txt, /data/events-md/YYYYMM.md, /data/*.yaml
-sitemaps/  catalogo local de prensa y YouTube (JSONL por medio/año en websites/ + youtube_channels/, no commiteado)
+sitemaps/  catalogo local de prensa y YouTube (JSONL por medio/año o mes en websites/ + youtube_channels/, no commiteado)
   .cache/  XML crudo (gitignored)  _manifest.json (estado, commiteado)  README.md (indice, commiteado)
 ```
 
@@ -126,7 +126,7 @@ Si falla: frontmatter YAML o wikilink roto. `pnpm run validate` es la red real (
 - El motivo es práctico, no de estilo: un archivo en el temp del sistema no aparece en `git status`, no se abre con un clic, y al día siguiente ni el agente que lo escribió lo encuentra. Si el trabajo sirve, que viva donde el próximo agente lo pueda ver.
 - **Excepción — datos de fuentes:** el vault guarda solo eventos y la URL original de cada fuente (donde el usuario va a leerla/verla), nunca el contenido replicado. Todo dato local se escribe dentro de la raíz del repo y bajo `tmp/` (transitorio, se borra con `pnpm run research-fetch -- --clean`); nunca en `src/` ni en carpetas del usuario. "Fuera del proyecto" = servicios online independientes (Wayback, archive.today, Internet Archive, Perma.cc), referenciados en `respaldos[]` vía `pnpm run archive-sources -- --apply`. Ver `.agents/skills/tools/SKILL.md` → "Respaldos en servicios online" y "Motores de obtención de datos".
 
-Estadisticas del vault: ver `README.md` › Estadísticas del vault (sección auto-generada por `pnpm run generate-index`; también resumido en `EVENTS_INDEX.md`). Medios del catalogo: ver `sitemaps/MEDIOS.md` (tabla completa Slug/Nombre/Sitemap/Filtro/Artículos/Años, generada por `pnpm run sitemaps-index`), `sitemaps/README.md` y `sitemaps/_manifest.json` (~400 slugs, detalle en `.agents/skills/sitemaps/SKILL.md`). Cruce con el repo fuente de sitios: `TAREAS/tareas_sitemap.md` (bitácora ⬜/✅/🔒) y `TAREAS/reporte_awesome_chilean_rss.md` (sitios nuevos del repo + medios del vault ausentes en él, generado por `.agents/skills/sitemaps/scripts/report-awesome.mjs --verificar`). Ninguno se duplica aqui para evitar diffs ruidosos, pero siguen disponibles para editores.
+Estadisticas del vault: ver `README.md` › Estadísticas del vault (sección auto-generada por `pnpm run generate-index`; también resumido en `EVENTS_INDEX.md`). Medios del catalogo: ver `sitemaps/README.md` (resumen + tabla completa Slug/Nombre/Sitemap/Filtro/Artículos/Años y canales, generada por `pnpm run sitemaps-index`) y `sitemaps/_manifest.json` (~400 slugs, detalle en `.agents/skills/sitemaps/SKILL.md`). Cruce con el repo fuente de sitios: `TAREAS/tareas_sitemap.md` (bitácora ⬜/✅/🔒) y `TAREAS/reporte_awesome_chilean_rss.md` (sitios nuevos del repo + medios del vault ausentes en él, generado por `.agents/skills/sitemaps/scripts/report-awesome.mjs --verificar`). Ninguno se duplica aqui para evitar diffs ruidosos, pero siguen disponibles para editores.
 
 ## Skills bajo demanda
 
@@ -155,7 +155,7 @@ Estadisticas del vault: ver `README.md` › Estadísticas del vault (sección au
 2. Manten conciso — nada de prosa innecesaria ni cronicas de bug de >3 lineas (deja 1 linea + referencia a archivo:linea o commit). Los skills documentan comportamiento vigente e instrucciones, nunca historial: prohibido "**Bug <fecha>**:", "ya corregido", "corregido el…" y sellos "(verificado <fecha>)" en instrucciones — si la vigencia importa, una sola fecha de última revisión en el encabezado de la sección basta; si arreglas el código, borra la nota obsoleta en la misma sesión en vez de anotar la corrección.
 3. Si borras/renombras campo, actualiza TODO lo que lo referencie (AGENTS.md + skills que lo mencionen).
 4. Si agregas colección nueva (markdown: `src/content/<name>/*.md` + `content.config.ts` + `registry.ts`; o YAML excepcional en `src/data/*.yaml` → `ALLOWED` en `src/pages/data/[name].yaml.ts` + `src/lib/llmIndex.ts`), documenta schema.
-5. Tras cambios significativos, `pnpm run generate-index` (regenera `EVENTS_INDEX.md` + `README.md` › Estadísticas del vault), `pnpm run generate-seguimiento-index` tras tocar `SEGUIMIENTO/` (regenera `SEGUIMIENTO_INDEX.md`), y si tocaste `MEDIA`/`_manifest.json`, `pnpm run sitemaps-index` (regenera `sitemaps/README.md` + `sitemaps/MEDIOS.md`).
+5. Tras cambios significativos, `pnpm run generate-index` (regenera `EVENTS_INDEX.md` + `README.md` › Estadísticas del vault), `pnpm run generate-seguimiento-index` tras tocar `SEGUIMIENTO/` (regenera `SEGUIMIENTO_INDEX.md`), y si tocaste `MEDIA`/`_manifest.json`, `pnpm run sitemaps-index` (regenera `sitemaps/README.md`).
 
 Regla de tamaño: **AGENTS.md ≤ 300 lineas**. Detalle >5 lineas va a un skill. Si crece, moverlo. **Skills también se auto-actualizan** — un skill desactualizado es tan dañino como un AGENTS.md desactualizado para el handoff.
 
