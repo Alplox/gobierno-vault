@@ -10,7 +10,7 @@ description: Reglas de creación y validación de eventos, checklist de 16 regla
 
 ## Checklist de 16 reglas
 
-1. **Archivos:** `src/content/events/YYYY/MM/YYYYMMDD-N.md` — `N` secuencial del día.
+1. **Archivos:** `src/content/events/YYYY/MM/YYYYMMDD-N.md` — `N` secuencial del día. Asignación: `pnpm run new-event -- "<titulo>" --tema ...` (mira `origin/main` + working tree + `TAREAS/`). Colisión entre ramas: `pnpm run renumber-event -- <viejo> <nuevo>` renombra y actualiza todas las referencias.
 2. **Frontmatter:** todos requeridos excepto `etiquetas`, `impacto`, `relaciones`.
 3. **`tema`:** IDs de `src/content/topics/*.md`; si falta, agregarlo.
 4. **`etiquetas`:** strings libres.

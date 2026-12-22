@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "validate": "node scripts/validate/validate.mjs",
+    "check-generated": "node scripts/validate/check-generated.mjs",
     "generate-index": "node scripts/generate/generate-index.mjs",
     "generate-seguimiento-index": "node scripts/generate/generate-seguimiento-index.mjs",
     "sitemaps-sync": "node scripts/sitemaps/sync.mjs",
@@ -24,6 +25,8 @@
     "social-search": "node scripts/social/last30days-search.mjs",
     "social-fetch": "node scripts/social/fetch-social.mjs",
     "add-source": "node scripts/extract/add-source.mjs",
+    "new-event": "node scripts/events/new-event.mjs",
+    "renumber-event": "node scripts/events/renumber-event.mjs",
     "archive-sources": "node scripts/archive/archive-sources.mjs",
     "archive-new": "node scripts/archive/archive-sources.mjs --new",
     "archived-urls": "node scripts/archive/archived-urls.mjs",

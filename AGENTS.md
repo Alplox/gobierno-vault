@@ -66,6 +66,8 @@ Cuerpo con wikilinks inline...
 
 **`tipo`:** `declaracion` | `accion` | `anuncio` | `decreto` | `proyecto` | `ley` | `votacion` | `fallo_judicial` | `entrevista` | `publicacion` | `documento` | `investigacion` | `reaccion` | `resultado`
 
+**ID del día:** `pnpm run new-event -- "<titulo>" --tema ...` asigna el siguiente `N` mirando `origin/main`, el working tree y `TAREAS/` (dos ramas concurrentes suelen elegir el mismo). Si igual chocan: `pnpm run renumber-event -- <viejo> <nuevo>` renombra el archivo y actualiza todas las referencias.
+
 **Wikilinks en body** (siempre que menciones persona/org/fuente/cifra/evento):
 
 | Sintaxis | Ejemplo |

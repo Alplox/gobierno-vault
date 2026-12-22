@@ -477,6 +477,7 @@ for (const d of sectoresDupes) {
 }
 
 const eventosBajoMinimo = [];
+const relacionesPorEvento = new Map();
 for (const file of allFiles) {
   const content = readFileSync(file, 'utf8');
   const eventId = eventIdFromPath(file);
@@ -502,15 +503,20 @@ for (const file of allFiles) {
 
   // Validate relaciones
   if (fm.relaciones && typeof fm.relaciones === 'object') {
+    const propios = new Set();
     for (const [tipo, targets] of Object.entries(fm.relaciones)) {
       const ids = Array.isArray(targets) ? targets : [targets];
       for (const id of ids) {
-        if (typeof id === 'string' && !allEventIds.has(id) && !allEventBasenames.has(id)) {
-          console.error(`✖ relacion "${tipo}: ${id}" no existe → ${eventId}`);
-          errors++;
+        if (typeof id === 'string') {
+          propios.add(id);
+          if (!allEventIds.has(id) && !allEventBasenames.has(id)) {
+            console.error(`✖ relacion "${tipo}: ${id}" no existe → ${eventId}`);
+            errors++;
+          }
         }
       }
     }
+    relacionesPorEvento.set(eventId.split('/').pop(), propios);
   }
 
   // Wikilinks del body: replica la resolucion de remarkWikiLinks.mjs (que corre
@@ -673,6 +679,20 @@ for (const file of allFiles) {
       }
     }
   }
+}
+
+// Relaciones declaradas en ambas direcciones (A→B y B→A): el timeline ya las
+// deduplica, pero la convención es declararlas una sola vez. También es un
+// conflicto semántico típico cuando dos ramas editan archivos distintos del
+// mismo par: cada PR pasa solo, juntos duplican.
+const reciprocos = [];
+for (const [id, targets] of relacionesPorEvento) {
+  for (const target of targets) {
+    if (id < target && relacionesPorEvento.get(target)?.has(id)) reciprocos.push(`${id} ↔ ${target}`);
+  }
+}
+if (reciprocos.length) {
+  console.warn(`⚠ ${reciprocos.length} par(es) de eventos con relación en ambas direcciones (dejar una sola): ${reciprocos.slice(0, 10).join(', ')}${reciprocos.length > 10 ? ' …' : ''}`);
 }
 
 // Mínimo de fuentes: un solo aviso agregado, nunca una línea por evento.
