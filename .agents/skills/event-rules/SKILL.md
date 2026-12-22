@@ -87,6 +87,27 @@ Cierre: cada candidato descartado del barrido debe tener un motivo de la lista c
 - Un episodio internacional sin acción, política o efecto chileno sustantivo no se registra como evento independiente por cada ataque, anuncio o escalada. Integra su cronología, hechos y límites en el evento chileno de contexto que explique la relación (por ejemplo, energía, comercio exterior o navegación); evita una cascada de eventos internacionales sin valor añadido para Chile.
 - Un hilo o post que formula una opinión, tesis o pronóstico no constituye por sí solo una noticia ni una tarea de seguimiento. Puede aparecer como reacción o referencia en un evento cercano, con sus afirmaciones separadas de los hechos verificados; no crear un evento independiente sólo para alojarlo.
 
+### Formato de reacciones en eventos
+
+Al sumar reacciones de redes a un evento, abrir primero su sección `## Reacciones comunitarias` y copiar el formato que ya usa (blockquote o lista), en vez de crear uno nuevo.
+
+- **Una reacción es una cita textual**, no una paráfrasis. Prohibido resumir el hilo en una frase con las citas metidas entre paréntesis: cada comentario va en su propio blockquote o ítem.
+- **Atribución obligatoria** en la misma entrada: Reddit `(u/usuario, N puntos)`; X y YouTube `(@usuario, N me gusta)`. Si no hay puntaje visible, decirlo.
+- El lead-in nombra la plataforma o subreddit (`r/chile`, `r/RepublicadeChile`, X) y cita `[[sources/...]]` con la URL del hilo o post. **Cada entrada conserva además su propio permalink** cuando la plataforma lo expone (Reddit: URL del comentario; X: URL de la respuesta; YouTube: URL del video con marca de tiempo si aplica), para que la reacción siga siendo recuperable aunque el hilo original se borre o cambie: la URL del hilo en `sources/` no reemplaza el permalink individual. Si no hay permalink, anotar la fecha y el contexto exacto para poder buscarla en caché o en páginas que la repliquen.
+- Ordenar por puntaje cuando la sección existente lo hace, y conservar su mezcla de negritas, comillas y saltos.
+- Si solo se necesita la idea y no la cita, no es una reacción: va como contexto en prosa fuera de la sección.
+
+Incorrecto: `un comentario lamentó la impunidad y preguntó si la multa cubrirá el daño (u/ibmtlx, 80 puntos); otro ironizó sobre el reciclaje (u/PinguinoTek26, 159 puntos)`.
+
+Correcto:
+
+```markdown
+En el hilo del meme [[sources/reddit-...]]:
+
+- «Yo botando el aceite en los puntos de recolección. Una minera random» ([u/PinguinoTek26](https://www.reddit.com/r/chile/comments/1yq87x5/comment/19ugmbjtvqt1h/), 159 puntos).
+- «lo que más molesta de esto es la impunidad con la cual funciona todo» ([u/ibmtlx](https://www.reddit.com/r/chile/comments/1yq87x5/comment/19ugo983fp9qa/), 80 puntos).
+```
+
 ## TAREAS — bitácora de pendientes anti recency bias
 
 Vive en `TAREAS/`. No hay `TAREAS.md` raíz ni archivo de completadas — lo hecho queda en `EVENTS_INDEX.md` + `git log`.
