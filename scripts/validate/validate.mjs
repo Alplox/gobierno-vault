@@ -170,6 +170,8 @@ const WHITELIST_MEDIOS_LIST = [
   'CAF (Banco de Desarrollo de América Latina y el Caribe)',
   // Medio regional sin ficha propia; citado solo en el evento 20261029-12
   'RedHoy',
+  // Sitio personal de análisis ciudadano; el autor es anónimo y no tiene ficha.
+  'Mapocho Verde (análisis ciudadano)',
 ];
 const WHITELIST_MEDIOS = new Set(WHITELIST_MEDIOS_LIST);
 

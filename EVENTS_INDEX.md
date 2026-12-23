@@ -2432,6 +2432,7 @@
 - [2026/12/20261221-8 - Rincón defiende la gestión del Gobierno por Los Bronces y Schönhaut responde que el permiso incumplido es de 2007 y no de 2023](src/content/events/2026/12/20261221-8.md) — 18 fuentes
 - [2026/12/20261221-9 - ANEF y FENATRAMA denuncian recortes y desvinculaciones en la institucionalidad ambiental en plena crisis por Los Bronces](src/content/events/2026/12/20261221-9.md) — 13 fuentes
 - [2026/12/20261222-1 - CDE querella a dos ejecutivos de Los Bronces por ocultar la rotura del clarificador y Fiscalía crea equipo especializado en delitos ambientales](src/content/events/2026/12/20261222-1.md) — 20 fuentes
+- [2026/12/20261222-10 - De Urresti e Ibáñez presentan moción para exigir a las mineras revisar su RCA cada tres años](src/content/events/2026/12/20261222-10.md) — 5 fuentes
 - [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 22 fuentes
 - [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 7 fuentes
 - [2026/12/20261222-4 - Riego cortado en 19 bocatomas y suelos con metales: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 8 fuentes
