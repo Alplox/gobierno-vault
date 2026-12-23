@@ -490,7 +490,9 @@ YouTube agrega fallbacks Invidious y Piped. Solo si no hay captions y no se pas�
 - **Solo captions (sin audio ni Whisper):** `pnpm run video-transcript -- <URL> --captions-only`
 - **Listar subtítulos (cualquier plataforma):** `pnpm run video-transcript -- <URL> --list`
 - **Solo auto-subtítulos:** `pnpm run video-transcript -- <URL> --auto`
-- **Verificar disponibilidad:** `pnpm run video-transcript --check`
+- **Verificar disponibilidad:** `pnpm run video-transcript --check` (chequea yt-dlp + backends de Whisper)
+- **Opciones de Whisper:** `--model <nombre>` (default `large-v3-turbo` en faster-whisper, `turbo` en openai-whisper, `models/ggml-large-v3-turbo.bin` en whisper.cpp; `large-v3` da mejor precisión en nombres propios), `--device auto|cpu|cuda` (auto usa CUDA float16 si está disponible, si no CPU int8), `--beam N` (default 1 = greedy), `--no-vad`, `--timestamps` (`[hh:mm:ss] texto`).
+- El audio se descarga directo a **16 kHz mono WAV** y se cachea en `tmp/video-transcript/audio_cache_<id>.wav` por ID de video: reintentar con otro modelo/idioma/beam no re-descarga ni reconvierte. Sin timeout artificial: videos de 76 min transcriben completos (~40 min en CPU con `large-v3`; `large-v3-turbo` es ~3–5× más rápido). En Python 3.15 `onnxruntime` no tiene wheel: `vad_filter` se desactiva solo con aviso `NOTE: sin onnxruntime`.
 
 **Soporte por plataforma (verificado dic-2026):**
 
@@ -508,10 +510,11 @@ YouTube agrega fallbacks Invidious y Piped. Solo si no hay captions y no se pas�
 Para las plataformas sin pista, la única transcripción de voz es Whisper local (o un servicio
 ASR hospedado con cuenta). `--captions-only` corta ahí y no descarga audio.
 
-**Fallback: video SIN subtítulos.** Si no hay pista (o `--list` sale con `has no subtitles` /
-`has no automatic captions`), el script descarga el audio y prueba Whisper; para videos largos
-conviene hacerlo a mano (los videos de gobierno en vivo —charlas de ministros,
-encuentros-sectoriales— suelen venir sin subtítulos):
+**Fallback: video SIN subtítulos.** Ya no hace falta hacerlo a mano: el propio `video-transcript`
+descarga audio 16 kHz mono, lo cachea y ejecuta Whisper con `--model`, `--device`, `--beam`,
+`--timestamps`. Para videos largos en CPU conviene `large-v3-turbo` (o `--device cuda` si hay GPU);
+usar `large-v3` cuando la precisión en nombres propios importe. Los videos de gobierno en vivo
+(charlas de ministros, encuentros sectoriales) suelen venir sin subtítulos. Si se transcribe a mano:
 
 ```bash
 # 1. Metadatos + audio
@@ -531,19 +534,20 @@ Salida recomendada `[mm:ss] texto` por línea para citar con timestamp. Guardar 
 inequívocos (nombres propios, siglas) y marcar `[?]` lo dudoso: la salida de Whisper no es
 citable tal cual.
 
-**Cadena de backends de Whisper** (el script prueba en orden hasta encontrar uno disponible):
+**Cadena de backends de Whisper** (el script prueba en orden y muestra el detalle del error de cada uno si todos fallan):
 
-1. **whisper.cpp** (`whisper-cli`) — binario C++, CPU-friendly, sin dependencias Python
-   - Instalar: `<https://github.com/ggerganov/whisper.cpp>`
-   - Modelo: `models/ggml-large-v3.bin` (descargar con `./models/download-ggml-model.sh large-v3`)
-2. **openai-whisper** (Python) — implementación oficial, más pesado pero fácil
-   - `pip install --user openai-whisper`
-3. **faster-whisper** (Python) — CTranslate2, más rápido y eficiente en memoria
+1. **faster-whisper** (Python) — CTranslate2, más rápido y eficiente en memoria; default en este entorno
    - `pip install --user faster-whisper`
-   - Soporta GPU NVIDIA con cuantización INT8
+   - Soporta GPU NVIDIA (`float16`) y CPU (`int8`), modelos `large-v3-turbo`, `large-v3`, `distil-large-v3.5`
    - faster-whisper 1.2.1 llama `av.open(..., metadata_errors=...)`, que `av` 19 ya no acepta: si falla con `unexpected keyword argument 'metadata_errors'`, instalar `av<19` (`pip install --user "av==18.1.1"`).
+2. **whisper.cpp** (`whisper-cli`) — binario C++, CPU-friendly, sin dependencias Python
+   - Instalar: `<https://github.com/ggerganov/whisper.cpp>`
+   - Modelo: `models/ggml-large-v3-turbo.bin` (o `ggml-large-v3.bin`; descargar con `./models/download-ggml-model.sh`)
+3. **openai-whisper** (Python) — implementación oficial, más pesado pero fácil
+   - `pip install --user openai-whisper`
 
-Si ninguno está disponible, el script informa los backends que faltan y limpia el audio temporal.
+Si ninguno está disponible, el script informa el detalle de cada fallo; el audio cacheado en
+`tmp/video-transcript/` se conserva para reintentos.
 
 **Alternativa CLI independiente:** `transcript` (wrapper para YouTube + TikTok + Instagram)
 - GitHub: `<https://github.com/anthropics/transcript>` (o buscar `pip install transcript`)
