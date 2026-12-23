@@ -541,6 +541,7 @@ citable tal cual.
 3. **faster-whisper** (Python) — CTranslate2, más rápido y eficiente en memoria
    - `pip install --user faster-whisper`
    - Soporta GPU NVIDIA con cuantización INT8
+   - faster-whisper 1.2.1 llama `av.open(..., metadata_errors=...)`, que `av` 19 ya no acepta: si falla con `unexpected keyword argument 'metadata_errors'`, instalar `av<19` (`pip install --user "av==18.1.1"`).
 
 Si ninguno está disponible, el script informa los backends que faltan y limpia el audio temporal.
 
