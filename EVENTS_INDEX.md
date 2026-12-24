@@ -2443,6 +2443,7 @@
 - [2026/12/20261222-12 - Hilo viral contrasta la crisis del Mapocho con al menos ocho derrames y vertimientos tóxicos reportados en regiones durante 2026](src/content/events/2026/12/20261222-12.md) — 10 fuentes
 - [2026/12/20261222-13 - Congreso despacha el reajuste del sector público sin IFE para cesantes, con US$12 millones para TVN y prohibición de apuestas online](src/content/events/2026/12/20261222-13.md) — 7 fuentes
 - [2026/12/20261222-14 - Bloomberg Línea y El Ciudadano detallan los dueños de Anglo American y la participación indirecta de Codelco en Los Bronces](src/content/events/2026/12/20261222-14.md) — 8 fuentes
+- [2026/12/20261222-15 - Senado aprueba por unanimidad acuerdo que pide reparación e indemnizaciones por Los Bronces](src/content/events/2026/12/20261222-15.md) — 7 fuentes
 - [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 27 fuentes
 - [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 7 fuentes
 - [2026/12/20261222-4 - Riego cortado en 19 bocatomas y suelos con metales: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 9 fuentes
@@ -2452,10 +2453,14 @@
 - [2026/12/20261222-8 - Aguas Andinas no descarta racionamiento de agua potable: la oferta subió a 4,16 m³/s pero las olas de calor podrían tensionar el sistema](src/content/events/2026/12/20261222-8.md) — 8 fuentes
 - [2026/12/20261222-9 - Santana pide inhabilitar a Cozzi en la comisión investigadora por Los Bronces y Yeomans oficia a todos los ministerios por vínculos con Anglo American](src/content/events/2026/12/20261222-9.md) — 8 fuentes
 - [2026/12/20261223-1 - Mujer increpa en inglés al CEO de Anglo American a la salida de la Fiscalía y Carabineros la detiene](src/content/events/2026/12/20261223-1.md) — 9 fuentes
+- [2026/12/20261223-2 - Contraloría instruye fiscalización preventiva nacional de relaves y cauces ante El Niño](src/content/events/2026/12/20261223-2.md) — 5 fuentes
+- [2026/12/20261223-3 - Contraloría inicia procedimiento disciplinario contra Cristián Muga por defensa de Anglo American](src/content/events/2026/12/20261223-3.md) — 12 fuentes
+- [2026/12/20261223-4 - Sernageomin clausura temporalmente Los Bronces por incumplimientos de seguridad](src/content/events/2026/12/20261223-4.md) — 12 fuentes
 - [2026/12/20261224-1 - Anglo American admite ante la SMA que estima «al ojo» sus descargas al estero San Francisco y que puede errar hasta 25%](src/content/events/2026/12/20261224-1.md) — 8 fuentes
 - [2026/12/20261224-2 - Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado por la contaminación del Mapocho](src/content/events/2026/12/20261224-2.md) — 17 fuentes
 - [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 8 fuentes
 - [2026/12/20261224-4 - Ciclistas protestan frente a la casa del ministro Quiroz, rayan el frontis y detienen a un sujeto disfrazado de Viejo Pascuero](src/content/events/2026/12/20261224-4.md) — 7 fuentes
+- [2026/12/20261224-5 - Minsal pide suspender venta de lechugas del Mapocho tras exceso de cobre y Campos confirma riego con agua contaminada](src/content/events/2026/12/20261224-5.md) — 10 fuentes
 
 ## 2025
 
