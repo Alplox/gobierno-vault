@@ -42,6 +42,7 @@ const inputPath = args.find(a => a.startsWith('/') || a.startsWith('./') || a.ma
 const PYTHON_SNIPPET = `
 import sys
 import os
+import shutil
 
 try:
     import pytesseract
@@ -55,11 +56,19 @@ except ImportError:
     print("  macOS: brew install tesseract tesseract-lang", file=sys.stderr)
     sys.exit(1)
 
-try:
-    import tesseract
-    # Check if tesseract binary is accessible
-except Exception:
-    pass
+# Windows: el instalador no siempre agrega tesseract al PATH, y los tessdata de
+# Program Files no son escribibles sin admin (idiomas extra van al tessdata del usuario).
+if os.name == 'nt':
+    if shutil.which('tesseract') is None:
+        for cand in (r'C:\\Program Files\\Tesseract-OCR\\tesseract.exe',
+                     r'C:\\Program Files (x86)\\Tesseract-OCR\\tesseract.exe'):
+            if os.path.exists(cand):
+                pytesseract.pytesseract.tesseract_cmd = cand
+                break
+    if not os.environ.get('TESSDATA_PREFIX'):
+        user_tessdata = os.path.join(os.environ.get('LOCALAPPDATA', ''), 'tessdata')
+        if os.path.isdir(user_tessdata):
+            os.environ['TESSDATA_PREFIX'] = user_tessdata
 
 image_path = sys.argv[1] if len(sys.argv) > 1 else None
 lang = sys.argv[2] if len(sys.argv) > 2 else 'spa+eng'
@@ -81,12 +90,29 @@ except Exception as e:
 // Check if OCR is available
 // ═══════════════════════════════════════════════════════════════
 
+const CHECK_SNIPPET = `
+import os, shutil
+import pytesseract
+exe = shutil.which("tesseract")
+if not exe and os.name == "nt":
+    for cand in (r"C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+                 r"C:\\Program Files (x86)\\Tesseract-OCR\\tesseract.exe"):
+        if os.path.exists(cand):
+            exe = cand
+            break
+if not exe:
+    raise SystemExit("tesseract no encontrado en PATH")
+pytesseract.pytesseract.tesseract_cmd = exe
+print(pytesseract.get_tesseract_version())
+`;
+
 function checkOcr() {
   try {
-    execFileSync('python', ['-c', 'import pytesseract; print("OK")'], {
+    const version = execFileSync('python', ['-c', CHECK_SNIPPET], {
       encoding: 'utf-8',
-      timeout: 10000,
+      timeout: 15000,
     });
+    console.log(`tesseract ${version.trim()}`);
     return true;
   } catch {
     return false;

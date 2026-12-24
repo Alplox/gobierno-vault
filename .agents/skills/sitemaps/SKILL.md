@@ -20,6 +20,10 @@ Formato JSONL, una línea por artículo:
 
 `s:"news"` = título real del news-sitemap · `s:"slug"` = título aproximado derivado de la URL.
 
+Los archivos se llaman `AAAA.jsonl` (anual) o `AAAA-MM.jsonl` (shard mensual; un año usa uno u otro, ver «Espacio en disco, shards e índice»).
+
+**`t` puede faltar:** cuando `s:"slug"` y el título es exactamente el derivable de la URL, se omite para no duplicarlo. Todo lector debe reconstruirlo con `entryTitle()` de `scripts/sitemaps/jsonl.mjs`; nunca leer `e.t` directo. Los `<loc>` relativos se resuelven contra la URL del sitemap que los declara (al ingerir y en `sitemaps-repair`).
+
 > **Handoff:** si cambias `MEDIA` en `scripts/sitemaps/media.mjs`, `CHANNELS` en
 > `scripts/sitemaps/channels.mjs`, las rutas en `scripts/sitemaps/paths.mjs`, el formato JSONL o
 > `scripts/sitemaps/{sync,index,backup,watchlist,youtube}.mjs`, actualiza este skill en la misma sesión.
@@ -27,13 +31,13 @@ Formato JSONL, una línea por artículo:
 ### Regla clave: el catálogo NO se commitea
 
 `sitemaps/*.jsonl`, `sitemaps/.cache/`, `sitemaps/sitemaps.gvault*` están en `.gitignore`
-(BioBio solo pesa ~307MB). Lo que **sí** se commitea: los scripts de `scripts/sitemaps/`,
-`package.json`, `sitemaps/_manifest.json` (estado de sync), `sitemaps/README.md` (resumen),
-`sitemaps/MEDIOS.md` (tabla completa por medio) y la sección de stats de `README.md`.
+(un solo medio puede pesar cientos de MB). Lo que **sí** se commitea: los scripts de `scripts/sitemaps/`,
+`package.json`, `sitemaps/_manifest.json` (estado de sync), `sitemaps/README.md`
+(resumen + tabla completa por medio y canales) y la sección de stats de `README.md`.
 Si clonás el repo, regenerá con `pnpm run sitemaps-sync -- <medio>`.
 
-Excepción opcional: el snapshot público `.gvault` comprimido con Brotli (~94MB) se puede
-publicar partido con `--chunk-size 45` (~28MB por parte, bajo el límite blando de 50MB de
+Excepción opcional: el snapshot público `.gvault` comprimido con Brotli se puede
+publicar partido con `--chunk-size 45` (bajo el límite blando de 50MB de
 GitHub) y restaurarse con `sitemaps-backup --restore`.
 
 Ojo si trabajás en un clon o worktree: como los JSONL no están en git, los generadores
@@ -314,10 +318,13 @@ en `references/medios.md` — cargalo al trabajar con un medio concreto.
 | --- | --- |
 | `pnpm run sitemaps-sync -- <medio>...` | robots → sitemap_index → sub-sitemaps → dedupe → JSONL por medio/año. Acepta varios medios en una llamada (evita el throttle y deja un solo `manifest.actualizado`) |
 | `pnpm run sitemaps-resync` | Resync diario: merge incremental desde la `ultima_sync` de cada medio, más README y backup. Solo los medios ya presentes en `_manifest.json`; omite con aviso los slugs que ya no están en `MEDIA`. Flags: `--youtube` suma los canales YT guardados (segunda pasada sin ventana, que en canales se ignora), `--youtube-only` solo ellos |
-| `pnpm run sitemaps-index` | Regenera `sitemaps/README.md` y `sitemaps/MEDIOS.md` |
+| `pnpm run sitemaps-index` | Regenera `sitemaps/README.md` (resumen + tablas) e `INDEX.jsonl` |
 | `pnpm run sitemaps-watchlist` | Regenera `TAREAS/tareas_sitemap.md` con el estado de cada sitio (✅ catálogo / 🟡 en uso / 🔒 sin sitemap / ⬜ pendiente) |
 | `pnpm run sitemaps-probe -- <dominio>...` | Sondea candidatos y avisa si el dominio ya está catalogado o ya fue descartado (ver alta de medio) |
 | `pnpm run sitemaps-backup` | Empaqueta el catálogo en `.gvault` (Brotli, compacto lossless) |
+| `pnpm run sitemaps-cache` | Estadísticas del caché XML; `--prune --days N [--max-mb N] [--apply]` poda lo viejo (dry-run por defecto) |
+| `pnpm run sitemaps-shard -- --medio <slug> [--min-mb N] [--apply]` | Parte un `AAAA.jsonl` grande en shards mensuales `AAAA-MM.jsonl` (verificado; dry-run por defecto) |
+| `pnpm run sitemaps-repair -- [--medio <slug>...\|--all] [--relative-urls] [--drop-slug-titles] [--apply]` | Normaliza URL relativas y omite títulos derivables; idempotente, dry-run por defecto |
 | `pnpm run news-search -- "<query>"` | RSS de Google News: resuelve IDs cifrados por batchexecute, luego título contra catálogo/vault; `--window` rompe el techo de 100 |
 
 Flags de `sitemaps-sync`: `--all`, `--list`, `--fresh`, `--no-cache`, `--limit N`,
@@ -350,6 +357,18 @@ pisan el manifest.
 
 ---
 
+## Espacio en disco, shards e índice
+
+- **Caché XML (`.cache/`)**: es la carpeta más pesada y crece sin límite. No entra al `.gvault` y el JSONL ya guarda lo parseado, así que podar no pierde evidencia: solo obliga a re-descargar esos XML en un resync histórico. `pnpm run sitemaps-cache` muestra el desglose por antigüedad; `-- --prune --days 30` es dry-run y `--apply` borra. Conservar 30 días deja solo lo reciente y libera varios GB.
+- **Shards mensuales**: `AAAA-MM.jsonl` para años gigantes. Todo lector usa `scripts/sitemaps/jsonl.mjs` (`listJsonlFiles`, `shardedYears`, `bucketKeyFor`) y **nunca** hardcodea `${año}.jsonl`. Un año está en un formato o en el otro, nunca en ambos: `sitemaps-shard` escribe temporales, verifica el total de líneas y solo entonces renombra y borra el anual. Con los tamaños actuales ningún archivo supera el umbral (default 50 MB), así que está disponible pero inactivo; `rg` no necesita cambios porque busca por contenido.
+- **Escritura atómica**: `sync`/`youtube` escriben los JSONL con `writeFileAtomic()` (temporal + rename). Un corte a mitad ya no deja un archivo truncado. El append-only del merge (solo URLs nuevas al final) sigue siendo una escritura de líneas, no un reemplazo.
+- **Reparación y títulos**: `pnpm run sitemaps-repair -- --all --relative-urls --drop-slug-titles` (dry-run) normaliza las `u` relativas y borra los `t` derivables. Es idempotente y escribe atómico. Tras correrlo, regenerar con `sitemaps-index`.
+- **`sitemaps/INDEX.jsonl`** (gitignored, lo genera `sitemaps-index`): una línea por archivo con `{p,m,k,n,b,min,max,nt}` (ruta, medio, prensa/yt, líneas, bytes, fecha mínima/máxima, títulos almacenados). Lo consumen `add-source --search`, `news-search` y `coverage-audit` como prefiltro por fecha/medio; si un archivo no está en el índice se escanea igual (el índice puede estar atrasado).
+- **Formato de URL**: el JSONL vivo guarda la URL completa a propósito (la interfaz de búsqueda es `rg`). Guardar solo el path tras una base por archivo ahorra ~25 bytes/línea, pero rompe la autosuficiencia de cada línea; el backup `.gvault` ya aplica esa compactación. Lo que sí se omite en vivo es el título derivable del slug (ver arriba).
+- **Backup**: `sitemaps-backup` comprime por streaming (no concatena el catálogo en memoria) y excluye `.cache/`, los `.gvault*` y `INDEX.jsonl` (este último no es un JSONL de entradas y compactarlo lo vaciaría). El restore es byte-idéntico, incluido el formato sin `t`.
+
+---
+
 ## Buscar en el catálogo (antes de buscar en la web)
 
 ```bash
@@ -360,6 +379,10 @@ rg -i --no-heading -uu -g '*.jsonl' 'cerimedo' sitemaps        # todos
 Dos flags no negociables: **`-uu`** porque los JSONL están gitignoreados y rg los respeta
 (sin `-uu` devuelve 0 resultados *en silencio*), y **`-g '*.jsonl'`** al buscar en todo
 `sitemaps/`, que excluye `.cache/` (XML crudo, varios GB).
+
+`rg` no cambia con el formato actual: aunque `t` falte, las palabras del slug siguen en la
+URL. Para acotar por fecha antes de escanear, `sitemaps/INDEX.jsonl` trae `min`/`max` por
+archivo, y ya lo usan `add-source --search`, `news-search` y `coverage-audit`.
 
 Medio real: `rg` ≈ 114 ms contra 37 s de `Get-ChildItem | Select-String` (~320×). Sin rg:
 `grep -ih 'término' sitemaps/websites/<medio>/*.jsonl`.
@@ -382,15 +405,15 @@ los tres métodos iniciales y recuperada con búsqueda de navegador/Firecrawl):
   y consultar por monto/modus/lugar, no por el nombre propio del imputado (los titulares
   policiales casi nunca lo nombran; la query por nombre devuelve 0 aunque la nota exista).
 - **El websearch genérico no respeta `site:` ni `OR`** (devuelve ruido semántico, p. ej.
-  «Santiago» de República Dominicana): escalar a Firecrawl search con `includeDomains` o a
-  DuckDuckGo HTML/lite con `site:` antes de declarar «sin cobertura» y dejar un hecho en
-  `TAREAS/` por falta de fuentes.
+  «Santiago» de República Dominicana): escalar a `pnpm run search -- "<titular>" --site <dominio>`
+  (o Firecrawl search con `includeDomains`, o DuckDuckGo HTML/lite con `site:`) antes de
+  declarar «sin cobertura» y dejar un hecho en `TAREAS/` por falta de fuentes.
 
 El catálogo da URL + fecha (+ título real en los news-sitemaps recientes), **no el cuerpo**:
 después del match hay que leer la URL. Si el término no aparece o el medio no está, recién
 ahí pasar a búsqueda online.
 
-`sitemaps/MEDIOS.md` es la lista de medios con su volumen y años; no la reproduzcas acá, se
+`sitemaps/README.md` es la lista de medios con su volumen y años; no la reproduzcas acá, se
 desincroniza sola.
 
 ---
@@ -495,7 +518,7 @@ pnpm run sitemaps-sync -- yt_t13 --no-date-fetch          # no rescata fechas fa
 
 `pnpm run sitemaps-resync` los salta salvo `--youtube` / `--youtube-only` (refresh bajo demanda, no diario), y
 `pnpm run sitemaps-sync -- --all` cubre solo la prensa (los canales van explícitos).
-En `README.md` y `MEDIOS.md` salen en tabla propia, no mezclados con la prensa.
+En `sitemaps/README.md` salen en tabla propia, no mezclados con la prensa.
 
 Marcadores de fecha: `s:"yt"` = estimada del tab, `s:"yt-exact"` = real verificada.
 
@@ -590,7 +613,7 @@ Los descartes de sitios de la watchlist están en `SIN_SITEMAP`
   incluye el archivo digitalizado. `diarioelmarino` (Pichilemu) llega a **1907** con
   artículos de 1907, 1917 y 1944. Ojo con esos años antiguos: el slug viene de una
   digitalización con typos (`/1907/09/18/a-llico/`), así que sirve para **buscar por año o
-  tema, no para citar textualmente**. Chequeá `sitemaps/MEDIOS.md` (columna Años) antes de
+  tema, no para citar textualmente**. Chequeá `sitemaps/README.md` (columna Años) antes de
   asumir que una fecha es huérfana.
 - **Para lo que sigue faltando**, usar Memoria Chilena / BND (hemeroteca digitalizada desde
   1811), Diario Oficial (PDFs desde 1875), BCN Historia Política Legislativa y LeyChile
@@ -602,10 +625,11 @@ Los descartes de sitios de la watchlist están en `SIN_SITEMAP`
 
 | Archivo | Qué buscar ahí |
 | --- | --- |
-| `sitemaps/MEDIOS.md` | Lista completa de medios con slug, sitemap, artículos y años (generada) |
+| `sitemaps/README.md` | Resumen + lista completa de medios con slug, sitemap, filtro, artículos y años, y canales de YouTube (generada) |
 | `sitemaps/README.md` | Resumen del catálogo por medio (generada) |
 | `sitemaps/_manifest.json` | `ultima_sync`, artículos y años por medio (generada) |
 | `TAREAS/tareas_sitemap.md` | Estado de cada sitio de la watchlist: ✅ / 🟡 / 🔒 / ⬜ (generada) |
+| `scripts/sitemaps/jsonl.mjs` | Formato JSONL: `JSONL_RE`, `listJsonlFiles`, `shardedYears`, `bucketKeyFor`, `entryTitle`, `writeFileAtomic`, `readCatalogIndex` |
 | `scripts/sitemaps/media.mjs` | Config de cada medio, con el porqué de cada `includeRe` |
 | `scripts/sitemaps/channels.mjs` | Registro `CHANNELS` de canales YouTube (no van en `MEDIA`) |
 | `scripts/sitemaps/paths.mjs` | `medioDir(slug)`: resuelve `websites/` vs `youtube_channels/` |
@@ -618,7 +642,7 @@ Los descartes de sitios de la watchlist están en `SIN_SITEMAP`
 | --- | --- |
 | `pnpm run sitemaps-probe -- <dominio>...` | Sondea candidatos: parsea el `robots.txt`, prueba los endpoints estándar, cuenta `<loc>`, reconoce el CMS y **avisa si el dominio ya está en `MEDIA` o ya fue descartado**, con el slug o el motivo. Sale con código ≠ 0 si hay conflicto |
 | `node .agents/skills/sitemaps/scripts/check-fechas.mjs [slug...]` | Audita que la fecha guardada de cada artículo sea la de su URL, en todos los medios con `locDateRe` (o los slugs indicados). Es la forma objetiva de detectar las dos fallas de fecha silenciosas: `lastmod` de migración y desfase D+1 por huso horario. 100% de coincidencia es lo esperado; si falla, el arreglo casi siempre es `locDateRe` o `preferLocDate` + `--replace` |
-| `node .agents/skills/sitemaps/scripts/check-markdown.mjs [<archivo.md>...]` | Revisa los markdown **generados** contra las reglas de markdownlint que marca el VS Code: MD058/MD022 (tablas y encabezados sin línea en blanco alrededor), MD033 (el `<lastmod>` de un motivo de `SIN_SITEMAP` se interpreta como etiqueta HTML), MD034 (URL desnuda), MD012. Sin argumentos revisa `TAREAS/tareas_sitemap.md`, `sitemaps/MEDIOS.md` y `sitemaps/README.md` |
+| `node .agents/skills/sitemaps/scripts/check-markdown.mjs [<archivo.md>...]` | Revisa los markdown **generados** contra las reglas de markdownlint que marca el VS Code: MD058/MD022 (tablas y encabezados sin línea en blanco alrededor), MD033 (el `<lastmod>` de un motivo de `SIN_SITEMAP` se interpreta como etiqueta HTML), MD034 (URL desnuda), MD012. Sin argumentos revisa `TAREAS/tareas_sitemap.md` y `sitemaps/README.md` |
 | `node .agents/skills/sitemaps/scripts/report-awesome.mjs --verificar` | Cruce en las **dos direcciones** con awesome-chilean-rss: qué sitios del repo la bitácora todavía no evaluó, y qué medios del catálogo o citados en `src/content/sources/*.md` el repo no lista. Con `--verificar` busca `/feed/`, `/rss/`, `/rss.xml`, `/feed/atom.xml`… en cada candidato y separa los que responden con un feed real de los que no. Genera el reporte para devolver al repo (`--out`). Usa el clon hermano `../awesome-chilean-rss` o `--fuente <dir>` |
 
 Los tres son de solo lectura: no escriben nada en el repo.

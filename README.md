@@ -32,7 +32,7 @@ Base de conocimiento estática sobre eventos de gobierno en Chile. Astro 7 + Tai
 - `src/lib/` — `registry.ts`, `queries.ts`, `extractEntities.ts`, `remarkWikiLinks.mjs`, `cabinet.ts`, etc.
 - `src/components/` / `src/pages/` / `src/layouts/` — UI y rutas (`/`, `/events`, `/people`, `/gabinete`, `/sueldos`, `/llm.txt`).
 - `.agents/skills/*/SKILL.md` — guías modulares por dominio (contenido, reglas, frontend, datos, build, gabinete, sitemaps, fuentes gubernamentales, redes, backup, tools).
-- `sitemaps/` — `*.jsonl` (gitignored), `.cache/` (XML), `_manifest.json`, `README.md`, `MEDIOS.md`.
+- `sitemaps/` — `*.jsonl` (gitignored), `.cache/` (XML), `_manifest.json`, `README.md`.
 - `scripts/` — `validate/validate.mjs` + `generate/` + `sitemaps/sync.mjs` + `extract/add-source.mjs` + `backup/backup.mjs` + `lib/` (ver `scripts/README.md`).
 - `TAREAS/` — pendientes `PENDIENTES/YYYY.md` + `SEGUIMIENTO/YYYY.md` y `SEGUIMIENTO_INDEX.md` (anti recency bias).
 
@@ -49,8 +49,8 @@ Usa **pnpm** (no npm). `pnpm install` primero.
 - `pnpm run add-source -- <URL>` — genera `src/content/sources/<id>.md` (flags: `--append` crea `.md` sin colisión, `--catalog-only`, `--search <texto>` con `--medio`/`--fecha`).
 - `pnpm run sitemaps-sync -- <medio>` — sincroniza catálogo desde sitemaps públicos.
 - `pnpm run sitemaps-resync` — merge incremental diario + regenera índice y backup.
-- `pnpm run sitemaps-index` — regenera `sitemaps/README.md` + `sitemaps/MEDIOS.md` (tablas para editores).
-- `pnpm run sitemaps-backup` — empaqueta `sitemaps/sitemaps.gvault` (compacto lossless + Brotli, ~357MB → ~56MB; `--chunk-size 45` parte en `part1/2`).
+- `pnpm run sitemaps-index` — regenera `sitemaps/README.md` (resumen + tabla por medio) e `INDEX.jsonl`.
+- `pnpm run sitemaps-backup` — empaqueta `sitemaps/sitemaps.gvault` (compacto lossless + Brotli; `--chunk-size 45` lo parte en `part1/2`).
 - `pnpm run backup` — respaldo `.light.gvault` en `public/backup/` (commiteado).
 - `pnpm run verify -- <archivo.gvault>` / `pnpm run restore -- <archivo.gvault> --dest <ruta>` — verifica/restaura.
 - `node scripts/validate/validate-fuentes.mjs` — valida URLs de `.agents/skills/fuentes-gubernamentales/SKILL.md`.
@@ -119,7 +119,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 1. Revisa `AGENTS.md` y `.agents/skills/content-model/SKILL.md#plantilla-copiable`.
 2. Crea `src/content/events/YYYY/MM/YYYYMMDD-N.md` (N secuencial) copiando plantilla de `content-model`.
 3. Agrega entidades/fuentes/temas en `src/content/people|organizations|cifras|topics|sources/*.md` o `src/data/colectivos.yaml|sectores.yaml` si faltan.
-4. Consulta `sitemaps/MEDIOS.md` y `rg -uu` antes de buscar en web; prioriza fuente oficial.
+4. Consulta `sitemaps/README.md` y `rg -uu` antes de buscar en web; prioriza fuente oficial.
 5. Ejecuta `pnpm run validate` y `pnpm run build` antes de PR.
 
 ## Recursos adicionales
@@ -128,29 +128,29 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - `AGENTS.md` — flujo interno y reglas.
 - `EVENTS_INDEX.md` — índice auto-generado (y `README.md` › Estadísticas del vault).
 - `.agents/skills/` — guías modulares.
-- `sitemaps/README.md` / `MEDIOS.md` — catálogo para editores.
+- `sitemaps/README.md` — catálogo para editores (resumen, tabla por medio y canales).
 
 <!-- AUTO-GENERATED:ESTADISTICAS:START -->
 ## Estadísticas del vault
 
 > Generado por `pnpm run generate-index` (no editar a mano). Para el índice por evento ver `EVENTS_INDEX.md`.
 
-**Total de eventos:** 2452
+**Total de eventos:** 2497
 
-**Cobertura de fuentes:** 1990 de 2452 eventos con 3+ fuentes (462 requieren más fuentes para reducir sesgo)
+**Cobertura de fuentes:** 2035 de 2497 eventos con 3+ fuentes (462 requieren más fuentes para reducir sesgo)
 
 **Eventos por año:**
-- 2026: 1944
+- 2026: 1986
 - 2025: 112
 - 2024: 49
 - 2023: 41
 - 2022: 41
 - 2021: 27
 - 2020: 58
-- 2019: 66
-- 2018: 7
+- 2019: 67
+- 2018: 8
 - 2017: 2
-- 2016: 6
+- 2016: 7
 - 2015: 11
 - 2014: 8
 - 2013: 4
@@ -190,34 +190,34 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - 1921: 1
 
 **Temas más frecuentes (Top 10):**
-- Politica (855)
-- Justicia (708)
-- Economia (546)
+- Politica (868)
+- Justicia (715)
+- Economia (552)
 - Defensa y seguridad (384)
-- Gobierno y gestion presidencial (365)
-- Derechos humanos (327)
-- Administración pública (286)
-- Proceso legislativo (249)
-- Relaciones internacionales (214)
+- Gobierno y gestion presidencial (380)
+- Derechos humanos (328)
+- Administración pública (288)
+- Proceso legislativo (256)
+- Relaciones internacionales (215)
 - Finanzas publicas (203)
 
 **Tipos de eventos más frecuentes (Top 10):**
-- accion (574)
-- declaracion (348)
-- investigacion (303)
-- reaccion (217)
+- accion (583)
+- declaracion (360)
+- investigacion (308)
+- reaccion (221)
 - resultado (216)
-- publicacion (201)
-- anuncio (167)
+- publicacion (209)
+- anuncio (168)
 - fallo_judicial (160)
 - entrevista (73)
-- votacion (57)
+- votacion (60)
 
 **Entidades registradas:**
-- Personas: 3213
-- Organizaciones: 2036
+- Personas: 3217
+- Organizaciones: 2049
 - Cifras: 46
-- Fuentes: 17167
+- Fuentes: 17646
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 

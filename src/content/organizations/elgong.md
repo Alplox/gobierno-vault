@@ -1,5 +1,7 @@
 ---
-nombre: El Gong Araucanía
+nombre: El Gong
 tipo: medio_comunicacion
-notas: Medio digital de La Araucanía.
+pais: Chile
+aliases: [El Gong Araucanía]
+notas: Medio digital chileno (elgong.cl), con edición en La Araucanía.
 ---

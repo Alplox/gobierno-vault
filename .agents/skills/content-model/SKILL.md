@@ -200,6 +200,7 @@ El body es narrativa factual, no bitácora de decisiones del editor. **Nunca** i
 - Secciones o párrafos que expliquen por qué se agregaron o no se agregaron fuentes ("No se agregan como fuentes...", "complementarios por definición", "Matiz sobre sesgo y cobertura", "reduce el riesgo de reinterpretación", "medio con línea editorial... para contrastar sesgo", "Validación cruzada" como sección que justifica selección de fuentes).
 - Justificaciones sobre la selección de fuentes, cobertura o sesgo percibido.
 - Auto-referencia al proceso de edición ("este evento documenta X para reducir sesgo").
+- Notas sobre errores de transcripción, OCR o audio ya corregidos ("la transcripción dice X, pero el nombre es Y"): se escribe el dato correcto y se omite el error del insumo.
 
 La decisión de incluir o no una fuente y su justificación va al **resumen que se entrega al usuario** (quien redacta el mensaje de commit — el agente nunca commitea), a `TAREAS/` (si queda pendiente) o a la discusión de PR, nunca al body del evento. Si un medio replica el matiz oficial, se reporta el hecho ("[[organizations/eldesconcierto]] replicó el matiz de SERMIG [[sources/...]]"), sin calificar su línea editorial ni teorizar sobre sesgo. Violaciones caen bajo `event-rules.md:13` y `scripts/validate/validate.mjs` (patrón `nota editorial`).
 

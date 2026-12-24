@@ -13,7 +13,6 @@
 | Recepción internacional del estallido en Reddit/redes: hilo r/AskTheWorld sobre cómo otros países cubrieron el 18-O | 2025-11 | debate | ⬜ (fuente complementaria de opinión; no es dato verificable por sí sola) |
 | Controversia racial de la Copa América 1916: Chile protesta por los jugadores uruguayos Gradín y Delgado como "futbolistas africanos ilegales" | 1916-07 | reaccion | ⬜ (caso deportivo/histórico, fuera del foco político; registrar solo si se amplía la cobertura histórica) |
 | Vales Reto Orellana (24) baleada por un carabinero frente a una estación de Metro el día del estallido | 2019-10-18 | accion | ⬜ (fuente: estallosonico.com no-olvidamos) |
-| Presidenta Piñera sorprendido en pizzería de Vitacura mientras Santiago ardía (día 0) | 2019-10-18 | accion | ⬜ |
 | Muerte de Jorge Morales (23), hincha de Colo-Colo, atropesado por camión de Carabineros tras el partido en el Estadio Monumental | 2020-01-29 | accion | ⬜ (fuente: estallidosocial.com no-olvidamos) |
 | Muerte de Ariel Moreno (24) por disparo en la cabeza en Padre José | 2020-01-31 | accion | ⬜ (fuente: estallidosocial.com no-olvida) |
 | Manifestación masiva "Nunca más sin nosotras" por el 8M en el contexto del estallido | 2020-03-08 | accion | ⬜ |

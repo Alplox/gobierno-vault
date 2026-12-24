@@ -78,6 +78,23 @@ El wrapper `scripts/social/last30days-search.mjs` aplica por defecto solo `reddi
 7. Verifica cualquier dato factual contra fuente oficial o prensa. Si no se verifica, va a `TAREAS/`, no al body.
 8. Solo después crea/actualiza `src/content/sources/*.md` y el evento siguiendo `data-yaml` + `event-rules`; el JSON de `last30days` nunca se copia ciegamente al body.
 
+### Descubrimiento en plataformas sin backend propio
+
+`last30days` cubre Reddit, X y YouTube. Instagram, TikTok, Threads, Facebook, Telegram, Bluesky y Mastodon no tienen buscador nativo en el vault: se descubren con el motor general y se leen con la cascada.
+
+```bash
+# Descubrir posts por plataforma (expande a site:<dominio>)
+pnpm run search -- "<tema>" --platform instagram,tiktok,threads,facebook,telegram --limit 30
+
+# YouTube nativo (yt-dlp)
+pnpm run search -- "<tema>" --engine youtube --limit 15
+
+# Leer el post encontrado (y comentarios cuando la plataforma los expone)
+pnpm run social-fetch -- <URL> [--comments] [--replies]
+```
+
+Un resultado de búsqueda **no** es una reacción documentada: hay que abrir el post, verificar texto, fecha y métricas, y aplicar las reglas de esta skill. Si el post no se puede leer (login wall), queda como lead en `TAREAS/`, no en el body.
+
 ### Decidir si el hallazgo se integra ahora o queda como lead
 
 - **Mismo hecho de un evento existente:** si la fuente es original, recuperable y aporta una cita, cifra, versión o antecedente pertinente, se procesa **de inmediato** en el evento actual. No se aplaza por tener ya cinco fuentes.

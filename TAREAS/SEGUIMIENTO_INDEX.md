@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 329
+**Total tareas:** 330
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 284 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 285 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 16 · S: 299 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 16 · S: 300 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -310,6 +310,7 @@
 | S-2026-298 | 🟡 | 2026-12-19 | Preslex (Peralillo) | Resolución del sumario sanitario y de la prohibición de funcionamiento; resultado de las cuatro demandas de la empresa de áridos contra Miguel Littin (estado al 19-dic-2026 en `20261219-2`) | `20261219-2` | Origen: <https://www.t13.cl/noticia/nacional/piden-saque-video-cineasta-miguel-littin-enfrenta-recurso-judicial-tras-denunci-18-12-2026> |
 | S-2026-300 | 🟡 | 2026-12-21 | Emergencia Mapocho-Los Bronces | Decisión del Minsal sobre el levantamiento de la prohibición de riego y resultados de laboratorio de suelo y agua en predios agrícolas (23-dic): Campos dice que «no hay daño» al 21-dic pero que puede cambiar; registrar la resolución, los parámetros medidos y la respuesta a los agricultores que reportan pérdidas | `20261220-4` `20261219-1` | Origen: <https://www.t13.cl/noticia/nacional/ministro-campos-por-emergencia-agricola-tras-descargas-rio-mapocho-no-hay-dano-21-12-2026> ; <https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/ministro-campos-si-hay-dano-la-empresa-responsable-debe-responder-y-se-llama-anglo-american.shtml> |
 | S-2026-301 | 🟡 | 2026-12-21 | Emergencia Mapocho-Los Bronces | Mesa de expertos del Ministerio de Minería: primera reunión fijada para el mediodía del 21-dic con Codelco, Antofagasta Minerals, Collahuasi, Sonami, USACH y U. de Chile; al cierre no se localizaron acta ni conclusiones públicas. Registrar participantes efectivos, medidas propuestas y su adopción | `20261219-1` | Origen: <https://www.sernageomin.cl/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos/> ; <https://www.latercera.com/nacional/noticia/autoridades-aumentan-presion-sobre-los-bronces-por-contaminacion-del-rio-mapocho/> |
+| S-2026-302 | ⬜ | 2026-12-22 | Emergencia Mapocho-Los Bronces | Moción de De Urresti, Ibáñez, Astudillo, Pascual y Celis que exige revisión periódica de la RCA de faenas mineras: registrar boletín, comisión de destino, informe técnico, votaciones y eventual ley | `20261222-10` | Origen: <https://g5noticias.cl/2026/12/22/los-bronces-de-urresti-e-ibanez-presentan-proyecto-para-que-mineras-actualicen-sus-permisos-y-pidel-al-gobierno-frenar-el-debilitamiento-ambiental/> ; <https://www.latercera.com/politica/noticia/el-despliegue-de-ministros-sectoriales-en-el-congreso-el-control-de-danos-a-nivel-legislativo-por-el-derrame-de-los-bronces> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Manual de Carabineros / gas CS: quedó pendiente de verificar si el manual fue usado como referencia en las querellas ... | — | Origen: <https://example.com/pendiente-revisar> |

@@ -1,13 +1,13 @@
 {
   "version": 1,
   "descripcion": "Catálogo de artículos de prensa extraído de los sitemaps de cada medio. Cada línea JSONL: {u: url, d: fecha ISO, t: título (si existe), s: fuente del título}. Título derivado del slug solo si el sitemap no lo provee.",
-  "actualizado": "2026-12-19T19:03:36.093Z",
+  "actualizado": "2026-12-21T23:25:09.930Z",
   "medios": {
     "cooperativa": {
       "nombre": "Cooperativa",
-      "ultima_sync": "2026-12-19T18:55:10.268Z",
-      "articulos": 6310,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-21T23:24:34.394Z",
+      "articulos": 7312,
+      "nuevos": 1002,
       "años": 1
     },
     "elclarin": {
@@ -19,7 +19,7 @@
     },
     "biobiochile": {
       "nombre": "Radio Bío Bío",
-      "ultima_sync": "2026-12-19T18:55:12.778Z",
+      "ultima_sync": "2026-12-21T23:25:09.930Z",
       "articulos": 1183792,
       "nuevos": 0,
       "años": 18
@@ -138,9 +138,9 @@
     },
     "eldesconcierto": {
       "nombre": "El Desconcierto",
-      "ultima_sync": "2026-12-19T18:55:56.951Z",
-      "articulos": 541,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-21T23:24:22.162Z",
+      "articulos": 584,
+      "nuevos": 43,
       "años": 1
     },
     "df": {

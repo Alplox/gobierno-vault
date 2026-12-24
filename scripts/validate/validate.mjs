@@ -152,8 +152,9 @@ const WHITELIST_MEDIOS_LIST = [
   'Imgur',
   // Espejo de posts de X: conserva el texto de posts eliminados cuando el original ya no existe
   'Collector (espejo de posts de X)',
-  // Subreddits distintos de r/chile: el org `reddit` es específico de r/chile;
-  // los demás subreddits quedan como plataforma complementaria en la lista blanca.
+  // Subreddits sin ficha propia: `reddit` es la plataforma y cada subreddit
+  // documentado tiene su org (reddit_chile, reddit_republicadechile…); el resto
+  // queda como emisor complementario en la lista blanca.
   'Reddit (r/DataHoarder)',
   'Reddit r/iamatotalpieceofshit',
   'Towards Data Science (Medium)',
@@ -169,6 +170,8 @@ const WHITELIST_MEDIOS_LIST = [
   'CAF (Banco de Desarrollo de América Latina y el Caribe)',
   // Medio regional sin ficha propia; citado solo en el evento 20261029-12
   'RedHoy',
+  // Sitio personal de análisis ciudadano; el autor es anónimo y no tiene ficha.
+  'Mapocho Verde (análisis ciudadano)',
 ];
 const WHITELIST_MEDIOS = new Set(WHITELIST_MEDIOS_LIST);
 
@@ -476,6 +479,8 @@ for (const d of sectoresDupes) {
   errors++;
 }
 
+const eventosBajoMinimo = [];
+const relacionesPorEvento = new Map();
 for (const file of allFiles) {
   const content = readFileSync(file, 'utf8');
   const eventId = eventIdFromPath(file);
@@ -501,15 +506,20 @@ for (const file of allFiles) {
 
   // Validate relaciones
   if (fm.relaciones && typeof fm.relaciones === 'object') {
+    const propios = new Set();
     for (const [tipo, targets] of Object.entries(fm.relaciones)) {
       const ids = Array.isArray(targets) ? targets : [targets];
       for (const id of ids) {
-        if (typeof id === 'string' && !allEventIds.has(id) && !allEventBasenames.has(id)) {
-          console.error(`✖ relacion "${tipo}: ${id}" no existe → ${eventId}`);
-          errors++;
+        if (typeof id === 'string') {
+          propios.add(id);
+          if (!allEventIds.has(id) && !allEventBasenames.has(id)) {
+            console.error(`✖ relacion "${tipo}: ${id}" no existe → ${eventId}`);
+            errors++;
+          }
         }
       }
     }
+    relacionesPorEvento.set(eventId.split('/').pop(), propios);
   }
 
   // Wikilinks del body: replica la resolucion de remarkWikiLinks.mjs (que corre
@@ -572,6 +582,16 @@ for (const file of allFiles) {
     } else {
       console.warn(`⚠ ${msg}`);
     }
+  }
+
+  // Mínimo editorial de 5 fuentes de medios distintos: las fuentes viven en el
+  // body (wikilinks), así que no lo puede exigir el esquema. Se acumula y se
+  // reporta agregado al final: aviso, no error (hay backlog histórico).
+  const fuentesCitadas = new Set(
+    [...noCode.matchAll(/\[\[(?:sources?)\/([A-Za-z0-9_.-]+)/g)].map((m) => m[1]),
+  );
+  if (fuentesCitadas.size < 5) {
+    eventosBajoMinimo.push({ eventId, n: fuentesCitadas.size, year: eventId.slice(0, 4) });
   }
 
   // Regla AGENTS.md n.º 8: toda mención de una persona en el body debe llevar
@@ -662,6 +682,31 @@ for (const file of allFiles) {
       }
     }
   }
+}
+
+// Relaciones declaradas en ambas direcciones (A→B y B→A): el timeline ya las
+// deduplica, pero la convención es declararlas una sola vez. También es un
+// conflicto semántico típico cuando dos ramas editan archivos distintos del
+// mismo par: cada PR pasa solo, juntos duplican.
+const reciprocos = [];
+for (const [id, targets] of relacionesPorEvento) {
+  for (const target of targets) {
+    if (id < target && relacionesPorEvento.get(target)?.has(id)) reciprocos.push(`${id} ↔ ${target}`);
+  }
+}
+if (reciprocos.length) {
+  console.warn(`⚠ ${reciprocos.length} par(es) de eventos con relación en ambas direcciones (dejar una sola): ${reciprocos.slice(0, 10).join(', ')}${reciprocos.length > 10 ? ' …' : ''}`);
+}
+
+// Mínimo de fuentes: un solo aviso agregado, nunca una línea por evento.
+if (eventosBajoMinimo.length) {
+  const porAnio = {};
+  for (const e of eventosBajoMinimo) porAnio[e.year] = (porAnio[e.year] || 0) + 1;
+  const anios = Object.entries(porAnio).sort().map(([y, n]) => `${y}: ${n}`).join(', ');
+  const ejemplos = eventosBajoMinimo.slice(0, 10).map((e) => `${e.eventId} (${e.n})`).join(', ');
+  console.warn(`⚠ ${eventosBajoMinimo.length} evento(s) con menos de 5 fuentes distintas citadas (${anios})`);
+  console.warn(`  ejemplos: ${ejemplos}${eventosBajoMinimo.length > 10 ? ' …' : ''}`);
+  console.warn('  Antes de cerrar una búsqueda: .agents/skills/event-rules/SKILL.md → "Barrido antes de cerrar la búsqueda".');
 }
 
 // Anti-duplicados: aviso informativo, NO cuenta como error (rompería el build

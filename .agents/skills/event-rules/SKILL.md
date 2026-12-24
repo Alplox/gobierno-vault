@@ -10,7 +10,7 @@ description: Reglas de creación y validación de eventos, checklist de 16 regla
 
 ## Checklist de 16 reglas
 
-1. **Archivos:** `src/content/events/YYYY/MM/YYYYMMDD-N.md` — `N` secuencial del día.
+1. **Archivos:** `src/content/events/YYYY/MM/YYYYMMDD-N.md` — `N` secuencial del día. Asignación: `pnpm run new-event -- "<titulo>" --tema ...` (mira `origin/main` + working tree + `TAREAS/`). Colisión entre ramas: `pnpm run renumber-event -- <viejo> <nuevo>` renombra y actualiza todas las referencias.
 2. **Frontmatter:** todos requeridos excepto `etiquetas`, `impacto`, `relaciones`.
 3. **`tema`:** IDs de `src/content/topics/*.md`; si falta, agregarlo.
 4. **`etiquetas`:** strings libres.
@@ -22,7 +22,7 @@ description: Reglas de creación y validación de eventos, checklist de 16 regla
 10. **URLs de fuentes:** nunca raíz/dominio; siempre URL completa del artículo. Si paywall sin URL exacta, usa secundaria que cite original + `notas` en YAML. Para paywall usar mirrors de `tools.md`. **Prioriza fuente gubernamental directa antes que prensa** — ver `.agents/skills/fuentes-gubernamentales/SKILL.md` (skill) para reducir sesgo.
 11. **Personas/orgs nuevas:** agregar a `src/content/people/*.md` o `src/content/organizations/*.md`.
 12. **Cifras nuevas:** agregar a `src/content/cifras/*.md` **solo si son de carácter nacional/pais** (series INE/BCN/gobierno, presupuesto nacional, votaciones del Congreso). Cifras regionales/municipales/locales van como valor en prosa con su fuente inline, nunca `[[cifras/...]]` ni a `src/content/cifras/`.
-13. **Prohibido notas de editor en body:** no dejar `Nota de verificación`, `ver TAREAS*`, `para seguimiento`, `pendiente de validación`, `pendiente el desenlace`, **ni contenido meta-editorial sobre decisiones de edición** (`Matiz sobre sesgo`, `No se agregan como fuentes`, `complementarios por definición`, `reduce el riesgo de reinterpretación`, `medio con línea editorial... para contrastar sesgo`, `ilustran polarización pero no aportan dato`, `Validación cruzada` como sección que justifica selección de fuentes) como justificación en body). El body solo contiene hechos; cross-refs `[[events/ID]]` sí válidos (wikilink explícito, no `(ver evento X)`). Lo pendiente o la justificación de por qué se incluyó/excluyó una fuente va a `TAREAS/` con `⬜`/`🟡` o al resumen que se entrega al usuario (él redacta el commit — el agente nunca commitea), nunca al evento. `scripts/validate/validate.mjs` hace fallar el build si detecta el patrón (ver `content-model.md` → Prohibido contenido meta-editorial). Excepción: eventos-tracker diseñados (ej. `20250822-1`).
+13. **Prohibido notas de editor en body:** no dejar `Nota de verificación`, `ver TAREAS*`, `para seguimiento`, `pendiente de validación`, `pendiente el desenlace`, `la transcripción dice X pero el nombre es Y` (si un insumo traía un error de transcripción, OCR o audio y se corrigió, se escribe el dato correcto y se omite el error del insumo), **ni contenido meta-editorial sobre decisiones de edición** (`Matiz sobre sesgo`, `No se agregan como fuentes`, `complementarios por definición`, `reduce el riesgo de reinterpretación`, `medio con línea editorial... para contrastar sesgo`, `ilustran polarización pero no aportan dato`, `Validación cruzada` como sección que justifica selección de fuentes) como justificación en body). El body solo contiene hechos; cross-refs `[[events/ID]]` sí válidos (wikilink explícito, no `(ver evento X)`). Lo pendiente o la justificación de por qué se incluyó/excluyó una fuente va a `TAREAS/` con `⬜`/`🟡` o al resumen que se entrega al usuario (él redacta el commit — el agente nunca commitea), nunca al evento. `scripts/validate/validate.mjs` hace fallar el build si detecta el patrón (ver `content-model.md` → Prohibido contenido meta-editorial). Excepción: eventos-tracker diseñados (ej. `20250822-1`).
 14. **Consultar catálogo sitemaps ANTES de buscar en web** para medios con sitemap local (ver `sitemaps.md`). Buscar con `rg -i --no-heading -uu '<términos>' sitemaps/<slug>/` o `rg -i -uu -g '*.jsonl' '<términos>' sitemaps`. Entrega URL+fecha (+título si news-sitemap). Luego leer URL con `read_url`/mirrors. El catálogo no trae el cuerpo.
 15. **Cifras en disputa:** párrafo + tabla comparativa (ver `content-model.md`).
 16. **Votaciones:** conteos con fuente oficial Senado/Cámara + `[[cifras/...]]` (ver `content-model.md`).
@@ -54,6 +54,18 @@ Sí válido: preposición o cargo que NO está en el nombre (`del [[organization
 - **Fuente directa primero:** antes de prensa privada, intenta la fuente gubernamental que genera el dato (Presidencia, ministerio, BCN, Cámara/Senado, servicio). Ver `.agents/skills/fuentes-gubernamentales/SKILL.md` — tablas por ministerio/servicio/legislativo con URLs y notas de uso.
 - **URLs bare (MD034):** en prosa Markdown los URLs sueltos van envueltos `<https://...>` (los de `[](...)` y `<...>` quedan como están). En frontmatter YAML **sin** `<>` (`fuente: <https://...>` — rompe `validate`). Fix en lote idempotente: `node scripts/validate/fix-md034.mjs` (salta frontmatter y code blocks).
 
+## Barrido antes de cerrar la búsqueda (regla de parada)
+
+"5 fuentes de medios distintos" es piso, no meta. Antes de dar por cerrada la búsqueda de un evento, correr este barrido y reportar en el resumen al usuario qué devolvió cada paso (el evento no lleva meta-notas, regla 13):
+
+1. **Catálogo de sitemaps** (prensa ya catalogada): `rg -i --no-heading -uu -g '*.jsonl' '<términos>' sitemaps` o `sitemaps/websites/<medio>/`. Sin `-uu` devuelve 0 en silencio.
+2. **`news-search`** (prensa no catalogada o reciente): `pnpm run news-search -- "<query>" --from AAAA-MM-DD --to AAAA-MM-DD --window 3d`. Sin ventana solo ve ~2 días; un `[SIN RESOLVER]` no es ausencia de cobertura.
+3. **Buscador general**: `pnpm run search -- "<titular o términos>" --limit 15`, y `--site <medio>` cuando el medio no tiene sitemap. Es el escalón cuando el `websearch` del agente no respeta `site:`/`OR`.
+4. **Redes**: `pnpm run search -- "<tema>" --platform reddit,x,instagram,tiktok,threads,facebook,telegram --limit 30` para descubrir; `pnpm run social-search -- "<tema>"` para Reddit/X/YouTube si last30days está instalado; `pnpm run social-fetch -- <URL>` para leer el post. Un post de red social nunca es fuente única de un hecho.
+5. **Fuente gubernamental directa** (si el hecho la tiene): Presidencia, ministerio, BCN, Cámara/Senado, servicio. Ver `fuentes-gubernamentales`.
+
+Cierre: cada candidato descartado del barrido debe tener un motivo de la lista cerrada de abajo, verificado con fetch del cuerpo. `pnpm run validate` avisa (⚠, no error) cuántos eventos citan <5 fuentes distintas: es una señal para revisar, no un bloqueo.
+
 ## Máximo de fuentes — agotar antes de descartar
 
 5 fuentes de medios distintos es el **mínimo, no el techo**. Ante un evento con cobertura amplia, agregar TODAS las que coincidan con el body. La redundancia NO es motivo de descarte: cada fuente extra es (1) una opción más para validar datos y (2) un punto de vista más para el carácter objetivo del hecho. **El estado por defecto de todo candidato del catálogo es INCLUIR**; se excluye solo por un motivo de la lista cerrada de abajo, verificado con fetch previo. Llegar a 5 no cierra la búsqueda.
@@ -74,6 +86,27 @@ Sí válido: preposición o cargo que NO está en el nombre (`del [[organization
 
 - Un episodio internacional sin acción, política o efecto chileno sustantivo no se registra como evento independiente por cada ataque, anuncio o escalada. Integra su cronología, hechos y límites en el evento chileno de contexto que explique la relación (por ejemplo, energía, comercio exterior o navegación); evita una cascada de eventos internacionales sin valor añadido para Chile.
 - Un hilo o post que formula una opinión, tesis o pronóstico no constituye por sí solo una noticia ni una tarea de seguimiento. Puede aparecer como reacción o referencia en un evento cercano, con sus afirmaciones separadas de los hechos verificados; no crear un evento independiente sólo para alojarlo.
+
+### Formato de reacciones en eventos
+
+Al sumar reacciones de redes a un evento, abrir primero su sección `## Reacciones comunitarias` y copiar el formato que ya usa (blockquote o lista), en vez de crear uno nuevo.
+
+- **Una reacción es una cita textual**, no una paráfrasis. Prohibido resumir el hilo en una frase con las citas metidas entre paréntesis: cada comentario va en su propio blockquote o ítem.
+- **Atribución obligatoria** en la misma entrada: Reddit `(u/usuario, N puntos)`; X y YouTube `(@usuario, N me gusta)`. Si no hay puntaje visible, decirlo.
+- El lead-in nombra la plataforma o subreddit (`r/chile`, `r/RepublicadeChile`, X) y cita `[[sources/...]]` con la URL del hilo o post. **Cada entrada conserva además su propio permalink** cuando la plataforma lo expone (Reddit: URL del comentario; X: URL de la respuesta; YouTube: URL del video con marca de tiempo si aplica), para que la reacción siga siendo recuperable aunque el hilo original se borre o cambie: la URL del hilo en `sources/` no reemplaza el permalink individual. Si no hay permalink, anotar la fecha y el contexto exacto para poder buscarla en caché o en páginas que la repliquen.
+- Ordenar por puntaje cuando la sección existente lo hace, y conservar su mezcla de negritas, comillas y saltos.
+- Si solo se necesita la idea y no la cita, no es una reacción: va como contexto en prosa fuera de la sección.
+
+Incorrecto: `un comentario lamentó la impunidad y preguntó si la multa cubrirá el daño (u/ibmtlx, 80 puntos); otro ironizó sobre el reciclaje (u/PinguinoTek26, 159 puntos)`.
+
+Correcto:
+
+```markdown
+En el hilo del meme [[sources/reddit-...]]:
+
+- «Yo botando el aceite en los puntos de recolección. Una minera random» ([u/PinguinoTek26](https://www.reddit.com/r/chile/comments/1yq87x5/comment/19ugmbjtvqt1h/), 159 puntos).
+- «lo que más molesta de esto es la impunidad con la cual funciona todo» ([u/ibmtlx](https://www.reddit.com/r/chile/comments/1yq87x5/comment/19ugo983fp9qa/), 80 puntos).
+```
 
 ## TAREAS — bitácora de pendientes anti recency bias
 

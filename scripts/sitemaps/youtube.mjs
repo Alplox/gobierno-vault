@@ -34,6 +34,7 @@ import { spawnSync, spawn } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { medioDir as catalogDir } from './paths.mjs';
+import { writeFileAtomic } from './jsonl.mjs';
 
 export function isYoutubeConf(conf) {
   return conf?.tipo === 'youtube';
@@ -141,7 +142,7 @@ function writeYears(medioDir, years, yearKeys) {
     const list = [...years[year].values()]
       .sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : a.u.localeCompare(b.u)));
     const lines = list.map((e) => JSON.stringify(e));
-    writeFileSync(join(medioDir, `${year}.jsonl`), lines.join('\n') + (lines.length ? '\n' : ''), 'utf8');
+    writeFileAtomic(join(medioDir, `${year}.jsonl`), lines.join('\n') + (lines.length ? '\n' : ''));
     written += lines.length;
   }
   return written;

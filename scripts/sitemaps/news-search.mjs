@@ -24,9 +24,12 @@ import { fileURLToPath } from 'node:url';
 import { normalizeUrlForMatch } from '../extract/add-source.mjs';
 import { MEDIA } from './media.mjs';
 import { medioDir } from './paths.mjs';
+import { listJsonlFiles, readCatalogIndex, entryTitle } from './jsonl.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SOURCES_DIR = join(ROOT, 'src', 'content', 'sources');
+// Prefiltro por archivo (puede no existir: entonces se escanea todo).
+const CATALOG_INDEX = readCatalogIndex(join(ROOT, 'sitemaps', 'INDEX.jsonl'));
 
 const GN_RSS = 'https://news.google.com/rss/search';
 const GN_ARTICLE_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36';
@@ -170,28 +173,32 @@ function slugForDomain(domain) {
 
 // Cache de entradas del catálogo por slug+año.
 const catalogCache = new Map();
-function catalogEntries(slug, years) {
+function catalogEntries(slug, years, fecha = null) {
   const out = [];
   const dir = medioDir(slug);
   if (!existsSync(dir)) return out;
-  for (const y of years) {
-    const key = `${slug}/${y}`;
+  const wanted = new Set(years);
+  for (const file of listJsonlFiles(dir)) {
+    if (!wanted.has(file.year)) continue;
+    if (fecha && CATALOG_INDEX) {
+      const meta = CATALOG_INDEX.get(`websites/${slug}/${file.name}`);
+      if (meta && meta.min && meta.max && (fecha < meta.min || fecha > meta.max)) continue;
+    }
+    const key = `${slug}/${file.name}`;
     if (!catalogCache.has(key)) {
-      const f = join(dir, `${y}.jsonl`);
       const arr = [];
-      if (existsSync(f)) {
-        for (const line of readFileSync(f, 'utf8').split('\n')) {
-          if (!line.trim()) continue;
-          try {
-            const e = JSON.parse(line);
-            if (e.u) arr.push({ u: e.u, t: normTitle(e.t || ''), news: e.s === 'news' });
-          } catch { /* línea mala */ }
-        }
+      for (const line of readFileSync(join(dir, file.name), 'utf8').split('\n')) {
+        if (!line.trim()) continue;
+        try {
+          const e = JSON.parse(line);
+          if (e.u) arr.push({ u: e.u, t: normTitle(entryTitle(e)), news: e.s === 'news' });
+        } catch { /* línea mala */ }
       }
       catalogCache.set(key, arr);
-    }      // push(...) con spread explota (stack overflow) en JSONL grandes;
-      // loop plano en su lugar.
-      for (const e of catalogCache.get(key)) out.push(e);
+    }
+    // push(...) con spread explota (stack overflow) en JSONL grandes;
+    // loop plano en su lugar.
+    for (const e of catalogCache.get(key)) out.push(e);
   }
   return out;
 }
@@ -206,14 +213,14 @@ function resolveInCatalog(item) {
   const years = new Set([String(new Date().getUTCFullYear())]);
   if (item.fecha) years.add(item.fecha.slice(0, 4));
   const cands = [];
-  for (const e of catalogEntries(slug, [...years])) {
+  for (const e of catalogEntries(slug, [...years], item.fecha)) {
     if (!e.t || e.t.length < 15) continue;
     if (nt.includes(e.t) || e.t.includes(nt)) cands.push(e);
   }
   if (!cands.length) {
     // Fallback: overlap de palabras significativas (>=5 palabras de 4+ letras).
     const words = new Set(nt.split(' ').filter((w) => w.length >= 4));
-    for (const e of catalogEntries(slug, [...years])) {
+    for (const e of catalogEntries(slug, [...years], item.fecha)) {
       const ew = e.t.split(' ').filter((w) => w.length >= 4);
       const hit = ew.filter((w) => words.has(w)).length;
       if (hit >= 5 && hit / Math.max(1, ew.length) >= 0.5) cands.push(e);
