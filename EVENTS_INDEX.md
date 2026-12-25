@@ -2301,6 +2301,7 @@
 - [2026/11/20261125-6 - La comisión investigadora del PAE aprueba su informe final por 7 votos a favor y 5 en contra sin consenso](src/content/events/2026/11/20261125-6.md) — 7 fuentes
 - [2026/11/20261125-7 - Marcha feminista del 25N en Santiago exige la renuncia de Rabat por las rebajas de condena](src/content/events/2026/11/20261125-7.md) — 7 fuentes
 - [2026/11/20261125-8 - Sernageomin reordena la Subdirección Nacional de Geología por resolución exenta y genera rechazo de geólogos](src/content/events/2026/11/20261125-8.md) — 17 fuentes
+- [2026/11/20261125-9 - SMA archiva por segunda vez la denuncia contra el Túnel Los Sulfatos, el mismo día del primer derrame](src/content/events/2026/11/20261125-9.md) — 13 fuentes
 - [2026/11/20261126-1 - Hotuiti Teao pone en duda su respaldo a la AC contra Rabat y anticipa que por ahora se abstiene](src/content/events/2026/11/20261126-1.md) — 12 fuentes
 - [2026/11/20261126-2 - El PNL mantiene abierta la acusación constitucional contra Chomali y acuerda reunirse con la ministra por la hormonización de menores](src/content/events/2026/11/20261126-2.md) — 12 fuentes
 - [2026/11/20261126-3 - CNC: ventas presenciales del comercio en la RM caen 1,5% en octubre y el gremio prevé un cierre 2026 en torno al estancamiento](src/content/events/2026/11/20261126-3.md) — 5 fuentes
@@ -2444,7 +2445,7 @@
 - [2026/12/20261222-13 - Congreso despacha el reajuste del sector público sin IFE para cesantes, con US$12 millones para TVN y prohibición de apuestas online](src/content/events/2026/12/20261222-13.md) — 7 fuentes
 - [2026/12/20261222-14 - Bloomberg Línea y El Ciudadano detallan los dueños de Anglo American y la participación indirecta de Codelco en Los Bronces](src/content/events/2026/12/20261222-14.md) — 8 fuentes
 - [2026/12/20261222-15 - Senado aprueba por unanimidad acuerdo que pide reparación e indemnizaciones por Los Bronces](src/content/events/2026/12/20261222-15.md) — 7 fuentes
-- [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 27 fuentes
+- [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 28 fuentes
 - [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 7 fuentes
 - [2026/12/20261222-4 - Riego cortado en 19 bocatomas y suelos con metales: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 9 fuentes
 - [2026/12/20261222-5 - Dirigentes de San Antonio exigen transparencia y reparación integral por el Maipo mientras Esval asegura agua en norma](src/content/events/2026/12/20261222-5.md) — 8 fuentes
@@ -2455,12 +2456,13 @@
 - [2026/12/20261223-1 - Mujer increpa en inglés al CEO de Anglo American a la salida de la Fiscalía y Carabineros la detiene](src/content/events/2026/12/20261223-1.md) — 9 fuentes
 - [2026/12/20261223-2 - Contraloría instruye fiscalización preventiva nacional de relaves y cauces ante El Niño](src/content/events/2026/12/20261223-2.md) — 5 fuentes
 - [2026/12/20261223-3 - Contraloría inicia procedimiento disciplinario contra Cristián Muga por defensa de Anglo American](src/content/events/2026/12/20261223-3.md) — 12 fuentes
-- [2026/12/20261223-4 - Sernageomin clausura temporalmente Los Bronces por incumplimientos de seguridad](src/content/events/2026/12/20261223-4.md) — 12 fuentes
+- [2026/12/20261223-4 - Sernageomin clausura temporalmente Los Bronces por incumplimientos de seguridad](src/content/events/2026/12/20261223-4.md) — 13 fuentes
 - [2026/12/20261224-1 - Anglo American admite ante la SMA que estima «al ojo» sus descargas al estero San Francisco y que puede errar hasta 25%](src/content/events/2026/12/20261224-1.md) — 8 fuentes
 - [2026/12/20261224-2 - Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado por la contaminación del Mapocho](src/content/events/2026/12/20261224-2.md) — 17 fuentes
 - [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 8 fuentes
 - [2026/12/20261224-4 - Ciclistas protestan frente a la casa del ministro Quiroz, rayan el frontis y detienen a un sujeto disfrazado de Viejo Pascuero](src/content/events/2026/12/20261224-4.md) — 7 fuentes
-- [2026/12/20261224-5 - Minsal pide suspender venta de lechugas del Mapocho tras exceso de cobre y Campos confirma riego con agua contaminada](src/content/events/2026/12/20261224-5.md) — 10 fuentes
+- [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 22 fuentes
+- [2026/12/20261225-1 - Gobierno y DGA desestiman el estudio PUCV-UPLA que halló manganeso sobre la norma en el río Maipo; Mundaca pide alerta sanitaria](src/content/events/2026/12/20261225-1.md) — 25 fuentes
 
 ## 2025
 
@@ -3077,6 +3079,10 @@
 
 - [1969/03/19690309-1 - Desalojo de la toma de Pampa Irigoin en Puerto Montt con 11 pobladores muertos](src/content/events/1969/03/19690309-1.md) — 7 fuentes
 - [1969/10/19691021-1 - Acuartelamiento del Regimiento Tacna encabezado por el general Viaux (Tacnazo)](src/content/events/1969/10/19691021-1.md) — 6 fuentes
+
+## 1965
+
+- [1965/03/19650328-1 - El terremoto de La Ligua de 1965 hace colapsar los tranques de El Soldado y sepulta el campamento El Cobre](src/content/events/1965/03/19650328-1.md) — 8 fuentes
 
 ## 1960
 
