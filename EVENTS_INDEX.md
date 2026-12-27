@@ -2377,7 +2377,7 @@
 - [2026/12/20261215-3 - Republicanos llaman 'Grinch' a Mirosevic por convocar la Comisión de Constitución el 24 de diciembre](src/content/events/2026/12/20261215-3.md) — 11 fuentes
 - [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
 - [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 53 fuentes
-- [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 43 fuentes
+- [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 52 fuentes
 - [2026/12/20261216-4 - PDI detiene en Maipú a Óscar Cruz Basilio, señalado sucesor del líder de Los Pulpos](src/content/events/2026/12/20261216-4.md) — 6 fuentes
 - [2026/12/20261216-5 - PDI allana el Minvu, el Serviu y la Seremi de Valparaíso por investigación de fraude al Fisco contra Iván Poduje](src/content/events/2026/12/20261216-5.md) — 9 fuentes
 - [2026/12/20261216-6 - Corte de Apelaciones de Santiago anula por unanimidad el juicio del caso SQM y ordena repetirlo contra los ocho acusados](src/content/events/2026/12/20261216-6.md) — 5 fuentes
@@ -2414,7 +2414,7 @@
 - [2026/12/20261220-5 - Reportan aportes de Anglo American a Libertad y Desarrollo y el parentesco de Felipe Rau con la ministra Parot](src/content/events/2026/12/20261220-5.md) — 7 fuentes
 - [2026/12/20261220-6 - Toledo atribuye a Anglo American el "único responsable" de la crisis del Mapocho e Ibarra advierte eventuales penas de cárcel](src/content/events/2026/12/20261220-6.md) — 7 fuentes
 - [2026/12/20261220-7 - José De Gregorio responsabiliza a Quiroz del deterioro económico y califica de «disfuncional» al equipo económico](src/content/events/2026/12/20261220-7.md) — 6 fuentes
-- [2026/12/20261220-8 - Ministros quedan en silencio ante pregunta por los derrames y el Gobierno asegura que el agua potable y los alimentos son seguros](src/content/events/2026/12/20261220-8.md) — 45 fuentes
+- [2026/12/20261220-8 - Ministros quedan en silencio ante pregunta por los derrames y el Gobierno asegura que el agua potable y los alimentos son seguros](src/content/events/2026/12/20261220-8.md) — 47 fuentes
 - [2026/12/20261220-9 - 41 alcaldes de la RM exigen extender la paralización de Los Bronces y revisar sus permisos ambientales](src/content/events/2026/12/20261220-9.md) — 9 fuentes
 - [2026/12/20261221-1 - Quiroz anticipa que la crisis de Los Bronces restará 0,2 a 0,3 puntos al PIB en diciembre y enero y dice que Anglo deberá responder si hubo «acciones temerarias»](src/content/events/2026/12/20261221-1.md) — 6 fuentes
 - [2026/12/20261221-10 - Agustín Romero difunde una captura alterada de un post de Mirosevic sobre la sesión del 24 de diciembre](src/content/events/2026/12/20261221-10.md) — 12 fuentes
@@ -2448,7 +2448,7 @@
 - [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 28 fuentes
 - [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 7 fuentes
 - [2026/12/20261222-4 - Riego cortado en 19 bocatomas y suelos con metales: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 9 fuentes
-- [2026/12/20261222-5 - Dirigentes de San Antonio exigen transparencia y reparación integral por el Maipo mientras Esval asegura agua en norma](src/content/events/2026/12/20261222-5.md) — 8 fuentes
+- [2026/12/20261222-5 - Dirigentes de San Antonio exigen transparencia y reparación integral por el Maipo mientras Esval asegura agua en norma](src/content/events/2026/12/20261222-5.md) — 12 fuentes
 - [2026/12/20261222-6 - Bancada PPD-IND presenta proyecto para tipificar el ecocidio y endurecer las penas por delitos ambientales](src/content/events/2026/12/20261222-6.md) — 7 fuentes
 - [2026/12/20261222-7 - El calor vuelve a Santiago: la DMC prevé 28-29 °C en Nochebuena y hasta 33 °C desde el 26, mientras el sur enfrenta lluvias de Navidad](src/content/events/2026/12/20261222-7.md) — 7 fuentes
 - [2026/12/20261222-8 - Aguas Andinas no descarta racionamiento de agua potable: la oferta subió a 4,16 m³/s pero las olas de calor podrían tensionar el sistema](src/content/events/2026/12/20261222-8.md) — 8 fuentes
@@ -2462,6 +2462,7 @@
 - [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 8 fuentes
 - [2026/12/20261224-4 - Ciclistas protestan frente a la casa del ministro Quiroz, rayan el frontis y detienen a un sujeto disfrazado de Viejo Pascuero](src/content/events/2026/12/20261224-4.md) — 7 fuentes
 - [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 22 fuentes
+- [2026/12/20261224-6 - Canal 13 revela informe interno de Minagri con metales sobre la norma en el Mapocho el 11 de diciembre, ocho días antes del cierre de bocatomas](src/content/events/2026/12/20261224-6.md) — 8 fuentes
 - [2026/12/20261225-1 - Gobierno y DGA desestiman el estudio PUCV-UPLA que halló manganeso sobre la norma en el río Maipo; Mundaca pide alerta sanitaria](src/content/events/2026/12/20261225-1.md) — 25 fuentes
 
 ## 2025
