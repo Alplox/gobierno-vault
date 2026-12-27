@@ -135,12 +135,12 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 
 > Generado por `pnpm run generate-index` (no editar a mano). Para el índice por evento ver `EVENTS_INDEX.md`.
 
-**Total de eventos:** 2501
+**Total de eventos:** 2502
 
-**Cobertura de fuentes:** 2039 de 2501 eventos con 3+ fuentes (462 requieren más fuentes para reducir sesgo)
+**Cobertura de fuentes:** 2040 de 2502 eventos con 3+ fuentes (462 requieren más fuentes para reducir sesgo)
 
 **Eventos por año:**
-- 2026: 1989
+- 2026: 1990
 - 2025: 112
 - 2024: 49
 - 2023: 41
@@ -209,7 +209,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - reaccion (221)
 - resultado (217)
 - publicacion (209)
-- anuncio (168)
+- anuncio (169)
 - fallo_judicial (160)
 - entrevista (73)
 - votacion (60)
@@ -218,7 +218,7 @@ Cada skill se auto-actualiza: si tocas su dominio, actualízala en la misma PR (
 - Personas: 3220
 - Organizaciones: 2058
 - Cifras: 46
-- Fuentes: 17723
+- Fuentes: 17731
 - Temas: 82
 <!-- AUTO-GENERATED:ESTADISTICAS:END -->
 

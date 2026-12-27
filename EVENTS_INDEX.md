@@ -2458,12 +2458,13 @@
 - [2026/12/20261223-3 - Contraloría inicia procedimiento disciplinario contra Cristián Muga por defensa de Anglo American](src/content/events/2026/12/20261223-3.md) — 12 fuentes
 - [2026/12/20261223-4 - Sernageomin clausura temporalmente Los Bronces por incumplimientos de seguridad](src/content/events/2026/12/20261223-4.md) — 13 fuentes
 - [2026/12/20261224-1 - Anglo American admite ante la SMA que estima «al ojo» sus descargas al estero San Francisco y que puede errar hasta 25%](src/content/events/2026/12/20261224-1.md) — 8 fuentes
-- [2026/12/20261224-2 - Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado por la contaminación del Mapocho](src/content/events/2026/12/20261224-2.md) — 17 fuentes
+- [2026/12/20261224-2 - Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado por la contaminación del Mapocho](src/content/events/2026/12/20261224-2.md) — 19 fuentes
 - [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 8 fuentes
 - [2026/12/20261224-4 - Ciclistas protestan frente a la casa del ministro Quiroz, rayan el frontis y detienen a un sujeto disfrazado de Viejo Pascuero](src/content/events/2026/12/20261224-4.md) — 7 fuentes
 - [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 22 fuentes
 - [2026/12/20261224-6 - Canal 13 revela informe interno de Minagri con metales sobre la norma en el Mapocho el 11 de diciembre, ocho días antes del cierre de bocatomas](src/content/events/2026/12/20261224-6.md) — 8 fuentes
 - [2026/12/20261225-1 - Gobierno y DGA desestiman el estudio PUCV-UPLA que halló manganeso sobre la norma en el río Maipo; Mundaca pide alerta sanitaria](src/content/events/2026/12/20261225-1.md) — 25 fuentes
+- [2026/12/20261226-1 - Minsal levanta prohibición de lechugas salvo un predio de María Pinto y Gobierno reabre las 19 bocatomas del Mapocho](src/content/events/2026/12/20261226-1.md) — 7 fuentes
 
 ## 2025
 
