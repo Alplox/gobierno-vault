@@ -2434,7 +2434,7 @@
 - [2026/12/20261221-3 - Kast anuncia fuerza de tarea con mineras, exige a Anglo American responder personalmente y pide al CDE acciones judiciales](src/content/events/2026/12/20261221-3.md) — 25 fuentes
 - [2026/12/20261221-4 - Bancadas del PS y el PC presentan denuncias penales por los derrames de Los Bronces e impulsan una comisión investigadora](src/content/events/2026/12/20261221-4.md) — 5 fuentes
 - [2026/12/20261221-5 - Protestas por el Mapocho en el centro de Santiago terminan con incidentes, lanzagases y detenidos](src/content/events/2026/12/20261221-5.md) — 31 fuentes
-- [2026/12/20261221-6 - Orrego y 18 alcaldes exigen al Gobierno intervenir Los Bronces y anuncian acciones legales colectivas](src/content/events/2026/12/20261221-6.md) — 9 fuentes
+- [2026/12/20261221-6 - Orrego y 18 alcaldes exigen al Gobierno intervenir Los Bronces y anuncian acciones legales colectivas](src/content/events/2026/12/20261221-6.md) — 10 fuentes
 - [2026/12/20261221-7 - En r/chile comparten un video de diciembre de 2025 sobre el Mapocho y el hilo debate la contaminación histórica del río](src/content/events/2026/12/20261221-7.md) — 8 fuentes
 - [2026/12/20261221-8 - Rincón defiende la gestión del Gobierno por Los Bronces y Schönhaut responde que el permiso incumplido es de 2007 y no de 2023](src/content/events/2026/12/20261221-8.md) — 18 fuentes
 - [2026/12/20261221-9 - ANEF y FENATRAMA denuncian recortes y desvinculaciones en la institucionalidad ambiental en plena crisis por Los Bronces](src/content/events/2026/12/20261221-9.md) — 13 fuentes
@@ -2447,7 +2447,7 @@
 - [2026/12/20261222-15 - Senado aprueba por unanimidad acuerdo que pide reparación e indemnizaciones por Los Bronces](src/content/events/2026/12/20261222-15.md) — 7 fuentes
 - [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 28 fuentes
 - [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 7 fuentes
-- [2026/12/20261222-4 - Riego cortado en 19 bocatomas y suelos con metales: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 9 fuentes
+- [2026/12/20261222-4 - Riego cortado en 19 bocatomas y «tierra verde» en El Monte: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 34 fuentes
 - [2026/12/20261222-5 - Dirigentes de San Antonio exigen transparencia y reparación integral por el Maipo mientras Esval asegura agua en norma](src/content/events/2026/12/20261222-5.md) — 12 fuentes
 - [2026/12/20261222-6 - Bancada PPD-IND presenta proyecto para tipificar el ecocidio y endurecer las penas por delitos ambientales](src/content/events/2026/12/20261222-6.md) — 7 fuentes
 - [2026/12/20261222-7 - El calor vuelve a Santiago: la DMC prevé 28-29 °C en Nochebuena y hasta 33 °C desde el 26, mientras el sur enfrenta lluvias de Navidad](src/content/events/2026/12/20261222-7.md) — 7 fuentes
@@ -2463,6 +2463,8 @@
 - [2026/12/20261224-4 - Ciclistas protestan frente a la casa del ministro Quiroz, rayan el frontis y detienen a un sujeto disfrazado de Viejo Pascuero](src/content/events/2026/12/20261224-4.md) — 7 fuentes
 - [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 22 fuentes
 - [2026/12/20261224-6 - Canal 13 revela informe interno de Minagri con metales sobre la norma en el Mapocho el 11 de diciembre, ocho días antes del cierre de bocatomas](src/content/events/2026/12/20261224-6.md) — 8 fuentes
+- [2026/12/20261224-7 - Duncan Wanblad entrega su celular a la Fiscalía y abandona Chile sin cautelares tras declarar como imputado](src/content/events/2026/12/20261224-7.md) — 6 fuentes
+- [2026/12/20261224-8 - Renuncian en bloque los seis expertos externos del Consejo de Sostenibilidad de Anglo American por falta de información](src/content/events/2026/12/20261224-8.md) — 6 fuentes
 - [2026/12/20261225-1 - Gobierno y DGA desestiman el estudio PUCV-UPLA que halló manganeso sobre la norma en el río Maipo; Mundaca pide alerta sanitaria](src/content/events/2026/12/20261225-1.md) — 25 fuentes
 - [2026/12/20261226-1 - Minsal levanta prohibición de lechugas salvo un predio de María Pinto y Gobierno reabre las 19 bocatomas del Mapocho](src/content/events/2026/12/20261226-1.md) — 7 fuentes
 

@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 330
+**Total tareas:** 331
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 285 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 286 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 16 · S: 300 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 16 · S: 301 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -311,6 +311,7 @@
 | S-2026-301 | 🟡 | 2026-12-21 | Emergencia Mapocho-Los Bronces | Mesa de expertos del Ministerio de Minería: primera reunión fijada para el mediodía del 21-dic con Codelco, Antofagasta Minerals, Collahuasi, Sonami, USACH y U. de Chile; al cierre no se localizaron acta ni conclusiones públicas. Registrar participantes efectivos, medidas propuestas y su adopción | `20261219-1` | Origen: <https://www.sernageomin.cl/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos/> ; <https://www.latercera.com/nacional/noticia/autoridades-aumentan-presion-sobre-los-bronces-por-contaminacion-del-rio-mapocho/> |
 | S-2026-302 | ⬜ | 2026-12-22 | Emergencia Mapocho-Los Bronces | Moción de De Urresti, Ibáñez, Astudillo, Pascual y Celis que exige revisión periódica de la RCA de faenas mineras: registrar boletín, comisión de destino, informe técnico, votaciones y eventual ley | `20261222-10` | Origen: <https://g5noticias.cl/2026/12/22/los-bronces-de-urresti-e-ibanez-presentan-proyecto-para-que-mineras-actualicen-sus-permisos-y-pidel-al-gobierno-frenar-el-debilitamiento-ambiental/> ; <https://www.latercera.com/politica/noticia/el-despliegue-de-ministros-sectoriales-en-el-congreso-el-control-de-danos-a-nivel-legislativo-por-el-derrame-de-los-bronces> |
 | S-2026-303 | ⬜ | 2026-12-24 | Emergencia Mapocho-Los Bronces | Respuesta oficial y publicación íntegra del informe de la Unidad de Gestión de Riesgos de Desastres Agrícolas (mediciones de riego del 11-dic en Mallarauco): pendiente respuesta de Presidencia, Minagri y Minsal sobre el informe completo, fechas de emisión y distribución, y sobre la acusación de fuentes reservadas de Está Pasando sobre conocimiento previo y reserva por contingencia política | `20261224-6` | Origen: <https://estapasando.cl/politica/mapochogate-presidente-kast-diga-la-verdad/> ; <https://www.youtube.com/watch?v=zf6Q7lrK7Y4> |
+| S-2026-304 | ⬜ | 2026-12-24 | Emergencia Mapocho-Los Bronces | Respuesta de Anglo American y del BID a la renuncia en bloque de los seis expertos externos del Consejo de Sostenibilidad y Cuenta Pública: declaración sobre la continuidad del Foro y retiro de nombres, y recepción formal de la carta del 23-dic | `20261224-8` | Origen: <https://www.theclinic.cl/2026/12/24/renuncia-en-masa-de-los-expertos-del-consejo-de-sostenibilidad-de-anglo-american-por-caso-los-bronces-no-se-encuentran-dadas-las-condiciones/> ; <https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/24/renuncian-los-seis-expertos-del-consejo-de-sostenibilidad-de-anglo-american-por-caso-los-bronces.shtml> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Manual de Carabineros / gas CS: quedó pendiente de verificar si el manual fue usado como referencia en las querellas ... | — | Origen: <https://example.com/pendiente-revisar> |
