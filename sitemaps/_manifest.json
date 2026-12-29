@@ -1,7 +1,7 @@
 {
   "version": 1,
   "descripcion": "Catálogo de artículos de prensa extraído de los sitemaps de cada medio. Cada línea JSONL: {u: url, d: fecha ISO, t: título (si existe), s: fuente del título}. Título derivado del slug solo si el sitemap no lo provee.",
-  "actualizado": "2026-12-29T17:58:43.573Z",
+  "actualizado": "2026-12-29T18:39:28.488Z",
   "medios": {
     "cooperativa": {
       "nombre": "Cooperativa",
@@ -47,58 +47,58 @@
     },
     "theclinic": {
       "nombre": "The Clinic",
-      "ultima_sync": "2026-12-19T18:55:54.034Z",
+      "ultima_sync": "2026-12-29T18:21:41.102Z",
       "articulos": 195313,
       "nuevos": 0,
       "años": 19
     },
     "elmostrador": {
       "nombre": "El Mostrador",
-      "ultima_sync": "2026-12-19T18:55:54.045Z",
-      "articulos": 797,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:21:42.012Z",
+      "articulos": 938,
+      "nuevos": 141,
       "años": 1
     },
     "fastcheck": {
       "nombre": "Fast Check CL",
-      "ultima_sync": "2026-12-19T18:55:54.065Z",
-      "articulos": 6523,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:21:44.118Z",
+      "articulos": 6546,
+      "nuevos": 23,
       "años": 7
     },
     "latercera": {
       "nombre": "La Tercera",
-      "ultima_sync": "2026-12-19T18:55:54.249Z",
-      "articulos": 22288,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:22:01.433Z",
+      "articulos": 23687,
+      "nuevos": 1399,
       "años": 1
     },
     "cnnchile": {
       "nombre": "CNN Chile",
-      "ultima_sync": "2026-12-19T18:55:54.643Z",
-      "articulos": 231055,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:22:03.175Z",
+      "articulos": 231255,
+      "nuevos": 200,
       "años": 16
     },
     "eldinamo": {
       "nombre": "El Dínamo",
-      "ultima_sync": "2026-12-19T18:55:55.094Z",
-      "articulos": 254914,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:22:04.666Z",
+      "articulos": 255168,
+      "nuevos": 254,
       "años": 17
     },
     "radio_uchile": {
       "nombre": "Radio Universidad de Chile",
-      "ultima_sync": "2026-12-19T18:55:55.326Z",
+      "ultima_sync": "2026-12-29T18:22:07.567Z",
       "articulos": 109255,
       "nuevos": 0,
       "años": 18
     },
     "ex_ante": {
       "nombre": "Ex-Ante",
-      "ultima_sync": "2026-12-19T18:55:55.519Z",
-      "articulos": 23215,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:25:14.460Z",
+      "articulos": 23274,
+      "nuevos": 59,
       "años": 7
     },
     "el_periodista": {
@@ -110,100 +110,100 @@
     },
     "el_siglo": {
       "nombre": "El Siglo",
-      "ultima_sync": "2026-12-19T18:55:55.899Z",
+      "ultima_sync": "2026-12-29T18:36:41.665Z",
       "articulos": 5773,
       "nuevos": 0,
       "años": 4
     },
     "la_nacion": {
       "nombre": "La Nación",
-      "ultima_sync": "2026-12-19T18:55:55.977Z",
-      "articulos": 21545,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:37:06.994Z",
+      "articulos": 21754,
+      "nuevos": 209,
       "años": 7
     },
     "meganoticias": {
       "nombre": "Meganoticias",
-      "ultima_sync": "2026-12-19T18:55:56.932Z",
-      "articulos": 439250,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:37:07.794Z",
+      "articulos": 439402,
+      "nuevos": 152,
       "años": 16
     },
     "publimetro": {
       "nombre": "Publimetro",
-      "ultima_sync": "2026-12-19T18:55:56.940Z",
-      "articulos": 709,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:37:09.194Z",
+      "articulos": 716,
+      "nuevos": 7,
       "años": 1
     },
     "eldesconcierto": {
       "nombre": "El Desconcierto",
-      "ultima_sync": "2026-12-21T23:24:22.162Z",
-      "articulos": 584,
-      "nuevos": 43,
+      "ultima_sync": "2026-12-29T18:37:10.030Z",
+      "articulos": 648,
+      "nuevos": 64,
       "años": 1
     },
     "df": {
       "nombre": "Diario Financiero",
-      "ultima_sync": "2026-12-19T18:55:58.117Z",
-      "articulos": 369023,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:37:22.130Z",
+      "articulos": 369135,
+      "nuevos": 112,
       "años": 3
     },
     "diarioestrategia": {
       "nombre": "Diario Estrategia",
-      "ultima_sync": "2026-12-19T18:55:58.129Z",
-      "articulos": 605,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:37:23.117Z",
+      "articulos": 707,
+      "nuevos": 102,
       "años": 1
     },
     "chilepaisminero": {
       "nombre": "Chile País Minero",
-      "ultima_sync": "2026-12-19T18:55:58.156Z",
+      "ultima_sync": "2026-12-29T18:37:27.746Z",
       "articulos": 8652,
       "nuevos": 0,
       "años": 4
     },
     "radioudec": {
       "nombre": "Radio UdeC",
-      "ultima_sync": "2026-12-19T18:55:58.206Z",
-      "articulos": 11165,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:38:16.994Z",
+      "articulos": 11182,
+      "nuevos": 17,
       "años": 7
     },
     "chocale": {
       "nombre": "Chocale",
-      "ultima_sync": "2026-12-19T18:55:58.288Z",
-      "articulos": 14851,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:38:18.021Z",
+      "articulos": 14866,
+      "nuevos": 15,
       "años": 10
     },
     "redimin": {
       "nombre": "REDIMIN",
-      "ultima_sync": "2026-12-19T18:55:58.490Z",
-      "articulos": 55589,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:38:33.061Z",
+      "articulos": 55592,
+      "nuevos": 3,
       "años": 8
     },
     "malaespina": {
       "nombre": "Mala Espina",
-      "ultima_sync": "2026-12-19T18:55:58.528Z",
+      "ultima_sync": "2026-12-29T18:38:35.108Z",
       "articulos": 7934,
       "nuevos": 0,
       "años": 7
     },
     "elquintopoder": {
       "nombre": "El Quinto Poder",
-      "ultima_sync": "2026-12-19T18:55:58.589Z",
-      "articulos": 17812,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:39:27.944Z",
+      "articulos": 17823,
+      "nuevos": 11,
       "años": 15
     },
     "mestizos": {
       "nombre": "Mestizos Magazine",
-      "ultima_sync": "2026-12-19T18:55:58.613Z",
-      "articulos": 8639,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T18:39:28.488Z",
+      "articulos": 8641,
+      "nuevos": 2,
       "años": 9
     },
     "elciudadano": {
