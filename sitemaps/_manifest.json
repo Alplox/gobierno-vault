@@ -1,7 +1,7 @@
 {
   "version": 1,
   "descripcion": "Catálogo de artículos de prensa extraído de los sitemaps de cada medio. Cada línea JSONL: {u: url, d: fecha ISO, t: título (si existe), s: fuente del título}. Título derivado del slug solo si el sitemap no lo provee.",
-  "actualizado": "2026-12-29T20:55:58.913Z",
+  "actualizado": "2026-12-29T22:13:48.371Z",
   "medios": {
     "cooperativa": {
       "nombre": "Cooperativa",
@@ -1034,44 +1034,44 @@
     },
     "portalportuario": {
       "nombre": "PortalPortuario",
-      "ultima_sync": "2026-12-19T18:56:40.842Z",
-      "articulos": 108188,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:09:30.764Z",
+      "articulos": 108556,
+      "nuevos": 368,
       "años": 12
     },
     "sofofa": {
       "nombre": "SOFOFA",
-      "ultima_sync": "2026-12-19T18:56:40.891Z",
-      "articulos": 795,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:09:31.909Z",
+      "articulos": 796,
+      "nuevos": 1,
       "años": 9
     },
     "somoschile": {
       "nombre": "Somos Chile",
-      "ultima_sync": "2026-12-19T18:56:40.937Z",
-      "articulos": 17687,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:10:13.587Z",
+      "articulos": 17722,
+      "nuevos": 35,
       "años": 12
     },
     "aitnews": {
       "nombre": "AIT News",
-      "ultima_sync": "2026-12-19T18:56:41.448Z",
-      "articulos": 79452,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:35:17.692Z",
+      "articulos": 79533,
+      "nuevos": 81,
       "años": 17
     },
     "angolnoticias": {
       "nombre": "Angol Noticias",
-      "ultima_sync": "2026-12-19T18:56:41.463Z",
-      "articulos": 1740,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:35:24.364Z",
+      "articulos": 1749,
+      "nuevos": 9,
       "años": 4
     },
     "uai": {
       "nombre": "Universidad Adolfo Ibáñez",
-      "ultima_sync": "2026-12-19T18:56:41.509Z",
-      "articulos": 16248,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:35:24.979Z",
+      "articulos": 16350,
+      "nuevos": 102,
       "años": 9
     },
     "usm": {
@@ -1083,14 +1083,14 @@
     },
     "ulagos": {
       "nombre": "Universidad de los Lagos",
-      "ultima_sync": "2026-12-19T18:56:41.556Z",
-      "articulos": 6851,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:35:27.976Z",
+      "articulos": 6873,
+      "nuevos": 22,
       "años": 10
     },
     "umayor": {
       "nombre": "Universidad Mayor",
-      "ultima_sync": "2026-12-19T18:56:41.566Z",
+      "ultima_sync": "2026-12-29T21:35:29.217Z",
       "articulos": 1350,
       "nuevos": 0,
       "años": 3
@@ -1104,7 +1104,7 @@
     },
     "contapapaya": {
       "nombre": "Contapapaya",
-      "ultima_sync": "2026-12-19T18:56:50.799Z",
+      "ultima_sync": "2026-12-29T21:39:23.763Z",
       "articulos": 421,
       "nuevos": 0,
       "años": 1
@@ -1118,9 +1118,9 @@
     },
     "iconstruccion": {
       "nombre": "Instituto de la Construcción",
-      "ultima_sync": "2026-12-19T18:56:54.008Z",
-      "articulos": 373,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:39:28.956Z",
+      "articulos": 377,
+      "nuevos": 4,
       "años": 6
     },
     "losabogadoslaborales": {
@@ -1132,70 +1132,70 @@
     },
     "anda": {
       "nombre": "Anda",
-      "ultima_sync": "2026-12-19T18:56:57.207Z",
-      "articulos": 7285,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:39:43.098Z",
+      "articulos": 7305,
+      "nuevos": 20,
       "años": 10
     },
     "anef": {
       "nombre": "ANEF",
-      "ultima_sync": "2026-12-19T18:56:57.225Z",
-      "articulos": 2604,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:39:57.917Z",
+      "articulos": 2619,
+      "nuevos": 15,
       "años": 5
     },
     "comunidadmujer": {
       "nombre": "ComunidadMujer",
-      "ultima_sync": "2026-12-19T18:56:57.233Z",
-      "articulos": 567,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:39:59.891Z",
+      "articulos": 569,
+      "nuevos": 2,
       "años": 5
     },
     "lamorada": {
       "nombre": "Corporación La Morada",
-      "ultima_sync": "2026-12-19T18:56:57.246Z",
-      "articulos": 1077,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:40:05.108Z",
+      "articulos": 1082,
+      "nuevos": 5,
       "años": 5
     },
     "guiaturismo": {
       "nombre": "Guía Turismo Chile",
-      "ultima_sync": "2026-12-19T18:56:57.254Z",
+      "ultima_sync": "2026-12-29T21:40:06.482Z",
       "articulos": 38,
       "nuevos": 0,
       "años": 2
     },
     "cclm": {
       "nombre": "Centro Cultural La Moneda",
-      "ultima_sync": "2026-12-19T18:56:57.260Z",
+      "ultima_sync": "2026-12-29T21:40:07.766Z",
       "articulos": 146,
       "nuevos": 0,
       "años": 7
     },
     "chileestuyo": {
       "nombre": "Chile es Tuyo",
-      "ultima_sync": "2026-12-19T18:56:57.276Z",
-      "articulos": 1274,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:40:10.902Z",
+      "articulos": 1284,
+      "nuevos": 10,
       "años": 12
     },
     "latendencia": {
       "nombre": "La Tendencia",
-      "ultima_sync": "2026-12-19T18:56:57.289Z",
-      "articulos": 1608,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:40:23.992Z",
+      "articulos": 1784,
+      "nuevos": 176,
       "años": 3
     },
     "museovioletaparra": {
       "nombre": "Museo Violeta Parra",
-      "ultima_sync": "2026-12-19T18:56:57.307Z",
-      "articulos": 1572,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:40:33.141Z",
+      "articulos": 1574,
+      "nuevos": 2,
       "años": 12
     },
     "dsstgo": {
       "nombre": "Colegio Alemán de Santiago",
-      "ultima_sync": "2026-12-19T18:56:57.318Z",
+      "ultima_sync": "2026-12-29T21:40:39.839Z",
       "articulos": 769,
       "nuevos": 0,
       "años": 2
@@ -1209,35 +1209,35 @@
     },
     "sanignacio": {
       "nombre": "Colegio San Ignacio",
-      "ultima_sync": "2026-12-19T18:56:57.332Z",
+      "ultima_sync": "2026-12-29T21:40:41.209Z",
       "articulos": 2688,
       "nuevos": 0,
       "años": 10
     },
     "tabancura": {
       "nombre": "Colegio Tabancura",
-      "ultima_sync": "2026-12-19T18:56:57.338Z",
+      "ultima_sync": "2026-12-29T21:40:44.123Z",
       "articulos": 162,
       "nuevos": 0,
       "años": 4
     },
     "junji": {
       "nombre": "JUNJI",
-      "ultima_sync": "2026-12-19T18:56:57.366Z",
+      "ultima_sync": "2026-12-29T21:40:44.405Z",
       "articulos": 4817,
       "nuevos": 0,
       "años": 11
     },
     "liceodeaplicacion": {
       "nombre": "Liceo de Aplicación",
-      "ultima_sync": "2026-12-19T18:56:57.373Z",
-      "articulos": 197,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:40:46.514Z",
+      "articulos": 198,
+      "nuevos": 1,
       "años": 3
     },
     "saintgeorge": {
       "nombre": "Saint George's College",
-      "ultima_sync": "2026-12-19T18:56:57.381Z",
+      "ultima_sync": "2026-12-29T21:40:47.445Z",
       "articulos": 1,
       "nuevos": 0,
       "años": 1
@@ -1258,100 +1258,100 @@
     },
     "vergara240": {
       "nombre": "Vergara 240",
-      "ultima_sync": "2026-12-19T18:57:02.341Z",
+      "ultima_sync": "2026-12-29T21:40:56.696Z",
       "articulos": 669,
       "nuevos": 0,
       "años": 5
     },
     "acera": {
       "nombre": "ACERA",
-      "ultima_sync": "2026-12-19T18:57:02.361Z",
+      "ultima_sync": "2026-12-29T21:41:03.575Z",
       "articulos": 1655,
       "nuevos": 0,
       "años": 8
     },
     "legadochile": {
       "nombre": "Fundación Legado Chile",
-      "ultima_sync": "2026-12-19T18:57:02.369Z",
+      "ultima_sync": "2026-12-29T21:41:08.867Z",
       "articulos": 436,
       "nuevos": 0,
       "años": 6
     },
     "rewildingchile": {
       "nombre": "Fundación Rewilding Chile",
-      "ultima_sync": "2026-12-19T18:57:02.377Z",
-      "articulos": 313,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:41:09.683Z",
+      "articulos": 366,
+      "nuevos": 53,
       "años": 6
     },
     "oceana": {
       "nombre": "Oceana Chile",
-      "ultima_sync": "2026-12-19T18:57:02.386Z",
-      "articulos": 916,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:41:10.198Z",
+      "articulos": 917,
+      "nuevos": 1,
       "años": 17
     },
     "munialtobiobio": {
       "nombre": "Municipalidad de Alto Biobío",
-      "ultima_sync": "2026-12-19T18:57:02.394Z",
+      "ultima_sync": "2026-12-29T21:41:14.727Z",
       "articulos": 486,
       "nuevos": 0,
       "años": 3
     },
     "mtraiguen": {
       "nombre": "Municipalidad de Traiguén",
-      "ultima_sync": "2026-12-19T18:57:02.402Z",
+      "ultima_sync": "2026-12-29T21:41:15.941Z",
       "articulos": 428,
       "nuevos": 0,
       "años": 8
     },
     "gobiernoudd": {
       "nombre": "Gobierno UDD",
-      "ultima_sync": "2026-12-19T18:57:02.429Z",
-      "articulos": 4922,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:41:30.950Z",
+      "articulos": 4928,
+      "nuevos": 6,
       "años": 6
     },
     "cruzroja": {
       "nombre": "Cruz Roja Chile",
-      "ultima_sync": "2026-12-19T18:57:02.443Z",
-      "articulos": 1995,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:41:33.516Z",
+      "articulos": 1996,
+      "nuevos": 1,
       "años": 6
     },
     "observatoriomedicina": {
       "nombre": "Observatorio Medicina UC",
-      "ultima_sync": "2026-12-19T18:57:02.451Z",
-      "articulos": 538,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:41:34.290Z",
+      "articulos": 539,
+      "nuevos": 1,
       "años": 9
     },
     "portalredsalud": {
       "nombre": "Portal RedSalud",
-      "ultima_sync": "2026-12-19T18:57:02.650Z",
+      "ultima_sync": "2026-12-29T21:41:54.613Z",
       "articulos": 12639,
       "nuevos": 0,
       "años": 11
     },
     "soched": {
       "nombre": "SOCHED",
-      "ultima_sync": "2026-12-19T18:57:02.659Z",
+      "ultima_sync": "2026-12-29T21:41:57.843Z",
       "articulos": 518,
       "nuevos": 0,
       "años": 10
     },
     "auroranoticias": {
       "nombre": "Aurora Noticias",
-      "ultima_sync": "2026-12-19T18:57:02.684Z",
-      "articulos": 2424,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:42:07.667Z",
+      "articulos": 2478,
+      "nuevos": 54,
       "años": 2
     },
     "basenacional": {
       "nombre": "Base Nacional",
-      "ultima_sync": "2026-12-19T18:57:02.735Z",
-      "articulos": 7477,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:42:13.728Z",
+      "articulos": 7513,
+      "nuevos": 36,
       "años": 4
     },
     "centralweb": {
@@ -1363,7 +1363,7 @@
     },
     "diarioelgong": {
       "nombre": "Diario El Gong",
-      "ultima_sync": "2026-12-19T18:57:05.360Z",
+      "ultima_sync": "2026-12-29T21:42:20.000Z",
       "articulos": 246,
       "nuevos": 0,
       "años": 6
@@ -1377,114 +1377,114 @@
     },
     "estapasando": {
       "nombre": "Está Pasando",
-      "ultima_sync": "2026-12-19T18:57:05.621Z",
-      "articulos": 53227,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:48:26.314Z",
+      "articulos": 53277,
+      "nuevos": 50,
       "años": 6
     },
     "lamaquinamedio": {
       "nombre": "La Máquina Medio",
-      "ultima_sync": "2026-12-19T18:57:05.658Z",
-      "articulos": 4145,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:48:28.634Z",
+      "articulos": 4153,
+      "nuevos": 8,
       "años": 8
     },
     "magiadigital": {
       "nombre": "Magia Digital",
-      "ultima_sync": "2026-12-19T18:57:05.673Z",
-      "articulos": 999,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:48:39.233Z",
+      "articulos": 1027,
+      "nuevos": 28,
       "años": 5
     },
     "musicaynoticias": {
       "nombre": "Música y Noticias",
-      "ultima_sync": "2026-12-19T18:57:05.767Z",
-      "articulos": 24923,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:49:09.095Z",
+      "articulos": 25085,
+      "nuevos": 162,
       "años": 3
     },
     "panoramanoticioso": {
       "nombre": "Panorama Noticioso",
-      "ultima_sync": "2026-12-19T18:57:05.787Z",
+      "ultima_sync": "2026-12-29T21:49:14.915Z",
       "articulos": 2807,
       "nuevos": 0,
       "años": 1
     },
     "sernatur": {
       "nombre": "SERNATUR",
-      "ultima_sync": "2026-12-19T18:57:05.816Z",
-      "articulos": 5829,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:49:20.389Z",
+      "articulos": 5835,
+      "nuevos": 6,
       "años": 14
     },
     "herejia": {
       "nombre": "Herejía",
-      "ultima_sync": "2026-12-19T18:57:05.822Z",
+      "ultima_sync": "2026-12-29T21:49:29.301Z",
       "articulos": 14,
       "nuevos": 0,
       "años": 2
     },
     "radioimagina": {
       "nombre": "Radio Imagina",
-      "ultima_sync": "2026-12-19T18:57:06.006Z",
-      "articulos": 29227,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:51:09.097Z",
+      "articulos": 29322,
+      "nuevos": 95,
       "años": 14
     },
     "piensachile": {
       "nombre": "Piensa Chile",
-      "ultima_sync": "2026-12-19T18:57:06.126Z",
+      "ultima_sync": "2026-12-29T21:51:09.738Z",
       "articulos": 30018,
       "nuevos": 0,
       "años": 23
     },
     "ecosistemas": {
       "nombre": "Ecosistemas",
-      "ultima_sync": "2026-12-19T18:57:06.164Z",
-      "articulos": 6635,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:51:20.001Z",
+      "articulos": 6636,
+      "nuevos": 1,
       "años": 14
     },
     "colegiomedico": {
       "nombre": "Colegio Médico de Chile",
-      "ultima_sync": "2026-12-19T18:57:06.204Z",
-      "articulos": 6337,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:51:24.107Z",
+      "articulos": 6343,
+      "nuevos": 6,
       "años": 9
     },
     "nostalgica": {
       "nombre": "Nostálgica",
-      "ultima_sync": "2026-12-19T18:57:06.386Z",
+      "ultima_sync": "2026-12-29T21:52:08.925Z",
       "articulos": 31216,
       "nuevos": 0,
       "años": 3
     },
     "primedigital": {
       "nombre": "Prime Digital",
-      "ultima_sync": "2026-12-19T18:57:06.528Z",
-      "articulos": 2128,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:52:15.229Z",
+      "articulos": 2130,
+      "nuevos": 2,
       "años": 3
     },
     "elinformador": {
       "nombre": "El Informador Los Andes",
-      "ultima_sync": "2026-12-19T18:57:06.615Z",
-      "articulos": 9059,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:52:33.672Z",
+      "articulos": 9082,
+      "nuevos": 23,
       "años": 10
     },
     "elovallino": {
       "nombre": "El Ovallino",
-      "ultima_sync": "2026-12-19T18:57:06.634Z",
+      "ultima_sync": "2026-12-29T21:52:35.351Z",
       "articulos": 3561,
       "nuevos": 0,
       "años": 3
     },
     "diariolinares": {
       "nombre": "Diario Linares",
-      "ultima_sync": "2026-12-19T18:57:06.677Z",
-      "articulos": 7799,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:53:06.171Z",
+      "articulos": 7824,
+      "nuevos": 25,
       "años": 6
     },
     "latribunadecolchagua": {
@@ -1496,9 +1496,9 @@
     },
     "fronteranorte": {
       "nombre": "Frontera Norte",
-      "ultima_sync": "2026-12-19T18:57:06.822Z",
-      "articulos": 20077,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:56:58.494Z",
+      "articulos": 20146,
+      "nuevos": 69,
       "años": 8
     },
     "labatalla": {
@@ -1510,56 +1510,56 @@
     },
     "diarioantofagasta": {
       "nombre": "Diario Antofagasta",
-      "ultima_sync": "2026-12-19T18:57:07.264Z",
+      "ultima_sync": "2026-12-29T21:58:45.481Z",
       "articulos": 29078,
       "nuevos": 0,
       "años": 16
     },
     "diarioregionalaysen": {
       "nombre": "Diario Regional Aysén",
-      "ultima_sync": "2026-12-19T18:57:07.355Z",
-      "articulos": 26332,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:58:47.035Z",
+      "articulos": 26424,
+      "nuevos": 92,
       "años": 8
     },
     "diariolagoranco": {
       "nombre": "Diario Lago Ranco",
-      "ultima_sync": "2026-12-19T18:57:07.507Z",
-      "articulos": 52327,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:58:48.699Z",
+      "articulos": 52442,
+      "nuevos": 115,
       "años": 13
     },
     "redinformativa": {
       "nombre": "Red Informativa",
-      "ultima_sync": "2026-12-19T18:57:07.609Z",
+      "ultima_sync": "2026-12-29T21:58:49.827Z",
       "articulos": 14,
       "nuevos": 0,
       "años": 1
     },
     "diariodepuertomontt": {
       "nombre": "Diario de Puerto Montt",
-      "ultima_sync": "2026-12-19T18:57:07.664Z",
-      "articulos": 23036,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T21:58:51.435Z",
+      "articulos": 23102,
+      "nuevos": 66,
       "años": 10
     },
     "elcalbucano": {
       "nombre": "El Calbucano",
-      "ultima_sync": "2026-12-19T18:57:07.915Z",
+      "ultima_sync": "2026-12-29T22:01:24.653Z",
       "articulos": 34765,
       "nuevos": 0,
       "años": 11
     },
     "frenteampliochile": {
       "nombre": "Frente Amplio",
-      "ultima_sync": "2026-12-19T18:57:07.929Z",
+      "ultima_sync": "2026-12-29T22:01:26.842Z",
       "articulos": 108,
       "nuevos": 0,
       "años": 3
     },
     "frevs": {
       "nombre": "Federación Regionalista Verde Social",
-      "ultima_sync": "2026-12-19T18:57:07.960Z",
+      "ultima_sync": "2026-12-29T22:01:39.297Z",
       "articulos": 1119,
       "nuevos": 0,
       "años": 10
@@ -1567,13 +1567,13 @@
     "goretarapaca": {
       "nombre": "Gobierno Regional de Tarapacá",
       "ultima_sync": "2026-12-19T18:57:08.147Z",
-      "articulos": 8828,
-      "nuevos": 0,
+      "articulos": 8832,
+      "nuevos": 4,
       "años": 11
     },
     "gobiernosantiago": {
       "nombre": "Gobierno Regional Metropolitano",
-      "ultima_sync": "2026-12-19T18:57:08.164Z",
+      "ultima_sync": "2026-12-29T22:13:48.371Z",
       "articulos": 0,
       "nuevos": 0,
       "años": 0

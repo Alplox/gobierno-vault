@@ -2414,7 +2414,7 @@
 - [2026/12/20261220-5 - Reportan aportes de Anglo American a Libertad y Desarrollo y el parentesco de Felipe Rau con la ministra Parot](src/content/events/2026/12/20261220-5.md) — 7 fuentes
 - [2026/12/20261220-6 - Toledo atribuye a Anglo American el "único responsable" de la crisis del Mapocho e Ibarra advierte eventuales penas de cárcel](src/content/events/2026/12/20261220-6.md) — 7 fuentes
 - [2026/12/20261220-7 - José De Gregorio responsabiliza a Quiroz del deterioro económico y califica de «disfuncional» al equipo económico](src/content/events/2026/12/20261220-7.md) — 6 fuentes
-- [2026/12/20261220-8 - Ministros quedan en silencio ante pregunta por los derrames y el Gobierno asegura que el agua potable y los alimentos son seguros](src/content/events/2026/12/20261220-8.md) — 47 fuentes
+- [2026/12/20261220-8 - Ministros quedan en silencio ante pregunta por los derrames y el Gobierno asegura que el agua potable y los alimentos son seguros](src/content/events/2026/12/20261220-8.md) — 51 fuentes
 - [2026/12/20261220-9 - 41 alcaldes de la RM exigen extender la paralización de Los Bronces y revisar sus permisos ambientales](src/content/events/2026/12/20261220-9.md) — 9 fuentes
 - [2026/12/20261221-1 - Quiroz anticipa que la crisis de Los Bronces restará 0,2 a 0,3 puntos al PIB en diciembre y enero y dice que Anglo deberá responder si hubo «acciones temerarias»](src/content/events/2026/12/20261221-1.md) — 6 fuentes
 - [2026/12/20261221-10 - Agustín Romero difunde una captura alterada de un post de Mirosevic sobre la sesión del 24 de diciembre](src/content/events/2026/12/20261221-10.md) — 12 fuentes
@@ -2425,7 +2425,7 @@
 - [2026/12/20261221-15 - Kast asiste a la titulación de su hija Trinidad en plena crisis del Mapocho y antes del cambio de gabinete](src/content/events/2026/12/20261221-15.md) — 6 fuentes
 - [2026/12/20261221-16 - Oficio confirma campaña de Kast en un liceo de la Fundación Collahuasi, con Anglo American entre sus accionistas](src/content/events/2026/12/20261221-16.md) — 6 fuentes
 - [2026/12/20261221-17 - COO de Anglo American no asiste a reunión con el ministro Más: el Gobierno habla de plantón y la empresa alega razones de seguridad](src/content/events/2026/12/20261221-17.md) — 8 fuentes
-- [2026/12/20261221-18 - Veterinarios y especialistas advierten que la contaminación del Mapocho amenaza la fauna, la cadena alimentaria y la salud animal](src/content/events/2026/12/20261221-18.md) — 8 fuentes
+- [2026/12/20261221-18 - Veterinarios y especialistas advierten que la contaminación del Mapocho amenaza la fauna, la cadena alimentaria y la salud animal](src/content/events/2026/12/20261221-18.md) — 30 fuentes
 - [2026/12/20261221-19 - Análisis ciudadano estima en 447 millones de litros el agua de Los Bronces vertida al Mapocho y reconcilia la cifra de 241 millones de la prensa](src/content/events/2026/12/20261221-19.md) — 5 fuentes
 - [2026/12/20261221-2 - Anglo American informa que Los Bronces detuvo por completo las descargas al estero San Francisco y su CEO global promete una investigación](src/content/events/2026/12/20261221-2.md) — 13 fuentes
 - [2026/12/20261221-20 - Cámara repone los dos IFE para cesantes, rechaza US$15 millones para TVN y envía el reajuste a comisión mixta](src/content/events/2026/12/20261221-20.md) — 14 fuentes
@@ -2433,11 +2433,11 @@
 - [2026/12/20261221-22 - San Martín anuncia querella penal con Vitacura y Lo Barnechea contra Anglo American y critica la comunicación del Estado](src/content/events/2026/12/20261221-22.md) — 7 fuentes
 - [2026/12/20261221-3 - Kast anuncia fuerza de tarea con mineras, exige a Anglo American responder personalmente y pide al CDE acciones judiciales](src/content/events/2026/12/20261221-3.md) — 25 fuentes
 - [2026/12/20261221-4 - Bancadas del PS y el PC presentan denuncias penales por los derrames de Los Bronces e impulsan una comisión investigadora](src/content/events/2026/12/20261221-4.md) — 5 fuentes
-- [2026/12/20261221-5 - Protestas por el Mapocho en el centro de Santiago terminan con incidentes, lanzagases y detenidos](src/content/events/2026/12/20261221-5.md) — 31 fuentes
+- [2026/12/20261221-5 - Protestas por el Mapocho en el centro de Santiago terminan con incidentes, lanzagases y detenidos](src/content/events/2026/12/20261221-5.md) — 32 fuentes
 - [2026/12/20261221-6 - Orrego y 18 alcaldes exigen al Gobierno intervenir Los Bronces y anuncian acciones legales colectivas](src/content/events/2026/12/20261221-6.md) — 10 fuentes
 - [2026/12/20261221-7 - En r/chile comparten un video de diciembre de 2025 sobre el Mapocho y el hilo debate la contaminación histórica del río](src/content/events/2026/12/20261221-7.md) — 8 fuentes
 - [2026/12/20261221-8 - Rincón defiende la gestión del Gobierno por Los Bronces y Schönhaut responde que el permiso incumplido es de 2007 y no de 2023](src/content/events/2026/12/20261221-8.md) — 18 fuentes
-- [2026/12/20261221-9 - ANEF y FENATRAMA denuncian recortes y desvinculaciones en la institucionalidad ambiental en plena crisis por Los Bronces](src/content/events/2026/12/20261221-9.md) — 13 fuentes
+- [2026/12/20261221-9 - ANEF y FENATRAMA denuncian recortes y desvinculaciones en la institucionalidad ambiental en plena crisis por Los Bronces](src/content/events/2026/12/20261221-9.md) — 14 fuentes
 - [2026/12/20261222-1 - CDE querella a dos ejecutivos de Los Bronces por ocultar la rotura del clarificador y Fiscalía crea equipo especializado en delitos ambientales](src/content/events/2026/12/20261222-1.md) — 31 fuentes
 - [2026/12/20261222-10 - De Urresti e Ibáñez presentan moción para exigir a las mineras revisar su RCA cada tres años](src/content/events/2026/12/20261222-10.md) — 5 fuentes
 - [2026/12/20261222-11 - White propone un fondo tipo MEPCO para fijar precios de frutas y verduras financiado por el Estado y Anglo American](src/content/events/2026/12/20261222-11.md) — 8 fuentes
@@ -2446,14 +2446,17 @@
 - [2026/12/20261222-14 - Bloomberg Línea y El Ciudadano detallan los dueños de Anglo American y la participación indirecta de Codelco en Los Bronces](src/content/events/2026/12/20261222-14.md) — 8 fuentes
 - [2026/12/20261222-15 - Senado aprueba por unanimidad acuerdo que pide reparación e indemnizaciones por Los Bronces](src/content/events/2026/12/20261222-15.md) — 7 fuentes
 - [2026/12/20261222-16 - Geólogo Felipe Matthews dice que en Los Bronces «falló todo» y cuestiona la piscina inconclusa, las bombas sin respaldo y el déficit de fiscalizadores](src/content/events/2026/12/20261222-16.md) — 12 fuentes
-- [2026/12/20261222-17 - Gino Costa denuncia que el equipo del ministro Mas pidió las preguntas anticipadas y trasladó a la prensa a una zona sin señal en Los Bronces](src/content/events/2026/12/20261222-17.md) — 9 fuentes
-- [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 29 fuentes
-- [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 7 fuentes
-- [2026/12/20261222-4 - Riego cortado en 19 bocatomas y «tierra verde» en El Monte: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 35 fuentes
+- [2026/12/20261222-17 - Gino Costa denuncia que el equipo del ministro Mas pidió las preguntas anticipadas y trasladó a la prensa a una zona sin señal en Los Bronces](src/content/events/2026/12/20261222-17.md) — 14 fuentes
+- [2026/12/20261222-18 - Anglo American investiga evento de ciberseguridad tras alerta de la ANCI por presunta filtración de documentos de Los Bronces](src/content/events/2026/12/20261222-18.md) — 6 fuentes
+- [2026/12/20261222-19 - Investigación documenta financiamiento millonario de Andes Iron a organizaciones que apoyan el proyecto Dominga](src/content/events/2026/12/20261222-19.md) — 4 fuentes
+- [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 34 fuentes
+- [2026/12/20261222-20 - El embajador de Israel ofrece a Chile cooperación en tratamiento de aguas durante la emergencia del Mapocho y desata rechazo de organizaciones](src/content/events/2026/12/20261222-20.md) — 5 fuentes
+- [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 8 fuentes
+- [2026/12/20261222-4 - Riego cortado en 19 bocatomas y «tierra verde» en El Monte: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 43 fuentes
 - [2026/12/20261222-5 - Dirigentes de San Antonio exigen transparencia y reparación integral por el Maipo mientras Esval asegura agua en norma](src/content/events/2026/12/20261222-5.md) — 12 fuentes
 - [2026/12/20261222-6 - Bancada PPD-IND presenta proyecto para tipificar el ecocidio y endurecer las penas por delitos ambientales](src/content/events/2026/12/20261222-6.md) — 7 fuentes
 - [2026/12/20261222-7 - El calor vuelve a Santiago: la DMC prevé 28-29 °C en Nochebuena y hasta 33 °C desde el 26, mientras el sur enfrenta lluvias de Navidad](src/content/events/2026/12/20261222-7.md) — 7 fuentes
-- [2026/12/20261222-8 - Aguas Andinas no descarta racionamiento de agua potable: la oferta subió a 4,16 m³/s pero las olas de calor podrían tensionar el sistema](src/content/events/2026/12/20261222-8.md) — 8 fuentes
+- [2026/12/20261222-8 - Aguas Andinas no descarta racionamiento de agua potable: la oferta subió a 4,16 m³/s pero las olas de calor podrían tensionar el sistema](src/content/events/2026/12/20261222-8.md) — 9 fuentes
 - [2026/12/20261222-9 - Santana pide inhabilitar a Cozzi en la comisión investigadora por Los Bronces y Yeomans oficia a todos los ministerios por vínculos con Anglo American](src/content/events/2026/12/20261222-9.md) — 8 fuentes
 - [2026/12/20261223-1 - Mujer increpa en inglés al CEO de Anglo American a la salida de la Fiscalía y Carabineros la detiene](src/content/events/2026/12/20261223-1.md) — 10 fuentes
 - [2026/12/20261223-2 - Contraloría instruye fiscalización preventiva nacional de relaves y cauces ante El Niño](src/content/events/2026/12/20261223-2.md) — 5 fuentes
@@ -2464,15 +2467,18 @@
 - [2026/12/20261223-7 - Barricadas incendiarias y carros lanzaagua en Providencia tras protesta contra Anglo American; cacerolazos en la RM](src/content/events/2026/12/20261223-7.md) — 9 fuentes
 - [2026/12/20261223-8 - SUV atropella a cuatro manifestantes en Holanda con Providencia; detienen al conductor y decretan prisión preventiva](src/content/events/2026/12/20261223-8.md) — 21 fuentes
 - [2026/12/20261224-1 - Anglo American admite ante la SMA que estima «al ojo» sus descargas al estero San Francisco y que puede errar hasta 25%](src/content/events/2026/12/20261224-1.md) — 8 fuentes
+- [2026/12/20261224-10 - Documentos filtrados de Anglo American revelan un rebalse de 408.000 litros al río Colina en enero de 2019 sin aviso acreditado a la SMA](src/content/events/2026/12/20261224-10.md) — 7 fuentes
 - [2026/12/20261224-2 - Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado por la contaminación del Mapocho](src/content/events/2026/12/20261224-2.md) — 19 fuentes
-- [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 8 fuentes
+- [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 10 fuentes
 - [2026/12/20261224-4 - Ciclistas protestan frente a la casa del ministro Quiroz, rayan el frontis y detienen a un sujeto disfrazado de Viejo Pascuero](src/content/events/2026/12/20261224-4.md) — 7 fuentes
 - [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 22 fuentes
 - [2026/12/20261224-6 - Canal 13 revela informe interno de Minagri con metales sobre la norma en el Mapocho el 11 de diciembre, ocho días antes del cierre de bocatomas](src/content/events/2026/12/20261224-6.md) — 8 fuentes
 - [2026/12/20261224-7 - Duncan Wanblad entrega su celular a la Fiscalía y abandona Chile sin cautelares tras declarar como imputado](src/content/events/2026/12/20261224-7.md) — 7 fuentes
 - [2026/12/20261224-8 - Renuncian en bloque los seis expertos externos del Consejo de Sostenibilidad de Anglo American por falta de información](src/content/events/2026/12/20261224-8.md) — 6 fuentes
+- [2026/12/20261224-9 - Segundo Tribunal Ambiental decreta de oficio cautelares por los vertimientos de Los Bronces y declara admisible la demanda del CDE](src/content/events/2026/12/20261224-9.md) — 11 fuentes
 - [2026/12/20261225-1 - Gobierno y DGA desestiman el estudio PUCV-UPLA que halló manganeso sobre la norma en el río Maipo; Mundaca pide alerta sanitaria](src/content/events/2026/12/20261225-1.md) — 25 fuentes
 - [2026/12/20261226-1 - Minsal levanta prohibición de lechugas salvo un predio de María Pinto y Gobierno reabre las 19 bocatomas del Mapocho](src/content/events/2026/12/20261226-1.md) — 7 fuentes
+- [2026/12/20261228-1 - Filtraciones de solución ácida persistieron durante Navidad: séptimo dique duró menos de 16 horas y suman casi 184 mil litros en tres días](src/content/events/2026/12/20261228-1.md) — 13 fuentes
 
 ## 2025
 
