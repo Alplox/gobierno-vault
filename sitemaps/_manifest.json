@@ -1,39 +1,39 @@
 {
   "version": 1,
   "descripcion": "Catálogo de artículos de prensa extraído de los sitemaps de cada medio. Cada línea JSONL: {u: url, d: fecha ISO, t: título (si existe), s: fuente del título}. Título derivado del slug solo si el sitemap no lo provee.",
-  "actualizado": "2026-12-21T23:25:09.930Z",
+  "actualizado": "2026-12-29T17:58:43.573Z",
   "medios": {
     "cooperativa": {
       "nombre": "Cooperativa",
-      "ultima_sync": "2026-12-21T23:24:34.394Z",
-      "articulos": 7312,
-      "nuevos": 1002,
+      "ultima_sync": "2026-12-29T17:52:41.148Z",
+      "articulos": 8020,
+      "nuevos": 708,
       "años": 1
     },
     "elclarin": {
       "nombre": "El Clarín",
-      "ultima_sync": "2026-12-19T18:55:10.365Z",
-      "articulos": 21180,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T17:54:49.481Z",
+      "articulos": 21275,
+      "nuevos": 95,
       "años": 10
     },
     "biobiochile": {
       "nombre": "Radio Bío Bío",
-      "ultima_sync": "2026-12-21T23:25:09.930Z",
+      "ultima_sync": "2026-12-29T17:54:51.759Z",
       "articulos": 1183792,
       "nuevos": 0,
       "años": 18
     },
     "adnradio": {
       "nombre": "ADN Radio",
-      "ultima_sync": "2026-12-19T18:55:12.790Z",
-      "articulos": 998,
-      "nuevos": 0,
+      "ultima_sync": "2026-12-29T17:54:53.354Z",
+      "articulos": 1098,
+      "nuevos": 100,
       "años": 1
     },
     "factchecking": {
       "nombre": "Factchecking.cl",
-      "ultima_sync": "2026-12-19T18:55:12.797Z",
+      "ultima_sync": "2026-12-29T17:54:55.542Z",
       "articulos": 14,
       "nuevos": 0,
       "años": 5
@@ -41,8 +41,8 @@
     "ciper": {
       "nombre": "CIPER Chile",
       "ultima_sync": "2026-10-09T19:06:08.727Z",
-      "articulos": 8652,
-      "nuevos": 0,
+      "articulos": 8949,
+      "nuevos": 297,
       "años": 18
     },
     "theclinic": {

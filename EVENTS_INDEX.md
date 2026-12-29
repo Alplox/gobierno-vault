@@ -2461,6 +2461,8 @@
 - [2026/12/20261223-4 - Sernageomin clausura temporalmente Los Bronces por incumplimientos de seguridad](src/content/events/2026/12/20261223-4.md) — 14 fuentes
 - [2026/12/20261223-5 - Axel Callís dice que el Gobierno no ha tenido un vocero único en la crisis del Mapocho y critica su gestión comunicacional](src/content/events/2026/12/20261223-5.md) — 12 fuentes
 - [2026/12/20261223-6 - Meme «Metaforas» en r/chile compara la campaña de Kast con un paciente deteriorado y suma 44 comentarios](src/content/events/2026/12/20261223-6.md) — 7 fuentes
+- [2026/12/20261223-7 - Barricadas incendiarias y carros lanzaagua en Providencia tras protesta contra Anglo American; cacerolazos en la RM](src/content/events/2026/12/20261223-7.md) — 9 fuentes
+- [2026/12/20261223-8 - SUV atropella a cuatro manifestantes en Holanda con Providencia; detienen al conductor y decretan prisión preventiva](src/content/events/2026/12/20261223-8.md) — 21 fuentes
 - [2026/12/20261224-1 - Anglo American admite ante la SMA que estima «al ojo» sus descargas al estero San Francisco y que puede errar hasta 25%](src/content/events/2026/12/20261224-1.md) — 8 fuentes
 - [2026/12/20261224-2 - Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado por la contaminación del Mapocho](src/content/events/2026/12/20261224-2.md) — 19 fuentes
 - [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 8 fuentes
