@@ -2392,6 +2392,7 @@
 - [2026/12/20261218-1 - Fiscalía y PDI peritan Los Bronces: incautan computadores y servidores por la contaminación del Mapocho](src/content/events/2026/12/20261218-1.md) — 10 fuentes
 - [2026/12/20261218-10 - Schalper anuncia la Oficina de Facilitación de Empleo (OFE) y responde en X a las críticas por trámites del SII](src/content/events/2026/12/20261218-10.md) — 13 fuentes
 - [2026/12/20261218-11 - Expulsión terrestre de 52 migrantes en buses eleva a 2.607 las expulsiones de 2026](src/content/events/2026/12/20261218-11.md) — 8 fuentes
+- [2026/12/20261218-12 - Estero Perpelén de Tomé amanece teñido de rojo y abren indagatoria penal por descargas textiles recurrentes](src/content/events/2026/12/20261218-12.md) — 10 fuentes
 - [2026/12/20261218-2 - Agricultor de Peñaflor teme por sus lechugas y el GORE exige análisis de hortalizas regadas con el Mapocho](src/content/events/2026/12/20261218-2.md) — 11 fuentes
 - [2026/12/20261218-3 - Cuarto cambio de gabinete: Schalper a Trabajo, Rincón a Economía y Ramírez a Energía; Kast anuncia $550 mil millones para empleo](src/content/events/2026/12/20261218-3.md) — 68 fuentes
 - [2026/12/20261218-4 - El costo republicano del cambio de gabinete: chat interno contra Schalper y respaldo de Chile Vamos](src/content/events/2026/12/20261218-4.md) — 11 fuentes
@@ -2471,8 +2472,8 @@
 - [2026/12/20261224-2 - Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado por la contaminación del Mapocho](src/content/events/2026/12/20261224-2.md) — 19 fuentes
 - [2026/12/20261224-3 - Orrego y dirigentes de oficialismo y oposición piden al Gobierno decretar Estado de Catástrofe por la crisis del Mapocho](src/content/events/2026/12/20261224-3.md) — 10 fuentes
 - [2026/12/20261224-4 - Ciclistas protestan frente a la casa del ministro Quiroz, rayan el frontis y detienen a un sujeto disfrazado de Viejo Pascuero](src/content/events/2026/12/20261224-4.md) — 7 fuentes
-- [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 22 fuentes
-- [2026/12/20261224-6 - Canal 13 revela informe interno de Minagri con metales sobre la norma en el Mapocho el 11 de diciembre, ocho días antes del cierre de bocatomas](src/content/events/2026/12/20261224-6.md) — 8 fuentes
+- [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 23 fuentes
+- [2026/12/20261224-6 - Canal 13 revela informe interno de Minagri con metales sobre la norma en el Mapocho el 11 de diciembre, ocho días antes del cierre de bocatomas](src/content/events/2026/12/20261224-6.md) — 9 fuentes
 - [2026/12/20261224-7 - Duncan Wanblad entrega su celular a la Fiscalía y abandona Chile sin cautelares tras declarar como imputado](src/content/events/2026/12/20261224-7.md) — 7 fuentes
 - [2026/12/20261224-8 - Renuncian en bloque los seis expertos externos del Consejo de Sostenibilidad de Anglo American por falta de información](src/content/events/2026/12/20261224-8.md) — 6 fuentes
 - [2026/12/20261224-9 - Segundo Tribunal Ambiental decreta de oficio cautelares por los vertimientos de Los Bronces y declara admisible la demanda del CDE](src/content/events/2026/12/20261224-9.md) — 11 fuentes
