@@ -2410,7 +2410,7 @@
 - [2026/12/20261220-10 - La prensa anticipa un quinto cambio de gabinete en enero: MOP con titular propio y Lincolao, Rabat y Segpres en evaluación](src/content/events/2026/12/20261220-10.md) — 12 fuentes
 - [2026/12/20261220-11 - Amaro Gómez-Pablos comparte video de Kast sobre la Ley de Humedales Urbanos y desata polémica por la crisis del Mapocho](src/content/events/2026/12/20261220-11.md) — 7 fuentes
 - [2026/12/20261220-2 - Pangal Andrade afirma que «Santiago está tomando agua envenenada» y el clip se amplifica en YouTube, Facebook y X](src/content/events/2026/12/20261220-2.md) — 4 fuentes
-- [2026/12/20261220-3 - Maisa Rojas defiende la aprobación de Los Bronces Integrado mientras la disputa se extiende al retiro de decretos ambientales y la reducción de metas de la DGA](src/content/events/2026/12/20261220-3.md) — 14 fuentes
+- [2026/12/20261220-3 - Maisa Rojas defiende la aprobación de Los Bronces Integrado mientras la disputa se extiende al retiro de decretos ambientales y la reducción de metas de la DGA](src/content/events/2026/12/20261220-3.md) — 15 fuentes
 - [2026/12/20261220-4 - Talagante presenta recurso de protección contra Anglo American y advierte pérdida total de siembras por el Mapocho](src/content/events/2026/12/20261220-4.md) — 19 fuentes
 - [2026/12/20261220-5 - Reportan aportes de Anglo American a Libertad y Desarrollo y el parentesco de Felipe Rau con la ministra Parot](src/content/events/2026/12/20261220-5.md) — 7 fuentes
 - [2026/12/20261220-6 - Toledo atribuye a Anglo American el "único responsable" de la crisis del Mapocho e Ibarra advierte eventuales penas de cárcel](src/content/events/2026/12/20261220-6.md) — 7 fuentes
@@ -2434,7 +2434,7 @@
 - [2026/12/20261221-22 - San Martín anuncia querella penal con Vitacura y Lo Barnechea contra Anglo American y critica la comunicación del Estado](src/content/events/2026/12/20261221-22.md) — 7 fuentes
 - [2026/12/20261221-3 - Kast anuncia fuerza de tarea con mineras, exige a Anglo American responder personalmente y pide al CDE acciones judiciales](src/content/events/2026/12/20261221-3.md) — 26 fuentes
 - [2026/12/20261221-4 - Bancadas del PS y el PC presentan denuncias penales por los derrames de Los Bronces e impulsan una comisión investigadora](src/content/events/2026/12/20261221-4.md) — 5 fuentes
-- [2026/12/20261221-5 - Protestas por el Mapocho en el centro de Santiago terminan con incidentes, lanzagases y detenidos](src/content/events/2026/12/20261221-5.md) — 33 fuentes
+- [2026/12/20261221-5 - Protestas por el Mapocho en el centro de Santiago terminan con incidentes, lanzagases y detenidos](src/content/events/2026/12/20261221-5.md) — 34 fuentes
 - [2026/12/20261221-6 - Orrego y 18 alcaldes exigen al Gobierno intervenir Los Bronces y anuncian acciones legales colectivas](src/content/events/2026/12/20261221-6.md) — 11 fuentes
 - [2026/12/20261221-7 - En r/chile comparten un video de diciembre de 2025 sobre el Mapocho y el hilo debate la contaminación histórica del río](src/content/events/2026/12/20261221-7.md) — 8 fuentes
 - [2026/12/20261221-8 - Rincón defiende la gestión del Gobierno por Los Bronces y Schönhaut responde que el permiso incumplido es de 2007 y no de 2023](src/content/events/2026/12/20261221-8.md) — 18 fuentes
@@ -2465,7 +2465,7 @@
 - [2026/12/20261223-4 - Sernageomin clausura temporalmente Los Bronces por incumplimientos de seguridad](src/content/events/2026/12/20261223-4.md) — 14 fuentes
 - [2026/12/20261223-5 - Axel Callís dice que el Gobierno no ha tenido un vocero único en la crisis del Mapocho y critica su gestión comunicacional](src/content/events/2026/12/20261223-5.md) — 12 fuentes
 - [2026/12/20261223-6 - Meme «Metaforas» en r/chile compara la campaña de Kast con un paciente deteriorado y suma 44 comentarios](src/content/events/2026/12/20261223-6.md) — 7 fuentes
-- [2026/12/20261223-7 - Barricadas incendiarias y carros lanzaagua en Providencia tras protesta contra Anglo American; cacerolazos en la RM](src/content/events/2026/12/20261223-7.md) — 9 fuentes
+- [2026/12/20261223-7 - Barricadas incendiarias y carros lanzaagua en Providencia tras protesta contra Anglo American; cacerolazos en la RM](src/content/events/2026/12/20261223-7.md) — 12 fuentes
 - [2026/12/20261223-8 - SUV atropella a cuatro manifestantes en Holanda con Providencia; detienen al conductor y decretan prisión preventiva](src/content/events/2026/12/20261223-8.md) — 21 fuentes
 - [2026/12/20261224-1 - Anglo American admite ante la SMA que estima «al ojo» sus descargas al estero San Francisco y que puede errar hasta 25%](src/content/events/2026/12/20261224-1.md) — 8 fuentes
 - [2026/12/20261224-10 - Documentos filtrados de Anglo American revelan un rebalse de 408.000 litros al río Colina en enero de 2019 sin aviso acreditado a la SMA](src/content/events/2026/12/20261224-10.md) — 7 fuentes
