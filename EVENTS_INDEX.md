@@ -2353,7 +2353,7 @@
 - [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 9 fuentes
 - [2026/12/20261204-4 - Cámara de Comercio de Santiago deja la CNC por diferencias de gobernanza, transparencia y representación](src/content/events/2026/12/20261204-4.md) — 6 fuentes
 - [2026/12/20261204-5 - MOP reformula cuatro concesiones para hacerlas financieramente viables y atraer inversionistas](src/content/events/2026/12/20261204-5.md) — 5 fuentes
-- [2026/12/20261204-6 - Gobierno ingresa indicación sustitutiva a la ley de IA: elimina categorías de riesgo y usos prohibidos y deja la fiscalización en leyes sectoriales](src/content/events/2026/12/20261204-6.md) — 9 fuentes
+- [2026/12/20261204-6 - Gobierno ingresa indicación sustitutiva a la ley de IA: elimina categorías de riesgo y usos prohibidos y deja la fiscalización en leyes sectoriales](src/content/events/2026/12/20261204-6.md) — 13 fuentes
 - [2026/12/20261205-1 - Comités de vivienda protestan frente a La Moneda por la salida de Iván Poduje y piden su regreso](src/content/events/2026/12/20261205-1.md) — 6 fuentes
 - [2026/12/20261207-1 - CDE rechaza suspender el DS 68 de la OGUC en la protección de Ñuñoa y advierte un escenario de incertidumbre](src/content/events/2026/12/20261207-1.md) — 6 fuentes
 - [2026/12/20261207-2 - Banco Central: avisos laborales por internet caen 6,9% en noviembre y completan 13 meses de retrocesos](src/content/events/2026/12/20261207-2.md) — 5 fuentes
@@ -2409,6 +2409,7 @@
 - [2026/12/20261220-1 - Schalper abre la revisión de la Ley de 40 Horas mientras el proyecto que flexibiliza la jornada avanza en la Cámara](src/content/events/2026/12/20261220-1.md) — 40 fuentes
 - [2026/12/20261220-10 - La prensa anticipa un quinto cambio de gabinete en enero: MOP con titular propio y Lincolao, Rabat y Segpres en evaluación](src/content/events/2026/12/20261220-10.md) — 12 fuentes
 - [2026/12/20261220-11 - Amaro Gómez-Pablos comparte video de Kast sobre la Ley de Humedales Urbanos y desata polémica por la crisis del Mapocho](src/content/events/2026/12/20261220-11.md) — 7 fuentes
+- [2026/12/20261220-12 - Investigación de Fundación Terram denuncia cifras imprecisas del Gobierno para eliminar la caducidad de concesiones salmoneras en la megarreforma](src/content/events/2026/12/20261220-12.md) — 10 fuentes
 - [2026/12/20261220-2 - Pangal Andrade afirma que «Santiago está tomando agua envenenada» y el clip se amplifica en YouTube, Facebook y X](src/content/events/2026/12/20261220-2.md) — 4 fuentes
 - [2026/12/20261220-3 - Maisa Rojas defiende la aprobación de Los Bronces Integrado mientras la disputa se extiende al retiro de decretos ambientales y la reducción de metas de la DGA](src/content/events/2026/12/20261220-3.md) — 15 fuentes
 - [2026/12/20261220-4 - Talagante presenta recurso de protección contra Anglo American y advierte pérdida total de siembras por el Mapocho](src/content/events/2026/12/20261220-4.md) — 19 fuentes
@@ -2479,7 +2480,12 @@
 - [2026/12/20261224-9 - Segundo Tribunal Ambiental decreta de oficio cautelares por los vertimientos de Los Bronces y declara admisible la demanda del CDE](src/content/events/2026/12/20261224-9.md) — 11 fuentes
 - [2026/12/20261225-1 - Gobierno y DGA desestiman el estudio PUCV-UPLA que halló manganeso sobre la norma en el río Maipo; Mundaca pide alerta sanitaria](src/content/events/2026/12/20261225-1.md) — 25 fuentes
 - [2026/12/20261226-1 - Minsal levanta prohibición de lechugas salvo un predio de María Pinto y Gobierno reabre las 19 bocatomas del Mapocho](src/content/events/2026/12/20261226-1.md) — 7 fuentes
+- [2026/12/20261226-2 - Lincolao responde a críticas por su gestión: «Soy exigente, tengo otra velocidad» y «me van a agradecer en cinco años»](src/content/events/2026/12/20261226-2.md) — 13 fuentes
 - [2026/12/20261228-1 - Filtraciones de solución ácida persistieron durante Navidad: séptimo dique duró menos de 16 horas y suman casi 184 mil litros en tres días](src/content/events/2026/12/20261228-1.md) — 13 fuentes
+- [2026/12/20261228-2 - Schalper y Lincolao acuerdan agenda con gremios TI para el empleo tecnológico](src/content/events/2026/12/20261228-2.md) — 7 fuentes
+- [2026/12/20261229-1 - Lincolao distingue a Manouchehri en la primera piedra de MuniCrea: «Hay que tener diputados como usted»](src/content/events/2026/12/20261229-1.md) — 6 fuentes
+- [2026/12/20261229-2 - Superintendente de la SMA reconoce recortes presupuestarios ante comisión por Los Bronces y Gobierno sale a contradecirlo](src/content/events/2026/12/20261229-2.md) — 17 fuentes
+- [2026/12/20261229-3 - Chomali anuncia plataforma de monitoreo del Mapocho y advierte que agricultores podrían cambiar de rubro si el agua no cumple la norma de riego](src/content/events/2026/12/20261229-3.md) — 7 fuentes
 
 ## 2025
 
