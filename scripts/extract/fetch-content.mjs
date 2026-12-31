@@ -11,11 +11,12 @@
  *   5. paywallskip.com (Paywall bypass)
  *   6. archive.ph (Web archive)
  *   7. fetch-impersonate (curl_cffi con impersonación TLS)
- *   8. html-raw (HTML crudo + article/JSON-LD)
- *   9. blood-browser (opcional: navegador ligero sin Chromium, sin stealth)
- *  10. browser (Chrome real vía puppeteer-core, sin dependencias nuevas)
- *  11. browser-stealth (nodriver, opcional: pip install --user -r scripts/extract/requirements-browser.txt)
- *  12. add-source (extracción de metadata)
+ *   8. impit (TLS fingerprint Rust, devDependency; fallback koonjs; sin challenge JS)
+ *   9. html-raw (HTML crudo + article/JSON-LD)
+ *  10. blood-browser (opcional: navegador ligero sin Chromium, sin stealth)
+ *  11. browser (Chrome real vía puppeteer-core, sin dependencias nuevas)
+ *  12. browser-stealth (nodriver, opcional: pip install --user -r scripts/extract/requirements-browser.txt)
+ *  13. add-source (extracción de metadata)
  *
  * Cada resultado pasa por el clasificador soft-404 de scripts/lib/soft404.mjs:
  * un mirror con HTTP 200 puede traer la página de error/bloqueo del sitio.
@@ -27,7 +28,7 @@
  *
  * Flags:
  *   --verbose    Muestra detalles de cada intento
- *   --method X   Solo usa el método especificado (r.jina.ai, defuddle.md, markdown.new, paywallskip.com, archive.ph, fetch-impersonate, html-raw, blood-browser, browser, browser-stealth, add-source)
+ *   --method X   Solo usa el método especificado (r.jina.ai, defuddle.md, markdown.new, paywallskip.com, archive.ph, fetch-impersonate, impit, html-raw, blood-browser, browser, browser-stealth, add-source)
  *   --min-chars N Mínimo de caracteres para considerar exitoso (default: 500)
  *   --headed     Chrome visible en browser/browser-stealth (Cloudflare Turnstile que no pasa en headless)
  */
@@ -37,6 +38,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { isSoft404, checkOriginStatus } from '../lib/soft404.mjs';
 import { runBloodBrowser } from './blood-browser.mjs';
+import { fetchImpersonateImpit } from './fetch-impersonate-impit.mjs';
 
 const args = process.argv.slice(2);
 const url = args.find(a => a.startsWith('http'));
@@ -151,6 +153,17 @@ function tryImpersonate(u) {
       maxBuffer: 10 * 1024 * 1024,
     });
     return acceptResult(output, 'fetch-impersonate', minChars, u);
+  } catch (e) {
+    return { ok: false, error: e.message?.slice(0, 200) };
+  }
+}
+
+async function tryImpit(u) {
+  log(`Intentando impit/koonjs (TLS fingerprint Rust)...`);
+  try {
+    const r = await fetchImpersonateImpit(u);
+    if (!r.ok) return { ok: false, error: `HTTP ${r.status} (${r.engine})` };
+    return acceptResult(r.text, `impit(${r.engine})`, minChars, u);
   } catch (e) {
     return { ok: false, error: e.message?.slice(0, 200) };
   }
@@ -399,6 +412,7 @@ const FALLBACK_CHAIN = [
   { name: 'paywallskip.com', fn: tryPaywallskip },
   { name: 'archive.ph', fn: tryArchive },
   { name: 'fetch-impersonate', fn: tryImpersonate },
+  { name: 'impit', fn: tryImpit },
   { name: 'html-raw', fn: tryHtmlRaw },
   { name: 'blood-browser', fn: tryBloodBrowser },
   { name: 'browser', fn: tryBrowser },

@@ -5,7 +5,7 @@ description: Extracción de contenido web, mirrors anti-paywall, navegador real 
 
 ## Extraccion de contenido web
 
-> **Handoff:** si agregas un nuevo método de extracción, mirror, platform quirk o cambias `fetch-content`/`fetch-impersonate`/`blood-browser`/`pdf-extract`, actualiza este skill en la misma sesión.
+> **Handoff:** si agregas un nuevo método de extracción, mirror, platform quirk o cambias `fetch-content`/`fetch-impersonate`/`fetch-impersonate-impit`/`blood-browser`/`pdf-extract`, actualiza este skill en la misma sesión.
 
 ## Índice
 
@@ -14,7 +14,7 @@ description: Extracción de contenido web, mirrors anti-paywall, navegador real 
 - [APIs observadas](#apis-observadas-cuando-la-escalera-completa-falla-por-js) — DevTools XHR
 - [Archivado y recuperación](#archivado-y-recuperación-de-fuentes) — Wayback, Browsertrix, Auto Archiver
 - [Respaldos en servicios online](#respaldos-en-servicios-online-fuera-del-proyecto) — waymore + lychee; todo dato local queda en tmp/
-- [Motores de obtención de datos](#motores-de-obtención-de-datos) — FMHY rescatado: selector / Crawl4AI / Scrapling / FlareSolverr / Scoop / urlwatch
+- [Motores de obtención de datos](#motores-de-obtención-de-datos) — FMHY rescatado: selector / Crawl4AI / Scrapling / FlareSolverr / Scoop / blood-browser / impit / urlwatch
 - [Defuddle CLI local](#defuddle-cli-local-al-espejo-web)
 - [Búsqueda con ripgrep](#búsqueda-local-con-ripgrep-rg--catálogo-y-repo)
 - [PDFs](#procesamiento-de-pdfs-lectura-de-documentos) — `pdf-extract`
@@ -34,7 +34,8 @@ usuario que provea el contenido.** Cada método tiene fortalezas distintas:
 | `markdown.new` | Conversión a markdown puro | Documentos simples |
 | `paywallskip.com` | Bypass de paywall | The Clinic (paywall suave) |
 | `archive.ph` | Snapshot archivado en caché | Artículos eliminados |
-| `fetch-impersonate` | TLS fingerprinting real | Cloudflare challenge, rate-limit |
+| `fetch-impersonate` | TLS fingerprinting real (curl_cffi) | Cloudflare challenge, rate-limit |
+| `impit` | TLS fingerprinting Rust (`impit`, devDependency; fallback `koonjs`), binario nativo sin Python | WAF/bot-block por TLS (El Ciudadano: 403 → 200); **no resuelve challenges JS/Turnstile** |
 | `html-raw` | HTML crudo + extracción de article/JSON-LD | Fallback cuando mirrors fallan |
 | `blood-browser` | Binario ligero (~26 MB, sin Chromium), JS + markdown limpio; **sin stealth** | Opcional; acelera páginas JS públicas; no reemplaza mirrors ni `browser-stealth` |
 | `browser` | Chrome real (Puppeteer) headless, sin dependencias nuevas | BioBioChile, sitios JS; `fetch-content` rechaza solo-nav |
@@ -47,7 +48,7 @@ usuario que provea el contenido.** Cada método tiene fortalezas distintas:
 **Firecrawl MCP (`firecrawl_scrape`/`firecrawl_search` vía tools.firecrawl):** rate limit duro de ~11 req/min; un burst de >8 en paralelo devuelve HTML vacío (len 0) en todos los lotes siguientes y solo los reintentos secuenciales con pausa recuperan. Para varios artículos, scrapear de a uno con pausa de 4-5 s. Si tras reintentar sigue vacío, `r.jina.ai` vía fetch directo funciona para La Tercera, El Mostrador y T13 (el ruido de navegación se recorta filtrando párrafos por palabras clave).
 
 ```bash
-# Cadena completa de fallbacks (r.jina → defuddle → markdown.new → paywallskip → archive → impersonate → html-raw → blood-browser → browser → browser-stealth → add-source)
+# Cadena completa de fallbacks (r.jina → defuddle → markdown.new → paywallskip → archive → impersonate → impit → html-raw → blood-browser → browser → browser-stealth → add-source)
 pnpm run fetch-content -- <https://sitio.cl/articulo>
 
 # Con verbose para ver cada intento
@@ -55,6 +56,10 @@ pnpm run fetch-content -- <https://sitio.cl/articulo> --verbose
 
 # Solo un método específico
 pnpm run fetch-content -- <https://sitio.cl/articulo> --method defuddle.md
+
+# impit (TLS fingerprint Rust; ya en devDependencies, sin Python)
+node scripts/extract/fetch-impersonate-impit.mjs --check
+pnpm run fetch-content -- <https://sitio.cl/articulo> --method impit --verbose
 
 # Blood Browser (opcional, sin Chromium)
 pnpm run blood-browser -- --check
@@ -117,10 +122,11 @@ r.jina y defuddle no extrajeron contenido legible; el sitio requiere navegador r
 6. `archive.ph` + URL
 7. `<https://web.archive.org/web/<UR>L>` — snapshot histórico en Wayback (historial más profundo que archive.ph)
 8. `pnpm run fetch-impersonate -- <URL>` — curl_cffi (Python) con impersonación TLS
-9. `pnpm run blood-browser -- <URL>` — navegador ligero opcional (JS + markdown, sin stealth)
-10. `pnpm run browser-extract -- <URL>` — Chrome real headless (Puppeteer)
-11. `pnpm run browser-stealth -- --url <URL>` — nodriver headless; añadir `--headed` si hay Turnstile
-12. `pnpm run add-source -- <URL>` — solo metadata
+9. `pnpm run fetch-content -- <URL> --method impit` — `impit`/`koonjs` (Rust, devDependency); WAF por TLS, sin challenges JS
+10. `pnpm run blood-browser -- <URL>` — navegador ligero opcional (JS + markdown, sin stealth)
+11. `pnpm run browser-extract -- <URL>` — Chrome real headless (Puppeteer)
+12. `pnpm run browser-stealth -- --url <URL>` — nodriver headless; añadir `--headed` si hay Turnstile
+13. `pnpm run add-source -- <URL>` — solo metadata
 
 ### Bypass de paywall y agregadores de archivo (uso manual)
 
@@ -359,6 +365,7 @@ servicio online y se registra en `respaldos[]`, no un archivo local.
 | `flaresolverr` | servicio Docker en `http://localhost:8191` | `POST /v1 {"cmd":"request.get","url":...}`: resuelve challenges de Cloudflare. `--endpoint` cambia la URL |
 | `scoop` | `npm install -g @harvard-lil/scoop` (Node 22+) | Captura WARC/WACZ de una sola página. **Solo UNIX/WSL**; en Windows el script da el comando WSL y sugiere Browsertrix |
 | `blood-browser` | `npx -y @context-dot-dev/blood-browser version` (o `GV_BLOOD_BROWSER_EXECUTABLE`) | `--engine blood-browser` → markdown limpio vía `markdown --json --main-only`; admite `--selector`. Sin JS de Chromium; no resuelve WAF/paywall |
+| `impit` | ya en devDependencies (`impit@0.14.12`); fallback `koonjs` si se instala | `--engine impit` → HTML con TLS fingerprint Rust; WAF por TLS, sin challenges JS |
 
 - `--dry-run` muestra el comando/request exacto sin ejecutar; `--self-test` valida motores y fronteras sin red. Si falta el binario, imprime cómo instalarlo y no finge éxito.
 - `--clean` borra `tmp/research/` (solo esa carpeta). Los WACZ con cookies/tokens quedan en `tmp/` y **nunca se commitean**; revisar su contenido antes de compartirlos (regla de Browsertrix/Auto Archiver).
@@ -371,6 +378,14 @@ servicio online y se registra en `respaldos[]`, no un archivo local.
 - **Cuándo sirve:** páginas públicas con JS donde los mirrors fallan o se quiere velocidad/bajo costo (en piloto: 0,7–3,8 s por artículo; ~26 MB vs 273 MB de Chromium). `--main-only` limpia boilerplate pero **puede truncar el cuerpo** en sitios como La Tercera; si el texto sale incompleto, subir a `browser` o a los mirrors.
 - **Cuándo NO sirve:** no tiene stealth («sites that block bots will block this one too») → no resuelve Turnstile ni WAF de The Clinic/El Ciudadano, ni paywalls duros (CIPER, df.cl); ahí siguen `fetch-impersonate` y `browser-stealth --headed`. Tampoco reemplaza a los mirrors, que en el vault suelen entregar el artículo más completo.
 - **Seguridad / plataforma:** proyecto pre-alpha sin auditoría TLS y binario Windows sin firma → solo URLs públicas del vault, nunca con secretos en el entorno. En Windows x64 requiere AVX2 y la CLI nativa solo ofrece comandos de página (HTML/texto/markdown/JS/screenshot/PDF): `serve`/CDP/WebDriver/MCP/agentes exigen WSL 2 o Docker. No instalar globalmente sin decidedlo; la caché de npx basta.
+
+### TLS fingerprint Rust (`impit`, `scripts/extract/fetch-impersonate-impit.mjs`)
+
+`impit@0.14.12` (Apify, core Rust, devDependency) emula TLS/HTTP2/HTTP3 de Chrome sin Python ni navegador. `scripts/extract/fetch-impersonate-impit.mjs` carga `impit` y, si falta, `koonjs` (MIT, Rust/BoringSSL; instalar con `npm i -D koonjs`); `--check` verifica cuál está disponible. Está en la cadena de `fetch-content` detrás de `fetch-impersonate` (paso 8) y como motor `impit` de `research-fetch`, pasando siempre por `isSoft404`.
+
+- **Cuándo sirve:** WAF/bot-block por fingerprint TLS. Validado dic-2026 en Windows x64: El Ciudadano (URL de `src/content/sources/el-ciudadano-2025-01-16-...md`) daba 403 Cloudflare con fetch plano → 200 con el artículo completo (~302k chars, ~385 ms) tanto con `impit` como `koonjs`; `nokk --fetch` también devolvió la página.
+- **Cuándo NO sirve:** challenges JS/Turnstile. En `https://www.scrapingcourse.com/cloudflare-challenge`: `impit` 403 “Just a moment…”, `koonjs` error TLS `ECH_REJECTED`, `@koloss777/nokk --load --solve-challenge 30` timeout sin `cf_clearance`. Para esos casos siguen `browser-stealth --headed` / FlareSolverr.
+- `nokk` (Rust, binario CDP) y `browser_oxide` (Rust, pre-1.0) quedan como experimentos opcionales no integrados; `nokk` sí corre en Windows y su CDP es compatible con `puppeteer-core`, pero no pasó la prueba de challenge.
 
 ## Defuddle CLI local (alternativa al espejo web)
 
