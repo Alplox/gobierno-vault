@@ -3,11 +3,11 @@
 > Generado por `pnpm run generate-seguimiento-index` desde `TAREAS/SEGUIMIENTO/*.md`. No editar a mano.
 > Para retomar: `rg "S-2026-042" TAREAS/SEGUIMIENTO_INDEX.md` o `read TAREAS/SEGUIMIENTO/2026.md`.
 
-**Total tareas:** 335
+**Total tareas:** 336
 
-**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 290 · 2027: 1 · TRANS: 17
+**Por año:** 2019: 5 · 2020: 1 · 2021: 1 · 2022: 3 · 2023: 1 · 2024: 3 · 2025: 13 · 2026: 291 · 2027: 1 · TRANS: 17
 
-**Por tipo:** A: 16 · S: 305 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
+**Por tipo:** A: 16 · S: 306 · V: 14 (S=seguimiento, A=ampliación, V=verificación)
 
 | ID | Estado | Fecha | Bucket | Título | Evento(s) | Origen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -316,6 +316,7 @@
 | S-2026-306 | ⬜ | 2026-12-24 | Emergencia Mapocho-Los Bronces | Investigación de la ANCI y de Anglo American por el evento de ciberseguridad y la divulgación de más de 8.200 documentos internos atribuida a Korruptex: alcance real, origen de los archivos, respuesta de la empresa y verificación oficial del rebalse de 2019 al río Colina | `20261222-18`, `20261224-10` | Origen: <https://www.24horas.cl/actualidad/nacional/posible-filtracion-datos-anglo-american> ; <https://reportea.cl/2026/12/24/no-solo-el-mapocho-hackeo-a-anglo-american-expone-episodio-de-rebalse-de-mas-de-400-000-litros-de-agua-contaminada-en-colina/> |
 | S-2026-307 | ⬜ | 2026-12-22 | Dominga / Andes Iron | Respuesta de Andes Iron y de las autoridades a la investigación sobre financiamiento a organizaciones pro Dominga: expedientes judiciales, indagatoria de la Fiscalía por pagos a abogados, fiscalización de la Dirección del Trabajo al sindicato Fadechi y decisión administrativa del Gobierno | `20261222-19` | Origen: <https://reportea.cl/2026/12/22/la-estrategia-secreta-de-dominga-millonario-financiamiento-para-organizaciones-que-marchan-a-favor-del-proyecto-minero/> ; <https://elnoticierodelhuasco.cl/2026/12/diputado-cristian-tapia-pide-separar-carteras-de-mineria-y-economia-y-exige-transparentar-presuntos-pagos-ligados-a-sindicato-pro-dominga/> |
 | S-2026-308 | ⬜ | 2026-12-24 | Emergencia Mapocho-Los Bronces | Antecedentes históricos de derrames ácidos por cortes de energía en Los Bronces (23-feb-2017, 27-feb-2018 y feb-2019) revelados por documentos internos filtrados: verificar si los generadores de emergencia exigidos desde la RCA de 1999 operaron el 25-nov-2026 y si las acciones correctivas de 2017 seguían vigentes | `20261222-18` | Origen: <https://interferencia.cl/articulos/antes-de-la-crisis-del-mapocho-cortes-de-luz-ya-habian-provocado-derrames-acidos-en-los> ; <https://interferencia.cl/articulos/desde-1999-los-bronces-debia-tener-generadores-que-se-encendieran-solos-ante-un-corte-de> |
+| S-2026-309 | ⬜ | 2026-12-29 | Emergencia Mapocho-Los Bronces | SMA atribuye la contaminación del Mapocho de 2025 a Los Bronces y deriva el expediente a la División de Sanción y Cumplimiento: registrar la designación de fiscal instructora, la formulación de cargos, la respuesta de Anglo American y el cruce con la alerta de Contraloría | `20261222-1` | Origen: <https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025> ; <https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american> ; <https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-formulara-cargos-por-contaminacion-del-rio-mapocho-ocurrido-en-2025/2026-12-29/142451.html> |
 | S-2027-001 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Gremios y DDHH — seguimiento CIDH: verificar si la Comisión Interamericana adopta medidas cautelares o resoluciones t... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-002 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Comisión de Ética del Senado: el análisis del cruce Flores-Campillai puede terminar en sanción o admonición; registra... | — | Origen: <https://example.com/pendiente-revisar> |
 | S-TRANS-004 | ⬜ | 2026-08-27 | Sugerencias pendientes (para no perderlas) | Manual de Carabineros / gas CS: quedó pendiente de verificar si el manual fue usado como referencia en las querellas ... | — | Origen: <https://example.com/pendiente-revisar> |

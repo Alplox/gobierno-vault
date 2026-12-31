@@ -534,6 +534,9 @@ Salida recomendada `[mm:ss] texto` por línea para citar con timestamp. Guardar 
 inequívocos (nombres propios, siglas) y marcar `[?]` lo dudoso: la salida de Whisper no es
 citable tal cual.
 
+- **yt-dlp obsoleto:** si la descarga de audio devuelve HTTP 403, actualizar (`pip install --user -U yt-dlp`); el binario nuevo suele quedar en `%APPDATA%\Python\Python3xx\Scripts\yt-dlp.exe` y no entra al PATH. Verificar la fecha con `yt-dlp --version`.
+- **Transcripción que no corresponde al video:** si el resultado repite texto de otro video (p. ej. «Zúbela»), tratarlo como fallo de la caché/descarga (`tmp/video-transcript/audio_cache_<id>.wav`): borrar esa caché, descargar el audio con el yt-dlp actualizado a `tmp/yt/<id>.mp3` y transcribir con Whisper local; contrastar el inicio con el título antes de citar.
+
 **Cadena de backends de Whisper** (el script prueba en orden y muestra el detalle del error de cada uno si todos fallan):
 
 1. **faster-whisper** (Python) — CTranslate2, más rápido y eficiente en memoria; default en este entorno
