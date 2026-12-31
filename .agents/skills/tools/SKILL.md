@@ -5,7 +5,7 @@ description: Extracción de contenido web, mirrors anti-paywall, navegador real 
 
 ## Extraccion de contenido web
 
-> **Handoff:** si agregas un nuevo método de extracción, mirror, platform quirk o cambias `fetch-content`/`fetch-impersonate`/`pdf-extract`, actualiza este skill en la misma sesión.
+> **Handoff:** si agregas un nuevo método de extracción, mirror, platform quirk o cambias `fetch-content`/`fetch-impersonate`/`blood-browser`/`pdf-extract`, actualiza este skill en la misma sesión.
 
 ## Índice
 
@@ -36,6 +36,7 @@ usuario que provea el contenido.** Cada método tiene fortalezas distintas:
 | `archive.ph` | Snapshot archivado en caché | Artículos eliminados |
 | `fetch-impersonate` | TLS fingerprinting real | Cloudflare challenge, rate-limit |
 | `html-raw` | HTML crudo + extracción de article/JSON-LD | Fallback cuando mirrors fallan |
+| `blood-browser` | Binario ligero (~26 MB, sin Chromium), JS + markdown limpio; **sin stealth** | Opcional; acelera páginas JS públicas; no reemplaza mirrors ni `browser-stealth` |
 | `browser` | Chrome real (Puppeteer) headless, sin dependencias nuevas | BioBioChile, sitios JS; `fetch-content` rechaza solo-nav |
 | `browser-stealth` | nodriver (Chrome indetectable), opcional | The Clinic / El Ciudadano con `--headed`; Turnstile |
 | `add-source` | Solo metadata (título/autor/fecha) | Fallback último recurso |
@@ -46,7 +47,7 @@ usuario que provea el contenido.** Cada método tiene fortalezas distintas:
 **Firecrawl MCP (`firecrawl_scrape`/`firecrawl_search` vía tools.firecrawl):** rate limit duro de ~11 req/min; un burst de >8 en paralelo devuelve HTML vacío (len 0) en todos los lotes siguientes y solo los reintentos secuenciales con pausa recuperan. Para varios artículos, scrapear de a uno con pausa de 4-5 s. Si tras reintentar sigue vacío, `r.jina.ai` vía fetch directo funciona para La Tercera, El Mostrador y T13 (el ruido de navegación se recorta filtrando párrafos por palabras clave).
 
 ```bash
-# Cadena completa de fallbacks (r.jina → defuddle → markdown.new → paywallskip → archive → impersonate → html-raw → browser → browser-stealth → add-source)
+# Cadena completa de fallbacks (r.jina → defuddle → markdown.new → paywallskip → archive → impersonate → html-raw → blood-browser → browser → browser-stealth → add-source)
 pnpm run fetch-content -- <https://sitio.cl/articulo>
 
 # Con verbose para ver cada intento
@@ -54,6 +55,10 @@ pnpm run fetch-content -- <https://sitio.cl/articulo> --verbose
 
 # Solo un método específico
 pnpm run fetch-content -- <https://sitio.cl/articulo> --method defuddle.md
+
+# Blood Browser (opcional, sin Chromium)
+pnpm run blood-browser -- --check
+pnpm run blood-browser -- <https://sitio.cl/articulo>
 
 # Navegador real headless (Chrome del sistema vía puppeteer-core)
 pnpm run browser-extract -- <https://sitio.cl/articulo> --json
@@ -112,9 +117,10 @@ r.jina y defuddle no extrajeron contenido legible; el sitio requiere navegador r
 6. `archive.ph` + URL
 7. `<https://web.archive.org/web/<UR>L>` — snapshot histórico en Wayback (historial más profundo que archive.ph)
 8. `pnpm run fetch-impersonate -- <URL>` — curl_cffi (Python) con impersonación TLS
-9. `pnpm run browser-extract -- <URL>` — Chrome real headless (Puppeteer)
-10. `pnpm run browser-stealth -- --url <URL>` — nodriver headless; añadir `--headed` si hay Turnstile
-11. `pnpm run add-source -- <URL>` — solo metadata
+9. `pnpm run blood-browser -- <URL>` — navegador ligero opcional (JS + markdown, sin stealth)
+10. `pnpm run browser-extract -- <URL>` — Chrome real headless (Puppeteer)
+11. `pnpm run browser-stealth -- --url <URL>` — nodriver headless; añadir `--headed` si hay Turnstile
+12. `pnpm run add-source -- <URL>` — solo metadata
 
 ### Bypass de paywall y agregadores de archivo (uso manual)
 
@@ -352,10 +358,19 @@ servicio online y se registra en `respaldos[]`, no un archivo local.
 | `scrapling` | `pip install "scrapling[shell,fetchers]" && scrapling install` | `scrapling extract get <URL> <archivo> [--css-selector ...]`; con `--stealth` usa `fetch --solve-cloudflare` |
 | `flaresolverr` | servicio Docker en `http://localhost:8191` | `POST /v1 {"cmd":"request.get","url":...}`: resuelve challenges de Cloudflare. `--endpoint` cambia la URL |
 | `scoop` | `npm install -g @harvard-lil/scoop` (Node 22+) | Captura WARC/WACZ de una sola página. **Solo UNIX/WSL**; en Windows el script da el comando WSL y sugiere Browsertrix |
+| `blood-browser` | `npx -y @context-dot-dev/blood-browser version` (o `GV_BLOOD_BROWSER_EXECUTABLE`) | `--engine blood-browser` → markdown limpio vía `markdown --json --main-only`; admite `--selector`. Sin JS de Chromium; no resuelve WAF/paywall |
 
 - `--dry-run` muestra el comando/request exacto sin ejecutar; `--self-test` valida motores y fronteras sin red. Si falta el binario, imprime cómo instalarlo y no finge éxito.
 - `--clean` borra `tmp/research/` (solo esa carpeta). Los WACZ con cookies/tokens quedan en `tmp/` y **nunca se commitean**; revisar su contenido antes de compartirlos (regla de Browsertrix/Auto Archiver).
 - **urlwatch** (seguimiento de cambios, para IDs `S-YYYY-NNN`): `pip install --user urlwatch`; configuración y `urls.txt` dentro de `tmp/research/urlwatch/` (una URL por línea, ej. `https://www.camara.cl/legislacion/sala_sesiones/votaciones.aspx`): `urlwatch --urls tmp/research/urlwatch/urls.txt --config tmp/research/urlwatch/config.yaml`. Exportar el diff con `urlwatch --text > tmp/research/cambio.txt`; nada en `src/`.
+
+### Blood Browser (opcional, `scripts/extract/blood-browser.mjs`)
+
+`@context-dot-dev/blood-browser` (MIT, v0.1.12 probada dic-2026) es un navegador headless de un solo binario (~26 MB, sin Chromium) que ejecuta JS y devuelve markdown/HTML/texto. Se integró como **método opcional** en `fetch-content` (después de `html-raw`, antes de `browser`) y como motor `blood-browser` de `research-fetch`, siempre pasando el resultado por `isSoft404` y la guarda de párrafos; `--method blood-browser` lo invoca en solitario. `pnpm run blood-browser -- --check` resuelve el binario en este orden: `GV_BLOOD_BROWSER_EXECUTABLE`, PATH, caché de npx, fallback `npx -y`.
+
+- **Cuándo sirve:** páginas públicas con JS donde los mirrors fallan o se quiere velocidad/bajo costo (en piloto: 0,7–3,8 s por artículo; ~26 MB vs 273 MB de Chromium). `--main-only` limpia boilerplate pero **puede truncar el cuerpo** en sitios como La Tercera; si el texto sale incompleto, subir a `browser` o a los mirrors.
+- **Cuándo NO sirve:** no tiene stealth («sites that block bots will block this one too») → no resuelve Turnstile ni WAF de The Clinic/El Ciudadano, ni paywalls duros (CIPER, df.cl); ahí siguen `fetch-impersonate` y `browser-stealth --headed`. Tampoco reemplaza a los mirrors, que en el vault suelen entregar el artículo más completo.
+- **Seguridad / plataforma:** proyecto pre-alpha sin auditoría TLS y binario Windows sin firma → solo URLs públicas del vault, nunca con secretos en el entorno. En Windows x64 requiere AVX2 y la CLI nativa solo ofrece comandos de página (HTML/texto/markdown/JS/screenshot/PDF): `serve`/CDP/WebDriver/MCP/agentes exigen WSL 2 o Docker. No instalar globalmente sin decidedlo; la caché de npx basta.
 
 ## Defuddle CLI local (alternativa al espejo web)
 
