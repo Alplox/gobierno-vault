@@ -18,6 +18,8 @@
  *   scrapling    `scrapling extract get|fetch <url> <archivo>` (pip install "scrapling[shell,fetchers]" && scrapling install).
  *   flaresolverr API local en :8191 — resuelve challenges de Cloudflare (servicio Docker aparte).
  *   scoop        captura WARC/WACZ de una sola página (npm i -g @harvard-lil/scoop; UNIX/WSL).
+ *   blood-browser navegador ligero opcional sin Chromium (npx -y @context-dot-dev/blood-browser; sin stealth).
+ *   impit        TLS fingerprint Rust (impit/koonjs, devDependency; sin challenge JS).
  *
  * Uso:
  *   pnpm run research-fetch -- https://sitio.cl/nota --engine selector --selector 'article p' --save nota
@@ -25,12 +27,14 @@
  *   pnpm run research-fetch -- https://sitio.cl/nota --engine scrapling --stealth --css-selector '.content' --save nota
  *   pnpm run research-fetch -- https://camara.cl/... --engine flaresolverr
  *   pnpm run research-fetch -- https://sitio.cl/nota --engine scoop --save captura
+ *   pnpm run research-fetch -- https://sitio.cl/nota --engine blood-browser --save nota
+ *   pnpm run research-fetch -- https://sitio.cl/nota --engine impit --save nota
  *   pnpm run research-fetch -- --clean      # borra tmp/research/
  *   pnpm run research-fetch -- --self-test  # sin red ni herramientas
  *
  * Flags:
- *   --engine <nombre>    selector (default) | crawl4ai | scrapling | flaresolverr | scoop
- *   --selector <css>     Selector CSS para `selector` (default: p) y `scrapling`.
+ *   --engine <nombre>    selector (default) | crawl4ai | scrapling | flaresolverr | scoop | blood-browser | impit
+ *   --selector <css>     Selector CSS para `selector` (default: p), `scrapling` y `blood-browser`.
  *   --attr <nombre>      Atributo opcional para `selector`.
  *   --stealth            scrapling: usa `fetch` con --solve-cloudflare (JS/challenge).
  *   --impersonate <ua>   scrapling: --impersonate (ej. chrome).
@@ -57,6 +61,8 @@ import {
   writeTmp,
   cleanScratch,
 } from '../lib/paths.mjs';
+import { bloodBrowserCommand, runBloodBrowser } from './blood-browser.mjs';
+import { fetchImpersonateImpit } from './fetch-impersonate-impit.mjs';
 
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
@@ -64,7 +70,7 @@ const val = (f) => {
   const i = args.indexOf(f);
   return i >= 0 && i + 1 < args.length ? args[i + 1] : null;
 };
-const ENGINES = ['selector', 'crawl4ai', 'scrapling', 'flaresolverr', 'scoop'];
+const ENGINES = ['selector', 'crawl4ai', 'scrapling', 'flaresolverr', 'scoop', 'blood-browser', 'impit'];
 
 function urlArg() {
   return args.find((a) => /^https?:\/\//i.test(a)) || null;
@@ -118,7 +124,8 @@ function selfTest() {
   checks.push(['scrapling usa get por default', scraplingCommand('https://x.cl', 'o.md', {}).slice(0, 3).join(' ') === 'scrapling extract get']);
   checks.push(['scrapling --stealth usa fetch + solve', (() => { const c = scraplingCommand('https://x.cl', 'o.md', { stealth: true }); return c[2] === 'fetch' && c.includes('--solve-cloudflare'); })()]);
   checks.push(['flaresolverr usa request.get', flaresolverBody('https://x.cl').cmd === 'request.get']);
-  checks.push(['motores declarados', ENGINES.length === 5]);
+  checks.push(['blood-browser pide JSON + main-only', (() => { const c = bloodBrowserCommand('https://x.cl/a?b=1&c=2'); return c.args.includes('markdown') && c.args.includes('--json') && c.args.includes('--main-only') && c.args.some((a) => a.includes('https://x.cl/a?b=1&c=2')); })()]);
+  checks.push(['motores declarados', ENGINES.length === 7]);
 
   let ok = true;
   for (const [name, pass] of checks) {
@@ -138,7 +145,7 @@ if (has('--clean')) {
 const url = urlArg();
 const engine = val('--engine') || 'selector';
 if (!url) {
-  console.error('Uso: pnpm run research-fetch -- <URL> [--engine selector|crawl4ai|scrapling|flaresolverr|scoop] [--save nombre] [--out dir] [--dry-run]');
+  console.error('Uso: pnpm run research-fetch -- <URL> [--engine selector|crawl4ai|scrapling|flaresolverr|scoop|blood-browser|impit] [--save nombre] [--out dir] [--dry-run]');
   process.exit(2);
 }
 if (!ENGINES.includes(engine)) {
@@ -243,6 +250,28 @@ if (engine === 'selector') {
       process.exit(r.status || 1);
     }
     binary = true;
+  }
+} else if (engine === 'blood-browser') {
+  const c = bloodBrowserCommand(url, { selector: opts.selector });
+  cmd = [c.cmd, ...c.args];
+  if (has('--dry-run')) console.log(`[dry-run] ${cmd.join(' ')} (${c.source})`);
+  else {
+    const r = runBloodBrowser(url, { selector: opts.selector, timeoutMs: 60000 });
+    if (!r.ok || r.status >= 400) {
+      console.error(r.error || `blood-browser respondió HTTP ${r.status}`);
+      process.exit(1);
+    }
+    text = r.content;
+  }
+} else if (engine === 'impit') {
+  if (has('--dry-run')) console.log('[dry-run] impit/koonjs (TLS fingerprint Rust)');
+  else {
+    const r = await fetchImpersonateImpit(url);
+    if (!r.ok) {
+      console.error(`impit respondió HTTP ${r.status} (${r.engine})`);
+      process.exit(1);
+    }
+    text = r.text;
   }
 }
 

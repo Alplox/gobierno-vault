@@ -11,10 +11,12 @@
  *   5. paywallskip.com (Paywall bypass)
  *   6. archive.ph (Web archive)
  *   7. fetch-impersonate (curl_cffi con impersonación TLS)
- *   8. html-raw (HTML crudo + article/JSON-LD)
- *   9. browser (Chrome real vía puppeteer-core, sin dependencias nuevas)
- *  10. browser-stealth (nodriver, opcional: pip install --user -r scripts/extract/requirements-browser.txt)
- *  11. add-source (extracción de metadata)
+ *   8. impit (TLS fingerprint Rust, devDependency; fallback koonjs; sin challenge JS)
+ *   9. html-raw (HTML crudo + article/JSON-LD)
+ *  10. blood-browser (opcional: navegador ligero sin Chromium, sin stealth)
+ *  11. browser (Chrome real vía puppeteer-core, sin dependencias nuevas)
+ *  12. browser-stealth (nodriver, opcional: pip install --user -r scripts/extract/requirements-browser.txt)
+ *  13. add-source (extracción de metadata)
  *
  * Cada resultado pasa por el clasificador soft-404 de scripts/lib/soft404.mjs:
  * un mirror con HTTP 200 puede traer la página de error/bloqueo del sitio.
@@ -26,7 +28,7 @@
  *
  * Flags:
  *   --verbose    Muestra detalles de cada intento
- *   --method X   Solo usa el método especificado (r.jina.ai, defuddle.md, markdown.new, paywallskip.com, archive.ph, fetch-impersonate, html-raw, browser, browser-stealth, add-source)
+ *   --method X   Solo usa el método especificado (r.jina.ai, defuddle.md, markdown.new, paywallskip.com, archive.ph, fetch-impersonate, impit, html-raw, blood-browser, browser, browser-stealth, add-source)
  *   --min-chars N Mínimo de caracteres para considerar exitoso (default: 500)
  *   --headed     Chrome visible en browser/browser-stealth (Cloudflare Turnstile que no pasa en headless)
  */
@@ -35,6 +37,8 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { isSoft404, checkOriginStatus } from '../lib/soft404.mjs';
+import { runBloodBrowser } from './blood-browser.mjs';
+import { fetchImpersonateImpit } from './fetch-impersonate-impit.mjs';
 
 const args = process.argv.slice(2);
 const url = args.find(a => a.startsWith('http'));
@@ -154,6 +158,17 @@ function tryImpersonate(u) {
   }
 }
 
+async function tryImpit(u) {
+  log(`Intentando impit/koonjs (TLS fingerprint Rust)...`);
+  try {
+    const r = await fetchImpersonateImpit(u);
+    if (!r.ok) return { ok: false, error: `HTTP ${r.status} (${r.engine})` };
+    return acceptResult(r.text, `impit(${r.engine})`, minChars, u);
+  } catch (e) {
+    return { ok: false, error: e.message?.slice(0, 200) };
+  }
+}
+
 async function tryHtmlRaw(u) {
   log(`Intentando descarga HTML crudo...`);
   try {
@@ -209,6 +224,46 @@ async function tryHtmlRaw(u) {
   } catch (e) {
     return { ok: false, error: e.message };
   }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// Método opcional: blood-browser (navegador ligero sin Chromium)
+// ═══════════════════════════════════════════════════════════════
+
+function acceptBloodResult(res, u) {
+  if (!res.ok) return { ok: false, error: res.error };
+  if (res.status >= 400) return { ok: false, error: `HTTP ${res.status}` };
+  const content = (res.content || '').trim();
+  // Algunos sitios (camara.cl) tienen <title> genérico ("Camara Diputados")
+  // mientras el H1 del markdown sí trae el titular; isSoft404 necesita el H1
+  // para el chequeo de overlap con el slug y de título genérico.
+  const h1 = content.match(/^#\s+(.+)$/m)?.[1]
+    ?.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '').trim() || '';
+  const title = (h1 || res.title || '').trim();
+  const titleLine = title ? `Title: ${title}\n` : '';
+  const synthesized = `${titleLine}URL: ${res.url || u}\n\n${content}`;
+  const verdict = isSoft404(synthesized, { url: u });
+  if (verdict.soft) return { ok: false, error: `soft-404 (${verdict.reason})`, chars: content.length };
+  // Misma guarda que acceptBrowserJson: markdown de portada/nav no cuenta como artículo.
+  const lines = content.split(/\r?\n/).map((s) => s.trim()).filter((s) => s.length >= 60);
+  const maxParagraph = lines.reduce((m, s) => Math.max(m, s.length), 0);
+  const pSum = lines.reduce((a, s) => a + s.length, 0);
+  if (lines.length < 2 || maxParagraph < 250 || pSum < 600) {
+    return { ok: false, error: 'sin cuerpo (solo navegación)', chars: content.length };
+  }
+  if (!(content.length > minChars)) return { ok: false, chars: content.length };
+  return {
+    ok: true,
+    content,
+    chars: content.length,
+    method: 'blood-browser',
+    meta: { title, status: res.status, ms: res.ms, source: res.source },
+  };
+}
+
+function tryBloodBrowser(u) {
+  log('Intentando blood-browser (opcional, sin Chromium)...');
+  return acceptBloodResult(runBloodBrowser(u, { timeoutMs: 30000 }), u);
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -357,7 +412,9 @@ const FALLBACK_CHAIN = [
   { name: 'paywallskip.com', fn: tryPaywallskip },
   { name: 'archive.ph', fn: tryArchive },
   { name: 'fetch-impersonate', fn: tryImpersonate },
+  { name: 'impit', fn: tryImpit },
   { name: 'html-raw', fn: tryHtmlRaw },
+  { name: 'blood-browser', fn: tryBloodBrowser },
   { name: 'browser', fn: tryBrowser },
   { name: 'browser-stealth', fn: tryBrowserStealth },
   { name: 'add-source', fn: tryAddSource },

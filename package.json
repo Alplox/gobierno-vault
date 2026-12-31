@@ -39,6 +39,7 @@
     "browser-extract": "node scripts/extract/browser-extract.mjs",
     "browser-stealth": "python scripts/extract/browser-stealth.py",
     "browser-check": "node scripts/extract/browser-extract.mjs --check",
+    "blood-browser": "node scripts/extract/blood-browser.mjs",
     "ocr-extract": "node scripts/extract/ocr-extract.mjs",
     "pdf-ocr": "python scripts/extract/pdf-ocr.py",
     "video-transcript": "node scripts/extract/video-transcript.mjs",
@@ -73,6 +74,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "crawlee": "^3.18.1",
     "daisyui": "^5.7.19",
+    "impit": "^0.14.12",
     "puppeteer": "^25.9.0",
     "puppeteer-core": "^25.9.0",
     "tailwindcss": "^4.3.3"
