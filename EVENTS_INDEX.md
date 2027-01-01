@@ -2358,7 +2358,7 @@
 - [2026/12/20261204-3 - Poduje pide la renuncia no voluntaria de Víctor Reinoso Valdés como director del Serviu de Valparaíso horas antes de su remoción](src/content/events/2026/12/20261204-3.md) — 9 fuentes
 - [2026/12/20261204-4 - Cámara de Comercio de Santiago deja la CNC por diferencias de gobernanza, transparencia y representación](src/content/events/2026/12/20261204-4.md) — 6 fuentes
 - [2026/12/20261204-5 - MOP reformula cuatro concesiones para hacerlas financieramente viables y atraer inversionistas](src/content/events/2026/12/20261204-5.md) — 5 fuentes
-- [2026/12/20261204-6 - Gobierno ingresa indicación sustitutiva a la ley de IA: elimina categorías de riesgo y usos prohibidos y deja la fiscalización en leyes sectoriales](src/content/events/2026/12/20261204-6.md) — 13 fuentes
+- [2026/12/20261204-6 - Gobierno ingresa indicación sustitutiva a la ley de IA: elimina categorías de riesgo y usos prohibidos y deja la fiscalización en leyes sectoriales](src/content/events/2026/12/20261204-6.md) — 15 fuentes
 - [2026/12/20261205-1 - Comités de vivienda protestan frente a La Moneda por la salida de Iván Poduje y piden su regreso](src/content/events/2026/12/20261205-1.md) — 6 fuentes
 - [2026/12/20261207-1 - CDE rechaza suspender el DS 68 de la OGUC en la protección de Ñuñoa y advierte un escenario de incertidumbre](src/content/events/2026/12/20261207-1.md) — 6 fuentes
 - [2026/12/20261207-2 - Banco Central: avisos laborales por internet caen 6,9% en noviembre y completan 13 meses de retrocesos](src/content/events/2026/12/20261207-2.md) — 5 fuentes
@@ -2459,6 +2459,7 @@
 - [2026/12/20261222-19 - Investigación documenta financiamiento millonario de Andes Iron a organizaciones que apoyan el proyecto Dominga](src/content/events/2026/12/20261222-19.md) — 6 fuentes
 - [2026/12/20261222-2 - Más admite que la emergencia sigue sin control y el Gobierno la defiende en el Senado: manganeso estable en 1,2-1,6 mg/L y 19 bocatomas cerradas](src/content/events/2026/12/20261222-2.md) — 37 fuentes
 - [2026/12/20261222-20 - El embajador de Israel ofrece a Chile cooperación en tratamiento de aguas durante la emergencia del Mapocho y desata rechazo de organizaciones](src/content/events/2026/12/20261222-20.md) — 5 fuentes
+- [2026/12/20261222-21 - Senado aprueba en general el proyecto de ley de IA con 34 votos a favor y 4 abstenciones](src/content/events/2026/12/20261222-21.md) — 7 fuentes
 - [2026/12/20261222-3 - Orrego reúne a 25 expertos y exige al Gobierno transparentar los datos del Mapocho y auditar la RCA de Los Bronces](src/content/events/2026/12/20261222-3.md) — 8 fuentes
 - [2026/12/20261222-4 - Riego cortado en 19 bocatomas y «tierra verde» en El Monte: agricultores alertan pérdidas de hasta US$350 millones y una experta UC advierte daño permanente](src/content/events/2026/12/20261222-4.md) — 45 fuentes
 - [2026/12/20261222-5 - Dirigentes de San Antonio exigen transparencia y reparación integral por el Maipo mientras Esval asegura agua en norma](src/content/events/2026/12/20261222-5.md) — 12 fuentes
@@ -2482,7 +2483,7 @@
 - [2026/12/20261224-5 - Minsal prohíbe venta de lechugas del Mapocho, autoriza apertura de Mallarauco y Gobierno identifica a 36 productores](src/content/events/2026/12/20261224-5.md) — 23 fuentes
 - [2026/12/20261224-6 - Canal 13 revela informe interno de Minagri con metales sobre la norma en el Mapocho el 11 de diciembre, ocho días antes del cierre de bocatomas](src/content/events/2026/12/20261224-6.md) — 9 fuentes
 - [2026/12/20261224-7 - Duncan Wanblad entrega su celular a la Fiscalía y abandona Chile sin cautelares tras declarar como imputado](src/content/events/2026/12/20261224-7.md) — 7 fuentes
-- [2026/12/20261224-8 - Renuncian en bloque los seis expertos externos del Consejo de Sostenibilidad de Anglo American por falta de información](src/content/events/2026/12/20261224-8.md) — 6 fuentes
+- [2026/12/20261224-8 - Renuncian en bloque los seis expertos externos del Consejo de Sostenibilidad de Anglo American por falta de información](src/content/events/2026/12/20261224-8.md) — 8 fuentes
 - [2026/12/20261224-9 - Segundo Tribunal Ambiental decreta de oficio cautelares por los vertimientos de Los Bronces y declara admisible la demanda del CDE](src/content/events/2026/12/20261224-9.md) — 11 fuentes
 - [2026/12/20261225-1 - Gobierno y DGA desestiman el estudio PUCV-UPLA que halló manganeso sobre la norma en el río Maipo; Mundaca pide alerta sanitaria](src/content/events/2026/12/20261225-1.md) — 25 fuentes
 - [2026/12/20261226-1 - Minsal levanta prohibición de lechugas salvo un predio de María Pinto y Gobierno reabre las 19 bocatomas del Mapocho](src/content/events/2026/12/20261226-1.md) — 7 fuentes
