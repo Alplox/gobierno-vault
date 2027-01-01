@@ -473,6 +473,10 @@
 
 </details>
 
+## 2027
+
+- [2027/01/20270101-1 - El Mostrador revela acuerdo de confidencialidad entre Codelco y Palantir firmado en marzo de 2026](src/content/events/2027/01/20270101-1.md) — 5 fuentes
+
 ## 2026
 
 - [2026/01/20260101-1 - Mensaje de fin de año de Kast: '2025 fue el año en que millones dijeron basta al desorden, a la improvisación y al abandono'](src/content/events/2026/01/20260101-1.md) — 4 fuentes
@@ -2256,6 +2260,7 @@
 - [2026/11/20261117-8 - La comisión investigadora aprueba por 6-4 un informe que reprocha a Steinert y remite antecedentes al Ministerio Público](src/content/events/2026/11/20261117-8.md) — 10 fuentes
 - [2026/11/20261117-9 - Comisión despacha a Sala el proyecto de Entornos Digitales Seguros que fija 14 años como edad mínima para redes sociales](src/content/events/2026/11/20261117-9.md) — 7 fuentes
 - [2026/11/20261118-1 - SICH denuncia vulneración de la libertad de asociación y de datos tras la nómina de becarios que Lincolao dijo tener clasificada](src/content/events/2026/11/20261118-1.md) — 6 fuentes
+- [2026/11/20261118-10 - Comisión de Agricultura de la Cámara oficia a Kast y pide intervención para que Campos se disculpe por dichos sobre exportaciones](src/content/events/2026/11/20261118-10.md) — 18 fuentes
 - [2026/11/20261118-2 - Lincolao niega haber sido citada por Alvarado, responde al vocero y la reunión se concreta esa noche](src/content/events/2026/11/20261118-2.md) — 24 fuentes
 - [2026/11/20261118-3 - Campaña #PaQuéFumas del Minsal: polémica por IA, $120 millones y un detrás de cámara que abre nuevas dudas](src/content/events/2026/11/20261118-3.md) — 94 fuentes
 - [2026/11/20261118-4 - Expertos cuestionan las cláusulas del acuerdo con OpenAI: confidencialidad, control de comunicaciones y riesgo de soberanía digital](src/content/events/2026/11/20261118-4.md) — 19 fuentes
@@ -2270,7 +2275,7 @@
 - [2026/11/20261119-4 - Corte de Apelaciones de Valparaíso declara inadmisible un recurso de protección presentado a nombre de Kast y Rabat contra Bassa](src/content/events/2026/11/20261119-4.md) — 7 fuentes
 - [2026/11/20261120-1 - Tras la renuncia, Lincolao niega conflictos y Rossi atribuye su salida a visiones "muy distintas"](src/content/events/2026/11/20261120-1.md) — 12 fuentes
 - [2026/11/20261120-2 - Renuncian la seremi de Salud y la directora del Senama del Biobío; Gobierno acumula 62 salidas](src/content/events/2026/11/20261120-2.md) — 11 fuentes
-- [2026/11/20261120-3 - Senado despacha el Presupuesto 2027 a la Cámara tras tres jornadas: rechaza la partida de Agricultura por doble empate y Campos se niega a disculparse](src/content/events/2026/11/20261120-3.md) — 8 fuentes
+- [2026/11/20261120-3 - Senado despacha el Presupuesto 2027 a la Cámara tras tres jornadas: rechaza la partida de Agricultura por doble empate y Campos se niega a disculparse](src/content/events/2026/11/20261120-3.md) — 9 fuentes
 - [2026/11/20261120-4 - Desde Asia, Kast defiende a sus ministros y minimiza las ofensivas parlamentarias; en X se polariza el debate por la 'crisis' de su Gobierno](src/content/events/2026/11/20261120-4.md) — 5 fuentes
 - [2026/11/20261120-5 - Contraloría oficia a MinCiencia y da 10 días hábiles para explicar el acuerdo con OpenAI y los gastos del viaje de Lincolao](src/content/events/2026/11/20261120-5.md) — 14 fuentes
 - [2026/11/20261120-6 - Kramer imita a Evelyn Matthei en Vértigo: la exalcaldesa participa de la rutina y el sketch apunta a su candidatura y al Gobierno de Kast](src/content/events/2026/11/20261120-6.md) — 5 fuentes
@@ -2486,6 +2491,8 @@
 - [2026/12/20261229-1 - Lincolao distingue a Manouchehri en la primera piedra de MuniCrea: «Hay que tener diputados como usted»](src/content/events/2026/12/20261229-1.md) — 6 fuentes
 - [2026/12/20261229-2 - Superintendente de la SMA reconoce recortes presupuestarios ante comisión por Los Bronces y Gobierno sale a contradecirlo](src/content/events/2026/12/20261229-2.md) — 17 fuentes
 - [2026/12/20261229-3 - Chomali anuncia plataforma de monitoreo del Mapocho y advierte que agricultores podrían cambiar de rubro si el agua no cumple la norma de riego](src/content/events/2026/12/20261229-3.md) — 7 fuentes
+- [2026/12/20261231-1 - Codelco confirma ciberataque a SUCAL, plataforma de acreditación laboral de contratistas operada por Workmate](src/content/events/2026/12/20261231-1.md) — 13 fuentes
+- [2026/12/20261231-2 - ANCI indaga presuntas filtraciones de datos en Defensa, SMA, altas autoridades y policías tras alerta de VECERT](src/content/events/2026/12/20261231-2.md) — 9 fuentes
 
 ## 2025
 
