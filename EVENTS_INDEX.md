@@ -475,7 +475,7 @@
 
 ## 2027
 
-- [2027/01/20270101-1 - El Mostrador revela acuerdo de confidencialidad entre Codelco y Palantir firmado en marzo de 2026](src/content/events/2027/01/20270101-1.md) — 5 fuentes
+- [2027/01/20270101-1 - El Mostrador revela acuerdo de confidencialidad entre Codelco y Palantir firmado en marzo de 2026](src/content/events/2027/01/20270101-1.md) — 6 fuentes
 
 ## 2026
 
@@ -2380,6 +2380,7 @@
 - [2026/12/20261215-1 - Banco Central sube la TPM a 4,75%, primera alza en cuatro años, y el IPoM proyecta una contracción de 0,5% del PIB en 2026](src/content/events/2026/12/20261215-1.md) — 15 fuentes
 - [2026/12/20261215-2 - Doble ataque incendiario contra botillería y sandwichería en Macul: OS9 y Labocar buscan a los responsables](src/content/events/2026/12/20261215-2.md) — 5 fuentes
 - [2026/12/20261215-3 - Republicanos llaman 'Grinch' a Mirosevic por convocar la Comisión de Constitución el 24 de diciembre](src/content/events/2026/12/20261215-3.md) — 11 fuentes
+- [2026/12/20261215-4 - Cámara condena falta de transparencia de La Moneda por reunión de Kast con Peter Thiel con 62 votos a favor](src/content/events/2026/12/20261215-4.md) — 9 fuentes
 - [2026/12/20261216-1 - Senado rechaza el IFE para cesantes que había aprobado la Cámara y despacha el reajuste del sector público](src/content/events/2026/12/20261216-1.md) — 31 fuentes
 - [2026/12/20261216-2 - SMA formula cargos gravísimos a Los Bronces: Anglo American arriesga clausura o multa de hasta 16.000 UTA por contaminar el Mapocho](src/content/events/2026/12/20261216-2.md) — 53 fuentes
 - [2026/12/20261216-3 - Siete metales sobre la norma en el Mapocho: advierten que hervir el agua no sirve y el Minsal no descarta nuevos sumarios a Los Bronces](src/content/events/2026/12/20261216-3.md) — 52 fuentes
@@ -2491,8 +2492,9 @@
 - [2026/12/20261229-1 - Lincolao distingue a Manouchehri en la primera piedra de MuniCrea: «Hay que tener diputados como usted»](src/content/events/2026/12/20261229-1.md) — 6 fuentes
 - [2026/12/20261229-2 - Superintendente de la SMA reconoce recortes presupuestarios ante comisión por Los Bronces y Gobierno sale a contradecirlo](src/content/events/2026/12/20261229-2.md) — 17 fuentes
 - [2026/12/20261229-3 - Chomali anuncia plataforma de monitoreo del Mapocho y advierte que agricultores podrían cambiar de rubro si el agua no cumple la norma de riego](src/content/events/2026/12/20261229-3.md) — 7 fuentes
+- [2026/12/20261229-4 - Gobierno Digital confirma incidente de ciberseguridad en entorno de pruebas del PISEE y sustracción de código de ClaveÚnica, DocDigital y FirmaGob](src/content/events/2026/12/20261229-4.md) — 13 fuentes
 - [2026/12/20261231-1 - Codelco confirma ciberataque a SUCAL, plataforma de acreditación laboral de contratistas operada por Workmate](src/content/events/2026/12/20261231-1.md) — 13 fuentes
-- [2026/12/20261231-2 - ANCI indaga presuntas filtraciones de datos en Defensa, SMA, altas autoridades y policías tras alerta de VECERT](src/content/events/2026/12/20261231-2.md) — 9 fuentes
+- [2026/12/20261231-2 - ANCI indaga presuntas filtraciones de datos en Defensa, SMA, altas autoridades y policías tras alerta de VECERT](src/content/events/2026/12/20261231-2.md) — 11 fuentes
 
 ## 2025
 
